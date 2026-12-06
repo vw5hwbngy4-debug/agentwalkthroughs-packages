@@ -20,13 +20,13 @@
         "gameImageSha256": "79223f714d2a3876390dfeeb6453a8d52bf4388e3bca9bf08f835f5c90099ad7"
       },
       "latest": {
-        "version": "0.1.0",
-        "manifest": "soma-bringer/codex-plays/0.1.0/manifest.json",
-        "instructions": "soma-bringer/codex-plays/0.1.0/AGENTS.md",
-        "walkthrough": "soma-bringer/codex-plays/0.1.0/walkthrough.md",
-        "evidence": "soma-bringer/codex-plays/0.1.0/evidence.json",
-        "download": "soma-bringer/codex-plays/0.1.0.zip",
-        "sha256": "b8c92f3b6ffd1d0b2f84740bbd35570987804ad735bc46aa7fff39a2300a392c"
+        "version": "0.1.1",
+        "manifest": "soma-bringer/codex-plays/0.1.1/manifest.json",
+        "instructions": "soma-bringer/codex-plays/0.1.1/AGENTS.md",
+        "walkthrough": "soma-bringer/codex-plays/0.1.1/walkthrough.md",
+        "evidence": "soma-bringer/codex-plays/0.1.1/evidence.json",
+        "download": "soma-bringer/codex-plays/0.1.1.zip",
+        "sha256": "ca30fd30dbcb13f422bdd8fa6ba3e0bb78105027d90c208e1f7a4d80637b6d36"
       },
       "releases": [
         {
@@ -37,6 +37,15 @@
           "evidence": "soma-bringer/codex-plays/0.1.0/evidence.json",
           "download": "soma-bringer/codex-plays/0.1.0.zip",
           "sha256": "b8c92f3b6ffd1d0b2f84740bbd35570987804ad735bc46aa7fff39a2300a392c"
+        },
+        {
+          "version": "0.1.1",
+          "manifest": "soma-bringer/codex-plays/0.1.1/manifest.json",
+          "instructions": "soma-bringer/codex-plays/0.1.1/AGENTS.md",
+          "walkthrough": "soma-bringer/codex-plays/0.1.1/walkthrough.md",
+          "evidence": "soma-bringer/codex-plays/0.1.1/evidence.json",
+          "download": "soma-bringer/codex-plays/0.1.1.zip",
+          "sha256": "ca30fd30dbcb13f422bdd8fa6ba3e0bb78105027d90c208e1f7a4d80637b6d36"
         }
       ]
     }

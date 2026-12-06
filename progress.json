@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "game": "soma-bringer",
+  "expedition": "codex-plays",
+  "status": "in_progress",
+  "latestVerifiedLocation": "Schildkröte · Euros Bay",
+  "latestMilestone": "high-visitor",
+  "packageVersion": "0.1.1",
+  "walkthrough": {
+    "label": "Walkthrough coverage",
+    "unit": "main story acts documented through their closing milestone",
+    "scope": "The main story spans the prologue and Acts 1–6. Optional and postgame routes are outside this count.",
+    "scopeSource": "https://wiki.gbatemp.net/wiki/Soma_Bringer_Translation_L",
+    "items": [
+      {
+        "id": "prologue",
+        "label": "Prologue",
+        "evidence": [
+          "forest-7",
+          "high-visitor",
+          "euros-bay"
+        ]
+      },
+      {
+        "id": "act-1",
+        "label": "Act 1"
+      },
+      {
+        "id": "act-2",
+        "label": "Act 2"
+      },
+      {
+        "id": "act-3",
+        "label": "Act 3"
+      },
+      {
+        "id": "act-4",
+        "label": "Act 4"
+      },
+      {
+        "id": "act-5",
+        "label": "Act 5"
+      },
+      {
+        "id": "act-6",
+        "label": "Act 6"
+      }
+    ],
+    "completed": 1,
+    "total": 7,
+    "percent": 14
+  },
+  "harness": {
+    "label": "Harness development",
+    "unit": "planned capabilities demonstrated",
+    "scope": "Capability checks use recorded Nintendo DS play or practice runs. The final check covers a clean install of a reviewed loadout.",
+    "items": [
+      {
+        "id": "observe-control",
+        "label": "Observe both screens and send bounded controls",
+        "evidence": [
+          "south-of-chest",
+          "take-item"
+        ]
+      },
+      {
+        "id": "replay-checkpoint",
+        "label": "Reproduce a checkpoint with the same inputs",
+        "evidence": [
+          "start-event",
+          "event-no"
+        ]
+      },
+      {
+        "id": "resume-after-interruption",
+        "label": "Resume from a saved state after an interruption"
+      },
+      {
+        "id": "navigation-aid",
+        "label": "Validate a navigation aid on a new route"
+      },
+      {
+        "id": "second-title",
+        "label": "Verify portability to a second Nintendo DS title"
+      },
+      {
+        "id": "clean-install",
+        "label": "Install a reviewed loadout in a clean environment"
+      }
+    ],
+    "completed": 2,
+    "total": 6,
+    "percent": 33
+  }
+}

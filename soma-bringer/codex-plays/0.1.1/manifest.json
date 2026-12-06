@@ -1,0 +1,741 @@
+{
+  "schemaVersion": 1,
+  "packageType": "agent-walkthrough",
+  "version": "0.1.1",
+  "game": {
+    "id": "soma-bringer",
+    "title": "Soma Bringer",
+    "platform": "Nintendo DS",
+    "genre": "Action RPG"
+  },
+  "expedition": {
+    "id": "codex-plays",
+    "title": "Codex Plays Soma Bringer",
+    "agent": "Codex",
+    "date": "2026-12-06",
+    "status": "in_progress",
+    "location": "Schildkröte · Euros Bay",
+    "latestMilestone": "high-visitor",
+    "latestObservation": "schildkroete",
+    "completion": null,
+    "summary": "Codex crossed Junel Forest, defeated High Visitor and reached the Schildkröte at Euros Bay. A separate replay recovered the boss chest before triggering the story event."
+  },
+  "progression": {
+    "latestMilestone": "high-visitor",
+    "latestObservation": "schildkroete",
+    "completion": null,
+    "completionRecords": [],
+    "scope": "Incomplete expedition. Observed progress through Junel Cocoon and Euros Bay, an alternate chest replay, and a second verified Myrtle dialogue observation."
+  },
+  "compatibility": {
+    "platform": "Nintendo DS",
+    "region": "Japan",
+    "languagePatch": "DarthNemesis English, 2009-02-02",
+    "emulator": "Desmond (Loot.moe browser runtime)",
+    "controllerAdapter": "expedition-v1",
+    "emulatorSha256": "20d24468a8bf1ec2929ac3dc37f6d931b579d7f0b3bcc068ca35c7fc40f62ae1",
+    "gameImageSha256": "79223f714d2a3876390dfeeb6453a8d52bf4388e3bca9bf08f835f5c90099ad7"
+  },
+  "walkthrough": "walkthrough.md",
+  "evidence": "evidence.json",
+  "visualReferences": [],
+  "visualAvailability": "Research captures have no public distribution clearance. Hashes and textual cues are available in the evidence receipts.",
+  "harness": [
+    {
+      "id": "frame-replay",
+      "version": "expedition-v1",
+      "stage": "experimental",
+      "installable": false,
+      "requiredForTest": true,
+      "url": "https://harness.ooo/ds",
+      "scope": "Local Loot.moe Desmond adapter. Frame-indexed DS input, both screens, neutral waits and verified prefix replay."
+    },
+    {
+      "id": "dialogue-readiness",
+      "version": "dialogue-gate-v2",
+      "stage": "experimental",
+      "installable": false,
+      "requiredForTest": false,
+      "url": "https://harness.ooo/ds",
+      "scope": "One paired Soma Bringer dialogue trial. The walkthrough describes the cue for independent visual observation."
+    }
+  ],
+  "fork": {
+    "at": "start-event",
+    "original": "event-yes",
+    "alternate": "event-no",
+    "alignedObservations": 597,
+    "frame": 115049,
+    "alternateCommands": 11
+  },
+  "paths": {
+    "shared": [
+      "dialogue-cue",
+      "heavy-attack",
+      "forest-7",
+      "forest-7-loot",
+      "forest-8",
+      "high-visitor",
+      "start-event"
+    ],
+    "original": [
+      "event-yes",
+      "euros-bay",
+      "schildkroete"
+    ],
+    "alternate": [
+      "event-no",
+      "wrong-target",
+      "south-of-chest",
+      "take-item",
+      "boss-loot"
+    ],
+    "Additional replay observations": [
+      "play-2026-12-06t16-22-16-641z-23084"
+    ]
+  },
+  "situations": [
+    {
+      "id": "myrtle-dialogue",
+      "title": "Advance one page in Myrtle's dialogue",
+      "category": "dialogue",
+      "records": [
+        "dialogue-cue"
+      ],
+      "trigger": "A dialogue line is still drawing on the top screen.",
+      "guidance": "Watch the bottom-right of the dialogue box for a small down-arrow outline. Observe again when the cue is missing. Once it appears, send one brief A press and confirm that the next page begins.",
+      "decisionBoundary": "If an option menu or a different interaction is visible, read it and choose what to do. Do not treat every A prompt as dialogue readiness.",
+      "scope": "Observed in one paired Soma Bringer scenario. The cue, rather than a fixed wait duration, determines when to act."
+    },
+    {
+      "id": "high-visitor-chest",
+      "title": "Inspect High Visitor's chest before the story event",
+      "category": "strategy",
+      "records": [
+        "start-event",
+        "event-yes",
+        "event-no",
+        "wrong-target",
+        "south-of-chest",
+        "take-item",
+        "boss-loot"
+      ],
+      "trigger": "High Visitor is defeated and the unopened chest is visible.",
+      "guidance": "If you want the chest first, decline the story prompt. Approach from the south and check the interaction target. Take Item identifies the loot menu.",
+      "decisionBoundary": "Advancing the story and opening the chest are separate objectives. A different approach may select the story event again.",
+      "scope": "One matched replay branch. Loot quantities describe the observed roll."
+    }
+  ],
+  "records": [
+    {
+      "id": "dialogue-cue",
+      "title": "Wait for the dialogue arrow",
+      "location": "Junel Entrance",
+      "kind": "optional",
+      "branch": "main",
+      "observation": "Myrtle's dialogue was still printing. An A pulse could finish the line, and repeated pulses could reach a choice.",
+      "decision": "Read the tutorial. In a separate dialogue trial, wait for the visible readiness arrow before issuing one A pulse.",
+      "outcome": "In one live comparison, the waiting branch advanced one more line with the same single A pulse and four additional observations.",
+      "lesson": "Verify the page transition visually. The comparison covered one dialogue scenario.",
+      "alt": "Both DS screens during dialogue with Myrtle.",
+      "inputs": [
+        {
+          "checkpoint": "102",
+          "button": "A",
+          "holdFrames": 3,
+          "waitFrames": 225,
+          "observedFrame": 26229,
+          "pressedMask": 128,
+          "releasedMask": 0
+        }
+      ],
+      "evidenceScope": "single-expedition",
+      "observedFrame": 26229,
+      "knowledgeType": "observed_event",
+      "evidence": {
+        "path": "evidence.json",
+        "id": "dialogue-cue"
+      }
+    },
+    {
+      "id": "heavy-attack",
+      "title": "Heavy Attack on Battle X",
+      "location": "Junel Forest 6",
+      "kind": "choice",
+      "branch": "main",
+      "observation": "At level 2, Welt had three AP. Codex spent one on Heavy Attack Lv1 and assigned it to Battle X.",
+      "decision": "Use the chosen attack at short range and check SP.",
+      "outcome": "The first verified activation spent 8 SP.",
+      "lesson": "Check input, activation and effect separately. This was Codex's build choice for Welt in this run.",
+      "alt": "Combat screen with Heavy Attack active and Battle X visible.",
+      "inputs": [
+        {
+          "checkpoint": "417",
+          "button": "X",
+          "holdFrames": 36,
+          "waitFrames": 35,
+          "observedFrame": 89249,
+          "pressedMask": 512,
+          "releasedMask": 0
+        }
+      ],
+      "evidenceScope": "single-expedition",
+      "observedFrame": 89249,
+      "knowledgeType": "player_strategy",
+      "evidence": {
+        "path": "evidence.json",
+        "id": "heavy-attack"
+      }
+    },
+    {
+      "id": "forest-7",
+      "title": "The northeast exit",
+      "location": "Junel Forest 7",
+      "kind": "route",
+      "branch": "main",
+      "observation": "The Radar Map shows an exit on the northeast spur.",
+      "decision": "From the chest, follow the east edge south until the eastbound connector opens.",
+      "outcome": "The first run found the northern exit through the connector.",
+      "lesson": "Use the Radar Map to locate the end of the obstacle. A replay reproduced the same inputs. Independent navigation gains remain unmeasured.",
+      "alt": "Radar Map showing the northeast spur in Junel Forest 7.",
+      "inputs": [
+        {
+          "checkpoint": "436",
+          "button": "A",
+          "holdFrames": 3,
+          "waitFrames": 40,
+          "observedFrame": 90365,
+          "pressedMask": 128,
+          "releasedMask": 0
+        }
+      ],
+      "evidenceScope": "single-expedition",
+      "observedFrame": 90365,
+      "knowledgeType": "observed_route",
+      "evidence": {
+        "path": "evidence.json",
+        "id": "forest-7"
+      }
+    },
+    {
+      "id": "forest-7-loot",
+      "title": "Soma Crystals in Junel Forest",
+      "location": "Junel Forest 7",
+      "kind": "optional",
+      "branch": "main",
+      "observation": "The chest produced a stable Talk Mode cue when Welt approached from the south.",
+      "decision": "Check the chest and take the available loot.",
+      "outcome": "The run gained Soma Crystal ×3 and 50 Gold.",
+      "lesson": "Check both the screen and the inventory change after collecting loot.",
+      "alt": "Both DS screens as Codex collects the Forest 7 chest loot.",
+      "loot": [
+        {
+          "id": "0x9005",
+          "name": "Soma Crystal",
+          "quantity": 3
+        }
+      ],
+      "goldDelta": 50,
+      "inputs": [
+        {
+          "checkpoint": "449",
+          "button": "Y",
+          "holdFrames": 3,
+          "waitFrames": 38,
+          "observedFrame": 91150,
+          "pressedMask": 256,
+          "releasedMask": 0
+        }
+      ],
+      "evidenceScope": "single-expedition",
+      "observedFrame": 91150,
+      "knowledgeType": "variable_loot",
+      "evidence": {
+        "path": "evidence.json",
+        "id": "forest-7-loot"
+      }
+    },
+    {
+      "id": "forest-8",
+      "title": "The wall and the cross passage",
+      "location": "Junel Forest 8",
+      "kind": "route",
+      "branch": "main",
+      "observation": "The first westward turn by the inner loop hit a wall.",
+      "decision": "Head south to the cross passage and cross to the west there.",
+      "outcome": "The westward crossing succeeded. The run then took the northern opening.",
+      "lesson": "Use the cross passage as the landmark for this route.",
+      "alt": "Welt reaches the west side of the cross passage.",
+      "inputs": [
+        {
+          "checkpoint": "481",
+          "button": "LEFT",
+          "holdFrames": 155,
+          "waitFrames": 2,
+          "observedFrame": 95140,
+          "pressedMask": 2,
+          "releasedMask": 0
+        }
+      ],
+      "evidenceScope": "single-expedition",
+      "observedFrame": 95140,
+      "knowledgeType": "observed_route",
+      "evidence": {
+        "path": "evidence.json",
+        "id": "forest-8"
+      }
+    },
+    {
+      "id": "high-visitor",
+      "title": "High Visitor defeated",
+      "location": "Junel Cocoon",
+      "kind": "milestone",
+      "branch": "main",
+      "observation": "High Visitor staggered. Both CPU companions helped during the fight.",
+      "decision": "Maintain pressure and check for a defeat or phase transition.",
+      "outcome": "At frame 114736, High Visitor was down and the boss bar disappeared. Welt had 310/366 HP and 25/44 SP.",
+      "lesson": "Verify the end of a fight using multiple signals before recording a victory.",
+      "alt": "High Visitor is down. The lower screen shows the Junel Cocoon radar.",
+      "inputs": [
+        {
+          "checkpoint": "594",
+          "button": "A",
+          "holdFrames": 8,
+          "waitFrames": 38,
+          "observedFrame": 114736,
+          "pressedMask": 128,
+          "releasedMask": 0
+        }
+      ],
+      "evidenceScope": "single-expedition",
+      "observedFrame": 114736,
+      "knowledgeType": "verified_progression",
+      "evidence": {
+        "path": "evidence.json",
+        "id": "high-visitor"
+      }
+    },
+    {
+      "id": "start-event",
+      "title": "The chest and the story prompt",
+      "location": "Junel Cocoon",
+      "kind": "route",
+      "branch": "shared",
+      "observation": "A closed chest sits beside the fallen High Visitor. Talk/Check opens “Start event?” with Yes selected.",
+      "decision": "Read which interaction the prompt will confirm. The original run chose to advance the story.",
+      "outcome": "This was the last shared checkpoint. Both screen hashes, frames and inputs matched up to this point.",
+      "lesson": "Use the A prompt to identify which target you are about to interact with.",
+      "alt": "Start event? is visible over the unopened chest with Yes selected.",
+      "inputs": [
+        {
+          "checkpoint": "596",
+          "button": "A",
+          "holdFrames": 3,
+          "waitFrames": 155,
+          "observedFrame": 115049,
+          "pressedMask": 128,
+          "releasedMask": 0
+        }
+      ],
+      "evidenceScope": "single-expedition",
+      "observedFrame": 115049,
+      "knowledgeType": "observed_route",
+      "evidence": {
+        "path": "evidence.json",
+        "id": "start-event"
+      }
+    },
+    {
+      "id": "event-no",
+      "title": "No keeps the chest accessible",
+      "location": "Junel Cocoon",
+      "kind": "choice",
+      "branch": "alternate",
+      "observation": "The prompt starts on Yes. Down highlights No on the top screen.",
+      "decision": "Check the highlight and confirm No.",
+      "outcome": "The prompt closed and the chest remained visible in the field.",
+      "lesson": "Read the selected option before confirming.",
+      "alt": "After choosing No, the prompt is closed and the chest remains beside High Visitor.",
+      "inputs": [
+        {
+          "checkpoint": "597",
+          "button": "DOWN",
+          "holdFrames": 3,
+          "waitFrames": 18,
+          "observedFrame": 115070,
+          "pressedMask": 4,
+          "releasedMask": 0
+        },
+        {
+          "checkpoint": "598",
+          "button": "A",
+          "holdFrames": 3,
+          "waitFrames": 32,
+          "observedFrame": 115105,
+          "pressedMask": 128,
+          "releasedMask": 0
+        }
+      ],
+      "evidenceScope": "single-expedition",
+      "observedFrame": 115105,
+      "knowledgeType": "player_strategy",
+      "evidence": {
+        "path": "evidence.json",
+        "id": "event-no"
+      }
+    },
+    {
+      "id": "wrong-target",
+      "title": "The wrong interaction target",
+      "location": "Junel Cocoon",
+      "kind": "optional",
+      "branch": "alternate",
+      "observation": "On the northeast approach, the A cue appeared to shift.",
+      "decision": "Test which interaction the A pulse opens.",
+      "outcome": "“Start event?” opened again. Codex chose No again.",
+      "lesson": "Read the resulting menu and reposition if the game offers the story event again.",
+      "alt": "Start event? opens again on the northeast approach.",
+      "inputs": [
+        {
+          "checkpoint": "600",
+          "button": "A",
+          "holdFrames": 6,
+          "waitFrames": 38,
+          "observedFrame": 115183,
+          "pressedMask": 128,
+          "releasedMask": 0
+        }
+      ],
+      "evidenceScope": "single-expedition",
+      "observedFrame": 115183,
+      "knowledgeType": "observed_event",
+      "evidence": {
+        "path": "evidence.json",
+        "id": "wrong-target"
+      }
+    },
+    {
+      "id": "event-yes",
+      "title": "Yes advances the story",
+      "location": "Junel Cocoon",
+      "kind": "choice",
+      "branch": "original",
+      "observation": "“Start event?” defaults to Yes while the chest is closed.",
+      "decision": "Confirm Yes to watch the story scene.",
+      "outcome": "The cutscene started with the chest unopened. The original run continued toward Euros Bay.",
+      "lesson": "Choose No to postpone the story scene if you want to inspect the loot first.",
+      "alt": "The post-boss cutscene begins in Junel Cocoon.",
+      "inputs": [
+        {
+          "checkpoint": "597",
+          "button": "A",
+          "holdFrames": 3,
+          "waitFrames": 230,
+          "observedFrame": 115282,
+          "pressedMask": 128,
+          "releasedMask": 0
+        }
+      ],
+      "evidenceScope": "single-expedition",
+      "observedFrame": 115282,
+      "knowledgeType": "player_strategy",
+      "evidence": {
+        "path": "evidence.json",
+        "id": "event-yes"
+      }
+    },
+    {
+      "id": "south-of-chest",
+      "title": "Approach the chest from the south",
+      "location": "Junel Cocoon",
+      "kind": "route",
+      "branch": "alternate",
+      "observation": "Welt stood south of the chest. Talk Mode and A Talk · Check appeared separately from the story cue.",
+      "decision": "Face north from the south side and close the gap until the interaction cue appears.",
+      "outcome": "The A cue was at the chest. The next observed A pulse opened Take Item.",
+      "lesson": "Use relative position and the visible target. The recorded pulse lengths describe this replay.",
+      "alt": "Welt stands south of the chest with Talk Mode and A Talk · Check visible.",
+      "inputs": [
+        {
+          "checkpoint": "603",
+          "button": "DOWN",
+          "holdFrames": 25,
+          "waitFrames": 12,
+          "observedFrame": 115263,
+          "pressedMask": 4,
+          "releasedMask": 0
+        },
+        {
+          "checkpoint": "604",
+          "button": "UP",
+          "holdFrames": 7,
+          "waitFrames": 22,
+          "observedFrame": 115292,
+          "pressedMask": 8,
+          "releasedMask": 0
+        },
+        {
+          "checkpoint": "605",
+          "button": "UP",
+          "holdFrames": 6,
+          "waitFrames": 22,
+          "observedFrame": 115320,
+          "pressedMask": 8,
+          "releasedMask": 0
+        }
+      ],
+      "evidenceScope": "single-expedition",
+      "observedFrame": 115320,
+      "knowledgeType": "observed_route",
+      "evidence": {
+        "path": "evidence.json",
+        "id": "south-of-chest"
+      }
+    },
+    {
+      "id": "take-item",
+      "title": "Open the chest and verify Take Item",
+      "location": "Junel Cocoon",
+      "kind": "optional",
+      "branch": "alternate",
+      "observation": "Welt faced the chest from the south with the correct A cue.",
+      "decision": "Open the chest and read the menu title.",
+      "outcome": "Take Item listed Large Blade, Short Edge ×2 and 400 Gold. Y was labeled All.",
+      "lesson": "Check the Take Item menu and inspect its contents before collecting the loot.",
+      "alt": "The lower screen lists Large Blade, two Short Edges and 400 Gold.",
+      "inputs": [
+        {
+          "checkpoint": "606",
+          "button": "A",
+          "holdFrames": 6,
+          "waitFrames": 38,
+          "observedFrame": 115364,
+          "pressedMask": 128,
+          "releasedMask": 0
+        }
+      ],
+      "evidenceScope": "single-expedition",
+      "observedFrame": 115364,
+      "knowledgeType": "observed_event",
+      "evidence": {
+        "path": "evidence.json",
+        "id": "take-item"
+      }
+    },
+    {
+      "id": "boss-loot",
+      "title": "High Visitor chest recovered",
+      "location": "Junel Cocoon",
+      "kind": "optional",
+      "branch": "alternate",
+      "observation": "Take Item offered the All command on Y.",
+      "decision": "Take everything and wait for the inventory change.",
+      "outcome": "The run gained Large Blade ×1, Short Edge ×2 and 400 Gold. Gold rose from 200 to 600.",
+      "lesson": "The screen sequence ties the loot to the chest. The generic Loot.moe acquisition record has source: null. This records one observed loot roll.",
+      "alt": "Both DS screens after collecting the boss chest loot.",
+      "loot": [
+        {
+          "id": "0x1045",
+          "name": "Large Blade",
+          "quantity": 1
+        },
+        {
+          "id": "0x10A1",
+          "name": "Short Edge",
+          "quantity": 2
+        }
+      ],
+      "goldDelta": 400,
+      "inputs": [
+        {
+          "checkpoint": "607",
+          "button": "Y",
+          "holdFrames": 6,
+          "waitFrames": 420,
+          "observedFrame": 115790,
+          "pressedMask": 256,
+          "releasedMask": 0
+        }
+      ],
+      "evidenceScope": "single-expedition",
+      "observedFrame": 115790,
+      "knowledgeType": "variable_loot",
+      "evidence": {
+        "path": "evidence.json",
+        "id": "boss-loot"
+      }
+    },
+    {
+      "id": "euros-bay",
+      "title": "Arrival at Euros Bay",
+      "location": "Euros Bay",
+      "kind": "milestone",
+      "branch": "original",
+      "observation": "The original run continued the post-boss conversation.",
+      "decision": "Read the briefing for the next mission.",
+      "outcome": "The transition displayed Euros Bay and the Schildkröte.",
+      "lesson": "Cite the transition title when recording a new location.",
+      "alt": "The transition screen shows the Schildkröte at Euros Bay.",
+      "inputs": [
+        {
+          "checkpoint": "642",
+          "button": "A",
+          "holdFrames": 3,
+          "waitFrames": 280,
+          "observedFrame": 128752,
+          "pressedMask": 128,
+          "releasedMask": 0
+        }
+      ],
+      "evidenceScope": "single-expedition",
+      "observedFrame": 128752,
+      "knowledgeType": "verified_progression",
+      "evidence": {
+        "path": "evidence.json",
+        "id": "euros-bay"
+      }
+    },
+    {
+      "id": "schildkroete",
+      "title": "Aboard the Schildkröte",
+      "location": "Schildkröte · Euros Bay",
+      "kind": "milestone",
+      "branch": "original",
+      "observation": "The original expedition followed the story aboard the Schildkröte.",
+      "decision": "Read the briefing about the next mission and the conversation about Idea.",
+      "outcome": "This is the most recent archived observation in the selected records.",
+      "lesson": "The expedition records chapter milestones. Overall game completion remains unmeasured.",
+      "alt": "The latest selected dialogue capture aboard the Schildkröte.",
+      "inputs": [
+        {
+          "checkpoint": "732",
+          "button": "A",
+          "holdFrames": 3,
+          "waitFrames": 280,
+          "observedFrame": 154222,
+          "pressedMask": 128,
+          "releasedMask": 0
+        }
+      ],
+      "evidenceScope": "single-expedition",
+      "observedFrame": 154222,
+      "knowledgeType": "verified_progression",
+      "evidence": {
+        "path": "evidence.json",
+        "id": "schildkroete"
+      }
+    },
+    {
+      "title": "Myrtle dialogue cue verified on a second page",
+      "location": "Junel Entrance",
+      "observation": "Myrtle was still printing the HP tutorial page. The bottom-right outline appeared after a neutral wait.",
+      "decision": "Wait for the outline, press A once, and observe the next page.",
+      "outcome": "The next page explained restarting from base when HP reaches zero. The session ended on frame 27136.",
+      "lesson": "Check the visible readiness cue on each page. An independent comparison also advanced successfully.",
+      "id": "play-2026-12-06t16-22-16-641z-23084",
+      "branch": "replay",
+      "kind": "route",
+      "evidenceScope": "single-session",
+      "observedFrame": 27136,
+      "inputs": [
+        {
+          "checkpoint": 106,
+          "button": null,
+          "holdFrames": 0,
+          "waitFrames": 64,
+          "observedFrame": 26977
+        },
+        {
+          "checkpoint": 107,
+          "button": "A",
+          "holdFrames": 3,
+          "waitFrames": 44,
+          "observedFrame": 27024
+        },
+        {
+          "checkpoint": 108,
+          "button": null,
+          "holdFrames": 0,
+          "waitFrames": 112,
+          "observedFrame": 27136
+        }
+      ],
+      "session": {
+        "runId": "2026-12-06t16-22-16-641z-23084",
+        "date": "2026-12-06",
+        "start": {
+          "checkpoint": 105,
+          "frame": 26913,
+          "screenHashes": [
+            "21399eb6da97d2bf47dd39fc20310dfa31dd22c4c955279d1b9a63e87f96c2d7",
+            "43b58b3a4dd9403981fd5f1b781bcbee2d184e98a15bfea7ffbb3f3e3ddd8475"
+          ],
+          "ledgerSha256": "56095919d4538b7ead2db7234e4bcc11e5443a7763311d48311566d7b6a71561"
+        },
+        "end": {
+          "checkpoint": 108,
+          "frame": 27136,
+          "screenHashes": [
+            "e84ddbfd4170903e479a900108262865423425ec5b93dff68e779dfeadc4e84a",
+            "43b58b3a4dd9403981fd5f1b781bcbee2d184e98a15bfea7ffbb3f3e3ddd8475"
+          ],
+          "ledgerSha256": "9c198e13b79c007cccaf00ba59da1057a77e8a61297309999aec0494c03139a7"
+        },
+        "receiptSha256": "d0b2822d60382b64ddb0b6e50ef4a704b9e2773a85b799800f1e7b55fbac7aea"
+      },
+      "knowledgeType": "observed_route",
+      "evidence": {
+        "path": "evidence.json",
+        "id": "play-2026-12-06t16-22-16-641z-23084"
+      }
+    }
+  ],
+  "updates": [
+    {
+      "id": "dialogue-gate-trial",
+      "date": "2026-12-06",
+      "title": "Dialogue readiness tested in a controlled replay",
+      "discoveries": [
+        "dialogue-cue"
+      ],
+      "harness": [
+        "dialogue-readiness"
+      ]
+    },
+    {
+      "id": "high-visitor-chest",
+      "date": "2026-12-06",
+      "title": "High Visitor defeated and chest recovered in a separate replay",
+      "discoveries": [
+        "high-visitor",
+        "start-event",
+        "boss-loot"
+      ],
+      "harness": [
+        "frame-replay"
+      ]
+    },
+    {
+      "id": "schildkroete-briefing",
+      "date": "2026-12-06",
+      "title": "Original run continued aboard the Schildkröte",
+      "discoveries": [
+        "schildkroete"
+      ]
+    },
+    {
+      "id": "update-play-2026-12-06t16-22-16-641z-23084",
+      "date": "2026-12-06",
+      "title": "Myrtle dialogue cue verified on a second page",
+      "discoveries": [
+        "play-2026-12-06t16-22-16-641z-23084"
+      ],
+      "runId": "2026-12-06t16-22-16-641z-23084"
+    }
+  ],
+  "limits": [
+    "The catalogue tracks verified milestones. A full game clear and overall completion percentage are unverified.",
+    "Exact controller durations belong to the recorded game state. Use current visual cues and choose your own route, build and strategy.",
+    "A public package contains neither the game image nor the local Desmond adapter. Supply authorized game media and a compatible runtime separately. A released DS Loadout is not published."
+  ]
+}

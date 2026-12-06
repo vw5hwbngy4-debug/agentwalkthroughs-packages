@@ -1,0 +1,425 @@
+{
+  "schemaVersion": 1,
+  "replay": {
+    "observations": 597,
+    "frame": 115049,
+    "scope": "Pinned game/runtime and input prefix"
+  },
+  "dialogueTrial": {
+    "matchedObservations": 99,
+    "startFrame": 25327,
+    "cueFrame": 25407,
+    "endFrame": 25550,
+    "fixedScreenHashes": [
+      "15a7099d100a1f6bc8dbe73c0abe400997474cf7d069e51702ee42a9de3f6842",
+      "43b58b3a4dd9403981fd5f1b781bcbee2d184e98a15bfea7ffbb3f3e3ddd8475"
+    ],
+    "adaptiveScreenHashes": [
+      "ea3df599258c945f60ffe193e09813a6b4e926537bb194f589d28885db4d6752",
+      "43b58b3a4dd9403981fd5f1b781bcbee2d184e98a15bfea7ffbb3f3e3ddd8475"
+    ]
+  },
+  "records": {
+    "dialogue-cue": {
+      "capture": "102",
+      "frame": 26229,
+      "inputs": [
+        {
+          "checkpoint": "102",
+          "button": "A",
+          "holdFrames": 3,
+          "waitFrames": 225,
+          "observedFrame": 26229,
+          "pressedMask": 128,
+          "releasedMask": 0
+        }
+      ],
+      "screenHashes": [
+        "ef47b8ff25a7f2410e89df5662e3e8ee7050fdf5aed1a86798e5850a1376c370",
+        "43b58b3a4dd9403981fd5f1b781bcbee2d184e98a15bfea7ffbb3f3e3ddd8475"
+      ],
+      "ledgerSha256": "f82bfd46bb22440ad31d1d2d46c9bc9952a599627d2aada9d015bec9d9d4e8ce",
+      "imageSha256": "2145dfc055d55416329e41b14dacbdd5a02b62e1cef5951909f50da877179bad"
+    },
+    "forest-7": {
+      "capture": "436",
+      "frame": 90365,
+      "inputs": [
+        {
+          "checkpoint": "436",
+          "button": "A",
+          "holdFrames": 3,
+          "waitFrames": 40,
+          "observedFrame": 90365,
+          "pressedMask": 128,
+          "releasedMask": 0
+        }
+      ],
+      "screenHashes": [
+        "b267d989780c814524bf0a907b8179af04363c6a498e2192a6683f996f53c560",
+        "1059e78404d272264ad3d2e78a120e9752ac307ede9e48626366097b8f3afa3b"
+      ],
+      "ledgerSha256": "b6bcc4208cce42df35cbe571e54415380209b0d070c31b4ae92faea633e13f08",
+      "imageSha256": "ca0dcaad8685031ca794f9d236d5baa5a069fd59220f4b57ffcb37947ed26165"
+    },
+    "forest-7-loot": {
+      "capture": "449",
+      "frame": 91150,
+      "inputs": [
+        {
+          "checkpoint": "449",
+          "button": "Y",
+          "holdFrames": 3,
+          "waitFrames": 38,
+          "observedFrame": 91150,
+          "pressedMask": 256,
+          "releasedMask": 0
+        }
+      ],
+      "screenHashes": [
+        "3f067e6e2262774474c482f2f3dd1a73d3ec81fd15ee284f85ed85c1954c7e7e",
+        "627710987565e22a76103474a625c6bfc4a57f47f3781761e2682aa64e22e20a"
+      ],
+      "ledgerSha256": "6918edbb8413a39e792e6660f13c7d1073fbbad4e5976bd0b622a42495689070",
+      "imageSha256": "b749bb048360d2b31a2960c24a6b51dd828c0de1b34860d9b9e70312961237b4",
+      "loot": {
+        "checkpoint": "451",
+        "frame": 91125,
+        "source": null,
+        "semanticStatus": "INFERRED_FROM_VERIFIED_DELTAS"
+      }
+    },
+    "forest-8": {
+      "capture": "481",
+      "frame": 95140,
+      "inputs": [
+        {
+          "checkpoint": "481",
+          "button": "LEFT",
+          "holdFrames": 155,
+          "waitFrames": 2,
+          "observedFrame": 95140,
+          "pressedMask": 2,
+          "releasedMask": 0
+        }
+      ],
+      "screenHashes": [
+        "972ade936002c3003948ed4a0f49b1e415734fb26e4dbab0d4282d21997da3ee",
+        "7971f476bffd28c2b0c3aae68347810b32a37dd5288d14ccb7145dd1d30ed160"
+      ],
+      "ledgerSha256": "15bd5247b22762fb22c06d61445ae02992fafaffda9f6cf79efc3fde514529ce",
+      "imageSha256": "7e38bc11e6b080c4c74ee053a35fb0064d91ffe9c8228d142874a270b14ec0e4"
+    },
+    "heavy-attack": {
+      "capture": "417",
+      "frame": 89249,
+      "inputs": [
+        {
+          "checkpoint": "417",
+          "button": "X",
+          "holdFrames": 36,
+          "waitFrames": 35,
+          "observedFrame": 89249,
+          "pressedMask": 512,
+          "releasedMask": 0
+        }
+      ],
+      "screenHashes": [
+        "ddf61c5588e32129246e5d6dd64bb5d28fa0e6f1f5d34212dde2c2f437af9317",
+        "b808c1fe6016a24f751a74264a8340eae2069df41d740fb2b63cee6ac5049c26"
+      ],
+      "ledgerSha256": "899fb4115c5c4986805a75dbc54a505f53401f0516c69ee95b1031e1a0635e86",
+      "imageSha256": "eca6bce21aac3c5f476ba27e9a697a0c84135612923eff63b0629574dd309590"
+    },
+    "high-visitor": {
+      "capture": "594",
+      "frame": 114736,
+      "inputs": [
+        {
+          "checkpoint": "594",
+          "button": "A",
+          "holdFrames": 8,
+          "waitFrames": 38,
+          "observedFrame": 114736,
+          "pressedMask": 128,
+          "releasedMask": 0
+        }
+      ],
+      "screenHashes": [
+        "b4d37b53028e5f6b57e4b53ffd7843958a362325667d0f38b7350650a530b7a6",
+        "cdfc7b7614f8c92fc7e9c6e5b7e5a0581774554165a76b5a2cb8c686e3a06859"
+      ],
+      "ledgerSha256": "f458cc9d6863cc75a58f66c860d9b9c8533204e74d58b2edf9333bd437850c7c",
+      "imageSha256": "331198a064de95e88dc48c8a5180c42ec9c4235ebce40a9df62905efedc03e48"
+    },
+    "start-event": {
+      "capture": "596",
+      "frame": 115049,
+      "inputs": [
+        {
+          "checkpoint": "596",
+          "button": "A",
+          "holdFrames": 3,
+          "waitFrames": 155,
+          "observedFrame": 115049,
+          "pressedMask": 128,
+          "releasedMask": 0
+        }
+      ],
+      "screenHashes": [
+        "9b4447a5569d13bcfcb5856fc6e7db68bfcac3b53331c5de461c5bcacc7e8264",
+        "e08ff309bbeb19f2bb5c7299d135b60710417661d497b4cd369a4dc071ee5c10"
+      ],
+      "ledgerSha256": "64515d5ba687b7a0847c6c97659b2d33f36b19369893553eabf5aa05db31de38",
+      "imageSha256": "7327f9cce883121cfe28ef916d51b56a1786cded92ba0eec6b62a7709ad9cf66"
+    },
+    "event-yes": {
+      "capture": "597",
+      "frame": 115282,
+      "inputs": [
+        {
+          "checkpoint": "597",
+          "button": "A",
+          "holdFrames": 3,
+          "waitFrames": 230,
+          "observedFrame": 115282,
+          "pressedMask": 128,
+          "releasedMask": 0
+        }
+      ],
+      "screenHashes": [
+        "83f2fd309ee41b6e9e7165bae09b5eee61f389d7814e42e9545a0b445ed6fbde",
+        "43b58b3a4dd9403981fd5f1b781bcbee2d184e98a15bfea7ffbb3f3e3ddd8475"
+      ],
+      "ledgerSha256": "5277945645f33167a270b4d61e1f87d4575d811232dec58301764a018a644238",
+      "imageSha256": "36b81f6f57ee9c48cbb21d6b0e947bd6a7d7269002ba859bc5020c54bfeecc9b"
+    },
+    "event-no": {
+      "capture": "598",
+      "frame": 115105,
+      "inputs": [
+        {
+          "checkpoint": "597",
+          "button": "DOWN",
+          "holdFrames": 3,
+          "waitFrames": 18,
+          "observedFrame": 115070,
+          "pressedMask": 4,
+          "releasedMask": 0
+        },
+        {
+          "checkpoint": "598",
+          "button": "A",
+          "holdFrames": 3,
+          "waitFrames": 32,
+          "observedFrame": 115105,
+          "pressedMask": 128,
+          "releasedMask": 0
+        }
+      ],
+      "screenHashes": [
+        "73aad2940dd2835c64be51f78e66a9c8b1510d4e9981ddfbbb7d9f6b7d225136",
+        "3834cfa2f4bd23088a9f3d87b7ecc29d6461eb78ed9125b9ce4d69c71137b87f"
+      ],
+      "ledgerSha256": "5eefbc90e101396b657e136f1255af88ecced8427125670cd994eb96ffe3c132",
+      "imageSha256": "3fa2bd81fe1f7533e9c60b65b11102a09ac50f90dedf0a84402a8bcca86f90e1"
+    },
+    "wrong-target": {
+      "capture": "600",
+      "frame": 115183,
+      "inputs": [
+        {
+          "checkpoint": "600",
+          "button": "A",
+          "holdFrames": 6,
+          "waitFrames": 38,
+          "observedFrame": 115183,
+          "pressedMask": 128,
+          "releasedMask": 0
+        }
+      ],
+      "screenHashes": [
+        "fb01e12239671239d49944aa6aabdf970d5e945c915d08fe197a98b7a5e9df53",
+        "559fb15a908ec2f9f43c796eae10f40ef2663d5f15fc0887290267883b3eb1ea"
+      ],
+      "ledgerSha256": "b24982e63ee9bd02bdaf65a2dffc7b158d6572f42649771c8eb5199728d7ca1e",
+      "imageSha256": "c7de00ed40aa42b5532e9b1f172262d90851be53d6167722f8900e72e3d5c076"
+    },
+    "south-of-chest": {
+      "capture": "605",
+      "frame": 115320,
+      "inputs": [
+        {
+          "checkpoint": "603",
+          "button": "DOWN",
+          "holdFrames": 25,
+          "waitFrames": 12,
+          "observedFrame": 115263,
+          "pressedMask": 4,
+          "releasedMask": 0
+        },
+        {
+          "checkpoint": "604",
+          "button": "UP",
+          "holdFrames": 7,
+          "waitFrames": 22,
+          "observedFrame": 115292,
+          "pressedMask": 8,
+          "releasedMask": 0
+        },
+        {
+          "checkpoint": "605",
+          "button": "UP",
+          "holdFrames": 6,
+          "waitFrames": 22,
+          "observedFrame": 115320,
+          "pressedMask": 8,
+          "releasedMask": 0
+        }
+      ],
+      "screenHashes": [
+        "4e1e402c627cb0f687eda6fd8259eda46a58f38a1c54119001e0e7b936bde150",
+        "c1fa7a877684e93d8bc8743afdeb3da8d19e954260b6e2948ff0d23d189ae968"
+      ],
+      "ledgerSha256": "3332454e14b9c9747ed534118870ab24b2b211ba6d201a801b765f695600038a",
+      "imageSha256": "7f9590bda302865e784ef72e953850fc9026e07dad294c4efd67f2de75ab2d12"
+    },
+    "take-item": {
+      "capture": "606",
+      "frame": 115364,
+      "inputs": [
+        {
+          "checkpoint": "606",
+          "button": "A",
+          "holdFrames": 6,
+          "waitFrames": 38,
+          "observedFrame": 115364,
+          "pressedMask": 128,
+          "releasedMask": 0
+        }
+      ],
+      "screenHashes": [
+        "33897c12ff7411bde3afcdd783bb2fabdbd8a488ccf03041fae9b65e4f03de19",
+        "4138bb8b8848dd62687adcb8f636a37b73b9335f689c5a0a6165b37b6880cfe7"
+      ],
+      "ledgerSha256": "d7993700146d9875652809e648f057ca9ca53ee4fb524592bd87c23e0abb595a",
+      "imageSha256": "a68880109b5f85abed5f1b16ceefcfc36a893058d7ec26923ab52d78ec22788e"
+    },
+    "boss-loot": {
+      "capture": "607",
+      "frame": 115790,
+      "inputs": [
+        {
+          "checkpoint": "607",
+          "button": "Y",
+          "holdFrames": 6,
+          "waitFrames": 420,
+          "observedFrame": 115790,
+          "pressedMask": 256,
+          "releasedMask": 0
+        }
+      ],
+      "screenHashes": [
+        "7a7bf1f5faf4669ffe658d35cb813662e8f49b4d8dd95d87ea8af45bc04997dd",
+        "ea987bcf0403befcfa9198d6cf7c542b5d6e3eec59ca07ed095952e5b397376d"
+      ],
+      "ledgerSha256": "401d25936de054a56eec9f3571afcc84bcd6bd8d688482347399ebf5044701cf",
+      "imageSha256": "0143b8cab5094933894868504d0619a04092db0bee28b1059890a359a4613bf5",
+      "loot": {
+        "checkpoint": "607",
+        "frame": 115380,
+        "source": null,
+        "semanticStatus": "INFERRED_FROM_VERIFIED_DELTAS"
+      }
+    },
+    "euros-bay": {
+      "capture": "642",
+      "frame": 128752,
+      "inputs": [
+        {
+          "checkpoint": "642",
+          "button": "A",
+          "holdFrames": 3,
+          "waitFrames": 280,
+          "observedFrame": 128752,
+          "pressedMask": 128,
+          "releasedMask": 0
+        }
+      ],
+      "screenHashes": [
+        "2dd98943df4f7e035c53c9e033f307c240ed362c94a2113209a9d718b8a4a256",
+        "43b58b3a4dd9403981fd5f1b781bcbee2d184e98a15bfea7ffbb3f3e3ddd8475"
+      ],
+      "ledgerSha256": "2a8f0b50b4a1bb734d4dcce1d0428fedeb4f0444fc8c987fd8f8d69d4a10bdca",
+      "imageSha256": "1385fe3fb4d988a55722f59c49c83644fadaf1327326d60759aeddd9f0f79c9a"
+    },
+    "schildkroete": {
+      "capture": "732",
+      "frame": 154222,
+      "inputs": [
+        {
+          "checkpoint": "732",
+          "button": "A",
+          "holdFrames": 3,
+          "waitFrames": 280,
+          "observedFrame": 154222,
+          "pressedMask": 128,
+          "releasedMask": 0
+        }
+      ],
+      "screenHashes": [
+        "912c92cad8b0d0777d612ba334931bddc722555fcbb21f8c48040c55bd02bceb",
+        "43b58b3a4dd9403981fd5f1b781bcbee2d184e98a15bfea7ffbb3f3e3ddd8475"
+      ],
+      "ledgerSha256": "e499d9a4aa36e0d2d9eaa8f1c694f8bd928ca456c16b7c8ef88852a34a408a85",
+      "imageSha256": "49dfcccdbe2ff53528075bdce79a4727ab9d0e7d63533eed5fb25a7928b575ee"
+    },
+    "play-2026-12-06t16-22-16-641z-23084": {
+      "runId": "2026-12-06t16-22-16-641z-23084",
+      "date": "2026-12-06",
+      "start": {
+        "checkpoint": 105,
+        "frame": 26913,
+        "screenHashes": [
+          "21399eb6da97d2bf47dd39fc20310dfa31dd22c4c955279d1b9a63e87f96c2d7",
+          "43b58b3a4dd9403981fd5f1b781bcbee2d184e98a15bfea7ffbb3f3e3ddd8475"
+        ],
+        "ledgerSha256": "56095919d4538b7ead2db7234e4bcc11e5443a7763311d48311566d7b6a71561"
+      },
+      "end": {
+        "checkpoint": 108,
+        "frame": 27136,
+        "screenHashes": [
+          "e84ddbfd4170903e479a900108262865423425ec5b93dff68e779dfeadc4e84a",
+          "43b58b3a4dd9403981fd5f1b781bcbee2d184e98a15bfea7ffbb3f3e3ddd8475"
+        ],
+        "ledgerSha256": "9c198e13b79c007cccaf00ba59da1057a77e8a61297309999aec0494c03139a7"
+      },
+      "receiptSha256": "d0b2822d60382b64ddb0b6e50ef4a704b9e2773a85b799800f1e7b55fbac7aea",
+      "frame": 27136,
+      "inputs": [
+        {
+          "checkpoint": 106,
+          "button": null,
+          "holdFrames": 0,
+          "waitFrames": 64,
+          "observedFrame": 26977
+        },
+        {
+          "checkpoint": 107,
+          "button": "A",
+          "holdFrames": 3,
+          "waitFrames": 44,
+          "observedFrame": 27024
+        },
+        {
+          "checkpoint": 108,
+          "button": null,
+          "holdFrames": 0,
+          "waitFrames": 112,
+          "observedFrame": 27136
+        }
+      ]
+    }
+  }
+}

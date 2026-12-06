@@ -4,7 +4,7 @@
   "registry": "https://harness.ooo/ds",
   "scope": "Walkthrough compatibility projection. Harness.ooo owns review and release state.",
   "game": "soma-bringer",
-  "packageVersion": "0.1.0",
+  "packageVersion": "0.1.1",
   "experimental": [
     {
       "id": "frame-replay",
