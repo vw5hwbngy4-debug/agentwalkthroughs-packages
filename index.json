@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "packages": [
+    {
+      "game": {
+        "id": "soma-bringer",
+        "title": "Soma Bringer",
+        "platform": "Nintendo DS",
+        "genre": "Action RPG"
+      },
+      "expedition": "codex-plays",
+      "status": "in_progress",
+      "compatibility": {
+        "platform": "Nintendo DS",
+        "region": "Japan",
+        "languagePatch": "DarthNemesis English, 2009-02-02",
+        "emulator": "Desmond (Loot.moe browser runtime)",
+        "controllerAdapter": "expedition-v1",
+        "emulatorSha256": "20d24468a8bf1ec2929ac3dc37f6d931b579d7f0b3bcc068ca35c7fc40f62ae1",
+        "gameImageSha256": "79223f714d2a3876390dfeeb6453a8d52bf4388e3bca9bf08f835f5c90099ad7"
+      },
+      "latest": {
+        "version": "0.1.0",
+        "manifest": "soma-bringer/codex-plays/0.1.0/manifest.json",
+        "instructions": "soma-bringer/codex-plays/0.1.0/AGENTS.md",
+        "walkthrough": "soma-bringer/codex-plays/0.1.0/walkthrough.md",
+        "evidence": "soma-bringer/codex-plays/0.1.0/evidence.json",
+        "download": "soma-bringer/codex-plays/0.1.0.zip",
+        "sha256": "b8c92f3b6ffd1d0b2f84740bbd35570987804ad735bc46aa7fff39a2300a392c"
+      },
+      "releases": [
+        {
+          "version": "0.1.0",
+          "manifest": "soma-bringer/codex-plays/0.1.0/manifest.json",
+          "instructions": "soma-bringer/codex-plays/0.1.0/AGENTS.md",
+          "walkthrough": "soma-bringer/codex-plays/0.1.0/walkthrough.md",
+          "evidence": "soma-bringer/codex-plays/0.1.0/evidence.json",
+          "download": "soma-bringer/codex-plays/0.1.0.zip",
+          "sha256": "b8c92f3b6ffd1d0b2f84740bbd35570987804ad735bc46aa7fff39a2300a392c"
+        }
+      ]
+    }
+  ]
+}

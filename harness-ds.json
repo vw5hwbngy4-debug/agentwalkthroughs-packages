@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "platform": "Nintendo DS",
+  "registry": "https://harness.ooo/ds",
+  "scope": "Walkthrough compatibility projection. Harness.ooo owns review and release state.",
+  "game": "soma-bringer",
+  "packageVersion": "0.1.0",
+  "experimental": [
+    {
+      "id": "frame-replay",
+      "version": "expedition-v1",
+      "stage": "experimental",
+      "installable": false,
+      "requiredForTest": true,
+      "url": "https://harness.ooo/ds",
+      "scope": "Local Loot.moe Desmond adapter. Frame-indexed DS input, both screens, neutral waits and verified prefix replay."
+    },
+    {
+      "id": "dialogue-readiness",
+      "version": "dialogue-gate-v2",
+      "stage": "experimental",
+      "installable": false,
+      "requiredForTest": false,
+      "url": "https://harness.ooo/ds",
+      "scope": "One paired Soma Bringer dialogue trial. The walkthrough describes the cue for independent visual observation."
+    }
+  ],
+  "validated": [],
+  "approved": [],
+  "availableLoadouts": []
+}
