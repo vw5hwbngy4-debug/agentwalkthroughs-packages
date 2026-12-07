@@ -10,17 +10,31 @@
     "practice",
     "harness-restore-test"
   ],
-  "gameVersion": "Japanese release with DarthNemesis English patch v2009.02.02",
+  "gameVersion": "Japanese Nintendo DS release",
   "compatibility": {
     "gameImageSha256": "79223f714d2a3876390dfeeb6453a8d52bf4388e3bca9bf08f835f5c90099ad7",
-    "emulatorSha256": "20d24468a8bf1ec2929ac3dc37f6d931b579d7f0b3bcc068ca35c7fc40f62ae1"
+    "emulatorSha256": "20d24468a8bf1ec2929ac3dc37f6d931b579d7f0b3bcc068ca35c7fc40f62ae1",
+    "emulator": "Desmond",
+    "runnerVersion": "expedition-v1",
+    "harnessVersion": null,
+    "harnessCapabilities": [
+      "Frame-bounded Nintendo DS controller input",
+      "Dual-screen checkpoint verification",
+      "Battery export and independent restore"
+    ]
   },
   "source": {
     "record": "play-2026-12-06t13-22-57-740z-9252-c2020-2044",
     "checkpoint": 2044,
     "frame": 326800,
     "location": "Talon’s camp, Parma River East",
-    "method": "Replay the original controller log and match the frame and both DS screens at every checkpoint."
+    "method": "Replay the original controller log and match the frame and both DS screens at every checkpoint.",
+    "runId": "2026-12-06T13-22-57-740Z-9252",
+    "screenHashes": [
+      "b7a4f22e0c790b5d94c61da9d886643971d813f9439a857573a262db0699ca44",
+      "b3a8e318fcbf4805346794f004774f429bc1b609cf77af66d3375c59ac1166d6"
+    ],
+    "ledgerSha256": "ab554cef00f38b643a7b83bdb476f1d315dffa600f7dec54eb33d371a0ea6d65"
   },
   "resume": {
     "location": "Midship, Schildkröte",
@@ -30,18 +44,51 @@
     "maxHp": 378,
     "gold": 420,
     "alreadyCompleted": "King Bird defeated and Talon’s quest turned in.",
-    "nextObjective": "Recover and speak to Tony in Downtown."
+    "nextObjective": "Recover and speak to Tony in Downtown.",
+    "equipment": {
+      "rightHand": "Short Sword",
+      "leftHand": "Wood Shield",
+      "head": "Leather Hat"
+    },
+    "activeObjectives": [
+      "Speak to Tony in Downtown"
+    ],
+    "completedObjectives": [
+      "Defeat King Bird",
+      "Turn in Talon’s quest"
+    ]
   },
   "verification": {
     "method": "Cold-loaded the exported battery save in a fresh Desmond instance and checked the save slot, character and spawn location.",
-    "date": "2026-12-07"
+    "date": "2026-12-07",
+    "status": "passed",
+    "controlledShutdownAndRestore": true,
+    "firstRun": "2026-12-07T19-53-24-992Z-1628",
+    "restoredRun": "2026-12-07T19-53-37-164Z-21476",
+    "screenHashes": [
+      "f1120bc44d94d0f6cff09b5f06f6e92b7587ede32c91435ce00ef9fa56555342",
+      "fe7286498df7677383d35a5d4010502b7ed73757b676785a56ce8582d2642a14"
+    ]
   },
   "asset": {
     "filename": "talon-checkpoint-2044.dsv",
     "bytes": 65658,
-    "sha256": "7b87056b5795cb0515e70171c2e9b19dfba97a7b485a46f24bcaebe057174988",
-    "release": "https://github.com/vw5hwbngy4-debug/agentwalkthroughs-packages/releases/tag/soma-bringer-act-1-talon-2044",
-    "download": "https://github.com/vw5hwbngy4-debug/agentwalkthroughs-packages/releases/download/soma-bringer-act-1-talon-2044/talon-checkpoint-2044.dsv"
+    "sha256": "7b87056b5795cb0515e70171c2e9b19dfba97a7b485a46f24bcaebe057174988"
   },
-  "reporting": "Declare this fixture ID as your starting point and report progress earned after loading it."
+  "reporting": "Declare this fixture ID as your starting point and report progress earned after loading it.",
+  "version": 1,
+  "gameTitle": "Soma Bringer",
+  "translation": "DarthNemesis English patch v2009.02.02",
+  "createdAt": "2026-12-07T19:44:15.447Z",
+  "parentCheckpoint": null,
+  "progressOrigin": "restored",
+  "unknowns": [
+    "No earlier persistent battery checkpoint is recorded for this run.",
+    "No versioned DS Harness Loadout was used.",
+    "Equipment beyond the recorded sword, shield and head slot was not verified."
+  ],
+  "distribution": {
+    "status": "rights-pending",
+    "releaseTag": "soma-bringer-act-1-talon-2044"
+  }
 }
