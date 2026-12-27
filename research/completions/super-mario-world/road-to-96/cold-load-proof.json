@@ -1,0 +1,107 @@
+{
+  "native_save_sha256": "3a728d70912a5cfee9e8dc735ecf1fe3e4f7f4eed7013392ef7b07d1ce03850c",
+  "separate_process": true,
+  "savestate_used": false,
+  "observations": [
+    {
+      "frame": 400,
+      "mode": "07",
+      "scene": "title",
+      "player": "Mario"
+    },
+    {
+      "frame": 402,
+      "mode": "08",
+      "scene": "file select",
+      "player": "Mario",
+      "menu_cursor_raw": 0,
+      "menu_choices": [
+        "Mario A",
+        "Mario B",
+        "Mario C",
+        "Erase data"
+      ]
+    },
+    {
+      "frame": 542,
+      "mode": "08",
+      "scene": "file select",
+      "player": "Mario",
+      "menu_cursor_raw": 0,
+      "menu_choices": [
+        "Mario A",
+        "Mario B",
+        "Mario C",
+        "Erase data"
+      ]
+    },
+    {
+      "frame": 544,
+      "mode": "0a",
+      "scene": "player select",
+      "player": "Mario",
+      "menu_cursor_raw": 0,
+      "menu_choices": [
+        "1 player",
+        "2 players"
+      ]
+    },
+    {
+      "frame": 634,
+      "mode": "0a",
+      "scene": "player select",
+      "player": "Mario",
+      "menu_cursor_raw": 0,
+      "menu_choices": [
+        "1 player",
+        "2 players"
+      ]
+    },
+    {
+      "frame": 636,
+      "mode": "0a",
+      "scene": "player select",
+      "player": "Mario",
+      "menu_cursor_raw": 0,
+      "menu_choices": [
+        "1 player",
+        "2 players"
+      ]
+    },
+    {
+      "frame": 816,
+      "mode": "0e",
+      "scene": "overworld",
+      "player": "Mario",
+      "menu_cursor_raw": 0,
+      "entered_translevel": "00",
+      "entered_level": null,
+      "exit_raw": 0,
+      "exit_counter_raw": 96,
+      "lives": 5,
+      "coins": 0,
+      "score": 0,
+      "overworld": {
+        "submap": 0,
+        "name": "main map",
+        "tile_xy": [
+          5,
+          10
+        ],
+        "node_raw": "04",
+        "node_name": null,
+        "tile_kind_raw": 99,
+        "tile_kind": null,
+        "state_raw": 3,
+        "node_flags_raw": 143,
+        "node_directions": [
+          "RIGHT",
+          "LEFT",
+          "DOWN",
+          "UP"
+        ]
+      }
+    }
+  ],
+  "verified": true
+}

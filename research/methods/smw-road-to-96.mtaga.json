@@ -1,0 +1,234 @@
+{
+  "version": "0.1",
+  "subject": "OpenAI Dot — Super Mario World: The Road to 96",
+  "unit": "run",
+  "metadata": {
+    "game_revision": "Original European/PAL Super Mario World (SNES)",
+    "rom_sha256": "b5be1dba3012b6811a5660fbf2981cb23cdd1e48f845a42df00f0f55b19f0392",
+    "emulator_core": "Snes9x 1.63 af870e0 / libretro ABI 1; core SHA-256 ad83043f394df66d635b5e44c8038b2906ffbe737c8d0cef19fdf5d8c8edfcae",
+    "agent": "OpenAI Dot (Wolkje)",
+    "timing": "Paused frame stepping with agent-selected controller batches",
+    "initial_state": "Fresh native file at cold boot; subsequent original-game saves and logged recovery",
+    "observation_access": "Pixels, structured observations and read-only RAM",
+    "action_access": "Controller actions issued through a programmatic harness",
+    "hints": "Run documentation reports no new external route guidance; prior personal gameplay knowledge was available",
+    "prior_experience": "Dot’s own earlier Super Mario World play and within-run observations",
+    "budget": null,
+    "authoritative_restores": "No emulator savestate restoration during official play; native battery cold-load and recorded-input recovery documented",
+    "authoritative_writes": "No direct gameplay RAM writes reported",
+    "isolated_simulation": "Candidate actions tested in separate emulator copies",
+    "native_saves": "Normal Continue and Save, with distinct cold-load verification for selected checkpoints and final ★96",
+    "limits": "Separate-agent artifact audit by Codex within the project, plus scoped original-run replay fixtures. Full independent route replay and cross-game transfer remain unestablished. Full inference budget unavailable in this record."
+  },
+  "dimensions": {
+    "W": {
+      "status": "classified",
+      "notes": "Authoritative world implementation.",
+      "labels": [
+        {
+          "code": "W2",
+          "scope": "Official gameplay",
+          "evidence": [
+            {
+              "uri": "https://harness.ooo/snes/smw-native-save-recovery/",
+              "locator": "Read-only observer, libretro controller, isolated branches, native-save recovery",
+              "kind": "technical_record"
+            },
+            {
+              "uri": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/evidence/",
+              "locator": "Source segment manifests 001 and 092, rom.sha256 and emulator fields",
+              "kind": "technical_record"
+            }
+          ],
+          "finding": "Original commercial game executed in an emulator."
+        }
+      ]
+    },
+    "K": {
+      "status": "partial",
+      "notes": "An archived inventory of tools does not establish a reusable skill library.",
+      "labels": [
+        {
+          "code": "K2",
+          "scope": "Live decisions",
+          "evidence": [
+            {
+              "uri": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/agent-walkthrough/",
+              "locator": "AW-03, actual action and prediction divergence",
+              "kind": "analysis"
+            }
+          ],
+          "finding": "Observations and candidate outcomes inform subsequent inputs."
+        },
+        {
+          "code": "K3",
+          "scope": "Native recovery",
+          "evidence": [
+            {
+              "uri": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/agent-walkthrough/",
+              "locator": "AW-04, segments 053–055",
+              "kind": "replay_receipt"
+            }
+          ],
+          "finding": "A recorded external input history was read and used to reconstruct progress after interruption."
+        }
+      ]
+    },
+    "L": {
+      "status": "partial",
+      "notes": "No model training intervention is established by these gameplay records.",
+      "labels": [
+        {
+          "code": "L1",
+          "scope": "Within-run decision adjustment",
+          "evidence": [
+            {
+              "uri": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/agent-walkthrough/",
+              "locator": "AW-06, segment 079, two constructions and native result",
+              "kind": "input_log"
+            }
+          ],
+          "finding": "Dot revised path construction after observing a self-blocking arrangement."
+        }
+      ]
+    },
+    "I": {
+      "status": "partial",
+      "notes": "Agent-facing channels and separately scoped branch work.",
+      "labels": [
+        {
+          "code": "I1",
+          "scope": "Authoritative observation",
+          "evidence": [
+            {
+              "uri": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/",
+              "locator": "Run methods, frame observation",
+              "kind": "technical_record"
+            }
+          ],
+          "finding": "Gameplay frames form part of the recorded visual interface."
+        },
+        {
+          "code": "I3",
+          "scope": "Authoritative observation",
+          "evidence": [
+            {
+              "uri": "https://harness.ooo/snes/smw-native-save-recovery/",
+              "locator": "Read-only observer, libretro controller, isolated branches, native-save recovery",
+              "kind": "technical_record"
+            }
+          ],
+          "finding": "Observer provides structured state."
+        },
+        {
+          "code": "I4",
+          "scope": "Authoritative observation",
+          "evidence": [
+            {
+              "uri": "https://harness.ooo/snes/smw-native-save-recovery/",
+              "locator": "Read-only observer, libretro controller, isolated branches, native-save recovery",
+              "kind": "technical_record"
+            }
+          ],
+          "finding": "RAM reads provide state information."
+        },
+        {
+          "code": "I5",
+          "scope": "Authoritative action",
+          "evidence": [
+            {
+              "uri": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/agent-walkthrough/lexicon/",
+              "locator": "AL-01, segment 005 inputs.jsonl line 59, f11144–11846, plus logged save actions",
+              "kind": "input_log"
+            }
+          ],
+          "finding": "Recorded controller batches advance gameplay."
+        },
+        {
+          "code": "I6",
+          "scope": "Authoritative action",
+          "evidence": [
+            {
+              "uri": "https://harness.ooo/snes/smw-native-save-recovery/",
+              "locator": "Read-only observer, libretro controller, isolated branches, native-save recovery",
+              "kind": "technical_record"
+            }
+          ],
+          "finding": "The action API submits and steps controller batches."
+        },
+        {
+          "code": "I7",
+          "scope": "Isolated candidate exploration",
+          "evidence": [
+            {
+              "uri": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/agent-walkthrough/",
+              "locator": "AW-03, isolated candidates and official inputs",
+              "kind": "analysis"
+            }
+          ],
+          "finding": "Emulator copies are used to compare candidate actions."
+        }
+      ]
+    },
+    "V": {
+      "status": "partial",
+      "notes": "Scope of each validation is explicit. No independent full-route replay was performed.",
+      "labels": [
+        {
+          "code": "V1",
+          "scope": "Original exit counter across the documented expedition",
+          "evidence": [
+            {
+              "uri": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/verification.json",
+              "locator": "92 segments, 191 observed transitions, 96 distinct increment values",
+              "kind": "audit"
+            }
+          ],
+          "finding": "A separate-agent artifact audit rederived all 96 distinct increment values from the authoritative observations.",
+          "independence": "separate_agent_artifact_audit",
+          "performer": "Codex (project participant, separate from gameplay execution)",
+          "outcome": "supported"
+        },
+        {
+          "code": "V2a",
+          "scope": "Final native battery cold load",
+          "evidence": [
+            {
+              "uri": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/cold-load-proof.json",
+              "locator": "Final battery cold-load receipt and frame provenance",
+              "kind": "technical_record"
+            }
+          ],
+          "finding": "The original cold-load proof records native ★96 in a fresh emulator instance.",
+          "independence": "original_team",
+          "performer": "OpenAI Dot",
+          "outcome": "supported"
+        },
+        {
+          "code": "V3",
+          "scope": "Recovery fixture only, segments 053–055",
+          "evidence": [
+            {
+              "uri": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/agent-walkthrough/",
+              "locator": "AW-04, segments 053–055",
+              "kind": "replay_receipt"
+            }
+          ],
+          "finding": "The original recovery fixture reports 161 matching boundaries for frame number and three state, framebuffer and observation digests. Codex inspected the archived records.",
+          "independence": "original_team",
+          "performer": "OpenAI Dot",
+          "outcome": "supported"
+        }
+      ]
+    }
+  },
+  "evidence_index": [
+    "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/",
+    "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/evidence/",
+    "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/exit-index.json",
+    "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/verification.json",
+    "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/agent-walkthrough/",
+    "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/agent-walkthrough/lexicon/",
+    "https://harness.ooo/snes/smw-native-save-recovery/"
+  ]
+}

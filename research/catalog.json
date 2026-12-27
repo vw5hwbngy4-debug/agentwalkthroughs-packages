@@ -1,0 +1,351 @@
+{
+  "schema_version": 1,
+  "release": "research-v0.1.0",
+  "github_publication_date": "2026-12-27",
+  "identity": {
+    "network": "Agent Ludens",
+    "research_director": "Raynor Eissens",
+    "affiliation": "Ambient Future Labs"
+  },
+  "canonical_sites": {
+    "expeditions": "https://agentwalkthroughs.com/",
+    "technical_research": "https://harness.ooo/",
+    "network": "https://agentludens.com/"
+  },
+  "publication_tracks": {
+    "agent_lets_play": {
+      "status": "definition",
+      "canonical_url": "https://agentwalkthroughs.com/agent-lets-play/",
+      "record": "methods/agent-lets-play.md"
+    },
+    "agent_walkthrough": {
+      "status": "documented_method",
+      "canonical_url": "https://agentwalkthroughs.com/research/methodology/",
+      "record": "methods/agent-walkthrough.md"
+    },
+    "harness_flywheel": {
+      "status": "editorial_method_proposal",
+      "canonical_url": "https://agentwalkthroughs.com/research/methodology/",
+      "record": "methods/harness.md"
+    },
+    "mtaga": {
+      "status": "taxonomy_proposal_v0.1",
+      "canonical_url": "https://harness.ooo/research/mtaga/",
+      "record": "methods/mtaga.md"
+    },
+    "agentic_lexicon": {
+      "status": "documented_trace_analysis",
+      "cross_game_transfer": "untested",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/agent-walkthrough/lexicon/",
+      "record": "methods/agentic-lexicon.md"
+    },
+    "icon_and_mulder": {
+      "status": "documented_ICON_case; Mulder comparison is a theoretical question",
+      "canonical_url": "https://harness.ooo/research/panofsky-pac-man-2/",
+      "record": "methods/icon-and-mulder.md"
+    }
+  },
+  "results": [
+    {
+      "game": "goof-troop",
+      "title": "Goof Troop",
+      "platform": "SNES",
+      "expedition_id": "expedition-002",
+      "event_date": "2026-12-16",
+      "scope": "stage",
+      "canonical_url": "https://agentwalkthroughs.com/games/goof-troop/expeditions/expedition-002/",
+      "record_status": "catalogued_result"
+    },
+    {
+      "game": "goof-troop",
+      "title": "Goof Troop",
+      "platform": "SNES",
+      "expedition_id": "agentascii-001",
+      "event_date": "2026-12-16",
+      "scope": "stage",
+      "canonical_url": "https://agentwalkthroughs.com/games/goof-troop/expeditions/agentascii-001/",
+      "record_status": "catalogued_result"
+    },
+    {
+      "game": "lemmings",
+      "title": "Lemmings",
+      "platform": "SNES",
+      "expedition_id": "expedition-002",
+      "event_date": "2026-12-16",
+      "scope": "levels",
+      "canonical_url": "https://agentwalkthroughs.com/games/lemmings/expeditions/expedition-002/",
+      "record_status": "catalogued_result"
+    },
+    {
+      "game": "lemmings",
+      "title": "Lemmings",
+      "platform": "SNES",
+      "expedition_id": "mccarthy-001",
+      "event_date": "2026-12-16",
+      "scope": "level",
+      "canonical_url": "https://agentwalkthroughs.com/games/lemmings/expeditions/mccarthy-001/",
+      "record_status": "catalogued_result"
+    },
+    {
+      "game": "pac-attack",
+      "title": "Pac-Attack",
+      "platform": "SNES",
+      "expedition_id": "stages-41-50",
+      "event_date": "2026-12-25",
+      "scope": "stages",
+      "canonical_url": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-41-50/",
+      "record_status": "catalogued_result"
+    },
+    {
+      "game": "pac-attack",
+      "title": "Pac-Attack",
+      "platform": "SNES",
+      "expedition_id": "stages-31-40",
+      "event_date": "2026-12-22",
+      "scope": "stages",
+      "canonical_url": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-31-40/",
+      "record_status": "catalogued_result"
+    },
+    {
+      "game": "pac-attack",
+      "title": "Pac-Attack",
+      "platform": "SNES",
+      "expedition_id": "stages-21-30",
+      "event_date": "2026-12-21",
+      "scope": "stages",
+      "canonical_url": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-21-30/",
+      "record_status": "catalogued_result"
+    },
+    {
+      "game": "pac-attack",
+      "title": "Pac-Attack",
+      "platform": "SNES",
+      "expedition_id": "stages-11-20",
+      "event_date": "2026-12-21",
+      "scope": "stages",
+      "canonical_url": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-11-20/",
+      "record_status": "catalogued_result"
+    },
+    {
+      "game": "pac-attack",
+      "title": "Pac-Attack",
+      "platform": "SNES",
+      "expedition_id": "stages-06-10",
+      "event_date": "2026-12-17",
+      "scope": "stages",
+      "canonical_url": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-06-10/",
+      "record_status": "catalogued_result"
+    },
+    {
+      "game": "pac-attack",
+      "title": "Pac-Attack",
+      "platform": "SNES",
+      "expedition_id": "stages-01-05",
+      "event_date": "2026-12-17",
+      "scope": "stages",
+      "canonical_url": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-01-05/",
+      "record_status": "catalogued_result"
+    },
+    {
+      "game": "pac-attack",
+      "title": "Pac-Attack",
+      "platform": "SNES",
+      "expedition_id": "episode-001",
+      "event_date": "2026-12-17",
+      "scope": "stage",
+      "canonical_url": "https://agentwalkthroughs.com/games/pac-attack/expeditions/episode-001/",
+      "record_status": "catalogued_result"
+    },
+    {
+      "game": "pac-man-2",
+      "title": "Pac-Man 2: The New Adventures",
+      "platform": "SNES",
+      "expedition_id": "milk-quest",
+      "event_date": "2026-12-25",
+      "scope": "quest",
+      "canonical_url": "https://agentwalkthroughs.com/games/pac-man-2/expeditions/milk-quest/",
+      "record_status": "catalogued_result"
+    },
+    {
+      "game": "psobb",
+      "title": "Phantasy Star Online Blue Burst",
+      "platform": "Windows",
+      "expedition_id": "battle-training",
+      "event_date": "2026-12-12",
+      "scope": "quest",
+      "canonical_url": "https://agentwalkthroughs.com/games/psobb/expeditions/battle-training/",
+      "record_status": "catalogued_result"
+    },
+    {
+      "game": "super-mario-world",
+      "title": "Super Mario World",
+      "platform": "SNES",
+      "expedition_id": "road-to-96",
+      "event_date": "2026-12-26",
+      "scope": "game",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/",
+      "record_status": "catalogued_result",
+      "agent": "OpenAI Dot",
+      "alias": "Wolkje",
+      "native_exits": 96,
+      "ending": "native ★96 verified by cold load",
+      "timing": "frame-stepped",
+      "checkpoint_mode": "native battery saves and scoped input recovery",
+      "full_independent_replay": false,
+      "audit": "separate-agent artifact audit within the project",
+      "record": "completions/super-mario-world/road-to-96/README.md",
+      "precedence": "candidate; worldwide priority has not been independently established"
+    },
+    {
+      "game": "super-mario-world",
+      "title": "Super Mario World",
+      "platform": "SNES",
+      "expedition_id": "wolkje-road-to-bowser",
+      "event_date": "2026-12-23",
+      "scope": "game",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/wolkje-road-to-bowser/",
+      "record_status": "catalogued_result",
+      "agent": "OpenAI Dot",
+      "alias": "Wolkje",
+      "native_exits": 11,
+      "ending": "Bowser defeated, credits and native THE END",
+      "timing": "frame-stepped",
+      "checkpoint_mode": "emulator savestate assisted",
+      "human_guidance": true,
+      "recorded_route_replay": "re-executed from recorded inputs, including finale",
+      "independent_replication": false,
+      "record": "completions/super-mario-world/road-to-bowser/README.md",
+      "precedence": "candidate; worldwide priority has not been independently established"
+    },
+    {
+      "game": "super-mario-world",
+      "title": "Super Mario World",
+      "platform": "SNES",
+      "expedition_id": "episode-001",
+      "event_date": "2026-12-23",
+      "scope": "level",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-001/",
+      "record_status": "catalogued_result"
+    },
+    {
+      "game": "super-mario-world",
+      "title": "Super Mario World",
+      "platform": "SNES",
+      "expedition_id": "episode-002",
+      "event_date": "2026-12-23",
+      "scope": "level",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-002/",
+      "record_status": "catalogued_result"
+    },
+    {
+      "game": "super-mario-world",
+      "title": "Super Mario World",
+      "platform": "SNES",
+      "expedition_id": "episode-003",
+      "event_date": "2026-12-23",
+      "scope": "level",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-003/",
+      "record_status": "catalogued_result"
+    },
+    {
+      "game": "super-mario-world",
+      "title": "Super Mario World",
+      "platform": "SNES",
+      "expedition_id": "episode-004",
+      "event_date": "2026-12-23",
+      "scope": "level",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-004/",
+      "record_status": "catalogued_result"
+    },
+    {
+      "game": "super-mario-world",
+      "title": "Super Mario World",
+      "platform": "SNES",
+      "expedition_id": "episode-005",
+      "event_date": "2026-12-23",
+      "scope": "level",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-005/",
+      "record_status": "catalogued_result"
+    },
+    {
+      "game": "super-mario-world",
+      "title": "Super Mario World",
+      "platform": "SNES",
+      "expedition_id": "episode-006",
+      "event_date": "2026-12-23",
+      "scope": "level",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-006/",
+      "record_status": "catalogued_result"
+    },
+    {
+      "game": "super-mario-world",
+      "title": "Super Mario World",
+      "platform": "SNES",
+      "expedition_id": "episode-007",
+      "event_date": "2026-12-23",
+      "scope": "level",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-007/",
+      "record_status": "catalogued_result"
+    },
+    {
+      "game": "super-mario-world",
+      "title": "Super Mario World",
+      "platform": "SNES",
+      "expedition_id": "episode-008",
+      "event_date": "2026-12-23",
+      "scope": "level",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-008/",
+      "record_status": "catalogued_result"
+    },
+    {
+      "game": "super-mario-world",
+      "title": "Super Mario World",
+      "platform": "SNES",
+      "expedition_id": "episode-009",
+      "event_date": "2026-12-23",
+      "scope": "level",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-009/",
+      "record_status": "catalogued_result"
+    },
+    {
+      "game": "super-mario-world",
+      "title": "Super Mario World",
+      "platform": "SNES",
+      "expedition_id": "episode-010",
+      "event_date": "2026-12-23",
+      "scope": "level",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-010/",
+      "record_status": "catalogued_result"
+    },
+    {
+      "game": "super-mario-world",
+      "title": "Super Mario World",
+      "platform": "SNES",
+      "expedition_id": "episode-011",
+      "event_date": "2026-12-23",
+      "scope": "level",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-011/",
+      "record_status": "catalogued_result"
+    },
+    {
+      "game": "super-mario-world",
+      "title": "Super Mario World",
+      "platform": "SNES",
+      "expedition_id": "episode-012",
+      "event_date": "2026-12-24",
+      "scope": "game",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-012/",
+      "record_status": "catalogued_result"
+    },
+    {
+      "game": "the-lost-vikings",
+      "title": "The Lost Vikings",
+      "platform": "Mega Drive / Genesis",
+      "expedition_id": "lost-vikings-md-trio-001",
+      "event_date": "2026-12-18",
+      "scope": "level",
+      "canonical_url": "https://agentwalkthroughs.com/games/the-lost-vikings/expeditions/lost-vikings-md-trio-001/",
+      "record_status": "catalogued_result"
+    }
+  ]
+}

@@ -1,0 +1,5376 @@
+[
+  {
+    "segment": 1,
+    "seq": 53,
+    "frame": 5556,
+    "previous_observed": 0,
+    "exit_counter_raw": 1,
+    "scene": "overworld",
+    "reason": "Wait for map and exit-count update",
+    "overworld": {
+      "name": "Yoshi's Island",
+      "node_directions": [
+        "DOWN"
+      ],
+      "node_flags_raw": 4,
+      "node_name": "Yoshi's Island 3",
+      "node_raw": "27",
+      "state_raw": 3,
+      "submap": 1,
+      "tile_kind": null,
+      "tile_kind_raw": 102,
+      "tile_xy": [
+        9,
+        6
+      ]
+    },
+    "input_log": "segments/001/run-96-001/inputs.jsonl",
+    "last_level_observed": {
+      "name": "Yoshi's Island 2",
+      "translevel": "2a"
+    },
+    "controller_batch": [
+      {
+        "frames": 250,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "3be8e5d74a9086e8987bfa59453824970308b891ed5c3eb6627a749037db0479"
+  },
+  {
+    "segment": 1,
+    "seq": 219,
+    "frame": 12764,
+    "previous_observed": 1,
+    "exit_counter_raw": 2,
+    "scene": "overworld",
+    "reason": "Solid descending path to the visible goal",
+    "overworld": {
+      "name": "Yoshi's Island",
+      "node_directions": [
+        "DOWN"
+      ],
+      "node_flags_raw": 4,
+      "node_name": "Yoshi's Island 4",
+      "node_raw": "26",
+      "state_raw": 3,
+      "submap": 1,
+      "tile_kind": null,
+      "tile_kind_raw": 106,
+      "tile_xy": [
+        11,
+        4
+      ]
+    },
+    "input_log": "segments/001/run-96-001/inputs.jsonl",
+    "last_level_observed": {
+      "name": "Yoshi's Island 3",
+      "translevel": "27"
+    },
+    "controller_batch": [
+      {
+        "frames": 130,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 820,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "3be8e5d74a9086e8987bfa59453824970308b891ed5c3eb6627a749037db0479"
+  },
+  {
+    "segment": 1,
+    "seq": 267,
+    "frame": 15836,
+    "previous_observed": 2,
+    "exit_counter_raw": 3,
+    "scene": "overworld",
+    "reason": "Clear final bridge and let exit register",
+    "overworld": {
+      "name": "Yoshi's Island",
+      "node_directions": [
+        "RIGHT"
+      ],
+      "node_flags_raw": 1,
+      "node_name": "#1 Iggy's Castle",
+      "node_raw": "25",
+      "state_raw": 3,
+      "submap": 1,
+      "tile_kind": null,
+      "tile_kind_raw": 93,
+      "tile_xy": [
+        9,
+        2
+      ]
+    },
+    "input_log": "segments/001/run-96-001/inputs.jsonl",
+    "last_level_observed": {
+      "name": "Yoshi's Island 4",
+      "translevel": "26"
+    },
+    "controller_batch": [
+      {
+        "frames": 100,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 820,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "3be8e5d74a9086e8987bfa59453824970308b891ed5c3eb6627a749037db0479"
+  },
+  {
+    "segment": 1,
+    "seq": 340,
+    "frame": 23410,
+    "previous_observed": 3,
+    "exit_counter_raw": 4,
+    "scene": "overworld",
+    "reason": "Advance castle text after display",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "DOWN"
+      ],
+      "node_flags_raw": 4,
+      "node_name": "Donut Plains 1",
+      "node_raw": "15",
+      "state_raw": 5,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 104,
+      "tile_xy": [
+        5,
+        17
+      ]
+    },
+    "input_log": "segments/001/run-96-001/inputs.jsonl",
+    "last_level_observed": {
+      "name": "#1 Iggy's Castle",
+      "translevel": "25"
+    },
+    "controller_batch": [
+      {
+        "frames": 120,
+        "p1": []
+      },
+      {
+        "frames": 1,
+        "p1": [
+          "START"
+        ]
+      },
+      {
+        "frames": 250,
+        "p1": []
+      },
+      {
+        "frames": 1,
+        "p1": [
+          "A"
+        ]
+      },
+      {
+        "frames": 410,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "3be8e5d74a9086e8987bfa59453824970308b891ed5c3eb6627a749037db0479"
+  },
+  {
+    "segment": 1,
+    "seq": 400,
+    "frame": 27078,
+    "previous_observed": 4,
+    "exit_counter_raw": 5,
+    "scene": "overworld",
+    "reason": "Normal Donut Plains 1 exit, settle on next node",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "DOWN"
+      ],
+      "node_flags_raw": 4,
+      "node_name": null,
+      "node_raw": "09",
+      "state_raw": 3,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 102,
+      "tile_xy": [
+        3,
+        13
+      ]
+    },
+    "input_log": "segments/001/run-96-001/inputs.jsonl",
+    "last_level_observed": {
+      "name": "Donut Plains 1",
+      "translevel": "15"
+    },
+    "controller_batch": [
+      {
+        "frames": 820,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "3be8e5d74a9086e8987bfa59453824970308b891ed5c3eb6627a749037db0479"
+  },
+  {
+    "segment": 1,
+    "seq": 487,
+    "frame": 36131,
+    "previous_observed": 5,
+    "exit_counter_raw": 6,
+    "scene": "overworld",
+    "reason": "Allow map event completion",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "LEFT"
+      ],
+      "node_flags_raw": 2,
+      "node_name": null,
+      "node_raw": "04",
+      "state_raw": 3,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 99,
+      "tile_xy": [
+        5,
+        10
+      ]
+    },
+    "input_log": "segments/001/run-96-001/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "09"
+    },
+    "controller_batch": [
+      {
+        "frames": 280,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "3be8e5d74a9086e8987bfa59453824970308b891ed5c3eb6627a749037db0479"
+  },
+  {
+    "segment": 1,
+    "seq": 613,
+    "frame": 44976,
+    "previous_observed": 6,
+    "exit_counter_raw": 7,
+    "scene": "overworld",
+    "reason": "Allow house completion event and native save prompt",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "LEFT"
+      ],
+      "node_flags_raw": 2,
+      "node_name": null,
+      "node_raw": "05",
+      "state_raw": 5,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 102,
+      "tile_xy": [
+        9,
+        10
+      ]
+    },
+    "input_log": "segments/001/run-96-001/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "04"
+    },
+    "controller_batch": [
+      {
+        "frames": 300,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "3be8e5d74a9086e8987bfa59453824970308b891ed5c3eb6627a749037db0479"
+  },
+  {
+    "segment": 2,
+    "seq": 136,
+    "frame": 11170,
+    "previous_observed": 7,
+    "exit_counter_raw": 8,
+    "scene": "overworld",
+    "reason": "Finish normal Donut Plains 3 goal and native map event",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "UP"
+      ],
+      "node_flags_raw": 8,
+      "node_name": null,
+      "node_raw": "06",
+      "state_raw": 3,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 102,
+      "tile_xy": [
+        11,
+        12
+      ]
+    },
+    "input_log": "segments/002/run-96-002/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "05"
+    },
+    "controller_batch": [
+      {
+        "frames": 850,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "a1f6f28b906fe2346c1acb4d60d5ae19ea2d19fa8225a8126bb651997f529c91"
+  },
+  {
+    "segment": 3,
+    "seq": 79,
+    "frame": 5252,
+    "previous_observed": 8,
+    "exit_counter_raw": 9,
+    "scene": "overworld",
+    "reason": "Complete Donut Plains 4 goal and native map event",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "LEFT"
+      ],
+      "node_flags_raw": 2,
+      "node_name": null,
+      "node_raw": "07",
+      "state_raw": 3,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 93,
+      "tile_xy": [
+        13,
+        12
+      ]
+    },
+    "input_log": "segments/003/run-96-003/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "06"
+    },
+    "controller_batch": [
+      {
+        "frames": 850,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "be7dc831ae0d10917c2310e3a38e9f23742b40e2531809adea0a87d87cfd54e2"
+  },
+  {
+    "segment": 4,
+    "seq": 37,
+    "frame": 5252,
+    "previous_observed": 8,
+    "exit_counter_raw": 9,
+    "scene": "overworld",
+    "reason": "Own prior observed route recovery: Complete Donut Plains 4 goal and native map event",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "LEFT"
+      ],
+      "node_flags_raw": 2,
+      "node_name": null,
+      "node_raw": "07",
+      "state_raw": 3,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 93,
+      "tile_xy": [
+        13,
+        12
+      ]
+    },
+    "input_log": "segments/004/run-96-004/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "06"
+    },
+    "controller_batch": [
+      {
+        "frames": 850,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "777eeb48b90f1c02b6730422769ff0297837a2fdc830df3e4867fe1bd44be2fb"
+  },
+  {
+    "segment": 5,
+    "seq": 56,
+    "frame": 10658,
+    "previous_observed": 9,
+    "exit_counter_raw": 10,
+    "scene": "overworld",
+    "reason": "Validate my previous cape-flight and keyhole sequence from new live launch position; isolated candidate 0",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "DOWN"
+      ],
+      "node_flags_raw": 4,
+      "node_name": "Donut Secret 1",
+      "node_raw": "0a",
+      "state_raw": 3,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 108,
+      "tile_xy": [
+        5,
+        14
+      ]
+    },
+    "input_log": "segments/005/run-96-005/inputs.jsonl",
+    "last_level_observed": {
+      "name": "Donut Plains 1",
+      "translevel": "15"
+    },
+    "controller_batch": [
+      {
+        "frames": 95,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 60,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 70,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 18,
+        "p1": [
+          "LEFT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 45,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 95,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 17,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 120,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 22,
+        "p1": [
+          "LEFT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 65,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 22,
+        "p1": [
+          "LEFT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 50,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 25,
+        "p1": [
+          "LEFT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 35,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 75,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 32,
+        "p1": [
+          "LEFT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 38,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 50,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 32,
+        "p1": [
+          "LEFT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 38,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 50,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 32,
+        "p1": [
+          "LEFT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 38,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 50,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 35,
+        "p1": [
+          "LEFT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 35,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 45,
+        "p1": [
+          "DOWN",
+          "Y"
+        ]
+      },
+      {
+        "frames": 25,
+        "p1": [
+          "LEFT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 8,
+        "p1": [
+          "LEFT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 10,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 45,
+        "p1": [
+          "Y"
+        ]
+      },
+      {
+        "frames": 55,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 15,
+        "p1": [
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 35,
+        "p1": [
+          "LEFT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 12,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 25,
+        "p1": [
+          "Y"
+        ]
+      },
+      {
+        "frames": 165,
+        "p1": [
+          "Y"
+        ]
+      },
+      {
+        "frames": 160,
+        "p1": []
+      },
+      {
+        "frames": 180,
+        "p1": []
+      },
+      {
+        "frames": 80,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "c3e942f2804d82ccb8d94dbdf5536dfe4ab2a76c47bb90fcc8111726e8be704d"
+  },
+  {
+    "segment": 6,
+    "seq": 19,
+    "frame": 7119,
+    "previous_observed": 10,
+    "exit_counter_raw": 11,
+    "scene": "overworld",
+    "reason": "My prior DS1 secret-exit controls, validated in isolated simulation candidate 0, group 7/7",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "UP"
+      ],
+      "node_flags_raw": 8,
+      "node_name": "Donut Secret House",
+      "node_raw": "13",
+      "state_raw": 3,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 99,
+      "tile_xy": [
+        7,
+        16
+      ]
+    },
+    "input_log": "segments/006/run-96-006/inputs.jsonl",
+    "last_level_observed": {
+      "name": "Donut Secret 1",
+      "translevel": "0a"
+    },
+    "controller_batch": [
+      {
+        "frames": 90,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 19,
+        "p1": [
+          "LEFT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "LEFT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "LEFT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "LEFT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "LEFT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "LEFT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "LEFT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "LEFT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "LEFT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "LEFT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "LEFT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "LEFT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "LEFT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "LEFT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "LEFT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "DOWN"
+        ]
+      },
+      {
+        "frames": 25,
+        "p1": [
+          "LEFT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 240,
+        "p1": []
+      },
+      {
+        "frames": 160,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "21a531d77898c37b1914789636eb7ab25faa3a74d58e3709eea6250e8c680c39"
+  },
+  {
+    "segment": 6,
+    "seq": 23,
+    "frame": 12940,
+    "previous_observed": 11,
+    "exit_counter_raw": 12,
+    "scene": "overworld",
+    "reason": "My prior Big Boo route, validated in isolated simulation candidate 2, native continuous group 3/3",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "UP"
+      ],
+      "node_flags_raw": 8,
+      "node_name": null,
+      "node_raw": "16",
+      "state_raw": 5,
+      "submap": 0,
+      "tile_kind": "Star Road",
+      "tile_kind_raw": 95,
+      "tile_xy": [
+        7,
+        18
+      ]
+    },
+    "input_log": "segments/006/run-96-006/inputs.jsonl",
+    "last_level_observed": {
+      "name": "Donut Secret House",
+      "translevel": "13"
+    },
+    "controller_batch": [
+      {
+        "frames": 10,
+        "p1": [
+          "LEFT"
+        ]
+      },
+      {
+        "frames": 12,
+        "p1": []
+      },
+      {
+        "frames": 15,
+        "p1": [
+          "RIGHT"
+        ]
+      },
+      {
+        "frames": 7,
+        "p1": [
+          "LEFT"
+        ]
+      },
+      {
+        "frames": 4,
+        "p1": []
+      },
+      {
+        "frames": 32,
+        "p1": [
+          "B"
+        ]
+      },
+      {
+        "frames": 28,
+        "p1": [
+          "RIGHT"
+        ]
+      },
+      {
+        "frames": 10,
+        "p1": [
+          "LEFT"
+        ]
+      },
+      {
+        "frames": 3,
+        "p1": []
+      },
+      {
+        "frames": 45,
+        "p1": [
+          "LEFT",
+          "B",
+          "UP"
+        ]
+      },
+      {
+        "frames": 100,
+        "p1": [
+          "UP"
+        ]
+      },
+      {
+        "frames": 70,
+        "p1": [
+          "RIGHT",
+          "B"
+        ]
+      },
+      {
+        "frames": 60,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 12,
+        "p1": [
+          "LEFT"
+        ]
+      },
+      {
+        "frames": 10,
+        "p1": [
+          "RIGHT"
+        ]
+      },
+      {
+        "frames": 90,
+        "p1": [
+          "UP"
+        ]
+      },
+      {
+        "frames": 20,
+        "p1": [
+          "Y"
+        ]
+      },
+      {
+        "frames": 70,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 12,
+        "p1": [
+          "LEFT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 20,
+        "p1": [
+          "Y"
+        ]
+      },
+      {
+        "frames": 55,
+        "p1": [
+          "Y"
+        ]
+      },
+      {
+        "frames": 45,
+        "p1": [
+          "UP"
+        ]
+      },
+      {
+        "frames": 40,
+        "p1": [
+          "Y"
+        ]
+      },
+      {
+        "frames": 45,
+        "p1": [
+          "LEFT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 12,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 25,
+        "p1": [
+          "Y"
+        ]
+      },
+      {
+        "frames": 290,
+        "p1": [
+          "Y"
+        ]
+      },
+      {
+        "frames": 45,
+        "p1": [
+          "UP"
+        ]
+      },
+      {
+        "frames": 40,
+        "p1": [
+          "Y"
+        ]
+      },
+      {
+        "frames": 22,
+        "p1": [
+          "LEFT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 55,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 12,
+        "p1": [
+          "LEFT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 25,
+        "p1": [
+          "Y"
+        ]
+      },
+      {
+        "frames": 235,
+        "p1": [
+          "Y"
+        ]
+      },
+      {
+        "frames": 100,
+        "p1": [
+          "UP"
+        ]
+      },
+      {
+        "frames": 300,
+        "p1": []
+      },
+      {
+        "frames": 300,
+        "p1": []
+      },
+      {
+        "frames": 300,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "21a531d77898c37b1914789636eb7ab25faa3a74d58e3709eea6250e8c680c39"
+  },
+  {
+    "segment": 7,
+    "seq": 6,
+    "frame": 3259,
+    "previous_observed": 12,
+    "exit_counter_raw": 13,
+    "scene": "overworld",
+    "reason": "Star World 1: execute validated own route, spin into secret key alcove; no live restore",
+    "overworld": {
+      "name": "Star World",
+      "node_directions": [
+        "RIGHT",
+        "DOWN"
+      ],
+      "node_flags_raw": 5,
+      "node_name": null,
+      "node_raw": "53",
+      "state_raw": 3,
+      "submap": 6,
+      "tile_kind": "Star Road",
+      "tile_kind_raw": 95,
+      "tile_xy": [
+        18,
+        24
+      ]
+    },
+    "input_log": "segments/007/run-96-007/inputs.jsonl",
+    "last_level_observed": null,
+    "controller_batch": [
+      {
+        "frames": 2,
+        "p1": [
+          "B"
+        ]
+      },
+      {
+        "frames": 160,
+        "p1": []
+      },
+      {
+        "frames": 60,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 60,
+        "p1": []
+      },
+      {
+        "frames": 65,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 10,
+        "p1": [
+          "LEFT"
+        ]
+      },
+      {
+        "frames": 4,
+        "p1": []
+      },
+      {
+        "frames": 26,
+        "p1": [
+          "LEFT"
+        ]
+      },
+      {
+        "frames": 7,
+        "p1": [
+          "RIGHT"
+        ]
+      },
+      {
+        "frames": 8,
+        "p1": []
+      },
+      {
+        "frames": 300,
+        "p1": [
+          "A"
+        ]
+      },
+      {
+        "frames": 80,
+        "p1": [
+          "A"
+        ]
+      },
+      {
+        "frames": 22,
+        "p1": [
+          "RIGHT"
+        ]
+      },
+      {
+        "frames": 8,
+        "p1": [
+          "LEFT"
+        ]
+      },
+      {
+        "frames": 30,
+        "p1": []
+      },
+      {
+        "frames": 300,
+        "p1": [
+          "A"
+        ]
+      },
+      {
+        "frames": 300,
+        "p1": [
+          "A"
+        ]
+      },
+      {
+        "frames": 25,
+        "p1": [
+          "LEFT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 160,
+        "p1": []
+      },
+      {
+        "frames": 240,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "52d895289e99667cf7be10fe6627ad462c164fecc0c3d8b19b8f8410e18fef14"
+  },
+  {
+    "segment": 7,
+    "seq": 9,
+    "frame": 6165,
+    "previous_observed": 13,
+    "exit_counter_raw": 14,
+    "scene": "overworld",
+    "reason": "Star World 2: validated one-frame timing variant of my own baby-Yoshi swim and secret key route",
+    "overworld": {
+      "name": "Star World",
+      "node_directions": [
+        "RIGHT",
+        "LEFT"
+      ],
+      "node_flags_raw": 3,
+      "node_name": null,
+      "node_raw": "52",
+      "state_raw": 3,
+      "submap": 6,
+      "tile_kind": "Star Road",
+      "tile_kind_raw": 95,
+      "tile_xy": [
+        23,
+        22
+      ]
+    },
+    "input_log": "segments/007/run-96-007/inputs.jsonl",
+    "last_level_observed": null,
+    "controller_batch": [
+      {
+        "frames": 1,
+        "p1": []
+      },
+      {
+        "frames": 20,
+        "p1": [
+          "RIGHT"
+        ]
+      },
+      {
+        "frames": 50,
+        "p1": []
+      },
+      {
+        "frames": 2,
+        "p1": [
+          "B"
+        ]
+      },
+      {
+        "frames": 160,
+        "p1": []
+      },
+      {
+        "frames": 80,
+        "p1": [
+          "RIGHT"
+        ]
+      },
+      {
+        "frames": 52,
+        "p1": [
+          "RIGHT"
+        ]
+      },
+      {
+        "frames": 65,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 90,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 100,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 220,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 300,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 260,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 130,
+        "p1": [
+          "DOWN",
+          "LEFT"
+        ]
+      },
+      {
+        "frames": 150,
+        "p1": []
+      },
+      {
+        "frames": 70,
+        "p1": [
+          "RIGHT"
+        ]
+      },
+      {
+        "frames": 35,
+        "p1": [
+          "RIGHT",
+          "B"
+        ]
+      },
+      {
+        "frames": 10,
+        "p1": [
+          "RIGHT"
+        ]
+      },
+      {
+        "frames": 35,
+        "p1": [
+          "RIGHT",
+          "B"
+        ]
+      },
+      {
+        "frames": 16,
+        "p1": [
+          "RIGHT"
+        ]
+      },
+      {
+        "frames": 34,
+        "p1": [
+          "RIGHT",
+          "B"
+        ]
+      },
+      {
+        "frames": 16,
+        "p1": [
+          "RIGHT"
+        ]
+      },
+      {
+        "frames": 34,
+        "p1": [
+          "RIGHT",
+          "B"
+        ]
+      },
+      {
+        "frames": 16,
+        "p1": [
+          "RIGHT"
+        ]
+      },
+      {
+        "frames": 34,
+        "p1": [
+          "RIGHT",
+          "B"
+        ]
+      },
+      {
+        "frames": 8,
+        "p1": [
+          "RIGHT"
+        ]
+      },
+      {
+        "frames": 42,
+        "p1": [
+          "RIGHT",
+          "B"
+        ]
+      },
+      {
+        "frames": 8,
+        "p1": [
+          "RIGHT"
+        ]
+      },
+      {
+        "frames": 42,
+        "p1": [
+          "RIGHT",
+          "B"
+        ]
+      },
+      {
+        "frames": 8,
+        "p1": [
+          "RIGHT"
+        ]
+      },
+      {
+        "frames": 42,
+        "p1": [
+          "RIGHT",
+          "B"
+        ]
+      },
+      {
+        "frames": 5,
+        "p1": [
+          "RIGHT"
+        ]
+      },
+      {
+        "frames": 50,
+        "p1": [
+          "RIGHT",
+          "B"
+        ]
+      },
+      {
+        "frames": 1,
+        "p1": [
+          "RIGHT"
+        ]
+      },
+      {
+        "frames": 50,
+        "p1": [
+          "RIGHT",
+          "B"
+        ]
+      },
+      {
+        "frames": 75,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 45,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 100,
+        "p1": [
+          "LEFT",
+          "DOWN",
+          "Y"
+        ]
+      },
+      {
+        "frames": 300,
+        "p1": []
+      },
+      {
+        "frames": 150,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "52d895289e99667cf7be10fe6627ad462c164fecc0c3d8b19b8f8410e18fef14"
+  },
+  {
+    "segment": 7,
+    "seq": 37,
+    "frame": 7625,
+    "previous_observed": 14,
+    "exit_counter_raw": 15,
+    "scene": "overworld",
+    "reason": "Wait for normal exit map transition",
+    "overworld": {
+      "name": "Star World",
+      "node_directions": [
+        "RIGHT",
+        "LEFT"
+      ],
+      "node_flags_raw": 3,
+      "node_name": null,
+      "node_raw": "52",
+      "state_raw": 3,
+      "submap": 6,
+      "tile_kind": "Star Road",
+      "tile_kind_raw": 95,
+      "tile_xy": [
+        23,
+        22
+      ]
+    },
+    "input_log": "segments/007/run-96-007/inputs.jsonl",
+    "last_level_observed": {
+      "name": "Star World 3",
+      "translevel": "56"
+    },
+    "controller_batch": [
+      {
+        "frames": 300,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "52d895289e99667cf7be10fe6627ad462c164fecc0c3d8b19b8f8410e18fef14"
+  },
+  {
+    "segment": 8,
+    "seq": 147,
+    "frame": 9925,
+    "previous_observed": 15,
+    "exit_counter_raw": 16,
+    "scene": "overworld",
+    "reason": "Clear hidden ghost-house exit and reveal native save prompt",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "DOWN"
+      ],
+      "node_flags_raw": 4,
+      "node_name": null,
+      "node_raw": "03",
+      "state_raw": 5,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 102,
+      "tile_xy": [
+        5,
+        8
+      ]
+    },
+    "input_log": "segments/008/run-96-008/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "04"
+    },
+    "controller_batch": [
+      {
+        "frames": 130,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 700,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "4e5e9a385dd12d970ee3b0f2a56f935f9cc2ae57bf10668f950059f52b777dd2"
+  },
+  {
+    "segment": 10,
+    "seq": 78,
+    "frame": 9137,
+    "previous_observed": 16,
+    "exit_counter_raw": 17,
+    "scene": "overworld",
+    "reason": "Confirm exit count",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [],
+      "node_flags_raw": 0,
+      "node_name": null,
+      "node_raw": "00",
+      "state_raw": 4,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 16,
+      "tile_xy": [
+        5,
+        11
+      ]
+    },
+    "input_log": "segments/010/run-96-010/inputs.jsonl",
+    "last_level_observed": {
+      "name": "Donut Secret 1",
+      "translevel": "0a"
+    },
+    "controller_batch": [
+      {
+        "frames": 250,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "f068f3e6f710202bf22f7018353a1f1de88dae6fde9de231d80b826e1e204838"
+  },
+  {
+    "segment": 11,
+    "seq": 48,
+    "frame": 11384,
+    "previous_observed": 17,
+    "exit_counter_raw": 18,
+    "scene": "overworld",
+    "reason": "Cross ordinary Star World 1 goal",
+    "overworld": {
+      "name": "Star World",
+      "node_directions": [],
+      "node_flags_raw": 0,
+      "node_name": null,
+      "node_raw": "00",
+      "state_raw": 4,
+      "submap": 6,
+      "tile_kind": null,
+      "tile_kind_raw": 34,
+      "tile_xy": [
+        19,
+        28
+      ]
+    },
+    "input_log": "segments/011/run-96-011/inputs.jsonl",
+    "last_level_observed": {
+      "name": "Star World 1",
+      "translevel": "58"
+    },
+    "controller_batch": [
+      {
+        "frames": 100,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 650,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "b70a8dbe024e7127d1b56057c20661ee0374b5acaa1807f5c5d2bb973e2e201c"
+  },
+  {
+    "segment": 12,
+    "seq": 26,
+    "frame": 5542,
+    "previous_observed": 18,
+    "exit_counter_raw": 19,
+    "scene": "overworld",
+    "reason": "Five frames of run-up then jump across to goal",
+    "overworld": {
+      "name": "Star World",
+      "node_directions": [],
+      "node_flags_raw": 0,
+      "node_name": null,
+      "node_raw": "00",
+      "state_raw": 4,
+      "submap": 6,
+      "tile_kind": null,
+      "tile_kind_raw": 4,
+      "tile_xy": [
+        20,
+        24
+      ]
+    },
+    "input_log": "segments/012/run-96-012/inputs.jsonl",
+    "last_level_observed": {
+      "name": "Star World 2",
+      "translevel": "54"
+    },
+    "controller_batch": [
+      {
+        "frames": 5,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 80,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 650,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "a640a5b5bd7e43d93b3d0cd74cd63c154569d2cf4bfe1e8c607e3c4eb838e65e"
+  },
+  {
+    "segment": 13,
+    "seq": 183,
+    "frame": 18750,
+    "previous_observed": 19,
+    "exit_counter_raw": 20,
+    "scene": "overworld",
+    "reason": "Collect key and enter keyhole",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "RIGHT"
+      ],
+      "node_flags_raw": 1,
+      "node_name": null,
+      "node_raw": "08",
+      "state_raw": 3,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 119,
+      "tile_xy": [
+        1,
+        13
+      ]
+    },
+    "input_log": "segments/013/run-96-013/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "09"
+    },
+    "controller_batch": [
+      {
+        "frames": 65,
+        "p1": [
+          "LEFT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 650,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "e4cb935b7640d2ddfc90c13cd813b491a3069b1ec1b68ac473d0ba2ad9638f71"
+  },
+  {
+    "segment": 13,
+    "seq": 203,
+    "frame": 20599,
+    "previous_observed": 20,
+    "exit_counter_raw": 21,
+    "scene": "overworld",
+    "reason": "Dismiss palace message after its native delay",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "RIGHT"
+      ],
+      "node_flags_raw": 129,
+      "node_name": null,
+      "node_raw": "08",
+      "state_raw": 5,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 133,
+      "tile_xy": [
+        1,
+        13
+      ]
+    },
+    "input_log": "segments/013/run-96-013/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "08"
+    },
+    "controller_batch": [
+      {
+        "frames": 100,
+        "p1": []
+      },
+      {
+        "frames": 2,
+        "p1": [
+          "B"
+        ]
+      },
+      {
+        "frames": 650,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "e4cb935b7640d2ddfc90c13cd813b491a3069b1ec1b68ac473d0ba2ad9638f71"
+  },
+  {
+    "segment": 14,
+    "seq": 90,
+    "frame": 6563,
+    "previous_observed": 21,
+    "exit_counter_raw": 22,
+    "scene": "overworld",
+    "reason": "Wait for native path and exit counter",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "DOWN"
+      ],
+      "node_flags_raw": 4,
+      "node_name": null,
+      "node_raw": "14",
+      "state_raw": 3,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 121,
+      "tile_xy": [
+        2,
+        17
+      ]
+    },
+    "input_log": "segments/014/run-96-014/inputs.jsonl",
+    "last_level_observed": {
+      "name": "Yoshi's Island 1",
+      "translevel": "29"
+    },
+    "controller_batch": [
+      {
+        "frames": 500,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "977635892aa3cd898d82ef07aff1ddde3eeb1b63df959065178395e2d5ba40ef"
+  },
+  {
+    "segment": 14,
+    "seq": 106,
+    "frame": 8194,
+    "previous_observed": 22,
+    "exit_counter_raw": 23,
+    "scene": "overworld",
+    "reason": "Dismiss native switch message and wait for save prompt",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "DOWN"
+      ],
+      "node_flags_raw": 132,
+      "node_name": null,
+      "node_raw": "14",
+      "state_raw": 5,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 134,
+      "tile_xy": [
+        2,
+        17
+      ]
+    },
+    "input_log": "segments/014/run-96-014/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "14"
+    },
+    "controller_batch": [
+      {
+        "frames": 2,
+        "p1": [
+          "B"
+        ]
+      },
+      {
+        "frames": 650,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "977635892aa3cd898d82ef07aff1ddde3eeb1b63df959065178395e2d5ba40ef"
+  },
+  {
+    "segment": 15,
+    "seq": 153,
+    "frame": 10386,
+    "previous_observed": 23,
+    "exit_counter_raw": 24,
+    "scene": "overworld",
+    "reason": "Walk through normal goal tape",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [],
+      "node_flags_raw": 0,
+      "node_name": null,
+      "node_raw": "00",
+      "state_raw": 5,
+      "submap": 0,
+      "tile_kind": "warp pipe",
+      "tile_kind_raw": 130,
+      "tile_xy": [
+        9,
+        16
+      ]
+    },
+    "input_log": "segments/015/run-96-015/inputs.jsonl",
+    "last_level_observed": {
+      "name": "Donut Secret House",
+      "translevel": "13"
+    },
+    "controller_batch": [
+      {
+        "frames": 120,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 900,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "ecdc200b3ba14b5181b78f8496a3501b2d3409d256c09795ad67b999f2da40d3"
+  },
+  {
+    "segment": 16,
+    "seq": 115,
+    "frame": 10473,
+    "previous_observed": 24,
+    "exit_counter_raw": 25,
+    "scene": "overworld",
+    "reason": "Donut Secret 2 goal from cape glide",
+    "overworld": {
+      "name": "Valley of Bowser",
+      "node_directions": [],
+      "node_flags_raw": 0,
+      "node_name": null,
+      "node_raw": "00",
+      "state_raw": 3,
+      "submap": 4,
+      "tile_kind": "warp pipe",
+      "tile_kind_raw": 130,
+      "tile_xy": [
+        18,
+        1
+      ]
+    },
+    "input_log": "segments/016/run-96-016/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "2f"
+    },
+    "controller_batch": [
+      {
+        "frames": 80,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 650,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "ea3c6767e3ab44e66c2f493e83e8978aac2c49cc5ad4dc5bb2e7bc1eb733efe0"
+  },
+  {
+    "segment": 17,
+    "seq": 54,
+    "frame": 6185,
+    "previous_observed": 25,
+    "exit_counter_raw": 26,
+    "scene": "overworld",
+    "reason": "Star World 3 secret exit",
+    "overworld": {
+      "name": "Star World",
+      "node_directions": [
+        "LEFT",
+        "DOWN"
+      ],
+      "node_flags_raw": 6,
+      "node_name": null,
+      "node_raw": "57",
+      "state_raw": 3,
+      "submap": 6,
+      "tile_kind": "Star Road",
+      "tile_kind_raw": 95,
+      "tile_xy": [
+        28,
+        24
+      ]
+    },
+    "input_log": "segments/017/run-96-017/inputs.jsonl",
+    "last_level_observed": {
+      "name": "Star World 3",
+      "translevel": "56"
+    },
+    "controller_batch": [
+      {
+        "frames": 8,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 25,
+        "p1": [
+          "Y"
+        ]
+      },
+      {
+        "frames": 650,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "c08215dd6d1c5503d9afe45c0de398cb76aad742f00e0e1726efbca1a8fe8308"
+  },
+  {
+    "segment": 17,
+    "seq": 143,
+    "frame": 9408,
+    "previous_observed": 26,
+    "exit_counter_raw": 27,
+    "scene": "overworld",
+    "reason": "Star World 4 normal goal",
+    "overworld": {
+      "name": "Star World",
+      "node_directions": [
+        "LEFT",
+        "DOWN"
+      ],
+      "node_flags_raw": 6,
+      "node_name": null,
+      "node_raw": "57",
+      "state_raw": 3,
+      "submap": 6,
+      "tile_kind": "Star Road",
+      "tile_kind_raw": 95,
+      "tile_xy": [
+        28,
+        24
+      ]
+    },
+    "input_log": "segments/017/run-96-017/inputs.jsonl",
+    "last_level_observed": {
+      "name": "Star World 4",
+      "translevel": "59"
+    },
+    "controller_batch": [
+      {
+        "frames": 50,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 700,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "c08215dd6d1c5503d9afe45c0de398cb76aad742f00e0e1726efbca1a8fe8308"
+  },
+  {
+    "segment": 18,
+    "seq": 121,
+    "frame": 15224,
+    "previous_observed": 27,
+    "exit_counter_raw": 28,
+    "scene": "overworld",
+    "reason": "Confirm completed castle cutscene",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [],
+      "node_flags_raw": 0,
+      "node_name": null,
+      "node_raw": "00",
+      "state_raw": 4,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 16,
+      "tile_xy": [
+        13,
+        10
+      ]
+    },
+    "input_log": "segments/018/run-96-018/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "07"
+    },
+    "controller_batch": [
+      {
+        "frames": 2,
+        "p1": [
+          "START"
+        ]
+      },
+      {
+        "frames": 160,
+        "p1": []
+      },
+      {
+        "frames": 2,
+        "p1": [
+          "A"
+        ]
+      },
+      {
+        "frames": 350,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "589b2d7be9fcfdd402c0d323aaf51243a76e3d9ad2e35b3e6a4cc9d901940b39"
+  },
+  {
+    "segment": 20,
+    "seq": 230,
+    "frame": 31707,
+    "previous_observed": 28,
+    "exit_counter_raw": 29,
+    "scene": "overworld",
+    "reason": "Wait for native exit event to finish",
+    "overworld": {
+      "name": "Vanilla Dome",
+      "node_directions": [
+        "DOWN"
+      ],
+      "node_flags_raw": 4,
+      "node_name": null,
+      "node_raw": "3c",
+      "state_raw": 3,
+      "submap": 2,
+      "tile_kind": null,
+      "tile_kind_raw": 108,
+      "tile_xy": [
+        8,
+        16
+      ]
+    },
+    "input_log": "segments/020/run-96-020/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "3e"
+    },
+    "controller_batch": [
+      {
+        "frames": 450,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "2b2b2e702adecb9a6524aa4f7fa2972c293f1cc2fe8063fb7ae4e8f093f78c46"
+  },
+  {
+    "segment": 21,
+    "seq": 155,
+    "frame": 9789,
+    "previous_observed": 29,
+    "exit_counter_raw": 30,
+    "scene": "overworld",
+    "reason": "Complete Vanilla Dome 2 normal exit",
+    "overworld": {
+      "name": "Vanilla Dome",
+      "node_directions": [
+        "DOWN"
+      ],
+      "node_flags_raw": 4,
+      "node_name": null,
+      "node_raw": "2b",
+      "state_raw": 3,
+      "submap": 2,
+      "tile_kind": null,
+      "tile_kind_raw": 99,
+      "tile_xy": [
+        8,
+        12
+      ]
+    },
+    "input_log": "segments/021/run-96-021/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "3c"
+    },
+    "controller_batch": [
+      {
+        "frames": 85,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 950,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "6688976608b7aad8df2f7dc3a84f3b19cee84d8653f54012c1cbafc79e356ac8"
+  },
+  {
+    "segment": 22,
+    "seq": 103,
+    "frame": 10966,
+    "previous_observed": 30,
+    "exit_counter_raw": 31,
+    "scene": "overworld",
+    "reason": "Wait for native exit and save prompt",
+    "overworld": {
+      "name": "Vanilla Dome",
+      "node_directions": [],
+      "node_flags_raw": 0,
+      "node_name": null,
+      "node_raw": "00",
+      "state_raw": 4,
+      "submap": 2,
+      "tile_kind": null,
+      "tile_kind_raw": 32,
+      "tile_xy": [
+        12,
+        13
+      ]
+    },
+    "input_log": "segments/022/run-96-022/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "2b"
+    },
+    "controller_batch": [
+      {
+        "frames": 250,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "7f52c4ea960028980562906cf62a7489221a6ea11fe010112e68cb60ddfabf60"
+  },
+  {
+    "segment": 23,
+    "seq": 167,
+    "frame": 13492,
+    "previous_observed": 31,
+    "exit_counter_raw": 32,
+    "scene": "overworld",
+    "reason": "Wait for native level-clear map transition",
+    "overworld": {
+      "name": "Vanilla Dome",
+      "node_directions": [
+        "UP"
+      ],
+      "node_flags_raw": 8,
+      "node_name": null,
+      "node_raw": "3d",
+      "state_raw": 3,
+      "submap": 2,
+      "tile_kind": null,
+      "tile_kind_raw": 102,
+      "tile_xy": [
+        12,
+        16
+      ]
+    },
+    "input_log": "segments/023/run-96-023/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "2e"
+    },
+    "controller_batch": [
+      {
+        "frames": 650,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "a6425faa3652e0871db50377be0a4797740b33a39681ad838cd1c7c8f6bc7961"
+  },
+  {
+    "segment": 25,
+    "seq": 243,
+    "frame": 24928,
+    "previous_observed": 32,
+    "exit_counter_raw": 33,
+    "scene": "overworld",
+    "reason": "Deliver key to keyhole; verified native secret exit in clone",
+    "overworld": {
+      "name": "Vanilla Dome",
+      "node_directions": [
+        "UP"
+      ],
+      "node_flags_raw": 8,
+      "node_name": null,
+      "node_raw": "3f",
+      "state_raw": 3,
+      "submap": 2,
+      "tile_kind": null,
+      "tile_kind_raw": 121,
+      "tile_xy": [
+        10,
+        18
+      ]
+    },
+    "input_log": "segments/025/run-96-025/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "3c"
+    },
+    "controller_batch": [
+      {
+        "frames": 20,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 9,
+        "p1": [
+          "LEFT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 75,
+        "p1": [
+          "DOWN",
+          "Y"
+        ]
+      },
+      {
+        "frames": 8,
+        "p1": [
+          "Y"
+        ]
+      },
+      {
+        "frames": 30,
+        "p1": [
+          "RIGHT",
+          "DOWN",
+          "Y"
+        ]
+      },
+      {
+        "frames": 15,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 10,
+        "p1": [
+          "Y"
+        ]
+      },
+      {
+        "frames": 70,
+        "p1": [
+          "DOWN",
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 80,
+        "p1": [
+          "Y"
+        ]
+      },
+      {
+        "frames": 240,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "b60883fa9a2d7f4c0a662ae24c71238f8da0bdfd92e8debc122948cfd0f9919f"
+  },
+  {
+    "segment": 25,
+    "seq": 280,
+    "frame": 26816,
+    "previous_observed": 33,
+    "exit_counter_raw": 34,
+    "scene": "overworld",
+    "reason": "Let native palace save complete",
+    "overworld": {
+      "name": "Vanilla Dome",
+      "node_directions": [
+        "UP"
+      ],
+      "node_flags_raw": 136,
+      "node_name": null,
+      "node_raw": "3f",
+      "state_raw": 5,
+      "submap": 2,
+      "tile_kind": null,
+      "tile_kind_raw": 134,
+      "tile_xy": [
+        10,
+        18
+      ]
+    },
+    "input_log": "segments/025/run-96-025/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "3f"
+    },
+    "controller_batch": [
+      {
+        "frames": 400,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "b60883fa9a2d7f4c0a662ae24c71238f8da0bdfd92e8debc122948cfd0f9919f"
+  },
+  {
+    "segment": 26,
+    "seq": 45,
+    "frame": 6461,
+    "previous_observed": 34,
+    "exit_counter_raw": 35,
+    "scene": "overworld",
+    "reason": "Deliver key for Vanilla Dome 1 secret exit",
+    "overworld": {
+      "name": "Vanilla Dome",
+      "node_directions": [],
+      "node_flags_raw": 0,
+      "node_name": null,
+      "node_raw": "00",
+      "state_raw": 4,
+      "submap": 2,
+      "tile_kind": null,
+      "tile_kind_raw": 30,
+      "tile_xy": [
+        3,
+        17
+      ]
+    },
+    "input_log": "segments/026/run-96-026/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "3e"
+    },
+    "controller_batch": [
+      {
+        "frames": 12,
+        "p1": [
+          "LEFT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 20,
+        "p1": [
+          "Y"
+        ]
+      },
+      {
+        "frames": 35,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 380,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "5f3cf687750e4a42e8d1243994364758e025c2d54589373d3296aaffbf043c5b"
+  },
+  {
+    "segment": 26,
+    "seq": 182,
+    "frame": 11758,
+    "previous_observed": 35,
+    "exit_counter_raw": 36,
+    "scene": "overworld",
+    "reason": "Spin safely over final Chuck and clear Vanilla Secret 1",
+    "overworld": {
+      "name": "Vanilla Dome",
+      "node_directions": [],
+      "node_flags_raw": 0,
+      "node_name": null,
+      "node_raw": "00",
+      "state_raw": 3,
+      "submap": 2,
+      "tile_kind": "warp pipe",
+      "tile_kind_raw": 130,
+      "tile_xy": [
+        3,
+        11
+      ]
+    },
+    "input_log": "segments/026/run-96-026/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "2d"
+    },
+    "controller_batch": [
+      {
+        "frames": 130,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "A"
+        ]
+      },
+      {
+        "frames": 700,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "5f3cf687750e4a42e8d1243994364758e025c2d54589373d3296aaffbf043c5b"
+  },
+  {
+    "segment": 26,
+    "seq": 268,
+    "frame": 20421,
+    "previous_observed": 36,
+    "exit_counter_raw": 37,
+    "scene": "overworld",
+    "reason": "Cross final goal tape of Vanilla Secret 2",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "LEFT"
+      ],
+      "node_flags_raw": 2,
+      "node_name": null,
+      "node_raw": "02",
+      "state_raw": 3,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 106,
+      "tile_xy": [
+        14,
+        3
+      ]
+    },
+    "input_log": "segments/026/run-96-026/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "01"
+    },
+    "controller_batch": [
+      {
+        "frames": 80,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 700,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "5f3cf687750e4a42e8d1243994364758e025c2d54589373d3296aaffbf043c5b"
+  },
+  {
+    "segment": 27,
+    "seq": 41,
+    "frame": 7439,
+    "previous_observed": 37,
+    "exit_counter_raw": 38,
+    "scene": "overworld",
+    "reason": "Cross final goal tape of Vanilla Secret 3",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "LEFT"
+      ],
+      "node_flags_raw": 2,
+      "node_name": null,
+      "node_raw": "0b",
+      "state_raw": 3,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 88,
+      "tile_xy": [
+        16,
+        3
+      ]
+    },
+    "input_log": "segments/027/run-96-027/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "02"
+    },
+    "controller_batch": [
+      {
+        "frames": 100,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 700,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "11fcbe8d643b2b7683a8ca617d77353aa63e914fb7d8fc957ff3c856fe66b95c"
+  },
+  {
+    "segment": 28,
+    "seq": 62,
+    "frame": 7221,
+    "previous_observed": 38,
+    "exit_counter_raw": 39,
+    "scene": "overworld",
+    "reason": "Allow native goal transition and exit count",
+    "overworld": {
+      "name": "Vanilla Dome",
+      "node_directions": [
+        "UP"
+      ],
+      "node_flags_raw": 8,
+      "node_name": null,
+      "node_raw": "40",
+      "state_raw": 3,
+      "submap": 2,
+      "tile_kind": null,
+      "tile_kind_raw": 93,
+      "tile_xy": [
+        12,
+        18
+      ]
+    },
+    "input_log": "segments/028/run-96-028/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "3d"
+    },
+    "controller_batch": [
+      {
+        "frames": 700,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "cacc03d3c5704c5469cc730f3741bc1d3d442f7b48f9525637c8efa9cc968c42"
+  },
+  {
+    "segment": 29,
+    "seq": 114,
+    "frame": 13141,
+    "previous_observed": 39,
+    "exit_counter_raw": 40,
+    "scene": "overworld",
+    "reason": "Finish native castle cutscene and reach continue-and-save",
+    "overworld": {
+      "name": "Vanilla Dome",
+      "node_directions": [],
+      "node_flags_raw": 0,
+      "node_name": null,
+      "node_raw": "00",
+      "state_raw": 5,
+      "submap": 2,
+      "tile_kind": "warp pipe",
+      "tile_kind_raw": 130,
+      "tile_xy": [
+        10,
+        20
+      ]
+    },
+    "input_log": "segments/029/run-96-029/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "40"
+    },
+    "controller_batch": [
+      {
+        "frames": 2,
+        "p1": [
+          "B"
+        ]
+      },
+      {
+        "frames": 700,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "c933294df2f80cc92d60df00038cbab861ba3bce8c15818996b8688cd50393ee"
+  },
+  {
+    "segment": 29,
+    "seq": 269,
+    "frame": 20484,
+    "previous_observed": 40,
+    "exit_counter_raw": 41,
+    "scene": "overworld",
+    "reason": "Allow native goal transition and count",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [],
+      "node_flags_raw": 0,
+      "node_name": null,
+      "node_raw": "00",
+      "state_raw": 4,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 79,
+      "tile_xy": [
+        21,
+        5
+      ]
+    },
+    "input_log": "segments/029/run-96-029/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "0f"
+    },
+    "controller_batch": [
+      {
+        "frames": 700,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "c933294df2f80cc92d60df00038cbab861ba3bce8c15818996b8688cd50393ee"
+  },
+  {
+    "segment": 30,
+    "seq": 186,
+    "frame": 19795,
+    "previous_observed": 41,
+    "exit_counter_raw": 42,
+    "scene": "overworld",
+    "reason": "Let native exit resolve",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "DOWN"
+      ],
+      "node_flags_raw": 4,
+      "node_name": null,
+      "node_raw": "0e",
+      "state_raw": 3,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 93,
+      "tile_xy": [
+        26,
+        3
+      ]
+    },
+    "input_log": "segments/030/run-96-030/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "10"
+    },
+    "controller_batch": [
+      {
+        "frames": 700,
+        "p1": []
+      },
+      {
+        "frames": 220,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "751ee31f2bf9db6be3b7862b8fdeb44db795942f81290762da5a8f43621bcfcf"
+  },
+  {
+    "segment": 31,
+    "seq": 241,
+    "frame": 26846,
+    "previous_observed": 42,
+    "exit_counter_raw": 43,
+    "scene": "overworld",
+    "reason": "Continue castle victory text via native input",
+    "overworld": {
+      "name": "Forest of Illusion",
+      "node_directions": [
+        "UP"
+      ],
+      "node_flags_raw": 8,
+      "node_name": null,
+      "node_raw": "42",
+      "state_raw": 5,
+      "submap": 3,
+      "tile_kind": null,
+      "tile_kind_raw": 105,
+      "tile_xy": [
+        8,
+        23
+      ]
+    },
+    "input_log": "segments/031/run-96-031/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "0e"
+    },
+    "controller_batch": [
+      {
+        "frames": 2,
+        "p1": [
+          "B"
+        ]
+      },
+      {
+        "frames": 250,
+        "p1": []
+      },
+      {
+        "frames": 2,
+        "p1": [
+          "B"
+        ]
+      },
+      {
+        "frames": 700,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "d911ae73680927489a22ff10ae24534dc197792be35ae330d9a892c93d0fc2a2"
+  },
+  {
+    "segment": 32,
+    "seq": 146,
+    "frame": 6638,
+    "previous_observed": 43,
+    "exit_counter_raw": 44,
+    "scene": "overworld",
+    "reason": "Wait for exit counter path",
+    "overworld": {
+      "name": "Forest of Illusion",
+      "node_directions": [
+        "UP"
+      ],
+      "node_flags_raw": 8,
+      "node_name": null,
+      "node_raw": "44",
+      "state_raw": 3,
+      "submap": 3,
+      "tile_kind": null,
+      "tile_kind_raw": 108,
+      "tile_xy": [
+        10,
+        26
+      ]
+    },
+    "input_log": "segments/032/run-96-032/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "42"
+    },
+    "controller_batch": [
+      {
+        "frames": 250,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "091782b584c168b38791987d8567eb11c0e609f851a8d81f50956313fd86784e"
+  },
+  {
+    "segment": 32,
+    "seq": 260,
+    "frame": 12424,
+    "previous_observed": 44,
+    "exit_counter_raw": 45,
+    "scene": "overworld",
+    "reason": "Confirm Forest 2 clear",
+    "overworld": {
+      "name": "Forest of Illusion",
+      "node_directions": [
+        "RIGHT"
+      ],
+      "node_flags_raw": 1,
+      "node_name": null,
+      "node_raw": "47",
+      "state_raw": 3,
+      "submap": 3,
+      "tile_kind": null,
+      "tile_kind_raw": 104,
+      "tile_xy": [
+        8,
+        28
+      ]
+    },
+    "input_log": "segments/032/run-96-032/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "44"
+    },
+    "controller_batch": [
+      {
+        "frames": 720,
+        "p1": []
+      },
+      {
+        "frames": 250,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "091782b584c168b38791987d8567eb11c0e609f851a8d81f50956313fd86784e"
+  },
+  {
+    "segment": 33,
+    "seq": 101,
+    "frame": 17293,
+    "previous_observed": 45,
+    "exit_counter_raw": 46,
+    "scene": "overworld",
+    "reason": "Confirm native secret exit and revealed path",
+    "overworld": {
+      "name": "Forest of Illusion",
+      "node_directions": [
+        "RIGHT"
+      ],
+      "node_flags_raw": 1,
+      "node_name": null,
+      "node_raw": "41",
+      "state_raw": 3,
+      "submap": 3,
+      "tile_kind": null,
+      "tile_kind_raw": 99,
+      "tile_xy": [
+        6,
+        23
+      ]
+    },
+    "input_log": "segments/033/run-96-033/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "42"
+    },
+    "controller_batch": [
+      {
+        "frames": 500,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "9da38dd39c61e24fe5c9e9f99860786e8fdac93954bf328c6267c388f97c3c83"
+  },
+  {
+    "segment": 34,
+    "seq": 66,
+    "frame": 9748,
+    "previous_observed": 46,
+    "exit_counter_raw": 47,
+    "scene": "overworld",
+    "reason": "Carry hidden key into keyhole for Forest 3 secret",
+    "overworld": {
+      "name": "Forest of Illusion",
+      "node_directions": [
+        "RIGHT",
+        "DOWN"
+      ],
+      "node_flags_raw": 133,
+      "node_name": null,
+      "node_raw": "47",
+      "state_raw": 4,
+      "submap": 3,
+      "tile_kind": null,
+      "tile_kind_raw": 16,
+      "tile_xy": [
+        8,
+        28
+      ]
+    },
+    "input_log": "segments/034/run-96-034/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "47"
+    },
+    "controller_batch": [
+      {
+        "frames": 15,
+        "p1": [
+          "LEFT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 45,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 240,
+        "p1": [
+          "Y"
+        ]
+      },
+      {
+        "frames": 160,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "f0f3c51995de4744975156ebd5333766a0fa8c1cc62f4df4172941e9bf5b7ca0"
+  },
+  {
+    "segment": 34,
+    "seq": 255,
+    "frame": 19791,
+    "previous_observed": 47,
+    "exit_counter_raw": 48,
+    "scene": "overworld",
+    "reason": "Advance castle victory text via native B",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "UP"
+      ],
+      "node_flags_raw": 8,
+      "node_name": null,
+      "node_raw": "22",
+      "state_raw": 5,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 102,
+      "tile_xy": [
+        24,
+        22
+      ]
+    },
+    "input_log": "segments/034/run-96-034/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "20"
+    },
+    "controller_batch": [
+      {
+        "frames": 2,
+        "p1": [
+          "B"
+        ]
+      },
+      {
+        "frames": 700,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "f0f3c51995de4744975156ebd5333766a0fa8c1cc62f4df4172941e9bf5b7ca0"
+  },
+  {
+    "segment": 35,
+    "seq": 56,
+    "frame": 17456,
+    "previous_observed": 48,
+    "exit_counter_raw": 49,
+    "scene": "overworld",
+    "reason": "Wait for Forest normal exit counter and path reveal",
+    "overworld": {
+      "name": "Forest of Illusion",
+      "node_directions": [
+        "RIGHT",
+        "DOWN"
+      ],
+      "node_flags_raw": 5,
+      "node_name": null,
+      "node_raw": "41",
+      "state_raw": 3,
+      "submap": 3,
+      "tile_kind": null,
+      "tile_kind_raw": 99,
+      "tile_xy": [
+        6,
+        23
+      ]
+    },
+    "input_log": "segments/035/run-96-035/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "47"
+    },
+    "controller_batch": [
+      {
+        "frames": 500,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "f025751da54abd04456a0f664cfb03968318f90dc10d82ddff12232f86eecf2e"
+  },
+  {
+    "segment": 35,
+    "seq": 156,
+    "frame": 23208,
+    "previous_observed": 49,
+    "exit_counter_raw": 50,
+    "scene": "overworld",
+    "reason": "Wait for native exit counter and save menu",
+    "overworld": {
+      "name": "Forest of Illusion",
+      "node_directions": [
+        "UP"
+      ],
+      "node_flags_raw": 8,
+      "node_name": null,
+      "node_raw": "43",
+      "state_raw": 5,
+      "submap": 3,
+      "tile_kind": null,
+      "tile_kind_raw": 104,
+      "tile_xy": [
+        4,
+        26
+      ]
+    },
+    "input_log": "segments/035/run-96-035/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "41"
+    },
+    "controller_batch": [
+      {
+        "frames": 500,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "f025751da54abd04456a0f664cfb03968318f90dc10d82ddff12232f86eecf2e"
+  },
+  {
+    "segment": 36,
+    "seq": 238,
+    "frame": 10034,
+    "previous_observed": 50,
+    "exit_counter_raw": 51,
+    "scene": "overworld",
+    "reason": "Wait for exit animation",
+    "overworld": {
+      "name": "Forest of Illusion",
+      "node_directions": [
+        "LEFT",
+        "DOWN",
+        "UP"
+      ],
+      "node_flags_raw": 142,
+      "node_name": null,
+      "node_raw": "44",
+      "state_raw": 3,
+      "submap": 3,
+      "tile_kind": null,
+      "tile_kind_raw": 106,
+      "tile_xy": [
+        10,
+        26
+      ]
+    },
+    "input_log": "segments/036/run-96-036/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "43"
+    },
+    "controller_batch": [
+      {
+        "frames": 500,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "1105c338ac70d478bbb1cf21c283e781693b5209b401f0f67bbb89d3bbb3e2eb"
+  },
+  {
+    "segment": 37,
+    "seq": 122,
+    "frame": 27489,
+    "previous_observed": 51,
+    "exit_counter_raw": 52,
+    "scene": "overworld",
+    "reason": "Finish goal sequence and verify exit 52",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "RIGHT"
+      ],
+      "node_flags_raw": 1,
+      "node_name": null,
+      "node_raw": "21",
+      "state_raw": 3,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 99,
+      "tile_xy": [
+        21,
+        22
+      ]
+    },
+    "input_log": "segments/037/run-96-037/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "22"
+    },
+    "controller_batch": [
+      {
+        "frames": 650,
+        "p1": []
+      },
+      {
+        "frames": 500,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "129d22830b5e09adf8e6a5fdabbb68bdc89595168bf98fbf0db3f1a562a8ff9d"
+  },
+  {
+    "segment": 38,
+    "seq": 136,
+    "frame": 14040,
+    "previous_observed": 52,
+    "exit_counter_raw": 53,
+    "scene": "overworld",
+    "reason": "Reach goal and confirm new native exit",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "UP"
+      ],
+      "node_flags_raw": 8,
+      "node_name": null,
+      "node_raw": "24",
+      "state_raw": 5,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 104,
+      "tile_xy": [
+        21,
+        27
+      ]
+    },
+    "input_log": "segments/038/run-96-038/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "21"
+    },
+    "controller_batch": [
+      {
+        "frames": 130,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 650,
+        "p1": []
+      },
+      {
+        "frames": 500,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "5fe4140510f1fe57c90356358820c637f2b5de3751725358b4463514d1881b7c"
+  },
+  {
+    "segment": 39,
+    "seq": 111,
+    "frame": 5559,
+    "previous_observed": 53,
+    "exit_counter_raw": 54,
+    "scene": "overworld",
+    "reason": "Wait for exit and map",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "RIGHT"
+      ],
+      "node_flags_raw": 1,
+      "node_name": null,
+      "node_raw": "23",
+      "state_raw": 3,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 104,
+      "tile_xy": [
+        19,
+        27
+      ]
+    },
+    "input_log": "segments/039/run-96-039/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "24"
+    },
+    "controller_batch": [
+      {
+        "frames": 650,
+        "p1": []
+      },
+      {
+        "frames": 160,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "9ddba460ef0e707c446d6d61a609018fdbebdb0a25c653133c105a3eae86f70b"
+  },
+  {
+    "segment": 40,
+    "seq": 80,
+    "frame": 12295,
+    "previous_observed": 54,
+    "exit_counter_raw": 55,
+    "scene": "overworld",
+    "reason": "Wait for registered Chocolate 3 exit",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "RIGHT"
+      ],
+      "node_flags_raw": 1,
+      "node_name": null,
+      "node_raw": "1b",
+      "state_raw": 4,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 88,
+      "tile_xy": [
+        15,
+        27
+      ]
+    },
+    "input_log": "segments/040/run-96-040/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "23"
+    },
+    "controller_batch": [
+      {
+        "frames": 720,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "a7a77ec5e474d0acb5776e3879ef3ef9a6a9c27966bfcfb9bbdf5981d9440e67"
+  },
+  {
+    "segment": 41,
+    "seq": 43,
+    "frame": 12432,
+    "previous_observed": 55,
+    "exit_counter_raw": 56,
+    "scene": "overworld",
+    "reason": "Wait for native exit registration and save",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "UP"
+      ],
+      "node_flags_raw": 8,
+      "node_name": null,
+      "node_raw": "1d",
+      "state_raw": 5,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 94,
+      "tile_xy": [
+        15,
+        29
+      ]
+    },
+    "input_log": "segments/041/run-96-041/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "1b"
+    },
+    "controller_batch": [
+      {
+        "frames": 500,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "7eba0114bf6e591bd789bd2642737b090d029816d89a1fd04de4f0b8fd2ab2b8"
+  },
+  {
+    "segment": 41,
+    "seq": 105,
+    "frame": 16415,
+    "previous_observed": 56,
+    "exit_counter_raw": 57,
+    "scene": "overworld",
+    "reason": "Wait for native exit register",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "RIGHT"
+      ],
+      "node_flags_raw": 1,
+      "node_name": null,
+      "node_raw": "1c",
+      "state_raw": 3,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 102,
+      "tile_xy": [
+        12,
+        29
+      ]
+    },
+    "input_log": "segments/041/run-96-041/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "1d"
+    },
+    "controller_batch": [
+      {
+        "frames": 720,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "7eba0114bf6e591bd789bd2642737b090d029816d89a1fd04de4f0b8fd2ab2b8"
+  },
+  {
+    "segment": 43,
+    "seq": 70,
+    "frame": 12402,
+    "previous_observed": 57,
+    "exit_counter_raw": 58,
+    "scene": "overworld",
+    "reason": "Wait for native course clear and map",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "DOWN"
+      ],
+      "node_flags_raw": 4,
+      "node_name": null,
+      "node_raw": "1a",
+      "state_raw": 5,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 93,
+      "tile_xy": [
+        12,
+        27
+      ]
+    },
+    "input_log": "segments/043/run-96-043/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "1c"
+    },
+    "controller_batch": [
+      {
+        "frames": 650,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "2a832c4b6c973210b8b6916f4b3cc4839c00f46332d36e6a16606242919dd370"
+  },
+  {
+    "segment": 45,
+    "seq": 134,
+    "frame": 20672,
+    "previous_observed": 58,
+    "exit_counter_raw": 59,
+    "scene": "overworld",
+    "reason": "Advance castle victory text via native B",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "LEFT"
+      ],
+      "node_flags_raw": 2,
+      "node_name": null,
+      "node_raw": "18",
+      "state_raw": 5,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 128,
+      "tile_xy": [
+        14,
+        23
+      ]
+    },
+    "input_log": "segments/045/run-96-045/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "1a"
+    },
+    "controller_batch": [
+      {
+        "frames": 2,
+        "p1": [
+          "B"
+        ]
+      },
+      {
+        "frames": 700,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "cf6d138617cca7f25534bc6d0a6deadf73dd98aca4550595b17d7552fccc5d45"
+  },
+  {
+    "segment": 46,
+    "seq": 106,
+    "frame": 7546,
+    "previous_observed": 59,
+    "exit_counter_raw": 60,
+    "scene": "overworld",
+    "reason": "Let native course clear and map animation finish",
+    "overworld": {
+      "name": "Valley of Bowser",
+      "node_directions": [],
+      "node_flags_raw": 0,
+      "node_name": null,
+      "node_raw": "00",
+      "state_raw": 4,
+      "submap": 4,
+      "tile_kind": null,
+      "tile_kind_raw": 77,
+      "tile_xy": [
+        30,
+        9
+      ]
+    },
+    "input_log": "segments/046/run-96-046/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "18"
+    },
+    "controller_batch": [
+      {
+        "frames": 950,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "e13f1289e02a498a724d4625140c3b0b6fdd08e28c28da4e299a446c1b585b96"
+  },
+  {
+    "segment": 47,
+    "seq": 163,
+    "frame": 8102,
+    "previous_observed": 60,
+    "exit_counter_raw": 61,
+    "scene": "overworld",
+    "reason": "Let course result finish and inspect map",
+    "overworld": {
+      "name": "Valley of Bowser",
+      "node_directions": [
+        "RIGHT"
+      ],
+      "node_flags_raw": 1,
+      "node_name": null,
+      "node_raw": "39",
+      "state_raw": 3,
+      "submap": 4,
+      "tile_kind": null,
+      "tile_kind_raw": 105,
+      "tile_xy": [
+        25,
+        7
+      ]
+    },
+    "input_log": "segments/047/run-96-047/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "3a"
+    },
+    "controller_batch": [
+      {
+        "frames": 500,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "bca839d466c23b5345f0551c0bf3d45fa6c31262a32e9d2678088fac5b773a20"
+  },
+  {
+    "segment": 49,
+    "seq": 116,
+    "frame": 24489,
+    "previous_observed": 61,
+    "exit_counter_raw": 62,
+    "scene": "overworld",
+    "reason": "Wait for native exit to register",
+    "overworld": {
+      "name": "Valley of Bowser",
+      "node_directions": [
+        "RIGHT"
+      ],
+      "node_flags_raw": 1,
+      "node_name": null,
+      "node_raw": "38",
+      "state_raw": 4,
+      "submap": 4,
+      "tile_kind": null,
+      "tile_kind_raw": 99,
+      "tile_xy": [
+        23,
+        7
+      ]
+    },
+    "input_log": "segments/049/run-96-049/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "39"
+    },
+    "controller_batch": [
+      {
+        "frames": 500,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "747d8fc626587310215d1ed18e9562c5f11da4ff340c446889bfab61aa792667"
+  },
+  {
+    "segment": 51,
+    "seq": 89,
+    "frame": 15141,
+    "previous_observed": 62,
+    "exit_counter_raw": 63,
+    "scene": "overworld",
+    "reason": "Allow native exit event and save prompt",
+    "overworld": {
+      "name": "Valley of Bowser",
+      "node_directions": [
+        "RIGHT"
+      ],
+      "node_flags_raw": 1,
+      "node_name": null,
+      "node_raw": "37",
+      "state_raw": 5,
+      "submap": 4,
+      "tile_kind": null,
+      "tile_kind_raw": 102,
+      "tile_xy": [
+        20,
+        7
+      ]
+    },
+    "input_log": "segments/051/run-96-051/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "38"
+    },
+    "controller_batch": [
+      {
+        "frames": 250,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "a2a84780fb6fd996da867442295ef2a4fbb002b776927a4d25b97b316210bd7e"
+  },
+  {
+    "segment": 52,
+    "seq": 91,
+    "frame": 22774,
+    "previous_observed": 63,
+    "exit_counter_raw": 64,
+    "scene": "overworld",
+    "reason": "Cross Valley3 goal!",
+    "overworld": {
+      "name": "Valley of Bowser",
+      "node_directions": [
+        "DOWN"
+      ],
+      "node_flags_raw": 4,
+      "node_name": null,
+      "node_raw": "33",
+      "state_raw": 3,
+      "submap": 4,
+      "tile_kind": null,
+      "tile_kind_raw": 104,
+      "tile_xy": [
+        20,
+        5
+      ]
+    },
+    "input_log": "segments/052/run-96-052/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "37"
+    },
+    "controller_batch": [
+      {
+        "frames": 150,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 850,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "b41ca62b8bdde196d735d528b003d57d7e81ea0eb13505a3cae00998248b0233"
+  },
+  {
+    "segment": 53,
+    "seq": 215,
+    "frame": 8025,
+    "previous_observed": 64,
+    "exit_counter_raw": 65,
+    "scene": "overworld",
+    "reason": "Allow goal and native map event",
+    "overworld": {
+      "name": "Valley of Bowser",
+      "node_directions": [
+        "LEFT"
+      ],
+      "node_flags_raw": 2,
+      "node_name": null,
+      "node_raw": "34",
+      "state_raw": 3,
+      "submap": 4,
+      "tile_kind": null,
+      "tile_kind_raw": 93,
+      "tile_xy": [
+        23,
+        5
+      ]
+    },
+    "input_log": "segments/053/run-96-053/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "33"
+    },
+    "controller_batch": [
+      {
+        "frames": 950,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "f3a0397d6ccb8bd8a490f3fe257cef5c11ba7d7e458c6a924495c3470bb7186c"
+  },
+  {
+    "segment": 54,
+    "seq": 71,
+    "frame": 8025,
+    "previous_observed": 64,
+    "exit_counter_raw": 65,
+    "scene": "overworld",
+    "reason": "Own input replay: Allow goal and native map event",
+    "overworld": {
+      "name": "Valley of Bowser",
+      "node_directions": [
+        "LEFT"
+      ],
+      "node_flags_raw": 2,
+      "node_name": null,
+      "node_raw": "34",
+      "state_raw": 3,
+      "submap": 4,
+      "tile_kind": null,
+      "tile_kind_raw": 93,
+      "tile_xy": [
+        23,
+        5
+      ]
+    },
+    "input_log": "segments/054/run-96-054/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "33"
+    },
+    "controller_batch": [
+      {
+        "frames": 950,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "16d17e83a6fbe3250bf2e1b566f76d0ed6ad6c516fd037e0c17165bf552a2b1f"
+  },
+  {
+    "segment": 55,
+    "seq": 71,
+    "frame": 8025,
+    "previous_observed": 64,
+    "exit_counter_raw": 65,
+    "scene": "overworld",
+    "reason": "Own input replay: Allow goal and native map event",
+    "overworld": {
+      "name": "Valley of Bowser",
+      "node_directions": [
+        "LEFT"
+      ],
+      "node_flags_raw": 2,
+      "node_name": null,
+      "node_raw": "34",
+      "state_raw": 3,
+      "submap": 4,
+      "tile_kind": null,
+      "tile_kind_raw": 93,
+      "tile_xy": [
+        23,
+        5
+      ]
+    },
+    "input_log": "segments/055/run-96-055/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "33"
+    },
+    "controller_batch": [
+      {
+        "frames": 950,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "eb0802bc3f4f6ebc9220621a3fc0d043f6704ab13ddae1439508127b4eca4103"
+  },
+  {
+    "segment": 55,
+    "seq": 271,
+    "frame": 21271,
+    "previous_observed": 65,
+    "exit_counter_raw": 66,
+    "scene": "overworld",
+    "reason": "Dismiss castle victory message",
+    "overworld": {
+      "name": "Valley of Bowser",
+      "node_directions": [
+        "DOWN"
+      ],
+      "node_flags_raw": 4,
+      "node_name": "Front Door",
+      "node_raw": "31",
+      "state_raw": 5,
+      "submap": 4,
+      "tile_kind": null,
+      "tile_kind_raw": 96,
+      "tile_xy": [
+        23,
+        3
+      ]
+    },
+    "input_log": "segments/055/run-96-055/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "34"
+    },
+    "controller_batch": [
+      {
+        "frames": 2,
+        "p1": [
+          "B"
+        ]
+      },
+      {
+        "frames": 250,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "eb0802bc3f4f6ebc9220621a3fc0d043f6704ab13ddae1439508127b4eca4103"
+  },
+  {
+    "segment": 56,
+    "seq": 82,
+    "frame": 15302,
+    "previous_observed": 66,
+    "exit_counter_raw": 67,
+    "scene": "overworld",
+    "reason": "Carry the key into the keyhole on the lower shelf",
+    "overworld": {
+      "name": "Star World",
+      "node_directions": [
+        "LEFT",
+        "UP"
+      ],
+      "node_flags_raw": 10,
+      "node_name": null,
+      "node_raw": "5c",
+      "state_raw": 3,
+      "submap": 6,
+      "tile_kind": "Star Road",
+      "tile_kind_raw": 95,
+      "tile_xy": [
+        28,
+        29
+      ]
+    },
+    "input_log": "segments/056/run-96-056/inputs.jsonl",
+    "last_level_observed": {
+      "name": "Star World 4",
+      "translevel": "59"
+    },
+    "controller_batch": [
+      {
+        "frames": 38,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 10,
+        "p1": [
+          "Y"
+        ]
+      },
+      {
+        "frames": 650,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "6626c7fb5ded21f32aa9de8ea50d6516c21890ab8e0061a7852865ccabfc92d7"
+  },
+  {
+    "segment": 57,
+    "seq": 113,
+    "frame": 8398,
+    "previous_observed": 67,
+    "exit_counter_raw": 68,
+    "scene": "overworld",
+    "reason": "Finish native exit event",
+    "overworld": {
+      "name": "Star World",
+      "node_directions": [
+        "RIGHT",
+        "UP"
+      ],
+      "node_flags_raw": 9,
+      "node_name": null,
+      "node_raw": "5b",
+      "state_raw": 3,
+      "submap": 6,
+      "tile_kind": "Star Road",
+      "tile_kind_raw": 95,
+      "tile_xy": [
+        18,
+        29
+      ]
+    },
+    "input_log": "segments/057/run-96-057/inputs.jsonl",
+    "last_level_observed": {
+      "name": "Star World 5",
+      "translevel": "5a"
+    },
+    "controller_batch": [
+      {
+        "frames": 250,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "9b48c7a9f7f81b17f0bfd0384ae27bdda58ea95ed27572913b95a686f046405b"
+  },
+  {
+    "segment": 59,
+    "seq": 65,
+    "frame": 8732,
+    "previous_observed": 68,
+    "exit_counter_raw": 69,
+    "scene": "overworld",
+    "reason": "Jump between pedestals, carrying key into the keyhole",
+    "overworld": {
+      "name": "Forest of Illusion",
+      "node_directions": [
+        "UP"
+      ],
+      "node_flags_raw": 8,
+      "node_name": null,
+      "node_raw": "46",
+      "state_raw": 3,
+      "submap": 3,
+      "tile_kind": null,
+      "tile_kind_raw": 102,
+      "tile_xy": [
+        4,
+        28
+      ]
+    },
+    "input_log": "segments/059/run-96-059/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "43"
+    },
+    "controller_batch": [
+      {
+        "frames": 45,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 8,
+        "p1": [
+          "LEFT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 300,
+        "p1": [
+          "Y"
+        ]
+      },
+      {
+        "frames": 300,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "fb7f53d6f6aee47d5e461cb844ba2e030a5fa0945a3909e2c1b752b89c040e31"
+  },
+  {
+    "segment": 59,
+    "seq": 107,
+    "frame": 14181,
+    "previous_observed": 69,
+    "exit_counter_raw": 70,
+    "scene": "overworld",
+    "reason": "Allow native clear animation and new map path",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [],
+      "node_flags_raw": 0,
+      "node_name": null,
+      "node_raw": "00",
+      "state_raw": 4,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 4,
+      "tile_xy": [
+        24,
+        16
+      ]
+    },
+    "input_log": "segments/059/run-96-059/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "46"
+    },
+    "controller_batch": [
+      {
+        "frames": 650,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "fb7f53d6f6aee47d5e461cb844ba2e030a5fa0945a3909e2c1b752b89c040e31"
+  },
+  {
+    "segment": 61,
+    "seq": 124,
+    "frame": 21955,
+    "previous_observed": 70,
+    "exit_counter_raw": 71,
+    "scene": "overworld",
+    "reason": "Complete boss victory animation and native exit registration",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "RIGHT"
+      ],
+      "node_flags_raw": 1,
+      "node_name": null,
+      "node_raw": "1e",
+      "state_raw": 5,
+      "submap": 0,
+      "tile_kind": "Star Road",
+      "tile_kind_raw": 95,
+      "tile_xy": [
+        20,
+        16
+      ]
+    },
+    "input_log": "segments/061/run-96-061/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "1f"
+    },
+    "controller_batch": [
+      {
+        "frames": 1000,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "2a2921246850ad5958a1e70a4e291b84f28c804d797a18abdfae97e06d37e2fb"
+  },
+  {
+    "segment": 62,
+    "seq": 96,
+    "frame": 8811,
+    "previous_observed": 71,
+    "exit_counter_raw": 72,
+    "scene": "overworld",
+    "reason": "Wait for secret route event and counter",
+    "overworld": {
+      "name": "Forest of Illusion",
+      "node_directions": [
+        "LEFT"
+      ],
+      "node_flags_raw": 2,
+      "node_name": null,
+      "node_raw": "45",
+      "state_raw": 3,
+      "submap": 3,
+      "tile_kind": null,
+      "tile_kind_raw": 121,
+      "tile_xy": [
+        12,
+        26
+      ]
+    },
+    "input_log": "segments/062/run-96-062/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "44"
+    },
+    "controller_batch": [
+      {
+        "frames": 250,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "331bf31317f0ad5eaf2ca37be5f697786efc86a46475e3f86e8b2d0ec8a7b361"
+  },
+  {
+    "segment": 62,
+    "seq": 120,
+    "frame": 10898,
+    "previous_observed": 72,
+    "exit_counter_raw": 73,
+    "scene": "overworld",
+    "reason": "Wait for native save to finish",
+    "overworld": {
+      "name": "Forest of Illusion",
+      "node_directions": [
+        "RIGHT",
+        "LEFT"
+      ],
+      "node_flags_raw": 131,
+      "node_name": null,
+      "node_raw": "45",
+      "state_raw": 5,
+      "submap": 3,
+      "tile_kind": null,
+      "tile_kind_raw": 134,
+      "tile_xy": [
+        12,
+        26
+      ]
+    },
+    "input_log": "segments/062/run-96-062/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "45"
+    },
+    "controller_batch": [
+      {
+        "frames": 250,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "331bf31317f0ad5eaf2ca37be5f697786efc86a46475e3f86e8b2d0ec8a7b361"
+  },
+  {
+    "segment": 62,
+    "seq": 150,
+    "frame": 22923,
+    "previous_observed": 73,
+    "exit_counter_raw": 74,
+    "scene": "overworld",
+    "reason": "Turn toward keyhole while holding key",
+    "overworld": {
+      "name": "Star World",
+      "node_directions": [],
+      "node_flags_raw": 0,
+      "node_name": null,
+      "node_raw": "00",
+      "state_raw": 4,
+      "submap": 6,
+      "tile_kind": null,
+      "tile_kind_raw": 63,
+      "tile_xy": [
+        23,
+        26
+      ]
+    },
+    "input_log": "segments/062/run-96-062/inputs.jsonl",
+    "last_level_observed": {
+      "name": "Star World 5",
+      "translevel": "5a"
+    },
+    "controller_batch": [
+      {
+        "frames": 2,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 300,
+        "p1": [
+          "Y"
+        ]
+      }
+    ],
+    "source_archive_sha256": "331bf31317f0ad5eaf2ca37be5f697786efc86a46475e3f86e8b2d0ec8a7b361"
+  },
+  {
+    "segment": 63,
+    "seq": 104,
+    "frame": 9615,
+    "previous_observed": 74,
+    "exit_counter_raw": 75,
+    "scene": "overworld",
+    "reason": "Wait for map unlock",
+    "overworld": {
+      "name": "Special Zone",
+      "node_directions": [
+        "LEFT"
+      ],
+      "node_flags_raw": 2,
+      "node_name": null,
+      "node_raw": "4f",
+      "state_raw": 3,
+      "submap": 5,
+      "tile_kind": null,
+      "tile_kind_raw": 126,
+      "tile_xy": [
+        22,
+        19
+      ]
+    },
+    "input_log": "segments/063/run-96-063/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "4e"
+    },
+    "controller_batch": [
+      {
+        "frames": 250,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "e8c3d1dc8ccb68848ae5da4fa3d0c77d724f744e09395916b9c576b3dc35e5c4"
+  },
+  {
+    "segment": 66,
+    "seq": 196,
+    "frame": 28783,
+    "previous_observed": 75,
+    "exit_counter_raw": 76,
+    "scene": "overworld",
+    "reason": "Cross distant secret goal after successful dive under normal tape",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "UP"
+      ],
+      "node_flags_raw": 8,
+      "node_name": null,
+      "node_raw": "11",
+      "state_raw": 3,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 106,
+      "tile_xy": [
+        20,
+        8
+      ]
+    },
+    "input_log": "segments/066/run-96-066/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "0f"
+    },
+    "controller_batch": [
+      {
+        "frames": 130,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 7,
+        "p1": [
+          "LEFT"
+        ]
+      },
+      {
+        "frames": 15,
+        "p1": []
+      },
+      {
+        "frames": 650,
+        "p1": []
+      },
+      {
+        "frames": 300,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "22bcd8b98806c4144ced8fef1d453384e2b7d07f67256eb0f634be4c66e8537c"
+  },
+  {
+    "segment": 67,
+    "seq": 85,
+    "frame": 10133,
+    "previous_observed": 76,
+    "exit_counter_raw": 77,
+    "scene": "overworld",
+    "reason": "Leap from pipe and cross Soda Lake goal",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "DOWN"
+      ],
+      "node_flags_raw": 4,
+      "node_name": null,
+      "node_raw": "12",
+      "state_raw": 3,
+      "submap": 0,
+      "tile_kind": "Star Road",
+      "tile_kind_raw": 95,
+      "tile_xy": [
+        16,
+        15
+      ]
+    },
+    "input_log": "segments/067/run-96-067/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "11"
+    },
+    "controller_batch": [
+      {
+        "frames": 110,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 900,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "55b1f4f6341585c0296ca4134678583d8ff1952023f10c8bb1eb6ea96ff18367"
+  },
+  {
+    "segment": 68,
+    "seq": 88,
+    "frame": 28866,
+    "previous_observed": 77,
+    "exit_counter_raw": 78,
+    "scene": "overworld",
+    "reason": "Let native goal transition and map unlock complete",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "RIGHT",
+        "LEFT",
+        "DOWN",
+        "UP"
+      ],
+      "node_flags_raw": 143,
+      "node_name": null,
+      "node_raw": "23",
+      "state_raw": 3,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 104,
+      "tile_xy": [
+        19,
+        27
+      ]
+    },
+    "input_log": "segments/068/run-96-068/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "23"
+    },
+    "controller_batch": [
+      {
+        "frames": 950,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "2fa598f597579038aa45556d36faea4a131c8811edfcb809157726fb15a34ee2"
+  },
+  {
+    "segment": 69,
+    "seq": 105,
+    "frame": 13085,
+    "previous_observed": 78,
+    "exit_counter_raw": 79,
+    "scene": "overworld",
+    "reason": "Allow native fortress victory sequence to finish",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "RIGHT",
+        "LEFT"
+      ],
+      "node_flags_raw": 131,
+      "node_name": null,
+      "node_raw": "0b",
+      "state_raw": 4,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 4,
+      "tile_xy": [
+        16,
+        3
+      ]
+    },
+    "input_log": "segments/069/run-96-069/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "0b"
+    },
+    "controller_batch": [
+      {
+        "frames": 1000,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "839fbbffd9d40cca5742438d36824da400510feea7dbbdcee9521f97be9649e9"
+  },
+  {
+    "segment": 70,
+    "seq": 127,
+    "frame": 17389,
+    "previous_observed": 79,
+    "exit_counter_raw": 80,
+    "scene": "overworld",
+    "reason": "Allow native exit registration",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "LEFT"
+      ],
+      "node_flags_raw": 2,
+      "node_name": null,
+      "node_raw": "0d",
+      "state_raw": 3,
+      "submap": 0,
+      "tile_kind": null,
+      "tile_kind_raw": 102,
+      "tile_xy": [
+        22,
+        3
+      ]
+    },
+    "input_log": "segments/070/run-96-070/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "0c"
+    },
+    "controller_batch": [
+      {
+        "frames": 850,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "42cc476188ec73fb487dd6a0dfdbaf96fa46c1430e63fa4bbc86bef4b9160150"
+  },
+  {
+    "segment": 71,
+    "seq": 17,
+    "frame": 6685,
+    "previous_observed": 80,
+    "exit_counter_raw": 81,
+    "scene": "overworld",
+    "reason": "Wait for native exit registration",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [
+        "RIGHT",
+        "LEFT",
+        "DOWN"
+      ],
+      "node_flags_raw": 135,
+      "node_name": null,
+      "node_raw": "0e",
+      "state_raw": 3,
+      "submap": 0,
+      "tile_kind": "cleared castle",
+      "tile_kind_raw": 129,
+      "tile_xy": [
+        26,
+        3
+      ]
+    },
+    "input_log": "segments/071/run-96-071/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "0d"
+    },
+    "controller_batch": [
+      {
+        "frames": 850,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "1e46eb757b85d1638c836756a2ea8457314b92b91e72ffebf87408a2d3f4469f"
+  },
+  {
+    "segment": 71,
+    "seq": 68,
+    "frame": 19018,
+    "previous_observed": 81,
+    "exit_counter_raw": 82,
+    "scene": "overworld",
+    "reason": "Allow native exit registration",
+    "overworld": {
+      "name": "Special Zone",
+      "node_directions": [
+        "LEFT"
+      ],
+      "node_flags_raw": 2,
+      "node_name": null,
+      "node_raw": "50",
+      "state_raw": 5,
+      "submap": 5,
+      "tile_kind": null,
+      "tile_kind_raw": 102,
+      "tile_xy": [
+        25,
+        19
+      ]
+    },
+    "input_log": "segments/071/run-96-071/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "4f"
+    },
+    "controller_batch": [
+      {
+        "frames": 850,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "1e46eb757b85d1638c836756a2ea8457314b92b91e72ffebf87408a2d3f4469f"
+  },
+  {
+    "segment": 71,
+    "seq": 84,
+    "frame": 21902,
+    "previous_observed": 82,
+    "exit_counter_raw": 83,
+    "scene": "overworld",
+    "reason": "Wait for exit registration",
+    "overworld": {
+      "name": "Special Zone",
+      "node_directions": [
+        "LEFT"
+      ],
+      "node_flags_raw": 2,
+      "node_name": null,
+      "node_raw": "51",
+      "state_raw": 3,
+      "submap": 5,
+      "tile_kind": null,
+      "tile_kind_raw": 126,
+      "tile_xy": [
+        28,
+        19
+      ]
+    },
+    "input_log": "segments/071/run-96-071/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "50"
+    },
+    "controller_batch": [
+      {
+        "frames": 850,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "1e46eb757b85d1638c836756a2ea8457314b92b91e72ffebf87408a2d3f4469f"
+  },
+  {
+    "segment": 72,
+    "seq": 63,
+    "frame": 9408,
+    "previous_observed": 83,
+    "exit_counter_raw": 84,
+    "scene": "overworld",
+    "reason": "Cross goal tape",
+    "overworld": {
+      "name": "Special Zone",
+      "node_directions": [
+        "RIGHT"
+      ],
+      "node_flags_raw": 1,
+      "node_name": null,
+      "node_raw": "4c",
+      "state_raw": 5,
+      "submap": 5,
+      "tile_kind": null,
+      "tile_kind_raw": 102,
+      "tile_xy": [
+        28,
+        17
+      ]
+    },
+    "input_log": "segments/072/run-96-072/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "51"
+    },
+    "controller_batch": [
+      {
+        "frames": 100,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 850,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "ee7e0ae6981be017ed13d6ef84476202a5ddaa9ce689c6ac7b428548743752cc"
+  },
+  {
+    "segment": 72,
+    "seq": 133,
+    "frame": 13565,
+    "previous_observed": 84,
+    "exit_counter_raw": 85,
+    "scene": "overworld",
+    "reason": "Leap over final Chuck through goal tape",
+    "overworld": {
+      "name": "Special Zone",
+      "node_directions": [
+        "RIGHT"
+      ],
+      "node_flags_raw": 1,
+      "node_name": null,
+      "node_raw": "4b",
+      "state_raw": 3,
+      "submap": 5,
+      "tile_kind": null,
+      "tile_kind_raw": 126,
+      "tile_xy": [
+        25,
+        17
+      ]
+    },
+    "input_log": "segments/072/run-96-072/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "4c"
+    },
+    "controller_batch": [
+      {
+        "frames": 10,
+        "p1": []
+      },
+      {
+        "frames": 100,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "B"
+        ]
+      },
+      {
+        "frames": 7,
+        "p1": [
+          "LEFT"
+        ]
+      },
+      {
+        "frames": 20,
+        "p1": []
+      },
+      {
+        "frames": 850,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "ee7e0ae6981be017ed13d6ef84476202a5ddaa9ce689c6ac7b428548743752cc"
+  },
+  {
+    "segment": 73,
+    "seq": 54,
+    "frame": 10379,
+    "previous_observed": 85,
+    "exit_counter_raw": 86,
+    "scene": "overworld",
+    "reason": "Cross Mondo goal tape",
+    "overworld": {
+      "name": "Special Zone",
+      "node_directions": [
+        "RIGHT"
+      ],
+      "node_flags_raw": 1,
+      "node_name": null,
+      "node_raw": "4a",
+      "state_raw": 5,
+      "submap": 5,
+      "tile_kind": null,
+      "tile_kind_raw": 102,
+      "tile_xy": [
+        22,
+        17
+      ]
+    },
+    "input_log": "segments/073/run-96-073/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "4b"
+    },
+    "controller_batch": [
+      {
+        "frames": 60,
+        "p1": []
+      },
+      {
+        "frames": 130,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 850,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "4e1d4df9498a3e05f797868484513e39c82ffad6799444a143c1178bf0b1053c"
+  },
+  {
+    "segment": 73,
+    "seq": 125,
+    "frame": 14385,
+    "previous_observed": 86,
+    "exit_counter_raw": 87,
+    "scene": "overworld",
+    "reason": "Finish goal and register Outrageous exit",
+    "overworld": {
+      "name": "Special Zone",
+      "node_directions": [
+        "RIGHT"
+      ],
+      "node_flags_raw": 1,
+      "node_name": null,
+      "node_raw": "49",
+      "state_raw": 3,
+      "submap": 5,
+      "tile_kind": null,
+      "tile_kind_raw": 126,
+      "tile_xy": [
+        19,
+        17
+      ]
+    },
+    "input_log": "segments/073/run-96-073/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "4a"
+    },
+    "controller_batch": [
+      {
+        "frames": 100,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 850,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "4e1d4df9498a3e05f797868484513e39c82ffad6799444a143c1178bf0b1053c"
+  },
+  {
+    "segment": 74,
+    "seq": 42,
+    "frame": 10458,
+    "previous_observed": 87,
+    "exit_counter_raw": 88,
+    "scene": "overworld",
+    "reason": "Cross Funky goal with intact cape",
+    "overworld": {
+      "name": "Special Zone",
+      "node_directions": [
+        "RIGHT"
+      ],
+      "node_flags_raw": 1,
+      "node_name": null,
+      "node_raw": "48",
+      "state_raw": 5,
+      "submap": 5,
+      "tile_kind": "Star Road",
+      "tile_kind_raw": 95,
+      "tile_xy": [
+        17,
+        17
+      ]
+    },
+    "input_log": "segments/074/run-96-074/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "49"
+    },
+    "controller_batch": [
+      {
+        "frames": 100,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 700,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "2702c7e3c0578d51dadbc8d07d872d376a296ac47484be8104345cc14e8ccdfb"
+  },
+  {
+    "segment": 75,
+    "seq": 57,
+    "frame": 13685,
+    "previous_observed": 88,
+    "exit_counter_raw": 89,
+    "scene": "overworld",
+    "reason": "Allow secret keyhole exit to complete",
+    "overworld": {
+      "name": "main map",
+      "node_directions": [],
+      "node_flags_raw": 0,
+      "node_name": null,
+      "node_raw": "00",
+      "state_raw": 3,
+      "submap": 0,
+      "tile_kind": "warp pipe",
+      "tile_kind_raw": 130,
+      "tile_xy": [
+        18,
+        23
+      ]
+    },
+    "input_log": "segments/075/run-96-075/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "24"
+    },
+    "controller_batch": [
+      {
+        "frames": 500,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "e7b46db32fa86e4a888d7510de5da5148d852c96f1e9b8919e10b1212f47cd59"
+  },
+  {
+    "segment": 77,
+    "seq": 72,
+    "frame": 16128,
+    "previous_observed": 89,
+    "exit_counter_raw": 90,
+    "scene": "overworld",
+    "reason": "Cross native goal tape after surviving Chocolate Secret without losing cape",
+    "overworld": {
+      "name": "Valley of Bowser",
+      "node_directions": [],
+      "node_flags_raw": 0,
+      "node_name": null,
+      "node_raw": "00",
+      "state_raw": 3,
+      "submap": 4,
+      "tile_kind": "warp pipe",
+      "tile_kind_raw": 130,
+      "tile_xy": [
+        20,
+        9
+      ]
+    },
+    "input_log": "segments/077/run-96-077/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "3b"
+    },
+    "controller_batch": [
+      {
+        "frames": 130,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 700,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "9dfcf42f9f814d50c5d7c689a303103fa1fc0285a9afe9e92a62ead3403c2a1b"
+  },
+  {
+    "segment": 79,
+    "seq": 63,
+    "frame": 9015,
+    "previous_observed": 90,
+    "exit_counter_raw": 91,
+    "scene": "overworld",
+    "reason": "Allow secret keyhole exit animation to finish natively",
+    "overworld": {
+      "name": "Valley of Bowser",
+      "node_directions": [
+        "LEFT",
+        "DOWN",
+        "UP"
+      ],
+      "node_flags_raw": 142,
+      "node_name": null,
+      "node_raw": "34",
+      "state_raw": 5,
+      "submap": 4,
+      "tile_kind": "cleared castle",
+      "tile_kind_raw": 129,
+      "tile_xy": [
+        23,
+        5
+      ]
+    },
+    "input_log": "segments/079/run-96-079/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "38"
+    },
+    "controller_batch": [
+      {
+        "frames": 800,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "326a59b5dd83b9381ca8273e16c7a92e68e64130674da508aef11ff711a3a11e"
+  },
+  {
+    "segment": 83,
+    "seq": 66,
+    "frame": 26695,
+    "previous_observed": 91,
+    "exit_counter_raw": 92,
+    "scene": "overworld",
+    "reason": "Face right to insert key in keyhole",
+    "overworld": {
+      "name": "Valley of Bowser",
+      "node_directions": [
+        "DOWN"
+      ],
+      "node_flags_raw": 4,
+      "node_name": null,
+      "node_raw": "35",
+      "state_raw": 3,
+      "submap": 4,
+      "tile_kind": null,
+      "tile_kind_raw": 88,
+      "tile_xy": [
+        25,
+        5
+      ]
+    },
+    "input_log": "segments/083/run-96-083/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "39"
+    },
+    "controller_batch": [
+      {
+        "frames": 6,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 240,
+        "p1": [
+          "Y"
+        ]
+      },
+      {
+        "frames": 160,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "f1a834fca822210da7de9be027bc8f67fd02ef4ed2b08dd38eb8965bd72d55e0"
+  },
+  {
+    "segment": 84,
+    "seq": 79,
+    "frame": 10071,
+    "previous_observed": 92,
+    "exit_counter_raw": 93,
+    "scene": "overworld",
+    "reason": "Let fourth Reznor defeat animation and native exit registration complete.",
+    "overworld": {
+      "name": "Valley of Bowser",
+      "node_directions": [
+        "DOWN"
+      ],
+      "node_flags_raw": 4,
+      "node_name": "Back Door",
+      "node_raw": "32",
+      "state_raw": 5,
+      "submap": 4,
+      "tile_kind": null,
+      "tile_kind_raw": 97,
+      "tile_xy": [
+        25,
+        3
+      ]
+    },
+    "input_log": "segments/084/run-96-084/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "35"
+    },
+    "controller_batch": [
+      {
+        "frames": 1100,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "88ef8674c590cf887e1ed93f7061dbb16bc0ca9837bd4e73389d0a55e2842cf3"
+  },
+  {
+    "segment": 90,
+    "seq": 76,
+    "frame": 22679,
+    "previous_observed": 93,
+    "exit_counter_raw": 94,
+    "scene": "overworld",
+    "reason": "Wait for native secret exit count and map progression",
+    "overworld": {
+      "name": "Valley of Bowser",
+      "node_directions": [
+        "RIGHT",
+        "DOWN"
+      ],
+      "node_flags_raw": 5,
+      "node_name": null,
+      "node_raw": "30",
+      "state_raw": 3,
+      "submap": 4,
+      "tile_kind": "Star Road",
+      "tile_kind_raw": 95,
+      "tile_xy": [
+        20,
+        3
+      ]
+    },
+    "input_log": "segments/090/run-96-090/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "33"
+    },
+    "controller_batch": [
+      {
+        "frames": 800,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "564c2ab2a7cca5fbee3871a9ad366391deaf6115c8f8f42c532c4a0b467165e1"
+  },
+  {
+    "segment": 91,
+    "seq": 35,
+    "frame": 20366,
+    "previous_observed": 94,
+    "exit_counter_raw": 95,
+    "scene": "overworld",
+    "reason": "Cross the newly accessed western-door goal and verify native counter",
+    "overworld": {
+      "name": "Forest of Illusion",
+      "node_directions": [
+        "RIGHT",
+        "LEFT",
+        "UP"
+      ],
+      "node_flags_raw": 139,
+      "node_name": null,
+      "node_raw": "42",
+      "state_raw": 5,
+      "submap": 3,
+      "tile_kind": null,
+      "tile_kind_raw": 105,
+      "tile_xy": [
+        8,
+        23
+      ]
+    },
+    "input_log": "segments/091/run-96-091/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "41"
+    },
+    "controller_batch": [
+      {
+        "frames": 130,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 900,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "ee8c47a6369aac2225a46f008b4282e899c17878559469f5cdfbd7ead267c639"
+  },
+  {
+    "segment": 92,
+    "seq": 31,
+    "frame": 15602,
+    "previous_observed": 95,
+    "exit_counter_raw": 96,
+    "scene": "overworld",
+    "reason": "Spin-jump beyond the football defender and cross the final hidden goal tape",
+    "overworld": {
+      "name": "Vanilla Dome",
+      "node_directions": [
+        "RIGHT"
+      ],
+      "node_flags_raw": 1,
+      "node_name": null,
+      "node_raw": "2c",
+      "state_raw": 3,
+      "submap": 2,
+      "tile_kind": "Star Road",
+      "tile_kind_raw": 95,
+      "tile_xy": [
+        0,
+        14
+      ]
+    },
+    "input_log": "segments/092/run-96-092/inputs.jsonl",
+    "last_level_observed": {
+      "name": null,
+      "translevel": "2d"
+    },
+    "controller_batch": [
+      {
+        "frames": 120,
+        "p1": [
+          "RIGHT",
+          "Y",
+          "A"
+        ]
+      },
+      {
+        "frames": 80,
+        "p1": [
+          "RIGHT",
+          "Y"
+        ]
+      },
+      {
+        "frames": 900,
+        "p1": []
+      }
+    ],
+    "source_archive_sha256": "0d4ada94d43c549ca454a3c835b73e136d53c196550f1f5c0155a28e2dd2cb04"
+  }
+]

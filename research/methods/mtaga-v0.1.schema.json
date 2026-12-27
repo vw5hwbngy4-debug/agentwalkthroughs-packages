@@ -1,0 +1,1242 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MTAGA v0.1 record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "subject",
+    "unit",
+    "metadata",
+    "dimensions",
+    "evidence_index"
+  ],
+  "properties": {
+    "version": {
+      "const": "0.1"
+    },
+    "subject": {
+      "type": "string",
+      "minLength": 1
+    },
+    "unit": {
+      "enum": [
+        "run",
+        "phase",
+        "component",
+        "archive"
+      ]
+    },
+    "metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "game_revision",
+        "rom_sha256",
+        "emulator_core",
+        "agent",
+        "timing",
+        "initial_state",
+        "observation_access",
+        "action_access",
+        "hints",
+        "prior_experience",
+        "budget",
+        "authoritative_restores",
+        "authoritative_writes",
+        "isolated_simulation",
+        "native_saves",
+        "limits"
+      ],
+      "properties": {
+        "game_revision": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "rom_sha256": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "emulator_core": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "agent": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "timing": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "initial_state": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "observation_access": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "action_access": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "hints": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "prior_experience": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "budget": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "authoritative_restores": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "authoritative_writes": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "isolated_simulation": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "native_saves": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "limits": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "dimensions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "W",
+        "K",
+        "L",
+        "I",
+        "V"
+      ],
+      "properties": {
+        "W": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "labels",
+            "notes"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "classified",
+                "partial",
+                "unknown",
+                "not_applicable"
+              ]
+            },
+            "labels": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "code",
+                  "scope",
+                  "evidence",
+                  "finding"
+                ],
+                "properties": {
+                  "code": {
+                    "enum": [
+                      "W1",
+                      "W2",
+                      "W3",
+                      "W4",
+                      "W5",
+                      "W6"
+                    ]
+                  },
+                  "scope": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "evidence": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/evidence"
+                    },
+                    "minItems": 1
+                  },
+                  "finding": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
+              "minItems": 0,
+              "allOf": [
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "W1"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "W2"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "W3"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "W4"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "W5"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "W6"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                }
+              ]
+            },
+            "notes": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "unknown",
+                      "not_applicable"
+                    ]
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "labels": {
+                    "maxItems": 0
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "classified",
+                      "partial"
+                    ]
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "labels": {
+                    "minItems": 1
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "K": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "labels",
+            "notes"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "classified",
+                "partial",
+                "unknown",
+                "not_applicable"
+              ]
+            },
+            "labels": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "code",
+                  "scope",
+                  "evidence",
+                  "finding"
+                ],
+                "properties": {
+                  "code": {
+                    "enum": [
+                      "K1",
+                      "K2",
+                      "K3",
+                      "K4",
+                      "K5",
+                      "K6"
+                    ]
+                  },
+                  "scope": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "evidence": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/evidence"
+                    },
+                    "minItems": 1
+                  },
+                  "finding": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
+              "minItems": 0,
+              "allOf": [
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "K1"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "K2"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "K3"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "K4"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "K5"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "K6"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                }
+              ]
+            },
+            "notes": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "unknown",
+                      "not_applicable"
+                    ]
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "labels": {
+                    "maxItems": 0
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "classified",
+                      "partial"
+                    ]
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "labels": {
+                    "minItems": 1
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "L": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "labels",
+            "notes"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "classified",
+                "partial",
+                "unknown",
+                "not_applicable"
+              ]
+            },
+            "labels": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "code",
+                  "scope",
+                  "evidence",
+                  "finding"
+                ],
+                "properties": {
+                  "code": {
+                    "enum": [
+                      "L0",
+                      "L1",
+                      "L2",
+                      "L3",
+                      "L4",
+                      "L5",
+                      "L6",
+                      "L7"
+                    ]
+                  },
+                  "scope": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "evidence": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/evidence"
+                    },
+                    "minItems": 1
+                  },
+                  "finding": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
+              "minItems": 0,
+              "allOf": [
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "L0"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "L1"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "L2"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "L3"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "L4"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "L5"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "L6"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "L7"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                }
+              ]
+            },
+            "notes": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "unknown",
+                      "not_applicable"
+                    ]
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "labels": {
+                    "maxItems": 0
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "classified",
+                      "partial"
+                    ]
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "labels": {
+                    "minItems": 1
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "I": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "labels",
+            "notes"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "classified",
+                "partial",
+                "unknown",
+                "not_applicable"
+              ]
+            },
+            "labels": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "code",
+                  "scope",
+                  "evidence",
+                  "finding"
+                ],
+                "properties": {
+                  "code": {
+                    "enum": [
+                      "I1",
+                      "I2",
+                      "I3",
+                      "I4",
+                      "I5",
+                      "I6",
+                      "I7",
+                      "I8"
+                    ]
+                  },
+                  "scope": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "evidence": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/evidence"
+                    },
+                    "minItems": 1
+                  },
+                  "finding": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
+              "minItems": 0,
+              "allOf": [
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "I1"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "I2"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "I3"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "I4"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "I5"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "I6"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "I7"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "I8"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                }
+              ]
+            },
+            "notes": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "unknown",
+                      "not_applicable"
+                    ]
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "labels": {
+                    "maxItems": 0
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "classified",
+                      "partial"
+                    ]
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "labels": {
+                    "minItems": 1
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "V": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "labels",
+            "notes"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "classified",
+                "partial",
+                "unknown",
+                "not_applicable"
+              ]
+            },
+            "labels": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "code",
+                  "scope",
+                  "evidence",
+                  "finding",
+                  "independence",
+                  "performer",
+                  "outcome"
+                ],
+                "properties": {
+                  "code": {
+                    "enum": [
+                      "V1",
+                      "V2a",
+                      "V2b",
+                      "V3",
+                      "V4",
+                      "V5",
+                      "V6",
+                      "V7"
+                    ]
+                  },
+                  "scope": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "evidence": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/evidence"
+                    },
+                    "minItems": 1
+                  },
+                  "finding": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "independence": {
+                    "enum": [
+                      "original_team",
+                      "independent_artifact_audit",
+                      "independent_replay",
+                      "independent_replication",
+                      "unknown",
+                      "separate_agent_artifact_audit"
+                    ]
+                  },
+                  "performer": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "outcome": {
+                    "enum": [
+                      "supported",
+                      "mixed",
+                      "failed",
+                      "inconclusive"
+                    ]
+                  }
+                }
+              },
+              "minItems": 0,
+              "allOf": [
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "V1"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "V2a"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "V2b"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "V3"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "V4"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "V5"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "V6"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                },
+                {
+                  "contains": {
+                    "properties": {
+                      "code": {
+                        "const": "V7"
+                      }
+                    }
+                  },
+                  "minContains": 0,
+                  "maxContains": 1
+                }
+              ]
+            },
+            "notes": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "unknown",
+                      "not_applicable"
+                    ]
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "labels": {
+                    "maxItems": 0
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "classified",
+                      "partial"
+                    ]
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "labels": {
+                    "minItems": 1
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "evidence_index": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^https://"
+      },
+      "minItems": 1
+    }
+  },
+  "$defs": {
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "uri",
+        "locator",
+        "kind"
+      ],
+      "properties": {
+        "uri": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "input_log",
+            "observation",
+            "technical_record",
+            "outcome",
+            "replay_receipt",
+            "audit",
+            "retrospective",
+            "analysis"
+          ]
+        }
+      }
+    }
+  }
+}

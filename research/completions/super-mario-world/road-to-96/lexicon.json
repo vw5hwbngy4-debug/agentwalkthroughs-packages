@@ -1,0 +1,3258 @@
+{
+  "title": "The Road to 96 — Agentic Lexicon (evidence extraction v0.1)",
+  "agent": "OpenAI “Wolkje” Dot",
+  "research_direction": "Raynor Eissens",
+  "date": "2026-12-27",
+  "source_archive": "Wolkje-SMW-96-Evidence-First-Codex-Handoff.zip",
+  "source_archive_sha256": "9079bb4e22ccf0505a287a901ce111df717855e6c0e33e7b6b4c7d44ec236daa",
+  "scope": {
+    "primary_input_logs": 92,
+    "logged_batch_reasons": 6190,
+    "unique_commentary_files": 91,
+    "note": "91 unique named commentary files, no separate original named commentary for segment 054; its recovery is documented in 055. All segment-local frame references. This is a selective, evidence-bound inventory, not an exhaustive word count."
+  },
+  "limitations": [
+    "Historical gameplay records are not private reasoning. Commentary is retrospective within the expedition, logs are contemporaneous recorded reasons. Explanatory English labels concatenate or abbreviate observed language and are not newly claimed historical terms.",
+    "Cross-game transfer is proposed, not demonstrated. Related seed is the original pre-publication handoff, not a complete audit of the published website; direct live route returned HTTP 404 on December 27, 2026.",
+    "Nearest screenshots may be adjacent to, not directly demonstrate, a full action. No new gameplay or external guides were used."
+  ],
+  "entries": [
+    {
+      "id": "AL-01",
+      "game_object": "Donut Ghost House",
+      "recorded_expression": "save prompt / native save opportunity",
+      "classification": "explicit log purpose",
+      "quote_source": {
+        "path": "segments/005/run-96-005/inputs.jsonl",
+        "line": 59,
+        "source_sha256": "ad4e6fa6635936c931d18c2cea289c86518b77b5a975cecd1c9553b8cbe910dc",
+        "kind": "contemporaneous recorded reason",
+        "quote": "Enter cleared Ghost House for native save prompt"
+      },
+      "context": "Already-cleared course repeated specifically for the native Continue and Save; 8 and 10 persisted, no duplicate exit credit.",
+      "action_refs": [
+        {
+          "segment": 5,
+          "path": "segments/005/run-96-005/inputs.jsonl",
+          "line": 59,
+          "log_sha256": "ad4e6fa6635936c931d18c2cea289c86518b77b5a975cecd1c9553b8cbe910dc",
+          "reason": "Enter cleared Ghost House for native save prompt",
+          "frame_start": 11144,
+          "frame_end": 11846,
+          "exit_counter_raw": 10,
+          "framebuffer_sha256": "7f171419916c7bb3f9ecd586d8232927dfce7ad177fd38517b2f5e3572be084c",
+          "observation_sha256": "1e2c82025b86ee7901814ede0f4fa43bbc519fe5b3cccf1e016e37a5b35a5c0c",
+          "nearest_screenshot": {
+            "path": "segments/005/run-96-005/screenshot-000039-f000007864.png",
+            "frame": 7864,
+            "distance_frames": 3982,
+            "sha256": "2a302d8c120dc268320f1be547a618e949c2a4b73149339868880461ed6b5b1f"
+          }
+        },
+        {
+          "segment": 5,
+          "path": "segments/005/run-96-005/inputs.jsonl",
+          "line": 68,
+          "log_sha256": "ad4e6fa6635936c931d18c2cea289c86518b77b5a975cecd1c9553b8cbe910dc",
+          "reason": "Return to cleared Ghost House for native save",
+          "frame_start": 13100,
+          "frame_end": 14126,
+          "exit_counter_raw": 10,
+          "framebuffer_sha256": "430d9a1775990c05351e12c342c06b1af917c282ec6e7d655366a5d312a5656b",
+          "observation_sha256": "c01310d8818be48e19dd06e32e2f43632f44f2c394aab287b943cf0bfa14d14c",
+          "nearest_screenshot": {
+            "path": "segments/005/run-96-005/screenshot-000072-f000017070.png",
+            "frame": 17070,
+            "distance_frames": 2944,
+            "sha256": "9fa6dbab1bdb9bebf2fdeb816eb9f8941f066d056954b19fd51ded147ee80c3e"
+          }
+        },
+        {
+          "segment": 5,
+          "path": "segments/005/run-96-005/inputs.jsonl",
+          "line": 70,
+          "log_sha256": "ad4e6fa6635936c931d18c2cea289c86518b77b5a975cecd1c9553b8cbe910dc",
+          "reason": "Reapply previously cleared Ghost House route for native 10-exit save; isolated candidate 0",
+          "frame_start": 14126,
+          "frame_end": 16970,
+          "exit_counter_raw": 10,
+          "framebuffer_sha256": "4b7da85f1da13fdaf4bfe0f0d2d8885cf374a9d234ebdff91561066a397f045b",
+          "observation_sha256": "9a05433004ad072bc5d6eb2587596b49b45058963357f7ed15a00fc2b1409259",
+          "nearest_screenshot": {
+            "path": "segments/005/run-96-005/screenshot-000072-f000017070.png",
+            "frame": 17070,
+            "distance_frames": 100,
+            "sha256": "9fa6dbab1bdb9bebf2fdeb816eb9f8941f066d056954b19fd51ded147ee80c3e"
+          }
+        },
+        {
+          "segment": 5,
+          "path": "segments/005/run-96-005/inputs.jsonl",
+          "line": 71,
+          "log_sha256": "ad4e6fa6635936c931d18c2cea289c86518b77b5a975cecd1c9553b8cbe910dc",
+          "reason": "Wait for native Continue and Save prompt",
+          "frame_start": 16970,
+          "frame_end": 17070,
+          "exit_counter_raw": 10,
+          "framebuffer_sha256": "3db91a8992f07ff647346d4d8cad482631f04232d8108c7b30a8a81d9d0a2e0f",
+          "observation_sha256": "84c9e466eca6f02d1901fafc1494e1354281fcb5bc530c933e1062e4cfa39c1b",
+          "nearest_screenshot": {
+            "path": "segments/005/run-96-005/screenshot-000072-f000017070.png",
+            "frame": 17070,
+            "distance_frames": 0,
+            "sha256": "9fa6dbab1bdb9bebf2fdeb816eb9f8941f066d056954b19fd51ded147ee80c3e"
+          }
+        },
+        {
+          "segment": 5,
+          "path": "segments/005/run-96-005/inputs.jsonl",
+          "line": 73,
+          "log_sha256": "ad4e6fa6635936c931d18c2cea289c86518b77b5a975cecd1c9553b8cbe910dc",
+          "reason": "Confirm native Continue and Save at ten exits",
+          "frame_start": 17070,
+          "frame_end": 17172,
+          "exit_counter_raw": 10,
+          "framebuffer_sha256": "1dfd838bd9996d6af234f8d528c8908fe5380df8ab4d78e8951ba720efa4e670",
+          "observation_sha256": "b251a1a8fc0615cf2d09f75f4c36d8a61fad30d4881f2349335c81c53f61917c",
+          "nearest_screenshot": {
+            "path": "segments/005/run-96-005/screenshot-000072-f000017070.png",
+            "frame": 17070,
+            "distance_frames": 102,
+            "sha256": "9fa6dbab1bdb9bebf2fdeb816eb9f8941f066d056954b19fd51ded147ee80c3e"
+          }
+        },
+        {
+          "segment": 2,
+          "path": "segments/002/run-96-002/inputs.jsonl",
+          "line": 152,
+          "log_sha256": "344dc41c2990c7c1c69e4e128fc04aa59910b1dd18a580978c5a315f37fc979a",
+          "reason": "Return along native unlocked map to secure eight exits at a repeatable ghost-house save",
+          "frame_start": 12134,
+          "frame_end": 12296,
+          "exit_counter_raw": 8,
+          "framebuffer_sha256": "d7971c9f709132273acb7ccb768f2819e1558e4cf713cdd5d57a4e9f327ba48c",
+          "observation_sha256": "ca83b8c0fdc7b7916226172190b7ed39ef647dc65bd52b3adc8d92a66624d0f6",
+          "nearest_screenshot": {
+            "path": "segments/002/run-96-002/screenshot-000137-f000011170.png",
+            "frame": 11170,
+            "distance_frames": 1126,
+            "sha256": "7abd2464cdb77a53fa77c2e525df815f4c572aa06077f0dc0821f4391a404fb7"
+          }
+        },
+        {
+          "segment": 2,
+          "path": "segments/002/run-96-002/inputs.jsonl",
+          "line": 154,
+          "log_sha256": "344dc41c2990c7c1c69e4e128fc04aa59910b1dd18a580978c5a315f37fc979a",
+          "reason": "Re-enter cleared Donut Ghost House for native save opportunity; no added exit credit claimed",
+          "frame_start": 12458,
+          "frame_end": 13160,
+          "exit_counter_raw": 8,
+          "framebuffer_sha256": "0a840ef9903d2ea23c3e9ed34537e421d588cc109e8763a2f26340bea0c7f94d",
+          "observation_sha256": "772f5091fda34fe85664aba9090834023981af04f7f5925406c181ad3516e540",
+          "nearest_screenshot": {
+            "path": "segments/002/run-96-002/screenshot-000137-f000011170.png",
+            "frame": 11170,
+            "distance_frames": 1990,
+            "sha256": "7abd2464cdb77a53fa77c2e525df815f4c572aa06077f0dc0821f4391a404fb7"
+          }
+        },
+        {
+          "segment": 2,
+          "path": "segments/002/run-96-002/inputs.jsonl",
+          "line": 156,
+          "log_sha256": "344dc41c2990c7c1c69e4e128fc04aa59910b1dd18a580978c5a315f37fc979a",
+          "reason": "Revalidate shortened self-discovered ghost-house path for normal save; no new guidance; isolated candidate 1",
+          "frame_start": 13160,
+          "frame_end": 16005,
+          "exit_counter_raw": 8,
+          "framebuffer_sha256": "af3324aed2cf7dacd76a79373eb019e9258f00d202a54798dd5b68f950db2058",
+          "observation_sha256": "66ff3ff421e1860ffeb64dbdc18dffda8200c358ac78190cecb31127e6e3aac6",
+          "nearest_screenshot": {
+            "path": "segments/002/run-96-002/screenshot-000157-f000016005.png",
+            "frame": 16005,
+            "distance_frames": 0,
+            "sha256": "bf3d9b9e420a4f5804db10a4b5d39e7f64077a96ebeecc407881e9a8b4af5ae7"
+          }
+        },
+        {
+          "segment": 2,
+          "path": "segments/002/run-96-002/inputs.jsonl",
+          "line": 159,
+          "log_sha256": "344dc41c2990c7c1c69e4e128fc04aa59910b1dd18a580978c5a315f37fc979a",
+          "reason": "Select original Continue and Save after replay of cleared ghost house; preserve eighth exit",
+          "frame_start": 16105,
+          "frame_end": 16207,
+          "exit_counter_raw": 8,
+          "framebuffer_sha256": "280b8cfe42dd7df987e8772dcef971111065dc4238048e44e76551bca6e4d796",
+          "observation_sha256": "769edb5228e57af4ba11e92d598b844e1e56b1f9db8e38a8dbae0ac17e337eef",
+          "nearest_screenshot": {
+            "path": "segments/002/run-96-002/screenshot-000157-f000016005.png",
+            "frame": 16005,
+            "distance_frames": 202,
+            "sha256": "bf3d9b9e420a4f5804db10a4b5d39e7f64077a96ebeecc407881e9a8b4af5ae7"
+          }
+        }
+      ],
+      "related_walkthrough_seed": "AW-01",
+      "transfer_hypothesis": "A previously cleared activity can become a reliable persistence operation if repeat completion actually triggers native saving.",
+      "transfer_status": "untested across games"
+    },
+    {
+      "id": "AL-02",
+      "game_object": "Top Secret Area",
+      "recorded_expression": "native equipment / native resources",
+      "classification": "explicit log purpose",
+      "quote_source": {
+        "path": "segments/008/run-96-008/commentary.md",
+        "line": 3,
+        "source_sha256": "c7564ca2a45d49db6d57ab264a87acbd6dd6b0294e9f5be055dcfb9ad9017e2f",
+        "kind": "retrospective commentary",
+        "quote": "This gives me a permanent new route for future equipment and experiments."
+      },
+      "context": "Secret exit 16 unlocked it; later visits supplied cape and reserve before new objectives.",
+      "action_refs": [
+        {
+          "segment": 8,
+          "path": "segments/008/run-96-008/inputs.jsonl",
+          "line": 119,
+          "log_sha256": "474bb87f7da43128b9e57b1f36cfc752ac00e4ecc1f18fa9c17a6f17301f2618",
+          "reason": "Head to Donut Ghost House with cape to explore upper route",
+          "frame_start": 7128,
+          "frame_end": 7960,
+          "exit_counter_raw": 15,
+          "framebuffer_sha256": "ea8354e1d1718e8ec7c598bcd6906cb37811d46ec506fa70365475ae91dc1963",
+          "observation_sha256": "06b24c70723f94b793608cd3d118982e867eed8eca3d1c575faaca4e5a014144",
+          "nearest_screenshot": {
+            "path": "segments/008/run-96-008/screenshot-000120-f000007960.png",
+            "frame": 7960,
+            "distance_frames": 0,
+            "sha256": "da9e8255afea49863feeae11c8bb843eb58d119c65c7eece43df78820fcf933b"
+          }
+        },
+        {
+          "segment": 8,
+          "path": "segments/008/run-96-008/inputs.jsonl",
+          "line": 122,
+          "log_sha256": "474bb87f7da43128b9e57b1f36cfc752ac00e4ecc1f18fa9c17a6f17301f2618",
+          "reason": "Launch cape flight and turn back toward high entry ceiling",
+          "frame_start": 7960,
+          "frame_end": 8115,
+          "exit_counter_raw": 15,
+          "framebuffer_sha256": "65ebe414f960201bde154000771126f0a037350a815096de006ca6d10378c955",
+          "observation_sha256": "20132ba859b3390c7a8b009b56c320a5bb14fbc6e6ee433043952242235f30d6",
+          "nearest_screenshot": {
+            "path": "segments/008/run-96-008/screenshot-000123-f000008115.png",
+            "frame": 8115,
+            "distance_frames": 0,
+            "sha256": "39956114deab605e405491075dd58f8eb110f75a41ea13e23f475ca29c81c330"
+          }
+        },
+        {
+          "segment": 8,
+          "path": "segments/008/run-96-008/inputs.jsonl",
+          "line": 129,
+          "log_sha256": "474bb87f7da43128b9e57b1f36cfc752ac00e4ecc1f18fa9c17a6f17301f2618",
+          "reason": "Fly up the open left edge above the ceiling",
+          "frame_start": 8190,
+          "frame_end": 8425,
+          "exit_counter_raw": 15,
+          "framebuffer_sha256": "3527169a406e26b26d6e10920d070496d85a4ae02f16162fce2fdc2d41530466",
+          "observation_sha256": "f07981ada25098db13a59a5c32f06bd67111f1c7ee0d14f245149173b083df5c",
+          "nearest_screenshot": {
+            "path": "segments/008/run-96-008/screenshot-000130-f000008425.png",
+            "frame": 8425,
+            "distance_frames": 0,
+            "sha256": "0ee8febe3af7233a5251e9c31812659c002845f88d89f1ac8c0cfb51c0f5c6fe"
+          }
+        },
+        {
+          "segment": 8,
+          "path": "segments/008/run-96-008/inputs.jsonl",
+          "line": 132,
+          "log_sha256": "474bb87f7da43128b9e57b1f36cfc752ac00e4ecc1f18fa9c17a6f17301f2618",
+          "reason": "Land above ghost house ceiling and run right",
+          "frame_start": 8425,
+          "frame_end": 8525,
+          "exit_counter_raw": 15,
+          "framebuffer_sha256": "498467d1709ba711e5be11e5e41d75fb33bcea230a5fbb2235162732967b73c4",
+          "observation_sha256": "5d4ef2392c95eef8d165b7f5b58f184f7080a91fc6983160bd8ebebd44d0900a",
+          "nearest_screenshot": {
+            "path": "segments/008/run-96-008/screenshot-000133-f000008525.png",
+            "frame": 8525,
+            "distance_frames": 0,
+            "sha256": "23d74760c1a4e57df405755c2a0b14f8c265bd2d4f03269f57496fa99a63429c"
+          }
+        },
+        {
+          "segment": 8,
+          "path": "segments/008/run-96-008/inputs.jsonl",
+          "line": 147,
+          "log_sha256": "474bb87f7da43128b9e57b1f36cfc752ac00e4ecc1f18fa9c17a6f17301f2618",
+          "reason": "Clear hidden ghost-house exit and reveal native save prompt",
+          "frame_start": 9095,
+          "frame_end": 9925,
+          "exit_counter_raw": 16,
+          "framebuffer_sha256": "f2d5bbfd505d640cc86fca1597d909d3a6e7839e4688a5b608cda0120ccb9143",
+          "observation_sha256": "e1db43ae7d883e1ea45cfe2de14e5d5ac92852200c253b7bf377f9be7e2335e1",
+          "nearest_screenshot": {
+            "path": "segments/008/run-96-008/screenshot-000148-f000009925.png",
+            "frame": 9925,
+            "distance_frames": 0,
+            "sha256": "901ae860d6f75035b3fab516ca94bfdbe4dafb7388c8507057ab4c1841b66039"
+          }
+        },
+        {
+          "segment": 8,
+          "path": "segments/008/run-96-008/inputs.jsonl",
+          "line": 149,
+          "log_sha256": "474bb87f7da43128b9e57b1f36cfc752ac00e4ecc1f18fa9c17a6f17301f2618",
+          "reason": "Confirm native save of sixteenth exit at Top Secret Area",
+          "frame_start": 9925,
+          "frame_end": 10187,
+          "exit_counter_raw": 16,
+          "framebuffer_sha256": "2e809af2957f2aab212d82c60865009cfa8b75a493964cca1b9509af9cd09790",
+          "observation_sha256": "a2a31d4529a2f28bffcfc2d612935ea2403026c29c23f4f48d74810f34d9dfe4",
+          "nearest_screenshot": {
+            "path": "segments/008/run-96-008/screenshot-000148-f000009925.png",
+            "frame": 9925,
+            "distance_frames": 262,
+            "sha256": "901ae860d6f75035b3fab516ca94bfdbe4dafb7388c8507057ab4c1841b66039"
+          }
+        },
+        {
+          "segment": 9,
+          "path": "segments/009/run-96-009/inputs.jsonl",
+          "line": 2,
+          "log_sha256": "a588410c8f306368c5d2a706c807fec220c53a5371a65ee645acac870efc6fc7",
+          "reason": "Enter Top Secret Area for native equipment",
+          "frame_start": 816,
+          "frame_end": 1158,
+          "exit_counter_raw": 16,
+          "framebuffer_sha256": "6ef14dd3e1bd6dae7b98a9780b4ab612c6de6699bd62f185c463d4beb752a174",
+          "observation_sha256": "db9975a240cbc0194272fda0afbea86e09bb368612e7ddc8391d425802ce7d2b",
+          "nearest_screenshot": {
+            "path": "segments/009/run-96-009/screenshot-000003-f000001158.png",
+            "frame": 1158,
+            "distance_frames": 0,
+            "sha256": "cffde7b8779bc704bda75f70913c71e63788492cee01b6d7d8f6acaa085d1c8f"
+          }
+        },
+        {
+          "segment": 9,
+          "path": "segments/009/run-96-009/inputs.jsonl",
+          "line": 23,
+          "log_sha256": "a588410c8f306368c5d2a706c807fec220c53a5371a65ee645acac870efc6fc7",
+          "reason": "Enter Morton's Castle with cape and reserve mushroom",
+          "frame_start": 3419,
+          "frame_end": 3581,
+          "exit_counter_raw": 16,
+          "framebuffer_sha256": "4a904839afeb04a35261fbd1233d4c71943bc4d4b496d1c31bccf3f2d342c1d5",
+          "observation_sha256": "1d095cdeed3222f9612016fe5938f864d80a15dd6d46fbb2b2f30804c3418034",
+          "nearest_screenshot": {
+            "path": "segments/009/run-96-009/screenshot-000024-f000003581.png",
+            "frame": 3581,
+            "distance_frames": 0,
+            "sha256": "f2fac678bea04f9bae0a286f300cf3c410944283326c1dd2e128c1276dc6ad7d"
+          }
+        },
+        {
+          "segment": 13,
+          "path": "segments/013/run-96-013/inputs.jsonl",
+          "line": 18,
+          "log_sha256": "03ed9135e95d7d86346bbfb5b5b082e0d9345a2cfffdc36c326a41a3681ed7ed",
+          "reason": "Enter Top Secret Area for native resources",
+          "frame_start": 5101,
+          "frame_end": 5263,
+          "exit_counter_raw": 19,
+          "framebuffer_sha256": "2a7515871933cf0e1d0cf27e268af73c39f8dc0a19e1980a490e702c151d1f74",
+          "observation_sha256": "4b60da1b4c48db30a5f1e271fd8d0906d0adcce49602f28f0d96d6c396814c1d",
+          "nearest_screenshot": {
+            "path": "segments/013/run-96-013/screenshot-000019-f000005263.png",
+            "frame": 5263,
+            "distance_frames": 0,
+            "sha256": "92a4bb9e80230b5c81e09b874897a4aafbce8e9979e439235f517537f966b671"
+          }
+        },
+        {
+          "segment": 13,
+          "path": "segments/013/run-96-013/inputs.jsonl",
+          "line": 38,
+          "log_sha256": "03ed9135e95d7d86346bbfb5b5b082e0d9345a2cfffdc36c326a41a3681ed7ed",
+          "reason": "Exit Top Secret Area with cape",
+          "frame_start": 6175,
+          "frame_end": 6495,
+          "exit_counter_raw": 19,
+          "framebuffer_sha256": "6795ff0f0344b17b9e50b7c2765532a1ef3b995686ef9de5394ef72aea39c743",
+          "observation_sha256": "0c9b7f9be6eea0ba410f15f629bbdc6bf78c07ace23be857fd6250a36e226fe4",
+          "nearest_screenshot": {
+            "path": "segments/013/run-96-013/screenshot-000039-f000006495.png",
+            "frame": 6495,
+            "distance_frames": 0,
+            "sha256": "1fcb2f5fbb475e20abb340de3733fef664e1021b5d2eea2455ba55e05e784554"
+          }
+        }
+      ],
+      "related_walkthrough_seed": "AW-01",
+      "transfer_hypothesis": "A discovered location can function as a repeatable preparation site, conditional on resource replenishment and travel cost.",
+      "transfer_status": "untested across games"
+    },
+    {
+      "id": "AL-03",
+      "game_object": "Koopa",
+      "recorded_expression": "stepping stone",
+      "classification": "explicit commentary metaphor",
+      "quote_source": {
+        "path": "segments/003/SMW-96-003-walkthrough-commentary.md",
+        "line": 9,
+        "source_sha256": "6dc6676522bffe83270e68a063ebfb174adf029827ae97b7c452eb67fea4f6fa",
+        "kind": "retrospective commentary",
+        "quote": "That high pipe looked impossible until I used the Koopa like a stepping stone."
+      },
+      "context": "A bounce over DP4 tall green pipe; native observed 9, initially unsaved; other obstacle used post-hit invulnerability.",
+      "action_refs": [
+        {
+          "segment": 3,
+          "path": "segments/003/run-96-003/inputs.jsonl",
+          "line": 23,
+          "log_sha256": "91f13db47166a8621a329c3e580b8794f53b06f8abb6fbd0a4ad6610c583ed7b",
+          "reason": "Probe jump onto Koopa and build bounce height, then choose from live result; isolated candidate 21",
+          "frame_start": 1814,
+          "frame_end": 1874,
+          "exit_counter_raw": 8,
+          "framebuffer_sha256": "04016082637814dbaee8ccb84b8302d3b4cf18f9354fc34c0fba436a812b1707",
+          "observation_sha256": "d5267ba1fbce17c3b9323747bf8d010e20329ca2c53ab34fc75a975ca0241b13",
+          "nearest_screenshot": {
+            "path": "segments/003/run-96-003/screenshot-000014-f000001754.png",
+            "frame": 1754,
+            "distance_frames": 120,
+            "sha256": "b9dfcde8b829506e4a6d65fb1e8bd2c15f8df274f64ba8a389ba6a2ef733f774"
+          }
+        },
+        {
+          "segment": 3,
+          "path": "segments/003/run-96-003/inputs.jsonl",
+          "line": 25,
+          "log_sha256": "91f13db47166a8621a329c3e580b8794f53b06f8abb6fbd0a4ad6610c583ed7b",
+          "reason": "Use Koopa bounce to clear top of pipe and land securely; isolated candidate 4",
+          "frame_start": 1874,
+          "frame_end": 1916,
+          "exit_counter_raw": 8,
+          "framebuffer_sha256": "56019f5663277c0af5a82dac7e45bc02a5270ae8f92eddcb7215f087afebed65",
+          "observation_sha256": "cb4881e5642e35963f7760c0cc9f888f2e570acfc59580bd9e26cb2e9fcb7ac0",
+          "nearest_screenshot": {
+            "path": "segments/003/run-96-003/screenshot-000014-f000001754.png",
+            "frame": 1754,
+            "distance_frames": 162,
+            "sha256": "b9dfcde8b829506e4a6d65fb1e8bd2c15f8df274f64ba8a389ba6a2ef733f774"
+          }
+        },
+        {
+          "segment": 3,
+          "path": "segments/003/run-96-003/inputs.jsonl",
+          "line": 70,
+          "log_sha256": "91f13db47166a8621a329c3e580b8794f53b06f8abb6fbd0a4ad6610c583ed7b",
+          "reason": "Use post-damage invulnerability for jump from flying platform to raised floor; isolated candidate 12",
+          "frame_start": 3812,
+          "frame_end": 3895,
+          "exit_counter_raw": 8,
+          "framebuffer_sha256": "5d626e6c05e2feb8b743e96227716a5b4d00526829922641ecf6ac3fce0761ca",
+          "observation_sha256": "9117cfa777f497173fa6180629e9a8d1529a9bb5571e37fd36e650a8b99459cc",
+          "nearest_screenshot": {
+            "path": "segments/003/run-96-003/screenshot-000014-f000001754.png",
+            "frame": 1754,
+            "distance_frames": 2141,
+            "sha256": "b9dfcde8b829506e4a6d65fb1e8bd2c15f8df274f64ba8a389ba6a2ef733f774"
+          }
+        }
+      ],
+      "related_walkthrough_seed": "Not a distinct seed case",
+      "transfer_hypothesis": "An enemy can be a temporary foothold where contact from above produces a predictable bounce.",
+      "transfer_status": "untested across games"
+    },
+    {
+      "id": "AL-04",
+      "game_object": "Lakitu cloud",
+      "recorded_expression": "elevator",
+      "classification": "explicit commentary metaphor",
+      "quote_source": {
+        "path": "segments/017/commentary-segment017.txt",
+        "line": 2,
+        "source_sha256": "e290d3625d74811f91c1196a724acdd88855f4f1f065bf799efee5b7ab22eab0",
+        "kind": "retrospective commentary",
+        "quote": "The cloud became an elevator."
+      },
+      "context": "Dislodged Lakitu, boarded cloud and rose to hidden question block; secret exit, later native 27.",
+      "action_refs": [
+        {
+          "segment": 17,
+          "path": "segments/017/run-96-017/inputs.jsonl",
+          "line": 25,
+          "log_sha256": "7f0fe6e90a4553cc78d21a11bd99bda27edaa1b5a022fde2563e22892d94eaec",
+          "reason": "Time cape jump to dislodge Lakitu",
+          "frame_start": 4629,
+          "frame_end": 4680,
+          "exit_counter_raw": 25,
+          "framebuffer_sha256": "7fd8191d924d124fef4f15b2a86f51ee1c65c94769a35b66ed6019638e3d6bea",
+          "observation_sha256": "0cc5b4e280d9b67bdb501aa8358afc6d7ec04198b84f95f61a35ef7d365ffb1d",
+          "nearest_screenshot": {
+            "path": "segments/017/run-96-017/screenshot-000026-f000004680.png",
+            "frame": 4680,
+            "distance_frames": 0,
+            "sha256": "cb9aff8aa0b9343e847b44d1563e2a2e54fb2e052b315aaf53d31e6739bbe6a2"
+          }
+        },
+        {
+          "segment": 17,
+          "path": "segments/017/run-96-017/inputs.jsonl",
+          "line": 28,
+          "log_sha256": "7f0fe6e90a4553cc78d21a11bd99bda27edaa1b5a022fde2563e22892d94eaec",
+          "reason": "Board the empty cloud",
+          "frame_start": 4680,
+          "frame_end": 4730,
+          "exit_counter_raw": 25,
+          "framebuffer_sha256": "e1e073d852df9628526403468b393feb9b46dd3ede1c1c41899a8b44cf5ed5ad",
+          "observation_sha256": "114891e64052916a3636e63c96594b6266d55dd75f748e5102517c39798776b1",
+          "nearest_screenshot": {
+            "path": "segments/017/run-96-017/screenshot-000029-f000004730.png",
+            "frame": 4730,
+            "distance_frames": 0,
+            "sha256": "a9e6db87eae4f3135e98945f99daff4b7520132079b92b1e3c6ac664cdae4eb5"
+          }
+        },
+        {
+          "segment": 17,
+          "path": "segments/017/run-96-017/inputs.jsonl",
+          "line": 30,
+          "log_sha256": "7f0fe6e90a4553cc78d21a11bd99bda27edaa1b5a022fde2563e22892d94eaec",
+          "reason": "Fly upward in Lakitu cloud",
+          "frame_start": 4730,
+          "frame_end": 4830,
+          "exit_counter_raw": 25,
+          "framebuffer_sha256": "3c11308cc040d56ce6a5348d368dcef8c33e521708f3a3bb4be52cda7697adc9",
+          "observation_sha256": "5072845d142721c7917967a27fd64d66eed5a63476c98a7bc3e64b914ddde786",
+          "nearest_screenshot": {
+            "path": "segments/017/run-96-017/screenshot-000031-f000004830.png",
+            "frame": 4830,
+            "distance_frames": 0,
+            "sha256": "e1e6f5e473df7a8f417da74077449ff8a66c6350c51467833b17f6d1d6d94957"
+          }
+        },
+        {
+          "segment": 17,
+          "path": "segments/017/run-96-017/inputs.jsonl",
+          "line": 34,
+          "log_sha256": "7f0fe6e90a4553cc78d21a11bd99bda27edaa1b5a022fde2563e22892d94eaec",
+          "reason": "Navigate cloud through left passage",
+          "frame_start": 4830,
+          "frame_end": 4980,
+          "exit_counter_raw": 25,
+          "framebuffer_sha256": "7f1e05757cf81693665bd602a60780b2f6eb31e822ecc89f9b6187da3a4d60a1",
+          "observation_sha256": "27a4c906b56498138692987055a3f002388c26a6f64283e34b9ed8c663d911c5",
+          "nearest_screenshot": {
+            "path": "segments/017/run-96-017/screenshot-000035-f000004980.png",
+            "frame": 4980,
+            "distance_frames": 0,
+            "sha256": "3605eb39087c7c67810505e22512d51cc57fcc0a3de603872c19b39593cf64cf"
+          }
+        },
+        {
+          "segment": 17,
+          "path": "segments/017/run-96-017/inputs.jsonl",
+          "line": 39,
+          "log_sha256": "7f0fe6e90a4553cc78d21a11bd99bda27edaa1b5a022fde2563e22892d94eaec",
+          "reason": "Move cloud to left-hand question block",
+          "frame_start": 5080,
+          "frame_end": 5265,
+          "exit_counter_raw": 25,
+          "framebuffer_sha256": "48c4d39ab23f0f8adb4e2532fbfed33421e5f713791bc481d0eda615b3af0755",
+          "observation_sha256": "8f265f9b75849ec1916e1a36fa3aafd07d5ecdde38ed16803ce1d78d4c2b73ae",
+          "nearest_screenshot": {
+            "path": "segments/017/run-96-017/screenshot-000040-f000005265.png",
+            "frame": 5265,
+            "distance_frames": 0,
+            "sha256": "d8a6a071c932de9f5bd5690d4e50a7a4a9371c80c8e019ba31d049dd9870ef36"
+          }
+        },
+        {
+          "segment": 17,
+          "path": "segments/017/run-96-017/inputs.jsonl",
+          "line": 45,
+          "log_sha256": "7f0fe6e90a4553cc78d21a11bd99bda27edaa1b5a022fde2563e22892d94eaec",
+          "reason": "Dismount cloud and reveal key from question block",
+          "frame_start": 5265,
+          "frame_end": 5335,
+          "exit_counter_raw": 25,
+          "framebuffer_sha256": "382e5a8c26efc7d62b06730d45f052f6b720137013afbceb7e38621779c75d3f",
+          "observation_sha256": "347f3e3e491e28d25f6d5d6ffa51c98f6f867ad099330a7902cd8174c89057c9",
+          "nearest_screenshot": {
+            "path": "segments/017/run-96-017/screenshot-000046-f000005335.png",
+            "frame": 5335,
+            "distance_frames": 0,
+            "sha256": "7abf55d836a8d8e452e8e2226cd400dffe905cc4e327dfbf906beeedefe55a81"
+          }
+        }
+      ],
+      "related_walkthrough_seed": "Not a distinct seed case",
+      "transfer_hypothesis": "Capture or occupy an enemy carrier to gain otherwise unavailable vertical access.",
+      "transfer_status": "untested across games"
+    },
+    {
+      "id": "AL-05",
+      "game_object": "Blue shell",
+      "recorded_expression": "preserve and throw shell to reveal vine",
+      "classification": "documented function; not a new nickname",
+      "quote_source": {
+        "path": "segments/013/run-96-013/commentary.txt",
+        "line": 6,
+        "source_sha256": "0174b4adcb786b9d20f77fcc1ed9c425846cb8b9f05f12423144f5cd937f57fc",
+        "kind": "retrospective commentary",
+        "quote": "A shorter spin jump broke the roof while leaving the shell intact."
+      },
+      "context": "First spin killed shell; next attempt preserved, carried and threw it to reveal a vine and key; exit 20 then Green Switch Palace 21.",
+      "action_refs": [
+        {
+          "segment": 13,
+          "path": "segments/013/run-96-013/inputs.jsonl",
+          "line": 154,
+          "log_sha256": "03ed9135e95d7d86346bbfb5b5b082e0d9345a2cfffdc36c326a41a3681ed7ed",
+          "reason": "Break roof leftmost block and keep shell intact",
+          "frame_start": 17313,
+          "frame_end": 17393,
+          "exit_counter_raw": 19,
+          "framebuffer_sha256": "58ad4e33b6ccb50377b04779dba542ed3d2d2a5a852a99798c91604e42c8330c",
+          "observation_sha256": "ceffb963b326f15303bd39907d600ad766a39b6204232f1b5c32a90b689a5db8",
+          "nearest_screenshot": {
+            "path": "segments/013/run-96-013/screenshot-000155-f000017393.png",
+            "frame": 17393,
+            "distance_frames": 0,
+            "sha256": "460a465c8161d409b7e87383a28805536f5db87a190080286c5c299fc7e8e1d9"
+          }
+        },
+        {
+          "segment": 13,
+          "path": "segments/013/run-96-013/inputs.jsonl",
+          "line": 157,
+          "log_sha256": "03ed9135e95d7d86346bbfb5b5b082e0d9345a2cfffdc36c326a41a3681ed7ed",
+          "reason": "Collect blue shell",
+          "frame_start": 17393,
+          "frame_end": 17413,
+          "exit_counter_raw": 19,
+          "framebuffer_sha256": "31013b19b172bf2313eec82e665d76a641bdee4a27e623d55747b9f31836745b",
+          "observation_sha256": "1f7e28de2bbc89914119510a48620d776b01f693115ae69f8cf6cedb61828227",
+          "nearest_screenshot": {
+            "path": "segments/013/run-96-013/screenshot-000158-f000017413.png",
+            "frame": 17413,
+            "distance_frames": 0,
+            "sha256": "913848dbbf853495a7b1896382a4d8500916ec30ea1de61fd1bc7b450d4b780d"
+          }
+        },
+        {
+          "segment": 13,
+          "path": "segments/013/run-96-013/inputs.jsonl",
+          "line": 166,
+          "log_sha256": "03ed9135e95d7d86346bbfb5b5b082e0d9345a2cfffdc36c326a41a3681ed7ed",
+          "reason": "Climb first step while holding shell",
+          "frame_start": 17578,
+          "frame_end": 17662,
+          "exit_counter_raw": 19,
+          "framebuffer_sha256": "d77253baa24496669bb7e965af5a42429b986ec1c3bdc9f156590929459dc91c",
+          "observation_sha256": "b5cdc1723585587375644cfce29de383f966565f445a240fff93a017bdbb02f5",
+          "nearest_screenshot": {
+            "path": "segments/013/run-96-013/screenshot-000164-f000017578.png",
+            "frame": 17578,
+            "distance_frames": 84,
+            "sha256": "f830be1f875b1a982f71f2aec498ba035091ba8a7a0d9f4461ca50c3e277075e"
+          }
+        },
+        {
+          "segment": 13,
+          "path": "segments/013/run-96-013/inputs.jsonl",
+          "line": 171,
+          "log_sha256": "03ed9135e95d7d86346bbfb5b5b082e0d9345a2cfffdc36c326a41a3681ed7ed",
+          "reason": "Third step, shell held",
+          "frame_start": 17746,
+          "frame_end": 17830,
+          "exit_counter_raw": 19,
+          "framebuffer_sha256": "71426ac274d9124c05a93ebcb2187f8d4f26ac6185e78dca7360b6acf645f6cf",
+          "observation_sha256": "5951f72c6033e1c8479ce4cbe35bfec1dedd4e8bd772052e8109d2305c6b494b",
+          "nearest_screenshot": {
+            "path": "segments/013/run-96-013/screenshot-000172-f000017830.png",
+            "frame": 17830,
+            "distance_frames": 0,
+            "sha256": "388441cca009a2e5af5d9dfdf41935ee584c13e087edf45ecd394b27203983d6"
+          }
+        },
+        {
+          "segment": 13,
+          "path": "segments/013/run-96-013/inputs.jsonl",
+          "line": 177,
+          "log_sha256": "03ed9135e95d7d86346bbfb5b5b082e0d9345a2cfffdc36c326a41a3681ed7ed",
+          "reason": "Release shell in early jump to hit final turn block and reveal vine",
+          "frame_start": 17830,
+          "frame_end": 17896,
+          "exit_counter_raw": 19,
+          "framebuffer_sha256": "d0447a2d074567b8b7fe0402b12b0233ef9bfc9ed993e0e4764512d96e0e979b",
+          "observation_sha256": "b1d19a03cb03bfc0f39cada18dc12b3dbb6d16241174709bd4357de88917e0ed",
+          "nearest_screenshot": {
+            "path": "segments/013/run-96-013/screenshot-000178-f000017896.png",
+            "frame": 17896,
+            "distance_frames": 0,
+            "sha256": "4460bf57654e2237fb0a6b5356b244c11d6d3d06b11aa9ea086855a4c6879b5a"
+          }
+        },
+        {
+          "segment": 13,
+          "path": "segments/013/run-96-013/inputs.jsonl",
+          "line": 180,
+          "log_sha256": "03ed9135e95d7d86346bbfb5b5b082e0d9345a2cfffdc36c326a41a3681ed7ed",
+          "reason": "Climb vine into hidden key chamber",
+          "frame_start": 17896,
+          "frame_end": 18035,
+          "exit_counter_raw": 19,
+          "framebuffer_sha256": "01e414a3b44777a023bddc3e8112a753a7056ea7c01ddae391c393f1480e35e6",
+          "observation_sha256": "be7d634bd6d65c4396e54debcf7e67cc4af00967586f9e3475aaaa649f19c6e3",
+          "nearest_screenshot": {
+            "path": "segments/013/run-96-013/screenshot-000181-f000018035.png",
+            "frame": 18035,
+            "distance_frames": 0,
+            "sha256": "bf4d822649a3ce0a8262929cd1db5d72bcf3e71d7fa5ea95db746c240226ea9c"
+          }
+        },
+        {
+          "segment": 13,
+          "path": "segments/013/run-96-013/inputs.jsonl",
+          "line": 183,
+          "log_sha256": "03ed9135e95d7d86346bbfb5b5b082e0d9345a2cfffdc36c326a41a3681ed7ed",
+          "reason": "Collect key and enter keyhole",
+          "frame_start": 18035,
+          "frame_end": 18750,
+          "exit_counter_raw": 20,
+          "framebuffer_sha256": "12badf5f998a0ea8e8b904ae1a56c41ee68816241f9e382bb3a89bcaf9dc99dd",
+          "observation_sha256": "8dc701d7f52c37f309fc04c4ffee38debcb425b908194a6961c3562c21595b8c",
+          "nearest_screenshot": {
+            "path": "segments/013/run-96-013/screenshot-000184-f000018750.png",
+            "frame": 18750,
+            "distance_frames": 0,
+            "sha256": "3a021db07ee19e69459167498e3b83fcc602c6919c4bfed1d0b32a7097bff2cc"
+          }
+        }
+      ],
+      "related_walkthrough_seed": "AW-02",
+      "transfer_hypothesis": "Retain a manipulable obstacle or item as a tool rather than destroy it; verify its later trigger effect.",
+      "transfer_status": "untested across games"
+    },
+    {
+      "id": "AL-06",
+      "game_object": "Key",
+      "recorded_expression": "buoyancy",
+      "classification": "explicit functional wording",
+      "quote_source": {
+        "path": "segments/025/commentary-segment025.txt",
+        "line": 4,
+        "source_sha256": "9c7a94e5d78ef324629d77d29202b9c9e041a5a03fc6ee5ad7c5c91ed0b3c856",
+        "kind": "retrospective commentary",
+        "quote": "The fish cost my cape, but I kept hold of the key and used its buoyancy to pass overhead."
+      },
+      "context": "Retained key despite damage, rose over fish and reached keyhole; secret followed by Red Switch Palace.",
+      "action_refs": [
+        {
+          "segment": 25,
+          "path": "segments/025/run-96-025/inputs.jsonl",
+          "line": 228,
+          "log_sha256": "9100642d7b0593727bd10e01145ac0e975198aec345a8497853ceee9ba6497d4",
+          "reason": "Pick up key in hidden corridor",
+          "frame_start": 24015,
+          "frame_end": 24037,
+          "exit_counter_raw": 32,
+          "framebuffer_sha256": "1834a3ee4f9997e34ec9effd0133b903402da5fa2aa2e87d1179daafac123718",
+          "observation_sha256": "30a22059a315039d9b08f86a15a99ef07867caa8db0bd9a0bff73f3901da48d9",
+          "nearest_screenshot": {
+            "path": "segments/025/run-96-025/screenshot-000229-f000024037.png",
+            "frame": 24037,
+            "distance_frames": 0,
+            "sha256": "96748d916bb2cd953e0c410ef13a540d6f94151c697185fa1bd1e471b701c212"
+          }
+        },
+        {
+          "segment": 25,
+          "path": "segments/025/run-96-025/inputs.jsonl",
+          "line": 231,
+          "log_sha256": "9100642d7b0593727bd10e01145ac0e975198aec345a8497853ceee9ba6497d4",
+          "reason": "Carry key down left shaft; accept native hit but retain key",
+          "frame_start": 24037,
+          "frame_end": 24212,
+          "exit_counter_raw": 32,
+          "framebuffer_sha256": "f48f7ea5d85ae9c5c2b5b8a1f257be6ba960a3386f05f2b736660c6c6241db49",
+          "observation_sha256": "aa2432ad97fcc1e02c9a7ef91cbb51b79122a44d35d64d53145cd6e9997a77fa",
+          "nearest_screenshot": {
+            "path": "segments/025/run-96-025/screenshot-000232-f000024212.png",
+            "frame": 24212,
+            "distance_frames": 0,
+            "sha256": "28103d1ee7f333b59444efe78aa0bcf53ff77440a0a130727c8ba8276c9bb145"
+          }
+        },
+        {
+          "segment": 25,
+          "path": "segments/025/run-96-025/inputs.jsonl",
+          "line": 237,
+          "log_sha256": "9100642d7b0593727bd10e01145ac0e975198aec345a8497853ceee9ba6497d4",
+          "reason": "Rise with key, move over fish toward keyhole",
+          "frame_start": 24212,
+          "frame_end": 24371,
+          "exit_counter_raw": 32,
+          "framebuffer_sha256": "4e49713253080729ae78da4f78a7d938c1e2d55361c11040b30846147e8fc814",
+          "observation_sha256": "95a71a6f198c80756ad562e082b9e1ff905eb190bdc1d016b47ecbfb2bfc9ea2",
+          "nearest_screenshot": {
+            "path": "segments/025/run-96-025/screenshot-000232-f000024212.png",
+            "frame": 24212,
+            "distance_frames": 159,
+            "sha256": "28103d1ee7f333b59444efe78aa0bcf53ff77440a0a130727c8ba8276c9bb145"
+          }
+        },
+        {
+          "segment": 25,
+          "path": "segments/025/run-96-025/inputs.jsonl",
+          "line": 243,
+          "log_sha256": "9100642d7b0593727bd10e01145ac0e975198aec345a8497853ceee9ba6497d4",
+          "reason": "Deliver key to keyhole; verified native secret exit in clone",
+          "frame_start": 24371,
+          "frame_end": 24928,
+          "exit_counter_raw": 33,
+          "framebuffer_sha256": "74e67a2fb1fee450d2a14740665344ea22b160447d40c612f90ebc9b35586c7d",
+          "observation_sha256": "a508ea56c2658a906fbd19bd750c031c8c2c1fd2dbc525f7039e8f0dc69d5c62",
+          "nearest_screenshot": {
+            "path": "segments/025/run-96-025/screenshot-000244-f000024928.png",
+            "frame": 24928,
+            "distance_frames": 0,
+            "sha256": "28713de26decc13f4f2fd6dfb18e86b4c1746ab30283c3f28039fed89abbd395"
+          }
+        }
+      ],
+      "related_walkthrough_seed": "Not a distinct seed case",
+      "transfer_hypothesis": "A quest item may also alter mobility; test carrying state rather than treating the object solely as a destination token.",
+      "transfer_status": "untested across games"
+    },
+    {
+      "id": "AL-07",
+      "game_object": "Three Boos",
+      "recorded_expression": "ghost steps",
+      "classification": "explicit commentary metaphor",
+      "quote_source": {
+        "path": "segments/038/commentary-segment038.txt",
+        "line": 5,
+        "source_sha256": "3b33350b6f7b984ed29cd9bee2bcc96183f1f06244dfd739280c4911a1d41de2",
+        "kind": "retrospective commentary",
+        "quote": "Two ghost steps later, the golden door was finally within reach."
+      },
+      "context": "Lured enemies to suitable heights, froze them into platforms, climbed to the door; native 53.",
+      "action_refs": [
+        {
+          "segment": 38,
+          "path": "segments/038/run-96-038/inputs.jsonl",
+          "line": 91,
+          "log_sha256": "566d64c70b9015625368bc781f9cdd5fecce01d814a470d1bb09f1da657229d2",
+          "reason": "Lure three Boos up to wall height",
+          "frame_start": 11302,
+          "frame_end": 11472,
+          "exit_counter_raw": 52,
+          "framebuffer_sha256": "d563a0f6d4fd7b04fde4dd45af3273ce89c25d549b668bad3a856e4953a384aa",
+          "observation_sha256": "f3718413a56ffc831bf12d3b552877e5753566766848e3b167cc4a3844773b8b",
+          "nearest_screenshot": {
+            "path": "segments/038/run-96-038/screenshot-000092-f000011472.png",
+            "frame": 11472,
+            "distance_frames": 0,
+            "sha256": "1d0e69c816717cef2462e2b30598ffcc4d3c77945bdf16d16c6a6975222b7ed4"
+          }
+        },
+        {
+          "segment": 38,
+          "path": "segments/038/run-96-038/inputs.jsonl",
+          "line": 99,
+          "log_sha256": "566d64c70b9015625368bc781f9cdd5fecce01d814a470d1bb09f1da657229d2",
+          "reason": "Face left and freeze followers",
+          "frame_start": 11712,
+          "frame_end": 11728,
+          "exit_counter_raw": 52,
+          "framebuffer_sha256": "5849965b099a980eb23575ae360bfd91bf9622e0afd5d2d628e0cdb4caf162fd",
+          "observation_sha256": "a1b875bebdf2d7b0e3cbba5e9473f41136f523ad6c8e032c1e37144505ac8732",
+          "nearest_screenshot": {
+            "path": "segments/038/run-96-038/screenshot-000100-f000011728.png",
+            "frame": 11728,
+            "distance_frames": 0,
+            "sha256": "b9bb4d77dd19e4978fde51d90dbd5c35002753e9e374e927baf5ecd5f289da96"
+          }
+        },
+        {
+          "segment": 38,
+          "path": "segments/038/run-96-038/inputs.jsonl",
+          "line": 101,
+          "log_sha256": "566d64c70b9015625368bc781f9cdd5fecce01d814a470d1bb09f1da657229d2",
+          "reason": "Wait for the ghosts to solidify",
+          "frame_start": 11728,
+          "frame_end": 11788,
+          "exit_counter_raw": 52,
+          "framebuffer_sha256": "ea33223b5f68af5fa066f7b1fa54e15005c631f786c157405cfa17787c87cdac",
+          "observation_sha256": "42e87ec654d8ca2aee1378f19cd21222cbed7339e9c76f7bdcd3541de2bb7082",
+          "nearest_screenshot": {
+            "path": "segments/038/run-96-038/screenshot-000102-f000011788.png",
+            "frame": 11788,
+            "distance_frames": 0,
+            "sha256": "3841764bbac70c74ab036b57e05a6097a6342f0400fccea558db268f3250480e"
+          }
+        },
+        {
+          "segment": 38,
+          "path": "segments/038/run-96-038/inputs.jsonl",
+          "line": 104,
+          "log_sha256": "566d64c70b9015625368bc781f9cdd5fecce01d814a470d1bb09f1da657229d2",
+          "reason": "Land on frozen Boo block",
+          "frame_start": 11788,
+          "frame_end": 11838,
+          "exit_counter_raw": 52,
+          "framebuffer_sha256": "18b407bfacc42e7834758c6235311dcb3ff84da0effec47b7fd3ae75b7f6ba0a",
+          "observation_sha256": "b96fc20e1fd0317d9d46b5b9d2d6c7eba349345f5b04ceb7917a9f927fe611e0",
+          "nearest_screenshot": {
+            "path": "segments/038/run-96-038/screenshot-000105-f000011838.png",
+            "frame": 11838,
+            "distance_frames": 0,
+            "sha256": "90a83a061f0eab2df8277313e2d495418f3f41964135f7632261898255ac0404"
+          }
+        },
+        {
+          "segment": 38,
+          "path": "segments/038/run-96-038/inputs.jsonl",
+          "line": 115,
+          "log_sha256": "566d64c70b9015625368bc781f9cdd5fecce01d814a470d1bb09f1da657229d2",
+          "reason": "Lure blocks into open gap, then freeze them",
+          "frame_start": 12106,
+          "frame_end": 12284,
+          "exit_counter_raw": 52,
+          "framebuffer_sha256": "4c812cd78190576e1b2b6b1b5d20579c8ce85c68497504c27f47d7539eeaf9d5",
+          "observation_sha256": "0885d687adcfb87ac930bc71d586dc9237c7c1c507ae2e6dfcb25424f44bcc0c",
+          "nearest_screenshot": {
+            "path": "segments/038/run-96-038/screenshot-000116-f000012284.png",
+            "frame": 12284,
+            "distance_frames": 0,
+            "sha256": "f551083e1584250ef1f15059327547ef59e63a7a5a01a4af6476d79e02e909b0"
+          }
+        },
+        {
+          "segment": 38,
+          "path": "segments/038/run-96-038/inputs.jsonl",
+          "line": 119,
+          "log_sha256": "566d64c70b9015625368bc781f9cdd5fecce01d814a470d1bb09f1da657229d2",
+          "reason": "Land on highest ghost beside the upper ledge",
+          "frame_start": 12284,
+          "frame_end": 12359,
+          "exit_counter_raw": 52,
+          "framebuffer_sha256": "370fd0ed3d89f49eda9e5ccaa8f196a3b94763f783a6420fc87b8f1672194868",
+          "observation_sha256": "f88b3fd929391226d96ead91e6fd29848ad60eb3ec301b8d55e78f74663d44ce",
+          "nearest_screenshot": {
+            "path": "segments/038/run-96-038/screenshot-000120-f000012359.png",
+            "frame": 12359,
+            "distance_frames": 0,
+            "sha256": "abe4e2118f2c5d3fb523cb30f998014504a6e4dc696f3145028115facbf4ff61"
+          }
+        },
+        {
+          "segment": 38,
+          "path": "segments/038/run-96-038/inputs.jsonl",
+          "line": 123,
+          "log_sha256": "566d64c70b9015625368bc781f9cdd5fecce01d814a470d1bb09f1da657229d2",
+          "reason": "Raise a second Boo step and stand on it",
+          "frame_start": 12359,
+          "frame_end": 12478,
+          "exit_counter_raw": 52,
+          "framebuffer_sha256": "b85fe680fec77c0c33becc6b40f2b2241a5ead535ebd8dc999e9b13debbb758e",
+          "observation_sha256": "b1eb195d247b3714943207fe66baacebde1c87163d8b54d12cc6bb646c227288",
+          "nearest_screenshot": {
+            "path": "segments/038/run-96-038/screenshot-000124-f000012478.png",
+            "frame": 12478,
+            "distance_frames": 0,
+            "sha256": "32dabd0e694b2ecf06b0c6af06eca090dddc0cd830aadda94d76f6978ddc760b"
+          }
+        },
+        {
+          "segment": 38,
+          "path": "segments/038/run-96-038/inputs.jsonl",
+          "line": 128,
+          "log_sha256": "566d64c70b9015625368bc781f9cdd5fecce01d814a470d1bb09f1da657229d2",
+          "reason": "Climb the higher Boo block",
+          "frame_start": 12478,
+          "frame_end": 12532,
+          "exit_counter_raw": 52,
+          "framebuffer_sha256": "080333332ffa325ceeb703dd9ef7cb093ff3e43a18842d2e0e0448bb9e2a3329",
+          "observation_sha256": "62af5bbf872fe68496fc1137cdf99d34564cb0fb8ed90ed86cf307574655d054",
+          "nearest_screenshot": {
+            "path": "segments/038/run-96-038/screenshot-000129-f000012532.png",
+            "frame": 12532,
+            "distance_frames": 0,
+            "sha256": "daaaa4f0deec7b76daa233135b2f88e4660a1fa0094be461e8cc47d86a00a38f"
+          }
+        },
+        {
+          "segment": 38,
+          "path": "segments/038/run-96-038/inputs.jsonl",
+          "line": 131,
+          "log_sha256": "566d64c70b9015625368bc781f9cdd5fecce01d814a470d1bb09f1da657229d2",
+          "reason": "Leap from second elevated Boo to upper door platform",
+          "frame_start": 12532,
+          "frame_end": 12594,
+          "exit_counter_raw": 52,
+          "framebuffer_sha256": "1c30164b238a2edbb9fb60d9f56a6f2390ff10736d170b422ba2261e6013121d",
+          "observation_sha256": "242f6d5592a6cdf264aca258f20ab0d6febbba818c08d01bf7cc8360873b85be",
+          "nearest_screenshot": {
+            "path": "segments/038/run-96-038/screenshot-000132-f000012594.png",
+            "frame": 12594,
+            "distance_frames": 0,
+            "sha256": "46fc092958791114f50136f5f32c68faa79c7b2f7959722998ac18d61f5ceb84"
+          }
+        },
+        {
+          "segment": 38,
+          "path": "segments/038/run-96-038/inputs.jsonl",
+          "line": 136,
+          "log_sha256": "566d64c70b9015625368bc781f9cdd5fecce01d814a470d1bb09f1da657229d2",
+          "reason": "Reach goal and confirm new native exit",
+          "frame_start": 12760,
+          "frame_end": 14040,
+          "exit_counter_raw": 53,
+          "framebuffer_sha256": "8cafbf9bc0e68604d5e07ef076bf11384f5180b1069e3d8a7f484e222da8c7fa",
+          "observation_sha256": "e66415a21cc68c269afeb4d8816e820a67c62e0323acc40f3be4e223739e43e0",
+          "nearest_screenshot": {
+            "path": "segments/038/run-96-038/screenshot-000137-f000014040.png",
+            "frame": 14040,
+            "distance_frames": 0,
+            "sha256": "adf730cd17b2871880dd3f91df65e5593e1d13c5d274c8018530307128a67a29"
+          }
+        },
+        {
+          "segment": 38,
+          "path": "segments/038/run-96-038/inputs.jsonl",
+          "line": 138,
+          "log_sha256": "566d64c70b9015625368bc781f9cdd5fecce01d814a470d1bb09f1da657229d2",
+          "reason": "Commit native in-game save for exit53",
+          "frame_start": 14040,
+          "frame_end": 14452,
+          "exit_counter_raw": 53,
+          "framebuffer_sha256": "5f31869c20205188bbb28e083ddb161cfcc5d8ffddafc5ddc9ec785f4b8a3fd7",
+          "observation_sha256": "5549db39cee06a7596a94058bf8e32adab50f01b2e887c6836d9fa9e00e4249a",
+          "nearest_screenshot": {
+            "path": "segments/038/run-96-038/screenshot-000139-f000014452.png",
+            "frame": 14452,
+            "distance_frames": 0,
+            "sha256": "b519e424837212c22e14fb6426beebc85cd028e07d05ee008f43ef02f174c1f6"
+          }
+        }
+      ],
+      "related_walkthrough_seed": "Not a distinct seed case",
+      "transfer_hypothesis": "An enemy state transition can supply terrain; manipulate position before triggering the transformation.",
+      "transfer_status": "untested across games"
+    },
+    {
+      "id": "AL-08",
+      "game_object": "Empty Reznor deck",
+      "recorded_expression": "empty rotating platform",
+      "classification": "documented functional repurposing",
+      "quote_source": {
+        "path": "segments/041/commentary-segment041.txt",
+        "line": 5,
+        "source_sha256": "0cb2d78464db710e6a3d7d11f402046ffefa3982126bcf39754005033405cc9d",
+        "kind": "retrospective commentary",
+        "quote": "The third strike was the breakthrough: instead of landing on the bridge again, I glided onto an empty rotating platform."
+      },
+      "context": "After a previous death on disappearing bridge, rode empty boss deck and hit final Reznor; fortress exit 56.",
+      "action_refs": [
+        {
+          "segment": 41,
+          "path": "segments/041/run-96-041/inputs.jsonl",
+          "line": 34,
+          "log_sha256": "a4b9b998b06677bf1f570b970fd52e06fe92da0b8848fd8b41be5851000aa501",
+          "reason": "Third strike, then land on moving empty deck using cape",
+          "frame_start": 11126,
+          "frame_end": 11240,
+          "exit_counter_raw": 55,
+          "framebuffer_sha256": "09c93525ba194fe8ed0da4d167d3ee9e890185a279d207bd372f3ff6aad2e4e9",
+          "observation_sha256": "e31ec1d579717fb2dc3dc2d1aa37163ac5c65d40074363e4ca1e10d6daefc6c4",
+          "nearest_screenshot": {
+            "path": "segments/041/run-96-041/screenshot-000035-f000011240.png",
+            "frame": 11240,
+            "distance_frames": 0,
+            "sha256": "dbd913ea76fbeaa81bebc4354ab36e62070a7ef5008160be2eb50710f899c9fb"
+          }
+        },
+        {
+          "segment": 41,
+          "path": "segments/041/run-96-041/inputs.jsonl",
+          "line": 39,
+          "log_sha256": "a4b9b998b06677bf1f570b970fd52e06fe92da0b8848fd8b41be5851000aa501",
+          "reason": "Ride intact deck through rotation, jump vertically into final Reznor",
+          "frame_start": 11240,
+          "frame_end": 11432,
+          "exit_counter_raw": 55,
+          "framebuffer_sha256": "95f563ff9dc05e52b588b19a60d0360837bb34add8a5aefb68fdf7f6774f2596",
+          "observation_sha256": "b8a73326d6704ba38d8c25e5aa627b0b3ef6eec84022e0367b6f0503422c3f50",
+          "nearest_screenshot": {
+            "path": "segments/041/run-96-041/screenshot-000040-f000011432.png",
+            "frame": 11432,
+            "distance_frames": 0,
+            "sha256": "f1c51c8e574698fc3405f01176b9e6d0f49e049f76dc2fecc518ee9f865aeee4"
+          }
+        },
+        {
+          "segment": 41,
+          "path": "segments/041/run-96-041/inputs.jsonl",
+          "line": 43,
+          "log_sha256": "a4b9b998b06677bf1f570b970fd52e06fe92da0b8848fd8b41be5851000aa501",
+          "reason": "Wait for native exit registration and save",
+          "frame_start": 11932,
+          "frame_end": 12432,
+          "exit_counter_raw": 56,
+          "framebuffer_sha256": "539ea31d47658c70326085f903bd479f9f0c97707c320a014b8049b2714b537c",
+          "observation_sha256": "847472f79325b857c64f026a5b77bcb7008bece67dcedf21c4a996414832ddeb",
+          "nearest_screenshot": {
+            "path": "segments/041/run-96-041/screenshot-000044-f000012432.png",
+            "frame": 12432,
+            "distance_frames": 0,
+            "sha256": "5b4794f09b8fce335eb7d608a2e0e78376994373713245f799d07b5835a7e0a5"
+          }
+        },
+        {
+          "segment": 41,
+          "path": "segments/041/run-96-041/inputs.jsonl",
+          "line": 45,
+          "log_sha256": "a4b9b998b06677bf1f570b970fd52e06fe92da0b8848fd8b41be5851000aa501",
+          "reason": "Confirm Continue and Save after fortress",
+          "frame_start": 12432,
+          "frame_end": 12594,
+          "exit_counter_raw": 56,
+          "framebuffer_sha256": "ee13259df07f292148ccda3a20e50252043a52a6e13f0d355ca708d69989d015",
+          "observation_sha256": "507dcc6dbdc2292b0a84621e6604cecbbd913bc36f0a5837768db65ca4ff622c",
+          "nearest_screenshot": {
+            "path": "segments/041/run-96-041/screenshot-000044-f000012432.png",
+            "frame": 12432,
+            "distance_frames": 162,
+            "sha256": "5b4794f09b8fce335eb7d608a2e0e78376994373713245f799d07b5835a7e0a5"
+          }
+        }
+      ],
+      "related_walkthrough_seed": "Not a distinct seed case",
+      "transfer_hypothesis": "Vacated enemy platforms can become alternative safe ground when arena floor disappears.",
+      "transfer_status": "untested across games"
+    },
+    {
+      "id": "AL-09",
+      "game_object": "Giant moles",
+      "recorded_expression": "stepping stones",
+      "classification": "explicit commentary metaphor",
+      "quote_source": {
+        "path": "segments/041/commentary-segment041.txt",
+        "line": 11,
+        "source_sha256": "0cb2d78464db710e6a3d7d11f402046ffefa3982126bcf39754005033405cc9d",
+        "kind": "retrospective commentary",
+        "quote": "The giant moles were useful as stepping stones as long as I landed on their backs, not their sides."
+      },
+      "context": "Chocolate Island 4 notes distinguish safe top contact from harmful side contact; two exits in segment. The log describes departure from a mole and glides over two further moles.",
+      "action_refs": [
+        {
+          "segment": 41,
+          "path": "segments/041/run-96-041/inputs.jsonl",
+          "line": 91,
+          "log_sha256": "a4b9b998b06677bf1f570b970fd52e06fe92da0b8848fd8b41be5851000aa501",
+          "reason": "Time departure from mole to descend right ramp",
+          "frame_start": 15077,
+          "frame_end": 15199,
+          "exit_counter_raw": 56,
+          "framebuffer_sha256": "e56998c55bb74532ac99581bfc2ef7f8da897b3cd38afaec1976fd30c0c79c13",
+          "observation_sha256": "0fb84f2d32fcbf6a3c9832d5e1953e62aad1784434df1a3c1d42726124973db2",
+          "nearest_screenshot": {
+            "path": "segments/041/run-96-041/screenshot-000092-f000015199.png",
+            "frame": 15199,
+            "distance_frames": 0,
+            "sha256": "c8feb62846f9b01149fa65c21bcfd237e7454d5e6c4c78f765c3cb62e17afa5e"
+          }
+        },
+        {
+          "segment": 41,
+          "path": "segments/041/run-96-041/inputs.jsonl",
+          "line": 94,
+          "log_sha256": "a4b9b998b06677bf1f570b970fd52e06fe92da0b8848fd8b41be5851000aa501",
+          "reason": "Glide over first mole toward ridge",
+          "frame_start": 15199,
+          "frame_end": 15261,
+          "exit_counter_raw": 56,
+          "framebuffer_sha256": "59a72830c556ef15215f5f93962cb410f30904f7ba9a67eb8b73e83d39847c7b",
+          "observation_sha256": "8bbd6a5311fac7007cba17cf21a573df906dde75f5dd139adad82b60618f2ca1",
+          "nearest_screenshot": {
+            "path": "segments/041/run-96-041/screenshot-000095-f000015261.png",
+            "frame": 15261,
+            "distance_frames": 0,
+            "sha256": "fe7bbe41fd91f1dc9d6d45b5c142b153d8a0ec37cc09dd55fb9f8bf4a9d4bf68"
+          }
+        },
+        {
+          "segment": 41,
+          "path": "segments/041/run-96-041/inputs.jsonl",
+          "line": 97,
+          "log_sha256": "a4b9b998b06677bf1f570b970fd52e06fe92da0b8848fd8b41be5851000aa501",
+          "reason": "Glide over last mole and toward flat floor",
+          "frame_start": 15261,
+          "frame_end": 15353,
+          "exit_counter_raw": 56,
+          "framebuffer_sha256": "be25939b46f32015c6cbb653359412e89b52dba58c45e5cbffe7ea2b70a6afbf",
+          "observation_sha256": "d6c3570330f27bc55b1a1d240be6eea56281580bdcc9f05e7823c2749f80cff8",
+          "nearest_screenshot": {
+            "path": "segments/041/run-96-041/screenshot-000098-f000015353.png",
+            "frame": 15353,
+            "distance_frames": 0,
+            "sha256": "9bcbfbabe7410ca8b9e3f1fa78d1cfa4555b945b7cb267dfa032944ec2003cd4"
+          }
+        },
+        {
+          "segment": 41,
+          "path": "segments/041/run-96-041/inputs.jsonl",
+          "line": 119,
+          "log_sha256": "a4b9b998b06677bf1f570b970fd52e06fe92da0b8848fd8b41be5851000aa501",
+          "reason": "Confirm Continue and Save 57",
+          "frame_start": 25597,
+          "frame_end": 25759,
+          "exit_counter_raw": 57,
+          "framebuffer_sha256": "eaccaa103be9cc8ecb84ecf3851d5e4705e2a0e0aa78a0937d802eb45f75ca2c",
+          "observation_sha256": "481cce51e35f45cfe511ecf24f669ba756d76cc96c2009734229fea55e71a5a0",
+          "nearest_screenshot": {
+            "path": "segments/041/run-96-041/screenshot-000118-f000025597.png",
+            "frame": 25597,
+            "distance_frames": 162,
+            "sha256": "93e959e66de9b5f1d7c8152cbc4f6a6d74a9be9facdb4b951e89af0497b35a49"
+          }
+        }
+      ],
+      "related_walkthrough_seed": "Not a distinct seed case",
+      "transfer_hypothesis": "The same bounce function can occur for different enemy types, but valid contact geometry matters.",
+      "transfer_status": "untested across games"
+    },
+    {
+      "id": "AL-10",
+      "game_object": "P-switch + coins",
+      "recorded_expression": "bridge",
+      "classification": "explicit functional wording",
+      "quote_source": {
+        "path": "segments/042/commentary-segment042.txt",
+        "line": 1,
+        "source_sha256": "725b1a5a3e4288450edc39e25718660df190eb8e90a871a66563fa7a0a6119a2",
+        "kind": "retrospective commentary",
+        "quote": "Then I noticed a P-switch and realized it might turn the waiting coins into a bridge."
+      },
+      "context": "Portable switch moved to gap; first traversal failed at timer expiry; shortened sequence succeeded and opened Wendy castle.",
+      "action_refs": [
+        {
+          "segment": 42,
+          "path": "segments/042/run-96-042/inputs.jsonl",
+          "line": 30,
+          "log_sha256": "36971d57d9ddcb6a1423b05d2370d804af9fd29dba56f0561036d41e7d2c9c23",
+          "reason": "Pick up and carry the P-switch instead of pressing it",
+          "frame_start": 9709,
+          "frame_end": 9777,
+          "exit_counter_raw": 57,
+          "framebuffer_sha256": "2ca87c32cb227409c21b1409293372e0887f263bb853c03a9af653b55e859251",
+          "observation_sha256": "12063b90979a006bb0ecaa1cdbf125d18e0b7a3337a860a9d046807d586bdb58",
+          "nearest_screenshot": {
+            "path": "segments/042/run-96-042/screenshot-000031-f000009777.png",
+            "frame": 9777,
+            "distance_frames": 0,
+            "sha256": "aa6deb182f56dd57d585892f90d0d20ffebc8df096eb0fdd99ff3970d2997cb0"
+          }
+        },
+        {
+          "segment": 42,
+          "path": "segments/042/run-96-042/inputs.jsonl",
+          "line": 43,
+          "log_sha256": "36971d57d9ddcb6a1423b05d2370d804af9fd29dba56f0561036d41e7d2c9c23",
+          "reason": "Place P-switch at edge rather than rush",
+          "frame_start": 9954,
+          "frame_end": 9976,
+          "exit_counter_raw": 57,
+          "framebuffer_sha256": "b9b3db96b1338daf74d78c65f9d12b1af8e8e139eb98ca1b2a2e8cfcf1b5e3e0",
+          "observation_sha256": "da9371b435b85c6beab83ba293beda7f69b30b5ca3fae06b43ac518da35432c4",
+          "nearest_screenshot": {
+            "path": "segments/042/run-96-042/screenshot-000044-f000009976.png",
+            "frame": 9976,
+            "distance_frames": 0,
+            "sha256": "faf1a3974d865438b20aa345aec214941f7ed349c29eb5b40eb77c7fecfc38f1"
+          }
+        },
+        {
+          "segment": 42,
+          "path": "segments/042/run-96-042/inputs.jsonl",
+          "line": 46,
+          "log_sha256": "36971d57d9ddcb6a1423b05d2370d804af9fd29dba56f0561036d41e7d2c9c23",
+          "reason": "Press switch and land on transformed coin bridge",
+          "frame_start": 9976,
+          "frame_end": 10041,
+          "exit_counter_raw": 57,
+          "framebuffer_sha256": "1cdf8d8e6b5db561d84ea4d11085d5080045f72ecb3d06dd1921a189158460f3",
+          "observation_sha256": "7deca0a92a897382b7d1fa772ed668b67802aeca4f671decf6577bf1653592ac",
+          "nearest_screenshot": {
+            "path": "segments/042/run-96-042/screenshot-000047-f000010041.png",
+            "frame": 10041,
+            "distance_frames": 0,
+            "sha256": "bed3cd7ba3d8db61f312c8dffa10a2c0c80fc764faf84c08ed7554d1e9dce774"
+          }
+        },
+        {
+          "segment": 42,
+          "path": "segments/042/run-96-042/inputs.jsonl",
+          "line": 74,
+          "log_sha256": "36971d57d9ddcb6a1423b05d2370d804af9fd29dba56f0561036d41e7d2c9c23",
+          "reason": "Short hop onto temporary upper blocks before switch expires",
+          "frame_start": 10669,
+          "frame_end": 10711,
+          "exit_counter_raw": 57,
+          "framebuffer_sha256": "de9e5fe059d2c65fcc0950572af7272687a6df69cd404bb950f43539f42ef6f7",
+          "observation_sha256": "09007fd50b6de44d869084d2d565de4247c049fb876c9a5d4eda8d9f58e1ee7b",
+          "nearest_screenshot": {
+            "path": "segments/042/run-96-042/screenshot-000075-f000010711.png",
+            "frame": 10711,
+            "distance_frames": 0,
+            "sha256": "0c39600fcffb2d128ee1de29d1e959ea8e60aac2f940ea3e14b8dcca3fc086df"
+          }
+        },
+        {
+          "segment": 42,
+          "path": "segments/042/run-96-042/inputs.jsonl",
+          "line": 78,
+          "log_sha256": "36971d57d9ddcb6a1423b05d2370d804af9fd29dba56f0561036d41e7d2c9c23",
+          "reason": "Attempt final leap as switch expires, native failure retained",
+          "frame_start": 10711,
+          "frame_end": 10861,
+          "exit_counter_raw": 57,
+          "framebuffer_sha256": "c147b006f4c998474d1c3f9814106e7b36cefcdcd7d8ab119a9c9c0b33e6b775",
+          "observation_sha256": "28ffe5b911d60596aec52b3cf0f8325a84f413068196c1a88cd04bcab8f9e472",
+          "nearest_screenshot": {
+            "path": "segments/042/run-96-042/screenshot-000075-f000010711.png",
+            "frame": 10711,
+            "distance_frames": 150,
+            "sha256": "0c39600fcffb2d128ee1de29d1e959ea8e60aac2f940ea3e14b8dcca3fc086df"
+          }
+        },
+        {
+          "segment": 43,
+          "path": "segments/043/run-96-043/inputs.jsonl",
+          "line": 13,
+          "log_sha256": "acdb8856e0e3111c28ecfa513698c63c4e4da64e349eba088875b09db71b3b38",
+          "reason": "Pick up and carry the P-switch instead of pressing it",
+          "frame_start": 9709,
+          "frame_end": 9777,
+          "exit_counter_raw": 57,
+          "framebuffer_sha256": "2ca87c32cb227409c21b1409293372e0887f263bb853c03a9af653b55e859251",
+          "observation_sha256": "12063b90979a006bb0ecaa1cdbf125d18e0b7a3337a860a9d046807d586bdb58",
+          "nearest_screenshot": {
+            "path": "segments/043/run-96-043/screenshot-000020-f000010089.png",
+            "frame": 10089,
+            "distance_frames": 312,
+            "sha256": "cf67a422ff0c0a5c3cb31e2b31d45b50d7ef576815589f44d313f1d72a58b23c"
+          }
+        },
+        {
+          "segment": 43,
+          "path": "segments/043/run-96-043/inputs.jsonl",
+          "line": 19,
+          "log_sha256": "acdb8856e0e3111c28ecfa513698c63c4e4da64e349eba088875b09db71b3b38",
+          "reason": "Save 30 frames on switch activation and first bridge",
+          "frame_start": 9976,
+          "frame_end": 10089,
+          "exit_counter_raw": 57,
+          "framebuffer_sha256": "a68573df31cc000f8d9d1d91971d3ef33416e473f7aac3d781173733ce2c266a",
+          "observation_sha256": "b54078217c744d6bd708ab2da125016a1dda8aa536c69cf1183857af25b3e875",
+          "nearest_screenshot": {
+            "path": "segments/043/run-96-043/screenshot-000020-f000010089.png",
+            "frame": 10089,
+            "distance_frames": 0,
+            "sha256": "cf67a422ff0c0a5c3cb31e2b31d45b50d7ef576815589f44d313f1d72a58b23c"
+          }
+        },
+        {
+          "segment": 43,
+          "path": "segments/043/run-96-043/inputs.jsonl",
+          "line": 35,
+          "log_sha256": "acdb8856e0e3111c28ecfa513698c63c4e4da64e349eba088875b09db71b3b38",
+          "reason": "Brake above the first floating step before timer runs down",
+          "frame_start": 10492,
+          "frame_end": 10575,
+          "exit_counter_raw": 57,
+          "framebuffer_sha256": "3a62b5db70898f40f027ccfd1b74930a0e7e0001109877851b5a1ab97371f13f",
+          "observation_sha256": "f1bb6aafa796c15e9311e9413f2268c141e1d81b5ffe81f362fa0951dba7ba5a",
+          "nearest_screenshot": {
+            "path": "segments/043/run-96-043/screenshot-000036-f000010575.png",
+            "frame": 10575,
+            "distance_frames": 0,
+            "sha256": "8472b00a230549cc6ebf0bb2a5e40f7c981d927f30941051f66499c8f79ccd1e"
+          }
+        },
+        {
+          "segment": 43,
+          "path": "segments/043/run-96-043/inputs.jsonl",
+          "line": 38,
+          "log_sha256": "acdb8856e0e3111c28ecfa513698c63c4e4da64e349eba088875b09db71b3b38",
+          "reason": "Cross beyond the previous fatal landing while the switch is active",
+          "frame_start": 10575,
+          "frame_end": 10642,
+          "exit_counter_raw": 57,
+          "framebuffer_sha256": "2d37819cea39fc416b24bfe2225a1357ff56780180b6bc99231583624a09e0de",
+          "observation_sha256": "5b50eaf146c1f367cda3f6e4cdc8fa1afa574a9ab0e5b7fe03293dc504d263ca",
+          "nearest_screenshot": {
+            "path": "segments/043/run-96-043/screenshot-000039-f000010642.png",
+            "frame": 10642,
+            "distance_frames": 0,
+            "sha256": "5243e4683ec0ddfac84c3aaec0d4078f2090c6793c9a8163a6ff8f01602f3186"
+          }
+        },
+        {
+          "segment": 43,
+          "path": "segments/043/run-96-043/inputs.jsonl",
+          "line": 44,
+          "log_sha256": "acdb8856e0e3111c28ecfa513698c63c4e4da64e349eba088875b09db71b3b38",
+          "reason": "Glide over the shell pit after switch expires",
+          "frame_start": 10700,
+          "frame_end": 10838,
+          "exit_counter_raw": 57,
+          "framebuffer_sha256": "37e992500af4a405d845dc9134ade512302bc28875cddcffd451c4b960b7cf6d",
+          "observation_sha256": "8516eb35b95603dd413e0ecba256d97d7088fbf112b9556179bad5e067df2b37",
+          "nearest_screenshot": {
+            "path": "segments/043/run-96-043/screenshot-000045-f000010838.png",
+            "frame": 10838,
+            "distance_frames": 0,
+            "sha256": "ed9d2d40df6977dd94eae5d08151b84a2a13b8f8914d6fb4d5e9472281ea771f"
+          }
+        }
+      ],
+      "related_walkthrough_seed": "Not a distinct seed case",
+      "transfer_hypothesis": "A limited-time transformation can be moved to where it is useful; account for the lifetime and renewal of traversable geometry.",
+      "transfer_status": "untested across games"
+    },
+    {
+      "id": "AL-11",
+      "game_object": "Chucks",
+      "recorded_expression": "smash the colored blocks for me",
+      "classification": "explicit functional wording",
+      "quote_source": {
+        "path": "segments/047/commentary-segment047.txt",
+        "line": 2,
+        "source_sha256": "c299bb60dcc2a39e27048f8ad6d5f5627b1ca04333e4b1fc353415f59a774fc7",
+        "kind": "retrospective commentary",
+        "quote": "I also discovered that the Chucks could smash the colored blocks for me."
+      },
+      "context": "Kept back while Chucks broke barriers; moved through new passage; exit 61 saved.",
+      "action_refs": [
+        {
+          "segment": 47,
+          "path": "segments/047/run-96-047/inputs.jsonl",
+          "line": 61,
+          "log_sha256": "9ab5a7c01a9ee39199e20df716d4a13d39599b2b1eef2da250e8ccc108c3b579",
+          "reason": "Let Chuck break the block barrier while Mario stays back",
+          "frame_start": 3822,
+          "frame_end": 3882,
+          "exit_counter_raw": 60,
+          "framebuffer_sha256": "ec11874eb4eb33d0ca2898a8abbaeeb613a80ffbf25421d44b1be5f59b5192f4",
+          "observation_sha256": "32bd8534e964a1f5bf3cbdc7e117bba6353c23c211d32b190de7b693e81b9edb",
+          "nearest_screenshot": {
+            "path": "segments/047/run-96-047/screenshot-000062-f000003882.png",
+            "frame": 3882,
+            "distance_frames": 0,
+            "sha256": "573ab56495389b6138ea451a8568e487091313b2e63cbd88fc081ed20d561317"
+          }
+        },
+        {
+          "segment": 47,
+          "path": "segments/047/run-96-047/inputs.jsonl",
+          "line": 64,
+          "log_sha256": "9ab5a7c01a9ee39199e20df716d4a13d39599b2b1eef2da250e8ccc108c3b579",
+          "reason": "Bounce above Chuck as he breaks the remaining blocks",
+          "frame_start": 3882,
+          "frame_end": 3935,
+          "exit_counter_raw": 60,
+          "framebuffer_sha256": "98b1e2728936f720e317c2747c7884f10db0da256471fe1a3c6c86f58c89c63e",
+          "observation_sha256": "c5d57d2b13dea639f0ccfc49011e8965858e31b89bbc8b54a480a98e2847e3bb",
+          "nearest_screenshot": {
+            "path": "segments/047/run-96-047/screenshot-000065-f000003935.png",
+            "frame": 3935,
+            "distance_frames": 0,
+            "sha256": "fb7e28a74c7763d27227e35226433ad13e8a168d9f0fe1484702d42220b8d4a6"
+          }
+        },
+        {
+          "segment": 47,
+          "path": "segments/047/run-96-047/inputs.jsonl",
+          "line": 68,
+          "log_sha256": "9ab5a7c01a9ee39199e20df716d4a13d39599b2b1eef2da250e8ccc108c3b579",
+          "reason": "Keep right with jump held through repeated Chuck bounces and break-through",
+          "frame_start": 3935,
+          "frame_end": 4195,
+          "exit_counter_raw": 60,
+          "framebuffer_sha256": "bfd5c6433b6b1839985e8e843ef1dc239d4cae9d61eb4031021f9e13990ffdc3",
+          "observation_sha256": "bf936cd7dddc55f4327c1e55ca5e7a11c07997e319069840599800e47d687638",
+          "nearest_screenshot": {
+            "path": "segments/047/run-96-047/screenshot-000069-f000004195.png",
+            "frame": 4195,
+            "distance_frames": 0,
+            "sha256": "b22deaa12f6c4dc9cf5d0f5622a42fbc19cf3e4d91f8f54ca06c09f85ada1489"
+          }
+        },
+        {
+          "segment": 47,
+          "path": "segments/047/run-96-047/inputs.jsonl",
+          "line": 92,
+          "log_sha256": "9ab5a7c01a9ee39199e20df716d4a13d39599b2b1eef2da250e8ccc108c3b579",
+          "reason": "Let second Chuck break a path through the wall",
+          "frame_start": 5061,
+          "frame_end": 5168,
+          "exit_counter_raw": 60,
+          "framebuffer_sha256": "5db1e777032b5c72ce76c43294381d01807910a5f464abe5c7d7a828a4db4498",
+          "observation_sha256": "979345a226df80e7df1b8a5d7f673bb094fbf401eb84421148f43abe36dc26ad",
+          "nearest_screenshot": {
+            "path": "segments/047/run-96-047/screenshot-000093-f000005168.png",
+            "frame": 5168,
+            "distance_frames": 0,
+            "sha256": "0d2ef43210b8127a4f40814903c40504181d46aaea84269a7bb7af24adfbb84e"
+          }
+        },
+        {
+          "segment": 47,
+          "path": "segments/047/run-96-047/inputs.jsonl",
+          "line": 98,
+          "log_sha256": "9ab5a7c01a9ee39199e20df716d4a13d39599b2b1eef2da250e8ccc108c3b579",
+          "reason": "Lure Chuck off top of second wall into open space",
+          "frame_start": 5235,
+          "frame_end": 5282,
+          "exit_counter_raw": 60,
+          "framebuffer_sha256": "fc63b184a20bfea21e81111cb268374fd639605fdb00cde33e4804d65d0b7fed",
+          "observation_sha256": "d23c58f93bdc218db63bb95d45f7175aecc641cf4f9f1ab3415c211df86404f0",
+          "nearest_screenshot": {
+            "path": "segments/047/run-96-047/screenshot-000099-f000005282.png",
+            "frame": 5282,
+            "distance_frames": 0,
+            "sha256": "aa075bcb2e6113a067546069b3d41a30285c4bdc4c04223aa0704c0ddad41806"
+          }
+        },
+        {
+          "segment": 47,
+          "path": "segments/047/run-96-047/inputs.jsonl",
+          "line": 157,
+          "log_sha256": "9ab5a7c01a9ee39199e20df716d4a13d39599b2b1eef2da250e8ccc108c3b579",
+          "reason": "Bounce past both Chucks through the now-broken wall toward green pipe",
+          "frame_start": 6895,
+          "frame_end": 7077,
+          "exit_counter_raw": 60,
+          "framebuffer_sha256": "c262dbda6b2cbb4fe9e8917808003d02ca8701fa4571ff70bb6ea47b211333c3",
+          "observation_sha256": "c9222f433644f3583ca21c929f0efd2928317abf9a80ae125ed944e536e6acd3",
+          "nearest_screenshot": {
+            "path": "segments/047/run-96-047/screenshot-000158-f000007077.png",
+            "frame": 7077,
+            "distance_frames": 0,
+            "sha256": "309293a8190f5482b72fc43e48196767edec720b33c83957e296a1b95d77f8d6"
+          }
+        }
+      ],
+      "related_walkthrough_seed": "Not a distinct seed case",
+      "transfer_hypothesis": "An enemy action can modify inaccessible terrain; position yourself to elicit the useful environmental effect.",
+      "transfer_status": "untested across games"
+    },
+    {
+      "id": "AL-12",
+      "game_object": "Giant Bullet Bill",
+      "recorded_expression": "springboard",
+      "classification": "explicit commentary metaphor",
+      "quote_source": {
+        "path": "segments/052/commentary-segment052.txt",
+        "line": 1,
+        "source_sha256": "8d59de958237bf4cc8eb3cf82545e1fdbdcc8682f4bc6eaadf58f9cdc92d1f51",
+        "kind": "retrospective commentary",
+        "quote": "When an enormous Bullet Bill appeared, I jumped on top and used it as a springboard."
+      },
+      "context": "Used giant projectile bounce over gap; reached safe platform, cleared Valley 3 and saved 64.",
+      "action_refs": [
+        {
+          "segment": 52,
+          "path": "segments/052/run-96-052/inputs.jsonl",
+          "line": 55,
+          "log_sha256": "a5aaac0bc775916689142a8c828fbc4257e38ff721f32cf2632ec0e62876f95b",
+          "reason": "Land on lower numbered platform beside giant Bullet Bill",
+          "frame_start": 20626,
+          "frame_end": 20696,
+          "exit_counter_raw": 63,
+          "framebuffer_sha256": "9976b486ed88c5974eee55a99c361cb226b6e0d65bd036813e03fb6664ddede7",
+          "observation_sha256": "f2dad95cf82e2269ed87d4e0eb4301354c2f75cf64b92a7b9ddbea2af1766344",
+          "nearest_screenshot": {
+            "path": "segments/052/run-96-052/screenshot-000056-f000020696.png",
+            "frame": 20696,
+            "distance_frames": 0,
+            "sha256": "b1cb8c1a34b064489fce6ea5a00392a63646f0e533e31353cded1e66f2ec4066"
+          }
+        },
+        {
+          "segment": 52,
+          "path": "segments/052/run-96-052/inputs.jsonl",
+          "line": 67,
+          "log_sha256": "a5aaac0bc775916689142a8c828fbc4257e38ff721f32cf2632ec0e62876f95b",
+          "reason": "Jump on top of giant Bullet Bill, ride bounce over gap",
+          "frame_start": 20989,
+          "frame_end": 21079,
+          "exit_counter_raw": 63,
+          "framebuffer_sha256": "6ea17ed4c6256869ee003cc32ff0a66c1c9722819110ab4c553695c01dd2638a",
+          "observation_sha256": "e5ff60da347169455279b405e49965023693548f1b583ef09fea9c3812d04560",
+          "nearest_screenshot": {
+            "path": "segments/052/run-96-052/screenshot-000068-f000021079.png",
+            "frame": 21079,
+            "distance_frames": 0,
+            "sha256": "7c4a3f5ee755d0c534543d11521b64f32f7e3df444654b194cd27ea9d4b4915d"
+          }
+        },
+        {
+          "segment": 52,
+          "path": "segments/052/run-96-052/inputs.jsonl",
+          "line": 70,
+          "log_sha256": "a5aaac0bc775916689142a8c828fbc4257e38ff721f32cf2632ec0e62876f95b",
+          "reason": "Glide down to safe platform after bullet bounce",
+          "frame_start": 21079,
+          "frame_end": 21201,
+          "exit_counter_raw": 63,
+          "framebuffer_sha256": "b98952170d50318189d378d7c2860e3d24c1553d82f5bdeb5dc5682ece8568c2",
+          "observation_sha256": "cacf90c0ba8b4ca485ca87e5154bbfdfa2f65f324847949ec0672f39800a7a4d",
+          "nearest_screenshot": {
+            "path": "segments/052/run-96-052/screenshot-000071-f000021201.png",
+            "frame": 21201,
+            "distance_frames": 0,
+            "sha256": "4d73208354eedbaf4344926ce96de4edc504a81bda470c90475c3525fb2bb1e0"
+          }
+        },
+        {
+          "segment": 52,
+          "path": "segments/052/run-96-052/inputs.jsonl",
+          "line": 79,
+          "log_sha256": "a5aaac0bc775916689142a8c828fbc4257e38ff721f32cf2632ec0e62876f95b",
+          "reason": "Reach lower platform after bullet goes by",
+          "frame_start": 21381,
+          "frame_end": 21481,
+          "exit_counter_raw": 63,
+          "framebuffer_sha256": "e83f8e60c9ce532e5214b62dd4811dccd0ede23e553f2110d3390a27f84b96d0",
+          "observation_sha256": "1191d932d7b9ba524a9b01e87accf5531afaefe5d73b2b531db66074fa727603",
+          "nearest_screenshot": {
+            "path": "segments/052/run-96-052/screenshot-000080-f000021481.png",
+            "frame": 21481,
+            "distance_frames": 0,
+            "sha256": "35087e42778dc8f2a7f32707d535a4d5289343d1a567a0aaafa55654d7cc6a3b"
+          }
+        },
+        {
+          "segment": 52,
+          "path": "segments/052/run-96-052/inputs.jsonl",
+          "line": 93,
+          "log_sha256": "a5aaac0bc775916689142a8c828fbc4257e38ff721f32cf2632ec0e62876f95b",
+          "reason": "Return to cleared ghost house for native save",
+          "frame_start": 22774,
+          "frame_end": 23098,
+          "exit_counter_raw": 64,
+          "framebuffer_sha256": "1a36fc32393f52d147743a5be6602fec64e35f5072918a2fba66148122084db7",
+          "observation_sha256": "2116fd6fe5f5a46ebb778810d711c39af8697be6a1f5f792df71e96bad171621",
+          "nearest_screenshot": {
+            "path": "segments/052/run-96-052/screenshot-000094-f000023098.png",
+            "frame": 23098,
+            "distance_frames": 0,
+            "sha256": "2ee14289b1a3d2bc986bf17f665eba43ec37f5c784dab3a6c5d516f767a6feb1"
+          }
+        },
+        {
+          "segment": 52,
+          "path": "segments/052/run-96-052/inputs.jsonl",
+          "line": 100,
+          "log_sha256": "a5aaac0bc775916689142a8c828fbc4257e38ff721f32cf2632ec0e62876f95b",
+          "reason": "Own isolated-clone verified Ghost House revisit for native save 17–19",
+          "frame_start": 25693,
+          "frame_end": 26105,
+          "exit_counter_raw": 64,
+          "framebuffer_sha256": "94926523283e4f95a9e6b28ddff361d851830da90b9f1cc073cb9c3ea17f83e5",
+          "observation_sha256": "1b8658815dfc3a6f5435a0b375d62cb430515297714c8442fe6113e152e9ed02",
+          "nearest_screenshot": {
+            "path": "segments/052/run-96-052/screenshot-000101-f000026105.png",
+            "frame": 26105,
+            "distance_frames": 0,
+            "sha256": "78e64445acb29c01187b116e191ce6b6604e2e9fa5db255023db421d38f74a84"
+          }
+        }
+      ],
+      "related_walkthrough_seed": "Not a distinct seed case",
+      "transfer_hypothesis": "Treat predictable moving threats as a mobility resource only where bounce behavior is verified.",
+      "transfer_status": "untested across games"
+    },
+    {
+      "id": "AL-13",
+      "game_object": "Magikoopa spells",
+      "recorded_expression": "open a wall I couldn't break",
+      "classification": "explicit functional wording",
+      "quote_source": {
+        "path": "segments/053/commentary-segment053.txt",
+        "line": 2,
+        "source_sha256": "15b731785c925eac8f6a754e3c3abe5ad4c6cfebbc01d19fa6623fda91ba5bc7",
+        "kind": "retrospective commentary",
+        "quote": "Magikoopa's spells could open a wall I couldn't break"
+      },
+      "context": "Waited for spells at two walls and crossed the openings; run interrupted before native 65 save, later recovered in 055.",
+      "action_refs": [
+        {
+          "segment": 53,
+          "path": "segments/053/run-96-053/inputs.jsonl",
+          "line": 427,
+          "log_sha256": "ca602c77ff9647e1430c6163a94c9c87ed15c1047a303d10af174507a4111f74",
+          "reason": "Stay at wall and watch for Magikoopa magic",
+          "frame_start": 13915,
+          "frame_end": 14030,
+          "exit_counter_raw": 65,
+          "framebuffer_sha256": "1571ffa76fa040ba53c99c50f080e4769d48963879886ca9845d8263ec00bc1a",
+          "observation_sha256": "ecf6b8f9633012d9e338d400547061dd454bf516ea27ed3fd45ae76d5daccafb",
+          "nearest_screenshot": {
+            "path": "segments/053/run-96-053/screenshot-000428-f000014030.png",
+            "frame": 14030,
+            "distance_frames": 0,
+            "sha256": "ec36d49eb8f46684c68df3cd826f325de9e9ee13ed8b82e499434a67a5b8d315"
+          }
+        },
+        {
+          "segment": 53,
+          "path": "segments/053/run-96-053/inputs.jsonl",
+          "line": 430,
+          "log_sha256": "ca602c77ff9647e1430c6163a94c9c87ed15c1047a303d10af174507a4111f74",
+          "reason": "Crouch at the block wall while Magikoopa fires",
+          "frame_start": 14030,
+          "frame_end": 14150,
+          "exit_counter_raw": 65,
+          "framebuffer_sha256": "9c2cb858b031006dfad8c8a127f6ae820125bceafd7493db157251ac7435ef2c",
+          "observation_sha256": "a702610ff6ab1019b0bb26b42059e3746c331ea9ca55c5995906d620433d48df",
+          "nearest_screenshot": {
+            "path": "segments/053/run-96-053/screenshot-000431-f000014150.png",
+            "frame": 14150,
+            "distance_frames": 0,
+            "sha256": "29b6d166fa6baa7b1cf6f1384f62dd72aec8064bb0a8db784e787777277e4274"
+          }
+        },
+        {
+          "segment": 53,
+          "path": "segments/053/run-96-053/inputs.jsonl",
+          "line": 436,
+          "log_sha256": "ca602c77ff9647e1430c6163a94c9c87ed15c1047a303d10af174507a4111f74",
+          "reason": "Bait a second spell against the remaining wall blocks",
+          "frame_start": 14208,
+          "frame_end": 14368,
+          "exit_counter_raw": 65,
+          "framebuffer_sha256": "c41a292f1165c9c633a4e41bc548d6b3be385a3c7419c442c08b723f5af3dfc3",
+          "observation_sha256": "f12917c37d24cd2d2d45a773f6930c20926fa8c13309b89aea16532ccbb0ea7f",
+          "nearest_screenshot": {
+            "path": "segments/053/run-96-053/screenshot-000437-f000014368.png",
+            "frame": 14368,
+            "distance_frames": 0,
+            "sha256": "40cc8747208cb616eff223232c8fd7b1cddbf3d5eaa4538093f0789698c19bc4"
+          }
+        },
+        {
+          "segment": 53,
+          "path": "segments/053/run-96-053/inputs.jsonl",
+          "line": 475,
+          "log_sha256": "ca602c77ff9647e1430c6163a94c9c87ed15c1047a303d10af174507a4111f74",
+          "reason": "Wait beside second wall for Magikoopa spell",
+          "frame_start": 15253,
+          "frame_end": 15488,
+          "exit_counter_raw": 65,
+          "framebuffer_sha256": "7e39d563bed0afce19415979c92cf5e2279de2432217e134d591083be12d9909",
+          "observation_sha256": "6dab4df43cc0168db408248797c251ce264b7e09d9c4d0f6a28fc4b8085954f1",
+          "nearest_screenshot": {
+            "path": "segments/053/run-96-053/screenshot-000476-f000015488.png",
+            "frame": 15488,
+            "distance_frames": 0,
+            "sha256": "cba71867a520ee082463656b0ad99900014e688bd201ed6b7ff0467b7dac06e6"
+          }
+        },
+        {
+          "segment": 53,
+          "path": "segments/053/run-96-053/inputs.jsonl",
+          "line": 478,
+          "log_sha256": "ca602c77ff9647e1430c6163a94c9c87ed15c1047a303d10af174507a4111f74",
+          "reason": "Wait through Magikoopa cycle",
+          "frame_start": 15488,
+          "frame_end": 15788,
+          "exit_counter_raw": 65,
+          "framebuffer_sha256": "3f625f56eb5a8a0f458d43722400a5380156dc1935eaecc37360a93b7a7c7f14",
+          "observation_sha256": "f2c549779d92e658319ff25fdec28bffda32ce012c8eb600014bcf777400fd74",
+          "nearest_screenshot": {
+            "path": "segments/053/run-96-053/screenshot-000479-f000015788.png",
+            "frame": 15788,
+            "distance_frames": 0,
+            "sha256": "d7721f32bb0b470e57d991da357956e63221cb8f8f1acf296a1d3e56611d8c0b"
+          }
+        },
+        {
+          "segment": 53,
+          "path": "segments/053/run-96-053/inputs.jsonl",
+          "line": 481,
+          "log_sha256": "ca602c77ff9647e1430c6163a94c9c87ed15c1047a303d10af174507a4111f74",
+          "reason": "Stay still while caster prepares spell",
+          "frame_start": 15788,
+          "frame_end": 15988,
+          "exit_counter_raw": 65,
+          "framebuffer_sha256": "a83674d27890016fa776cadc1d20456e8d1f7fb04b24a29f0dd0575823c3282b",
+          "observation_sha256": "678d90f305704d34714230198bf397addb4267b3d91e3d21e5baecb8b7ae4952",
+          "nearest_screenshot": {
+            "path": "segments/053/run-96-053/screenshot-000482-f000015988.png",
+            "frame": 15988,
+            "distance_frames": 0,
+            "sha256": "a82f96898df0aec272c59dddd1f15dd7f4ff5a1cfb7745383cddb3181db3f14d"
+          }
+        },
+        {
+          "segment": 53,
+          "path": "segments/053/run-96-053/inputs.jsonl",
+          "line": 488,
+          "log_sha256": "ca602c77ff9647e1430c6163a94c9c87ed15c1047a303d10af174507a4111f74",
+          "reason": "Spin through two-tile opening and bounce past Koopa",
+          "frame_start": 16248,
+          "frame_end": 16326,
+          "exit_counter_raw": 65,
+          "framebuffer_sha256": "c5c255abe35fb95896226270b2b23fb4f35f9d099808f1e89f7902c53b7d0558",
+          "observation_sha256": "19ed65ecfb79cf22c9f73fe92b370822af3713cb44ae62e764a9188823d4152b",
+          "nearest_screenshot": {
+            "path": "segments/053/run-96-053/screenshot-000489-f000016326.png",
+            "frame": 16326,
+            "distance_frames": 0,
+            "sha256": "d125e3ea99e3183c1813248fd57feb2a345528172febadd0ce4beadd2df95f49"
+          }
+        }
+      ],
+      "related_walkthrough_seed": "AW-04 includes interrupted recovery, not this repurposing as separate case",
+      "transfer_hypothesis": "A hostile ranged effect can open a path without using the player’s own ability; verify the opening and avoid secondary hazards.",
+      "transfer_status": "untested across games"
+    },
+    {
+      "id": "AL-14",
+      "game_object": "Directional coin trail + P-switch",
+      "recorded_expression": "temporary bridge / runway",
+      "classification": "explicit commentary metaphor",
+      "quote_source": {
+        "path": "segments/057/commentary-segment057.txt",
+        "line": 1,
+        "source_sha256": "43bf84463ef2d9cdb201c03e35c1535946a6f55756120c6f004517ea95e620dd",
+        "kind": "retrospective commentary",
+        "quote": "I steered the coin snake horizontally so its trail became a temporary bridge."
+      },
+      "context": "Built and climbed a horizontal trail, sprinted and launched sustained cape flight over gap; normal 68 persisted.",
+      "action_refs": [
+        {
+          "segment": 57,
+          "path": "segments/057/run-96-057/inputs.jsonl",
+          "line": 23,
+          "log_sha256": "88800d51c419913d8aabd17f86020efa8bfc6948004cfc1c4ee55c0e27811f30",
+          "reason": "Pick up the switch, preserve its full timer",
+          "frame_start": 5377,
+          "frame_end": 5438,
+          "exit_counter_raw": 67,
+          "framebuffer_sha256": "73e22a9126ef6c5c5b9ae19a9178dc80ef585da01a92938729c5efb638db01be",
+          "observation_sha256": "6227695beb35844fcb00539973ac7db6880f254cfc6b46633a2e47f48650c651",
+          "nearest_screenshot": {
+            "path": "segments/057/run-96-057/screenshot-000024-f000005438.png",
+            "frame": 5438,
+            "distance_frames": 0,
+            "sha256": "c630778e3a10429677795842c281db800703945ed6c338f1093eebb743333778"
+          }
+        },
+        {
+          "segment": 57,
+          "path": "segments/057/run-96-057/inputs.jsonl",
+          "line": 26,
+          "log_sha256": "88800d51c419913d8aabd17f86020efa8bfc6948004cfc1c4ee55c0e27811f30",
+          "reason": "Carry switch below generator",
+          "frame_start": 5438,
+          "frame_end": 5503,
+          "exit_counter_raw": 67,
+          "framebuffer_sha256": "116ae8ad6afe5593160455e470c84e52fe4ca21e0d73ba61a6eff2de477e9b35",
+          "observation_sha256": "18262e6020738874301f48b9809421013df5791772f3ee52df95053b3e19e117",
+          "nearest_screenshot": {
+            "path": "segments/057/run-96-057/screenshot-000027-f000005503.png",
+            "frame": 5503,
+            "distance_frames": 0,
+            "sha256": "b45234f94cb702e40b29611ecdc5701c23799d0615a947953cbf274062377cd7"
+          }
+        },
+        {
+          "segment": 57,
+          "path": "segments/057/run-96-057/inputs.jsonl",
+          "line": 35,
+          "log_sha256": "88800d51c419913d8aabd17f86020efa8bfc6948004cfc1c4ee55c0e27811f30",
+          "reason": "Hit the coin generator from directly beneath",
+          "frame_start": 5576,
+          "frame_end": 5628,
+          "exit_counter_raw": 67,
+          "framebuffer_sha256": "e420fe7bd7a0f1d3128aab387b6627013ed042bfdca78ce07cc002ac6faa3ac3",
+          "observation_sha256": "d8a2ca64cf8c449f0d931ccc8a33d16e5b42dbcbcb138eeb61194cf8e7944e32",
+          "nearest_screenshot": {
+            "path": "segments/057/run-96-057/screenshot-000036-f000005628.png",
+            "frame": 5628,
+            "distance_frames": 0,
+            "sha256": "21842a78b58266234824d8c8a4d9e7f7f02f5902544b93196a3bc2730df645a9"
+          }
+        },
+        {
+          "segment": 57,
+          "path": "segments/057/run-96-057/inputs.jsonl",
+          "line": 38,
+          "log_sha256": "88800d51c419913d8aabd17f86020efa8bfc6948004cfc1c4ee55c0e27811f30",
+          "reason": "Turn the coin generator horizontally right while stopping at runway lip",
+          "frame_start": 5628,
+          "frame_end": 5672,
+          "exit_counter_raw": 67,
+          "framebuffer_sha256": "364fb55744ec8fddc1abee6694eb2af9751bba01ac5e1fba7dc000360765d59d",
+          "observation_sha256": "0a9c4de8243cb63d4a28beeed9fe3fe3aefaa3b153238c98e4c8a79fc4fcf34c",
+          "nearest_screenshot": {
+            "path": "segments/057/run-96-057/screenshot-000039-f000005672.png",
+            "frame": 5672,
+            "distance_frames": 0,
+            "sha256": "0efe344866e8e925e2b6f051d41b043eece655c05a99900f8e0d57d8cf2f1aca"
+          }
+        },
+        {
+          "segment": 57,
+          "path": "segments/057/run-96-057/inputs.jsonl",
+          "line": 46,
+          "log_sha256": "88800d51c419913d8aabd17f86020efa8bfc6948004cfc1c4ee55c0e27811f30",
+          "reason": "A running jump gives enough extra height to land on the newly built bridge",
+          "frame_start": 5672,
+          "frame_end": 5792,
+          "exit_counter_raw": 67,
+          "framebuffer_sha256": "8bd1a60c5e817851a531ec3a404bd35f63a882450a8fa3ad53387db8b4dc384c",
+          "observation_sha256": "feeed414561b8fd3f6397cc968c950a025dfd0b6ccbb793708b3114aace72761",
+          "nearest_screenshot": {
+            "path": "segments/057/run-96-057/screenshot-000047-f000005792.png",
+            "frame": 5792,
+            "distance_frames": 0,
+            "sha256": "b1d36c2b86da421c9d3b497cbea0255aacb80042d151b07b154058bb6f899fe2"
+          }
+        },
+        {
+          "segment": 57,
+          "path": "segments/057/run-96-057/inputs.jsonl",
+          "line": 49,
+          "log_sha256": "88800d51c419913d8aabd17f86020efa8bfc6948004cfc1c4ee55c0e27811f30",
+          "reason": "Launch into sustained cape flight from the bridge I built",
+          "frame_start": 5792,
+          "frame_end": 6040,
+          "exit_counter_raw": 67,
+          "framebuffer_sha256": "d242987bd3ff6ca9e2dbcaecd0b5fd3a4aee6b08690a1de620dcd352d418c7fc",
+          "observation_sha256": "1f1cece9c344de05b900add847a78dc8c1c5dc6a4a436a00608034292d4a586b",
+          "nearest_screenshot": {
+            "path": "segments/057/run-96-057/screenshot-000050-f000006040.png",
+            "frame": 6040,
+            "distance_frames": 0,
+            "sha256": "1c7231577e8c27612312d19ed31f8b3b5c75f188b5de871162de4f56ceb225e6"
+          }
+        },
+        {
+          "segment": 57,
+          "path": "segments/057/run-96-057/inputs.jsonl",
+          "line": 52,
+          "log_sha256": "88800d51c419913d8aabd17f86020efa8bfc6948004cfc1c4ee55c0e27811f30",
+          "reason": "Land on far-side yellow block ledge",
+          "frame_start": 6040,
+          "frame_end": 6096,
+          "exit_counter_raw": 67,
+          "framebuffer_sha256": "70017320fc9270ed1fec2a12343136a7bd6c2787e9329e8d5a08a086c496e490",
+          "observation_sha256": "cbe2e2d94d138c4cfc0931f776b5a9cb7283ebe958e8894832daeda1a7d527a1",
+          "nearest_screenshot": {
+            "path": "segments/057/run-96-057/screenshot-000053-f000006096.png",
+            "frame": 6096,
+            "distance_frames": 0,
+            "sha256": "1f5d804f2564202d214dd46f68f55ba526a0dd451b29165603cadda65d93ea27"
+          }
+        },
+        {
+          "segment": 57,
+          "path": "segments/057/run-96-057/inputs.jsonl",
+          "line": 121,
+          "log_sha256": "88800d51c419913d8aabd17f86020efa8bfc6948004cfc1c4ee55c0e27811f30",
+          "reason": "Confirm Continue and Save 68",
+          "frame_start": 11593,
+          "frame_end": 11755,
+          "exit_counter_raw": 68,
+          "framebuffer_sha256": "9ba7634e35b2cd050ae8e0358c4f80057935c7885e066ca179330cadd7c5bce1",
+          "observation_sha256": "c71c9b36854f408d7feaafcfb5938085dd5bf44d7f856849a05078d310aa409a",
+          "nearest_screenshot": {
+            "path": "segments/057/run-96-057/screenshot-000122-f000011755.png",
+            "frame": 11755,
+            "distance_frames": 0,
+            "sha256": "8762aaf2e3d3483890ba21010f19636a7ebb4820ce38edaf1ddb5ceeb981a753"
+          }
+        }
+      ],
+      "related_walkthrough_seed": "Not a distinct seed case",
+      "transfer_hypothesis": "Construct temporary geometry that enables a different capability, e.g. acceleration rather than merely crossing a gap.",
+      "transfer_status": "untested across games"
+    },
+    {
+      "id": "AL-15",
+      "game_object": "Hammer Brother platform",
+      "recorded_expression": "elevator",
+      "classification": "explicit contemporaneous log term",
+      "quote_source": {
+        "path": "segments/073/run-96-073/inputs.jsonl",
+        "line": 101,
+        "source_sha256": "b61f0c3e4c5eb4042fcbb5780f6af5b54e03f90e61e74750d8d70aec09cecf39",
+        "kind": "contemporaneous recorded reason",
+        "quote": "Return to cannon top to use platform as elevator"
+      },
+      "context": "Removed Hammer Brother, boarded its empty platform, climbed over wall as small Mario; Outrageous exit 87 was saved. Commentary: “It carried me upward like a little elevator!”",
+      "action_refs": [
+        {
+          "segment": 73,
+          "path": "segments/073/run-96-073/inputs.jsonl",
+          "line": 94,
+          "log_sha256": "b61f0c3e4c5eb4042fcbb5780f6af5b54e03f90e61e74750d8d70aec09cecf39",
+          "reason": "Reposition under the hammer platform for a possible elevated launch",
+          "frame_start": 12484,
+          "frame_end": 12562,
+          "exit_counter_raw": 86,
+          "framebuffer_sha256": "180c963b18378fa56a530535463c3a5f50ce56d1e514ab4c1982a758fabeb4fa",
+          "observation_sha256": "434d402d69269f9a06ed40a4d802ae3f0341ef79de0b19eefbbdbd416cd739d3",
+          "nearest_screenshot": {
+            "path": "segments/073/run-96-073/screenshot-000095-f000012562.png",
+            "frame": 12562,
+            "distance_frames": 0,
+            "sha256": "58c6a1083a0038f93ea0d233179cb18fa935250d49fda4b43278e3e18228052f"
+          }
+        },
+        {
+          "segment": 73,
+          "path": "segments/073/run-96-073/inputs.jsonl",
+          "line": 98,
+          "log_sha256": "b61f0c3e4c5eb4042fcbb5780f6af5b54e03f90e61e74750d8d70aec09cecf39",
+          "reason": "Knock Hammer Brother from platform by jumping underneath",
+          "frame_start": 12562,
+          "frame_end": 12644,
+          "exit_counter_raw": 86,
+          "framebuffer_sha256": "756af2b238fec87c3db2b058aee150d34c04250c92bb90f1725ee7303276a39f",
+          "observation_sha256": "2256e95bf9409bc8220d9a771b54282e68886a9f515c39a0f1e91ee255687a13",
+          "nearest_screenshot": {
+            "path": "segments/073/run-96-073/screenshot-000099-f000012644.png",
+            "frame": 12644,
+            "distance_frames": 0,
+            "sha256": "92baea670d24f233ec278d1a76ebf7f3c48e14d3db325973feaf050492ba88b1"
+          }
+        },
+        {
+          "segment": 73,
+          "path": "segments/073/run-96-073/inputs.jsonl",
+          "line": 101,
+          "log_sha256": "b61f0c3e4c5eb4042fcbb5780f6af5b54e03f90e61e74750d8d70aec09cecf39",
+          "reason": "Return to cannon top to use platform as elevator",
+          "frame_start": 12644,
+          "frame_end": 12687,
+          "exit_counter_raw": 86,
+          "framebuffer_sha256": "33b7611cd0508b8e6fbb9a2db94560264da82364d238f536938c1bcc6ef443f5",
+          "observation_sha256": "aee819554194e7a59f4e76d82086b6f0f163f97ec754954701ca361aa53e3e2d",
+          "nearest_screenshot": {
+            "path": "segments/073/run-96-073/screenshot-000102-f000012687.png",
+            "frame": 12687,
+            "distance_frames": 0,
+            "sha256": "1b7547f7f6ddbad8f2847754f1b6de40b329b1fcbeb02d36aea04154740bed36"
+          }
+        },
+        {
+          "segment": 73,
+          "path": "segments/073/run-96-073/inputs.jsonl",
+          "line": 104,
+          "log_sha256": "b61f0c3e4c5eb4042fcbb5780f6af5b54e03f90e61e74750d8d70aec09cecf39",
+          "reason": "Move left to stay in range of the empty platform",
+          "frame_start": 12687,
+          "frame_end": 12744,
+          "exit_counter_raw": 86,
+          "framebuffer_sha256": "1bb5ffcc416dc0a2723c91ee03a246d5329327a12f0d875d4ced19d31f11fe3b",
+          "observation_sha256": "7816d5e903c222f412354cc44a47c86ea3e259859aab56fdc13930526600aa64",
+          "nearest_screenshot": {
+            "path": "segments/073/run-96-073/screenshot-000105-f000012744.png",
+            "frame": 12744,
+            "distance_frames": 0,
+            "sha256": "fd0da6bb8ea410021f1b5ba0efd90c74bf32913f541239e8a19e5d934adf2202"
+          }
+        },
+        {
+          "segment": 73,
+          "path": "segments/073/run-96-073/inputs.jsonl",
+          "line": 107,
+          "log_sha256": "b61f0c3e4c5eb4042fcbb5780f6af5b54e03f90e61e74750d8d70aec09cecf39",
+          "reason": "Wait for returning empty platform, jump onto it and ride upward",
+          "frame_start": 12744,
+          "frame_end": 12864,
+          "exit_counter_raw": 86,
+          "framebuffer_sha256": "807f70ded29ec5030c2c85a91e960e291864011ee40db9753119a61c14d1adff",
+          "observation_sha256": "61907b272e678a2cf20505ed62d8bd25f17f1136972a17f3fd1ccf6769e9ca84",
+          "nearest_screenshot": {
+            "path": "segments/073/run-96-073/screenshot-000108-f000012864.png",
+            "frame": 12864,
+            "distance_frames": 0,
+            "sha256": "4786c134dae54e05ea6c94c72c2fcb8fdc2030425e52d2c2f73826beae2abde7"
+          }
+        },
+        {
+          "segment": 73,
+          "path": "segments/073/run-96-073/inputs.jsonl",
+          "line": 110,
+          "log_sha256": "b61f0c3e4c5eb4042fcbb5780f6af5b54e03f90e61e74750d8d70aec09cecf39",
+          "reason": "Ride platform to apex, leap over wall and land on question blocks",
+          "frame_start": 12864,
+          "frame_end": 12986,
+          "exit_counter_raw": 86,
+          "framebuffer_sha256": "fbf39f9a4d0fb41bb1f04a17ea2b072f5104ebe50044d28a3d57e60a868b5a95",
+          "observation_sha256": "11c24e3aebd8a89aaaa9eb4217c672a8180e7932d8a58578af9ca10e4c7c87ba",
+          "nearest_screenshot": {
+            "path": "segments/073/run-96-073/screenshot-000111-f000012986.png",
+            "frame": 12986,
+            "distance_frames": 0,
+            "sha256": "a302b457121a154b1062482ea73ea44894f62440092ddcab5893b4fa8dc07aed"
+          }
+        },
+        {
+          "segment": 73,
+          "path": "segments/073/run-96-073/inputs.jsonl",
+          "line": 170,
+          "log_sha256": "b61f0c3e4c5eb4042fcbb5780f6af5b54e03f90e61e74750d8d70aec09cecf39",
+          "reason": "Confirm native save of 87 exits",
+          "frame_start": 25231,
+          "frame_end": 25393,
+          "exit_counter_raw": 87,
+          "framebuffer_sha256": "e3fc2513cc6d484d3d7eb973681d9ca9a771bf10b17f843f24c499021eae6b58",
+          "observation_sha256": "026a5b82bf8b3d050bf82e8268e8db2135f0c8677064e63255a97eb2f6cf387c",
+          "nearest_screenshot": {
+            "path": "segments/073/run-96-073/screenshot-000171-f000025393.png",
+            "frame": 25393,
+            "distance_frames": 0,
+            "sha256": "9c1e61587bd13572f0a45551e1f2c3b0b0670f37008d8ff5e12b27063a00cbb9"
+          }
+        }
+      ],
+      "related_walkthrough_seed": "AW-05",
+      "transfer_hypothesis": "An enemy-owned moving surface can become a lift after its hazard is removed. Compare AL-04; both are documented uses, not shared game code.",
+      "transfer_status": "untested across games"
+    },
+    {
+      "id": "AL-16",
+      "game_object": "Directional coin generator + P-switch",
+      "recorded_expression": "architecture / staircase",
+      "classification": "explicit commentary metaphor",
+      "quote_source": {
+        "path": "segments/079/commentary-segment079.txt",
+        "line": 1,
+        "source_sha256": "5601ce1b7764cc2eebd5737e937e2d0b5a9bc2d4105c65826620d323f5bce5d1",
+        "kind": "retrospective commentary",
+        "quote": "It was architecture: I had built the staircase wrong."
+      },
+      "context": "First zigzag staircase blocked own route, left via built-in menu. Second staircase rose monotonically, transformed into blocks and reached key; native 91.",
+      "action_refs": [
+        {
+          "segment": 79,
+          "path": "segments/079/run-96-079/inputs.jsonl",
+          "line": 11,
+          "log_sha256": "a1cbd5633cb21d58d0bd379b94e0239d0513befdd976498999e76ab2338f52e0",
+          "reason": "Carry switch through room and place beside untouched directional generator",
+          "frame_start": 3034,
+          "frame_end": 3487,
+          "exit_counter_raw": 90,
+          "framebuffer_sha256": "3156eb55efb4f18258ba1228f2128834e5efbe0e2673f7f94c3a6692a374514b",
+          "observation_sha256": "c0d0a3e36260e2e06b621474864e80ca5732817159482f795ff59e453c4f475d",
+          "nearest_screenshot": {
+            "path": "segments/079/run-96-079/screenshot-000012-f000003487.png",
+            "frame": 3487,
+            "distance_frames": 0,
+            "sha256": "a53806e78f060cfecd7098dc181f1b7026ac00a807f6e9a19dbc1f79d4163df5"
+          }
+        },
+        {
+          "segment": 79,
+          "path": "segments/079/run-96-079/inputs.jsonl",
+          "line": 14,
+          "log_sha256": "a1cbd5633cb21d58d0bd379b94e0239d0513befdd976498999e76ab2338f52e0",
+          "reason": "Activate directional coin generator for the first time this level",
+          "frame_start": 3487,
+          "frame_end": 3557,
+          "exit_counter_raw": 90,
+          "framebuffer_sha256": "015553b7cb5ba7090253ffb0418df1c32f8dbcd0167ba5ab295dab1104839b86",
+          "observation_sha256": "e3a308563c0479bd627ac358bfc7b31f139a40e5b69d5ba076455a88100f7d32",
+          "nearest_screenshot": {
+            "path": "segments/079/run-96-079/screenshot-000015-f000003557.png",
+            "frame": 3557,
+            "distance_frames": 0,
+            "sha256": "74b295afa7b281c362089e9c75c40a53ec4f2d21d45f7985a58dee803ada96d6"
+          }
+        },
+        {
+          "segment": 79,
+          "path": "segments/079/run-96-079/inputs.jsonl",
+          "line": 18,
+          "log_sha256": "a1cbd5633cb21d58d0bd379b94e0239d0513befdd976498999e76ab2338f52e0",
+          "reason": "Create zigzag coin staircase with directional controls",
+          "frame_start": 3557,
+          "frame_end": 3981,
+          "exit_counter_raw": 90,
+          "framebuffer_sha256": "48587ab0b362ec05d6b41eb93a38917f063d3f576321948122f9c6e43847b932",
+          "observation_sha256": "7bac3153979ca16b2a6ec749d6214a5c0449a982dd5408a71603456b1081eb3e",
+          "nearest_screenshot": {
+            "path": "segments/079/run-96-079/screenshot-000019-f000003981.png",
+            "frame": 3981,
+            "distance_frames": 0,
+            "sha256": "00489edac2f07b5085a336bc41beb4bec26ca0bbdbdcf995a462037baf2fb189"
+          }
+        },
+        {
+          "segment": 79,
+          "path": "segments/079/run-96-079/inputs.jsonl",
+          "line": 22,
+          "log_sha256": "a1cbd5633cb21d58d0bd379b94e0239d0513befdd976498999e76ab2338f52e0",
+          "reason": "Stomp P-switch so the constructed coins become blocks",
+          "frame_start": 4007,
+          "frame_end": 4068,
+          "exit_counter_raw": 90,
+          "framebuffer_sha256": "4bec76ff9f9b527d48e72d813851c65ae6fc17b420cbecd5c1c49f2c9fe3f198",
+          "observation_sha256": "6087dad7532f1943c2a1e11848f142d29dd34f1b816e14940c798989efe07357",
+          "nearest_screenshot": {
+            "path": "segments/079/run-96-079/screenshot-000023-f000004068.png",
+            "frame": 4068,
+            "distance_frames": 0,
+            "sha256": "27436b3613c692b0220a5e82ee5387637089cdb5dce824715961f542d2ebebcb"
+          }
+        },
+        {
+          "segment": 79,
+          "path": "segments/079/run-96-079/inputs.jsonl",
+          "line": 28,
+          "log_sha256": "a1cbd5633cb21d58d0bd379b94e0239d0513befdd976498999e76ab2338f52e0",
+          "reason": "Leap from shelf onto first coin-built platform",
+          "frame_start": 4116,
+          "frame_end": 4187,
+          "exit_counter_raw": 90,
+          "framebuffer_sha256": "18e2d591c797cb41b4f7163572c67c80b614f1d67e3ebbcfb18591590957667a",
+          "observation_sha256": "9bab58661260a86bc1a5be32aa3e6144c7c7354772b7e63c927eec1bf5f449b6",
+          "nearest_screenshot": {
+            "path": "segments/079/run-96-079/screenshot-000029-f000004187.png",
+            "frame": 4187,
+            "distance_frames": 0,
+            "sha256": "f70fbb18563dfe301003b7e27d417469372cb1f235bb17fa278361933bc1def1"
+          }
+        },
+        {
+          "segment": 79,
+          "path": "segments/079/run-96-079/inputs.jsonl",
+          "line": 33,
+          "log_sha256": "a1cbd5633cb21d58d0bd379b94e0239d0513befdd976498999e76ab2338f52e0",
+          "reason": "Leave cleared ghost house using native Start+Select to rebuild staircase correctly",
+          "frame_start": 4187,
+          "frame_end": 4406,
+          "exit_counter_raw": 90,
+          "framebuffer_sha256": "65de87482371ad6e9c003abceacaebca299dd763758c486eda5e4c0b55b981c7",
+          "observation_sha256": "103e25d262a5d4f2a5c155c3401b641ad86a315f9e4912321e8f13802696b832",
+          "nearest_screenshot": {
+            "path": "segments/079/run-96-079/screenshot-000034-f000004406.png",
+            "frame": 4406,
+            "distance_frames": 0,
+            "sha256": "bf0d7be6495db375b46d38bbf5865345ea73a129dba5d7b349026b5506eb88cf"
+          }
+        },
+        {
+          "segment": 79,
+          "path": "segments/079/run-96-079/inputs.jsonl",
+          "line": 38,
+          "log_sha256": "a1cbd5633cb21d58d0bd379b94e0239d0513befdd976498999e76ab2338f52e0",
+          "reason": "Carry switch into generator area again",
+          "frame_start": 6624,
+          "frame_end": 7077,
+          "exit_counter_raw": 90,
+          "framebuffer_sha256": "064e5eb38b72dd8b5eca9bb4e3fd2267e8cc63d6fb90f6d107e101020eb2fd89",
+          "observation_sha256": "6be7bb548d9e65069c9a047d4dbe6ad118c595789ab3310282b6bc07cb2d86cb",
+          "nearest_screenshot": {
+            "path": "segments/079/run-96-079/screenshot-000037-f000006624.png",
+            "frame": 6624,
+            "distance_frames": 453,
+            "sha256": "18de0604700fa7328c7d809a409b95164119c1940b2b91c596ff847a568137c7"
+          }
+        },
+        {
+          "segment": 79,
+          "path": "segments/079/run-96-079/inputs.jsonl",
+          "line": 42,
+          "log_sha256": "a1cbd5633cb21d58d0bd379b94e0239d0513befdd976498999e76ab2338f52e0",
+          "reason": "Draw ascending rightward coin steps and return safely to P-switch",
+          "frame_start": 7147,
+          "frame_end": 7724,
+          "exit_counter_raw": 90,
+          "framebuffer_sha256": "c21b71878719ca682c0ef7c3fea9a2fc11e8a7c4eac7b71ed7e8757c07b29b84",
+          "observation_sha256": "437493295c93261970446090e5cb823d9f8256e6cddf028c37604a436d177d50",
+          "nearest_screenshot": {
+            "path": "segments/079/run-96-079/screenshot-000043-f000007724.png",
+            "frame": 7724,
+            "distance_frames": 0,
+            "sha256": "55a33a490f68b50afb45d496d920efa145fc7765be3b75ed3ff9e67e64ff33ce"
+          }
+        },
+        {
+          "segment": 79,
+          "path": "segments/079/run-96-079/inputs.jsonl",
+          "line": 45,
+          "log_sha256": "a1cbd5633cb21d58d0bd379b94e0239d0513befdd976498999e76ab2338f52e0",
+          "reason": "Activate P-switch to turn monotonic trail into staircase",
+          "frame_start": 7724,
+          "frame_end": 7785,
+          "exit_counter_raw": 90,
+          "framebuffer_sha256": "325da33f616b616af84b5824605bd283175043ce1c7d855427470c6396f1743e",
+          "observation_sha256": "32592c2d1a267eccd6a4cf64da9957114954dfee2347599327171eaddb24b3be",
+          "nearest_screenshot": {
+            "path": "segments/079/run-96-079/screenshot-000046-f000007785.png",
+            "frame": 7785,
+            "distance_frames": 0,
+            "sha256": "fe6d99ef5bc00e244559fcd1cfbd5f01efbc0a28169a549f72880f51f7a3ad3b"
+          }
+        },
+        {
+          "segment": 79,
+          "path": "segments/079/run-96-079/inputs.jsonl",
+          "line": 54,
+          "log_sha256": "a1cbd5633cb21d58d0bd379b94e0239d0513befdd976498999e76ab2338f52e0",
+          "reason": "Leap to second step and reveal hidden key high above room",
+          "frame_start": 7931,
+          "frame_end": 7995,
+          "exit_counter_raw": 90,
+          "framebuffer_sha256": "e1ea8ea2852381007adca60353e669747ccf3816aa2f615603bfee48e08264f2",
+          "observation_sha256": "d2ec034d9bc950a83d0e8323c8855e1f936d27f71bb501d70e6b5666be168a48",
+          "nearest_screenshot": {
+            "path": "segments/079/run-96-079/screenshot-000055-f000007995.png",
+            "frame": 7995,
+            "distance_frames": 0,
+            "sha256": "2b7c0b0b222729d7b999317f715007813056ef8a231a5ae79b2584687a8c6cb5"
+          }
+        },
+        {
+          "segment": 79,
+          "path": "segments/079/run-96-079/inputs.jsonl",
+          "line": 57,
+          "log_sha256": "a1cbd5633cb21d58d0bd379b94e0239d0513befdd976498999e76ab2338f52e0",
+          "reason": "Climb third step of own coin staircase",
+          "frame_start": 7995,
+          "frame_end": 8066,
+          "exit_counter_raw": 90,
+          "framebuffer_sha256": "64a66ab83468208808a52f5f849ce8fb4d497d9fe5d816ce2410ea8be750b9fa",
+          "observation_sha256": "6eafd0fdbe4776fc0ddfef83f965082b326d3331262b4bbc5133525f276f37db",
+          "nearest_screenshot": {
+            "path": "segments/079/run-96-079/screenshot-000058-f000008066.png",
+            "frame": 8066,
+            "distance_frames": 0,
+            "sha256": "b9aca305c88c11a7ac6d763286de3833698e4ddfc8afd7f981f821d0107ef393"
+          }
+        },
+        {
+          "segment": 79,
+          "path": "segments/079/run-96-079/inputs.jsonl",
+          "line": 61,
+          "log_sha256": "a1cbd5633cb21d58d0bd379b94e0239d0513befdd976498999e76ab2338f52e0",
+          "reason": "Leap to permanent high shelf, grab key and keep Y held toward keyhole",
+          "frame_start": 8066,
+          "frame_end": 8215,
+          "exit_counter_raw": 90,
+          "framebuffer_sha256": "7640892a78bcc42552784100a09bdab007f3be037ba7156d4d68e1507d6c9c6e",
+          "observation_sha256": "9f20177c8ee3e666860d249ae17f6026e23ca7cdd71474782893c7e3613b08a0",
+          "nearest_screenshot": {
+            "path": "segments/079/run-96-079/screenshot-000062-f000008215.png",
+            "frame": 8215,
+            "distance_frames": 0,
+            "sha256": "fe55607bb5d492d2f13cb88e4a6b162832f94b6d389d0562e1af707f30572e02"
+          }
+        },
+        {
+          "segment": 79,
+          "path": "segments/079/run-96-079/inputs.jsonl",
+          "line": 63,
+          "log_sha256": "a1cbd5633cb21d58d0bd379b94e0239d0513befdd976498999e76ab2338f52e0",
+          "reason": "Allow secret keyhole exit animation to finish natively",
+          "frame_start": 8215,
+          "frame_end": 9015,
+          "exit_counter_raw": 91,
+          "framebuffer_sha256": "57d10c714fd6e4d9c29b89ffc836deed0865f06a993613b14dfa1b6efed02359",
+          "observation_sha256": "aaf4e32715ef5e847eb891c8a20e8f25acd064d86327f6a6c74cbf9b8846a0c2",
+          "nearest_screenshot": {
+            "path": "segments/079/run-96-079/screenshot-000064-f000009015.png",
+            "frame": 9015,
+            "distance_frames": 0,
+            "sha256": "97196d22613b9978646971583b2be8d8f70561ad607166d7a85da23a1627f9a9"
+          }
+        },
+        {
+          "segment": 79,
+          "path": "segments/079/run-96-079/inputs.jsonl",
+          "line": 65,
+          "log_sha256": "a1cbd5633cb21d58d0bd379b94e0239d0513befdd976498999e76ab2338f52e0",
+          "reason": "Accept native Continue and Save after solving Valley Ghost House secret",
+          "frame_start": 9015,
+          "frame_end": 9177,
+          "exit_counter_raw": 91,
+          "framebuffer_sha256": "933e2ad505e5b93c38b0499183ead5331b630693906dc393a51845f7f349d7da",
+          "observation_sha256": "017cbfeb15f80ba9a792a9fbeb49baba15c3560b809b266a52022431f651e438",
+          "nearest_screenshot": {
+            "path": "segments/079/run-96-079/screenshot-000066-f000009177.png",
+            "frame": 9177,
+            "distance_frames": 0,
+            "sha256": "011c3ccb9d00a5e35ee44cb2bb43adf84fceb04acd1760b11751f88ea8e5ff57"
+          }
+        }
+      ],
+      "related_walkthrough_seed": "AW-06",
+      "transfer_hypothesis": "When the agent can change geometry, plan reachability before construction; failed design is a separate cause from failed traversal.",
+      "transfer_status": "untested across games"
+    },
+    {
+      "id": "AL-17",
+      "game_object": "In-game time",
+      "recorded_expression": "high-time route",
+      "classification": "explicit contemporaneous log wording",
+      "quote_source": {
+        "path": "segments/075/run-96-075/inputs.jsonl",
+        "line": 41,
+        "source_sha256": "72a84b6e339039933c7afde02070de3499e4deb8000a153836773cab565c0a40",
+        "kind": "contemporaneous recorded reason",
+        "quote": "Enter pipe on new high-time route"
+      },
+      "context": "Waited to get flooded room (no new exit), then tried speed after game hint; 258 on clock at second pipe yielded key, native 89. Not a claim that only time decides all room variants.",
+      "action_refs": [
+        {
+          "segment": 74,
+          "path": "segments/074/run-96-074/inputs.jsonl",
+          "line": 78,
+          "log_sha256": "e090cf37b456a31f1876d6c0d1fb7f5b35d2b97e5d4e2bb7de2de11ec839c6e1",
+          "reason": "Dismiss native hint and plan to test remaining time",
+          "frame_start": 20637,
+          "frame_end": 20689,
+          "exit_counter_raw": 88,
+          "framebuffer_sha256": "27ba143b683bfb85e90b8ecc3d8e2e6e3125b380624eb44a0d9cb2217566eaf5",
+          "observation_sha256": "e1d72e804f764f41581fbceb0c8b638578ce93c39fc8121053a181a1c217bb51",
+          "nearest_screenshot": {
+            "path": "segments/074/run-96-074/screenshot-000079-f000020689.png",
+            "frame": 20689,
+            "distance_frames": 0,
+            "sha256": "c880ddcab7817da798e7afd08135502c9db73181cefa72504245adf08ca919bf"
+          }
+        },
+        {
+          "segment": 74,
+          "path": "segments/074/run-96-074/inputs.jsonl",
+          "line": 128,
+          "log_sha256": "e090cf37b456a31f1876d6c0d1fb7f5b35d2b97e5d4e2bb7de2de11ec839c6e1",
+          "reason": "Choose lower-time alternate room based on native hint and isolated tests",
+          "frame_start": 22686,
+          "frame_end": 23226,
+          "exit_counter_raw": 88,
+          "framebuffer_sha256": "8eff8c3314ad71a82fe50c56022b81b1eb00c74fea07d51f5e436b8eec5c83c5",
+          "observation_sha256": "f3c47932c999719f306fa19b65e113d52a087b859e45ccbd488c8e0953c44854",
+          "nearest_screenshot": {
+            "path": "segments/074/run-96-074/screenshot-000129-f000023226.png",
+            "frame": 23226,
+            "distance_frames": 0,
+            "sha256": "2f0d27c42b33993fc8ba6f521c6bbb08be746f898dc356b76d95f6bdf005ec53"
+          }
+        },
+        {
+          "segment": 75,
+          "path": "segments/075/run-96-075/inputs.jsonl",
+          "line": 32,
+          "log_sha256": "72a84b6e339039933c7afde02070de3499e4deb8000a153836773cab565c0a40",
+          "reason": "Enter first pipe at high remaining time",
+          "frame_start": 11735,
+          "frame_end": 11980,
+          "exit_counter_raw": 88,
+          "framebuffer_sha256": "4a3135d1f0e23e3657fb38715e7475f6a126cf7c2b40750d33fbdf8837be1305",
+          "observation_sha256": "f616cea8287e87127bb40a6622649f5212bfb878160777ca7592b428148e5ade",
+          "nearest_screenshot": {
+            "path": "segments/075/run-96-075/screenshot-000033-f000011980.png",
+            "frame": 11980,
+            "distance_frames": 0,
+            "sha256": "31933a2e52e5696492cbcd9e14ddd9ce684c10f42e16eaac8719f89c6dc2c270"
+          }
+        },
+        {
+          "segment": 75,
+          "path": "segments/075/run-96-075/inputs.jsonl",
+          "line": 38,
+          "log_sha256": "72a84b6e339039933c7afde02070de3499e4deb8000a153836773cab565c0a40",
+          "reason": "Fly across the entire slope room using timed cape pulses",
+          "frame_start": 12130,
+          "frame_end": 12545,
+          "exit_counter_raw": 88,
+          "framebuffer_sha256": "88400939a6564e419c84b01f35210aa9b614c4aaef911923465ed5e58b42260f",
+          "observation_sha256": "3f9274d9d203ef77b0d7b98abe23fa14526c71f266042e40ddfd58ca1e402edf",
+          "nearest_screenshot": {
+            "path": "segments/075/run-96-075/screenshot-000039-f000012545.png",
+            "frame": 12545,
+            "distance_frames": 0,
+            "sha256": "ae83c695553dee09a6ba6bd1452d668cea8dec65e99afa48e640be9817459ea4"
+          }
+        },
+        {
+          "segment": 75,
+          "path": "segments/075/run-96-075/inputs.jsonl",
+          "line": 41,
+          "log_sha256": "72a84b6e339039933c7afde02070de3499e4deb8000a153836773cab565c0a40",
+          "reason": "Enter pipe on new high-time route",
+          "frame_start": 12545,
+          "frame_end": 12755,
+          "exit_counter_raw": 88,
+          "framebuffer_sha256": "663162c7bb4d160bba77e16efe63aa78a6e62a182da83f2ca41cd1f7ac1a79ea",
+          "observation_sha256": "4cfaffeac9b306e11e3d764a53ee2b4fe60c1e8801ec74b368007d4b6f208b31",
+          "nearest_screenshot": {
+            "path": "segments/075/run-96-075/screenshot-000042-f000012755.png",
+            "frame": 12755,
+            "distance_frames": 0,
+            "sha256": "9d9cba1a475a6d0b7bdf70f8bd23b73f192b554c88e73bcba90c264e47ad3bf6"
+          }
+        },
+        {
+          "segment": 75,
+          "path": "segments/075/run-96-075/inputs.jsonl",
+          "line": 43,
+          "log_sha256": "72a84b6e339039933c7afde02070de3499e4deb8000a153836773cab565c0a40",
+          "reason": "Observe unfamiliar room after pipe transition",
+          "frame_start": 12755,
+          "frame_end": 12775,
+          "exit_counter_raw": 88,
+          "framebuffer_sha256": "9d5574c51bd588036d414888c851624a661ca7843840db3660ca71553cb2bad2",
+          "observation_sha256": "1e477552f7ad4615a4bdc87632b1656a36bacc5181ac35688dd86982bd1876bb",
+          "nearest_screenshot": {
+            "path": "segments/075/run-96-075/screenshot-000044-f000012775.png",
+            "frame": 12775,
+            "distance_frames": 0,
+            "sha256": "3bccdf9360f7561ff5d2145e18199b44c8614388d99c7e9d00a3f864ed9467fc"
+          }
+        },
+        {
+          "segment": 75,
+          "path": "segments/075/run-96-075/inputs.jsonl",
+          "line": 46,
+          "log_sha256": "72a84b6e339039933c7afde02070de3499e4deb8000a153836773cab565c0a40",
+          "reason": "Fly past pitchers toward the newly discovered key",
+          "frame_start": 12775,
+          "frame_end": 12990,
+          "exit_counter_raw": 88,
+          "framebuffer_sha256": "5fef18283eda47a579ffa130fed1bf9d36bc97bf43a272364416d44ab7632bb3",
+          "observation_sha256": "9a74baf4ab027a973dc2eda53bcb14828ea7c6318fe2d84fb4abb90a0850cbe5",
+          "nearest_screenshot": {
+            "path": "segments/075/run-96-075/screenshot-000047-f000012990.png",
+            "frame": 12990,
+            "distance_frames": 0,
+            "sha256": "3c108ef373786c90659430068474ef2d6585ec4d75cbabf8c507501bcffe8892"
+          }
+        },
+        {
+          "segment": 75,
+          "path": "segments/075/run-96-075/inputs.jsonl",
+          "line": 57,
+          "log_sha256": "72a84b6e339039933c7afde02070de3499e4deb8000a153836773cab565c0a40",
+          "reason": "Allow secret keyhole exit to complete",
+          "frame_start": 13185,
+          "frame_end": 13685,
+          "exit_counter_raw": 89,
+          "framebuffer_sha256": "c13b9c7260b9d3097f9b0ab8df76f2facc78c0210f407742beb01d89a22ec924",
+          "observation_sha256": "42484e2d9c8ff72b7eec32f2c86a24b98251261cdbb4331341a00da3f4aa5fb8",
+          "nearest_screenshot": {
+            "path": "segments/075/run-96-075/screenshot-000058-f000013685.png",
+            "frame": 13685,
+            "distance_frames": 0,
+            "sha256": "67990f3b97d3d7c5cc0688635033b98467ed975bcd45775a3c4f2a25c16a4495"
+          }
+        },
+        {
+          "segment": 75,
+          "path": "segments/075/run-96-075/inputs.jsonl",
+          "line": 112,
+          "log_sha256": "72a84b6e339039933c7afde02070de3499e4deb8000a153836773cab565c0a40",
+          "reason": "Select Continue and Save natively",
+          "frame_start": 25789,
+          "frame_end": 25951,
+          "exit_counter_raw": 89,
+          "framebuffer_sha256": "a716461267fd30c9e53dde8be432864874efdf0c4687db28acae0238819d6616",
+          "observation_sha256": "42deb22cc4b905fcdf4cf1bad85b113c02496d4b60cf7358bb2f1b4f346d18c1",
+          "nearest_screenshot": {
+            "path": "segments/075/run-96-075/screenshot-000111-f000025789.png",
+            "frame": 25789,
+            "distance_frames": 162,
+            "sha256": "1131ee406c6108930d3e51f622b21b9e571dafc06785d3daf856c32d04541e5f"
+          }
+        }
+      ],
+      "related_walkthrough_seed": "Not a distinct seed case",
+      "transfer_hypothesis": "A timer can be a state-selecting input rather than merely a deadline; vary it explicitly, after evidence that it changes transitions.",
+      "transfer_status": "untested across games"
+    },
+    {
+      "id": "AL-18",
+      "game_object": "Blue Yoshi tongue",
+      "recorded_expression": "extract hidden key through cement",
+      "classification": "explicit contemporaneous log wording",
+      "quote_source": {
+        "path": "segments/090/run-96-090/inputs.jsonl",
+        "line": 70,
+        "source_sha256": "1b2230ec6eeac38cdd92753b1bd8380663ff316c4c41836ccc1d901ea47e6dc0",
+        "kind": "contemporaneous recorded reason",
+        "quote": "Use blue Yoshi tongue to extract hidden key through cement"
+      },
+      "context": "Blue Yoshi and cape combined above vine; first attempt lost Yoshi. Second preserved Yoshi at cost of cape, tongue acquired sealed key, native 94.",
+      "action_refs": [
+        {
+          "segment": 89,
+          "path": "segments/089/run-96-089/inputs.jsonl",
+          "line": 10,
+          "log_sha256": "0e483340f8132cd7c4e485f0e1f83d033fcb6c036f85a26cab078207f7082c6b",
+          "reason": "Feed baby the falling star while retaining Mario's cape",
+          "frame_start": 12088,
+          "frame_end": 12191,
+          "exit_counter_raw": 93,
+          "framebuffer_sha256": "1d22483de44beddcd89b531ef451c1be8cae635414bd4a58d4e1b450dcf6672b",
+          "observation_sha256": "c040654b0f3ef0a9c2af2148b0772b826085620b049792144bc0179f98f62f10",
+          "nearest_screenshot": {
+            "path": "segments/089/run-96-089/screenshot-000013-f000012354.png",
+            "frame": 12354,
+            "distance_frames": 163,
+            "sha256": "664b2144ed58352b72e263de95f3963f44a0f942bed23528479f3bc111a5a31d"
+          }
+        },
+        {
+          "segment": 89,
+          "path": "segments/089/run-96-089/inputs.jsonl",
+          "line": 12,
+          "log_sha256": "0e483340f8132cd7c4e485f0e1f83d033fcb6c036f85a26cab078207f7082c6b",
+          "reason": "Mount blue Yoshi while still wearing cape",
+          "frame_start": 12191,
+          "frame_end": 12354,
+          "exit_counter_raw": 93,
+          "framebuffer_sha256": "7a5110fa08e1428dab520fcb3d11d8ab864fec6f1cbd30b0a35ee05199acf169",
+          "observation_sha256": "7bc55873e8884a742e3b4d938990269f6257b0152b9d4b5c6dca78bbff585867",
+          "nearest_screenshot": {
+            "path": "segments/089/run-96-089/screenshot-000013-f000012354.png",
+            "frame": 12354,
+            "distance_frames": 0,
+            "sha256": "664b2144ed58352b72e263de95f3963f44a0f942bed23528479f3bc111a5a31d"
+          }
+        },
+        {
+          "segment": 89,
+          "path": "segments/089/run-96-089/inputs.jsonl",
+          "line": 31,
+          "log_sha256": "0e483340f8132cd7c4e485f0e1f83d033fcb6c036f85a26cab078207f7082c6b",
+          "reason": "Catch red Koopa shell and take off with blue Yoshi while retaining cape",
+          "frame_start": 18585,
+          "frame_end": 18674,
+          "exit_counter_raw": 93,
+          "framebuffer_sha256": "11838b7d3da3fe32f9946f4762a62e0a89f43d60ca6317f07a699ca429129906",
+          "observation_sha256": "c2933ab6b587473d838beeec70b12f1b84681882854b81f082197c6447b51d4d",
+          "nearest_screenshot": {
+            "path": "segments/089/run-96-089/screenshot-000035-f000019164.png",
+            "frame": 19164,
+            "distance_frames": 490,
+            "sha256": "1ed688eda6ee872d649e42d0d110a68a297ababb7e275ed23f2cabc3fdfb6e53"
+          }
+        },
+        {
+          "segment": 89,
+          "path": "segments/089/run-96-089/inputs.jsonl",
+          "line": 32,
+          "log_sha256": "0e483340f8132cd7c4e485f0e1f83d033fcb6c036f85a26cab078207f7082c6b",
+          "reason": "Flap above cave and vine wall with both cape and blue Yoshi",
+          "frame_start": 18674,
+          "frame_end": 18982,
+          "exit_counter_raw": 93,
+          "framebuffer_sha256": "520e9a694b35bd98a1df50b1d6b82f835b1b5c4b8dd4259764ce635133a733a3",
+          "observation_sha256": "406d246bb49111449708874b20bb33e15935bd248b97862cc41037b87f6a5180",
+          "nearest_screenshot": {
+            "path": "segments/089/run-96-089/screenshot-000035-f000019164.png",
+            "frame": 19164,
+            "distance_frames": 182,
+            "sha256": "1ed688eda6ee872d649e42d0d110a68a297ababb7e275ed23f2cabc3fdfb6e53"
+          }
+        },
+        {
+          "segment": 90,
+          "path": "segments/090/run-96-090/inputs.jsonl",
+          "line": 25,
+          "log_sha256": "1b2230ec6eeac38cdd92753b1bd8380663ff316c4c41836ccc1d901ea47e6dc0",
+          "reason": "Remount before sinking and escape east corridor",
+          "frame_start": 19666,
+          "frame_end": 19786,
+          "exit_counter_raw": 93,
+          "framebuffer_sha256": "9382929b74988d4ca7b9995d91c38fe2328e3d0e6ae01bbdd9764f48b2d4b915",
+          "observation_sha256": "516b08360b3b4969aeba920100c8b56fc6ce3f9cbc4326bdf883bcacb02db1da",
+          "nearest_screenshot": {
+            "path": "segments/090/run-96-090/screenshot-000026-f000019786.png",
+            "frame": 19786,
+            "distance_frames": 0,
+            "sha256": "1f424ece5b2ba456c3bfcb378b39fcb1090f7c24796ebe62fb90c24115fefde3"
+          }
+        },
+        {
+          "segment": 90,
+          "path": "segments/090/run-96-090/inputs.jsonl",
+          "line": 64,
+          "log_sha256": "1b2230ec6eeac38cdd92753b1bd8380663ff316c4c41836ccc1d901ea47e6dc0",
+          "reason": "Sacrifice cape to dismount before projectile, preserve Yoshi, remount in spring bounce",
+          "frame_start": 21349,
+          "frame_end": 21475,
+          "exit_counter_raw": 93,
+          "framebuffer_sha256": "c8f93ce73712a1031729c4c50fe9cabfe7c5b1eb31c8c75b944c8eb1af26d1fb",
+          "observation_sha256": "dfb0eef0618a287d8a097f30bda5598773b75a8477164753951f409aec9198e3",
+          "nearest_screenshot": {
+            "path": "segments/090/run-96-090/screenshot-000075-f000021879.png",
+            "frame": 21879,
+            "distance_frames": 404,
+            "sha256": "be952ac3c95160c6796573bb8121ce56703e35697ff29a00de5a206f157e10e8"
+          }
+        },
+        {
+          "segment": 90,
+          "path": "segments/090/run-96-090/inputs.jsonl",
+          "line": 66,
+          "log_sha256": "1b2230ec6eeac38cdd92753b1bd8380663ff316c4c41836ccc1d901ea47e6dc0",
+          "reason": "Use spring momentum to reach upper bank with Yoshi intact",
+          "frame_start": 21475,
+          "frame_end": 21558,
+          "exit_counter_raw": 93,
+          "framebuffer_sha256": "a0b78414c6d2f30335de59790a2e93323defe6b3a507f833e5694f9da5794806",
+          "observation_sha256": "9f97a611da7e940b20559a1e54fba02dfde08b82cc8a371e58615050e6109460",
+          "nearest_screenshot": {
+            "path": "segments/090/run-96-090/screenshot-000075-f000021879.png",
+            "frame": 21879,
+            "distance_frames": 321,
+            "sha256": "be952ac3c95160c6796573bb8121ce56703e35697ff29a00de5a206f157e10e8"
+          }
+        },
+        {
+          "segment": 90,
+          "path": "segments/090/run-96-090/inputs.jsonl",
+          "line": 68,
+          "log_sha256": "1b2230ec6eeac38cdd92753b1bd8380663ff316c4c41836ccc1d901ea47e6dc0",
+          "reason": "Cross final Chuck and reach sealed key chamber with Yoshi",
+          "frame_start": 21558,
+          "frame_end": 21640,
+          "exit_counter_raw": 93,
+          "framebuffer_sha256": "5c4f63123424f28784b298216d2324ee070cf34338679a9cc83a847673b73103",
+          "observation_sha256": "b3169655913d2b34ffffa1bca8c3d311767721456db25413d65d92b1e022a12e",
+          "nearest_screenshot": {
+            "path": "segments/090/run-96-090/screenshot-000075-f000021879.png",
+            "frame": 21879,
+            "distance_frames": 239,
+            "sha256": "be952ac3c95160c6796573bb8121ce56703e35697ff29a00de5a206f157e10e8"
+          }
+        },
+        {
+          "segment": 90,
+          "path": "segments/090/run-96-090/inputs.jsonl",
+          "line": 70,
+          "log_sha256": "1b2230ec6eeac38cdd92753b1bd8380663ff316c4c41836ccc1d901ea47e6dc0",
+          "reason": "Use blue Yoshi tongue to extract hidden key through cement",
+          "frame_start": 21640,
+          "frame_end": 21680,
+          "exit_counter_raw": 93,
+          "framebuffer_sha256": "df9f610fd6ecddea1f0197b68af631074473dc3b3bfaffed8e57daa5d3eb84c6",
+          "observation_sha256": "23149174b978aade58599551a9e5f530d79f3434bd2e47df1317d1191fef811d",
+          "nearest_screenshot": {
+            "path": "segments/090/run-96-090/screenshot-000075-f000021879.png",
+            "frame": 21879,
+            "distance_frames": 199,
+            "sha256": "be952ac3c95160c6796573bb8121ce56703e35697ff29a00de5a206f157e10e8"
+          }
+        },
+        {
+          "segment": 90,
+          "path": "segments/090/run-96-090/inputs.jsonl",
+          "line": 72,
+          "log_sha256": "1b2230ec6eeac38cdd92753b1bd8380663ff316c4c41836ccc1d901ea47e6dc0",
+          "reason": "Jump atop the key chamber while keeping key in Yoshi mouth",
+          "frame_start": 21680,
+          "frame_end": 21798,
+          "exit_counter_raw": 93,
+          "framebuffer_sha256": "6a88d1c5b7b26a7f994dfea16389e81b0aae453dca0666a3854dfbc00b93f1a2",
+          "observation_sha256": "5ca6cffad6b4d8173679e731ec8d1ce8d03662f843f47233158606c6ed3fd9d0",
+          "nearest_screenshot": {
+            "path": "segments/090/run-96-090/screenshot-000075-f000021879.png",
+            "frame": 21879,
+            "distance_frames": 81,
+            "sha256": "be952ac3c95160c6796573bb8121ce56703e35697ff29a00de5a206f157e10e8"
+          }
+        },
+        {
+          "segment": 90,
+          "path": "segments/090/run-96-090/inputs.jsonl",
+          "line": 74,
+          "log_sha256": "1b2230ec6eeac38cdd92753b1bd8380663ff316c4c41836ccc1d901ea47e6dc0",
+          "reason": "Release the key at the keyhole",
+          "frame_start": 21798,
+          "frame_end": 21879,
+          "exit_counter_raw": null,
+          "framebuffer_sha256": "24d9f70b4dcf5958f3e904e5c1f4639cc95ee9500a598daa261bbc5ba0c2d89b",
+          "observation_sha256": "f2a37b9687f2a176e91453ef3fb7ae3971072db7619d4b977f2f2cdb91a9a53d",
+          "nearest_screenshot": {
+            "path": "segments/090/run-96-090/screenshot-000075-f000021879.png",
+            "frame": 21879,
+            "distance_frames": 0,
+            "sha256": "be952ac3c95160c6796573bb8121ce56703e35697ff29a00de5a206f157e10e8"
+          }
+        },
+        {
+          "segment": 90,
+          "path": "segments/090/run-96-090/inputs.jsonl",
+          "line": 87,
+          "log_sha256": "1b2230ec6eeac38cdd92753b1bd8380663ff316c4c41836ccc1d901ea47e6dc0",
+          "reason": "Accept native Continue and Save at 94 exits",
+          "frame_start": 26291,
+          "frame_end": 26453,
+          "exit_counter_raw": 94,
+          "framebuffer_sha256": "085d184c03d6f59eebb15e56e0cdb33d651ae7559d75698657c7da0794be196a",
+          "observation_sha256": "70771474abfbd9d544a7ad17b93fceac76d93e0a9955c88a50fc34f7ef17ed33",
+          "nearest_screenshot": {
+            "path": "segments/090/run-96-090/screenshot-000075-f000021879.png",
+            "frame": 21879,
+            "distance_frames": 4574,
+            "sha256": "be952ac3c95160c6796573bb8121ce56703e35697ff29a00de5a206f157e10e8"
+          }
+        }
+      ],
+      "related_walkthrough_seed": "AW-07",
+      "transfer_hypothesis": "Companion abilities can extend interaction range and complement another ability; preserve needed capability even at cost of redundant equipment.",
+      "transfer_status": "untested across games"
+    },
+    {
+      "id": "AL-19",
+      "game_object": "Rising floor / ceiling",
+      "recorded_expression": "ride rising floor then reverse onto ceiling",
+      "classification": "explicit contemporaneous log wording",
+      "quote_source": {
+        "path": "segments/083/run-96-083/inputs.jsonl",
+        "line": 59,
+        "source_sha256": "1c979a3f249ea1f243e5569b85be4f2773e2cc064587d36e28774da36491988d",
+        "kind": "contemporaneous recorded reason",
+        "quote": "Ride rising floor then reverse onto ceiling, validated alternate phase"
+      },
+      "context": "Used rising floor to reach above level geometry, reversed left rather than right, key in hidden chamber; native 92.",
+      "action_refs": [
+        {
+          "segment": 83,
+          "path": "segments/083/run-96-083/inputs.jsonl",
+          "line": 39,
+          "log_sha256": "1c979a3f249ea1f243e5569b85be4f2773e2cc064587d36e28774da36491988d",
+          "reason": "Wait for moving platform to lift small Mario, then cross onto floor",
+          "frame_start": 20518,
+          "frame_end": 20860,
+          "exit_counter_raw": 91,
+          "framebuffer_sha256": "2db7bc0d3c85c2999debdf67ff055f8922cd244cffdb9669395849dcf4b58fb4",
+          "observation_sha256": "1e443990df1797d2afc98dd606e5616b802870eff76c0d1f28410e25fa0edf73",
+          "nearest_screenshot": null
+        },
+        {
+          "segment": 83,
+          "path": "segments/083/run-96-083/inputs.jsonl",
+          "line": 59,
+          "log_sha256": "1c979a3f249ea1f243e5569b85be4f2773e2cc064587d36e28774da36491988d",
+          "reason": "Ride rising floor then reverse onto ceiling, validated alternate phase",
+          "frame_start": 25672,
+          "frame_end": 25941,
+          "exit_counter_raw": 91,
+          "framebuffer_sha256": "0409b753e54eeed50f6f0e6e5b4c4b1e65e76a9841139be171e19e21dcb475b9",
+          "observation_sha256": "c1420c8f3fc8d053c80c383403d68ab108613a3c564f334d490cbf2fb834553d",
+          "nearest_screenshot": null
+        },
+        {
+          "segment": 83,
+          "path": "segments/083/run-96-083/inputs.jsonl",
+          "line": 61,
+          "log_sha256": "1c979a3f249ea1f243e5569b85be4f2773e2cc064587d36e28774da36491988d",
+          "reason": "Jump left onto higher ceiling toward unobserved route",
+          "frame_start": 25941,
+          "frame_end": 26038,
+          "exit_counter_raw": 91,
+          "framebuffer_sha256": "609a214da0551897ba3ca52bb14cefdc7c0495a6ab2f37df8819f6b06ab3b92a",
+          "observation_sha256": "85ef424ac10a0aadb3423a56b7c62e658463339dfbc041aedf5a309744df1e38",
+          "nearest_screenshot": null
+        },
+        {
+          "segment": 83,
+          "path": "segments/083/run-96-083/inputs.jsonl",
+          "line": 67,
+          "log_sha256": "1c979a3f249ea1f243e5569b85be4f2773e2cc064587d36e28774da36491988d",
+          "reason": "Return to already-cleared Valley Ghost House to save 92 natively",
+          "frame_start": 26695,
+          "frame_end": 27181,
+          "exit_counter_raw": 92,
+          "framebuffer_sha256": "c9def05e77ed1acd558e08a93cee409041d35ba2c001de1179760a83a0745661",
+          "observation_sha256": "5479642e63c33c06fa3ff71279e7df6a48e6270db1ab0e5f45fd75dcb60edcbb",
+          "nearest_screenshot": null
+        },
+        {
+          "segment": 83,
+          "path": "segments/083/run-96-083/inputs.jsonl",
+          "line": 85,
+          "log_sha256": "1c979a3f249ea1f243e5569b85be4f2773e2cc064587d36e28774da36491988d",
+          "reason": "Repeat own verified VGH secret route as small Mario to save new Valley 2 exit; stage 4",
+          "frame_start": 36336,
+          "frame_end": 36498,
+          "exit_counter_raw": 92,
+          "framebuffer_sha256": "56736deaa6f7da6a3a60949e3ba2c8076f56e2de250381907a35416c9e507b79",
+          "observation_sha256": "4c4a296607cb7dc230fe0032788cdaf037558d72bbff88628c8301a651902b40",
+          "nearest_screenshot": null
+        }
+      ],
+      "related_walkthrough_seed": "Not a distinct seed case",
+      "transfer_hypothesis": "A moving hazard can provide temporary elevation; route via the space made reachable by it, not simply through intended corridor.",
+      "transfer_status": "untested across games"
+    },
+    {
+      "id": "AL-20",
+      "game_object": "Damage / invulnerability",
+      "recorded_expression": "post-damage invulnerability",
+      "classification": "explicit functional log wording",
+      "quote_source": {
+        "path": "segments/003/run-96-003/inputs.jsonl",
+        "line": 70,
+        "source_sha256": "91f13db47166a8621a329c3e580b8794f53b06f8abb6fbd0a4ad6610c583ed7b",
+        "kind": "contemporaneous recorded reason",
+        "quote": "Use post-damage invulnerability for jump from flying platform to raised floor; isolated candidate 12"
+      },
+      "context": "DP4 used short invulnerability after damage; Valley4 accepted shrink then moved to next platform. Not a claim that damage was always deliberately sought.",
+      "action_refs": [
+        {
+          "segment": 3,
+          "path": "segments/003/run-96-003/inputs.jsonl",
+          "line": 70,
+          "log_sha256": "91f13db47166a8621a329c3e580b8794f53b06f8abb6fbd0a4ad6610c583ed7b",
+          "reason": "Use post-damage invulnerability for jump from flying platform to raised floor; isolated candidate 12",
+          "frame_start": 3812,
+          "frame_end": 3895,
+          "exit_counter_raw": 8,
+          "framebuffer_sha256": "5d626e6c05e2feb8b743e96227716a5b4d00526829922641ecf6ac3fce0761ca",
+          "observation_sha256": "9117cfa777f497173fa6180629e9a8d1529a9bb5571e37fd36e650a8b99459cc",
+          "nearest_screenshot": {
+            "path": "segments/003/run-96-003/screenshot-000014-f000001754.png",
+            "frame": 1754,
+            "distance_frames": 2141,
+            "sha256": "b9dfcde8b829506e4a6d65fb1e8bd2c15f8df274f64ba8a389ba6a2ef733f774"
+          }
+        },
+        {
+          "segment": 53,
+          "path": "segments/053/run-96-053/inputs.jsonl",
+          "line": 56,
+          "log_sha256": "ca602c77ff9647e1430c6163a94c9c87ed15c1047a303d10af174507a4111f74",
+          "reason": "Fish contact unavoidable; accept shrink, continue left",
+          "frame_start": 2558,
+          "frame_end": 2588,
+          "exit_counter_raw": 64,
+          "framebuffer_sha256": "369f036dcdc3f123f02c95bf624cf53afa10132a2148d7f477576a6a0f2fd24e",
+          "observation_sha256": "4cdc576bee3cf68ea262639c15d060d5765f274ca9b3a2bdfdfbefa05100bda7",
+          "nearest_screenshot": {
+            "path": "segments/053/run-96-053/screenshot-000057-f000002588.png",
+            "frame": 2588,
+            "distance_frames": 0,
+            "sha256": "78bd79dc510b4d00feab4bed32319457de7ac468164dd766e5e0a7564423f3a7"
+          }
+        },
+        {
+          "segment": 53,
+          "path": "segments/053/run-96-053/inputs.jsonl",
+          "line": 59,
+          "log_sha256": "ca602c77ff9647e1430c6163a94c9c87ed15c1047a303d10af174507a4111f74",
+          "reason": "Use brief invulnerability to reach next safe platform",
+          "frame_start": 2588,
+          "frame_end": 2671,
+          "exit_counter_raw": 64,
+          "framebuffer_sha256": "447def9898d7f3b5a1e9dee79bf997e60c61696febccb7f2985097de6f360e5e",
+          "observation_sha256": "25aead3ef0f0362e0822fd153753c30aaadca56c89b3c818840e168307e13b11",
+          "nearest_screenshot": {
+            "path": "segments/053/run-96-053/screenshot-000060-f000002671.png",
+            "frame": 2671,
+            "distance_frames": 0,
+            "sha256": "1ba15ecbc1e2cfd2d7d6bb086a9d29d5249ac74457090ca041c903cdd88b9022"
+          }
+        }
+      ],
+      "related_walkthrough_seed": "Related AW-07 tradeoff; not a separate case",
+      "transfer_hypothesis": "A survivable hit can expose a brief protected transition; account for its cost, duration and downstream state.",
+      "transfer_status": "untested across games"
+    },
+    {
+      "id": "AL-21",
+      "game_object": "Football Chucks",
+      "recorded_expression": "stepping stones in the sky",
+      "classification": "explicit commentary metaphor",
+      "quote_source": {
+        "path": "segments/065/commentary-segment065.txt",
+        "line": 1,
+        "source_sha256": "5a27a063038aab2aa9d098ac244c405246a892796a81e9991ec792c93c5f0b61",
+        "kind": "retrospective commentary",
+        "quote": "Instead I tried to use the football-playing Chucks as stepping stones in the sky."
+      },
+      "context": "Two bounces gained altitude but final landing failed; no exit in 065. Later Tubular clear in 071 used a revised strategy, including a safe question-block landing. This is a recorded failed use, not a successful clear.",
+      "action_refs": [
+        {
+          "segment": 65,
+          "path": "segments/065/run-96-065/inputs.jsonl",
+          "line": 36,
+          "log_sha256": "4baca4cc48c733d7b35962dd7408d5abb6049cc8effe7b872f7d58938c32dbe8",
+          "reason": "Let balloon expire and bounce with held jump over the first football Chuck",
+          "frame_start": 7267,
+          "frame_end": 7347,
+          "exit_counter_raw": 75,
+          "framebuffer_sha256": "da4623cfe820584f8a15f561a626fcdb7a74f62c1fbafe752f3ec880cd05960d",
+          "observation_sha256": "3c3ef84ecfa119d1f45a28ea2d9dab6e5632d7169ca88181799a509d906339ca",
+          "nearest_screenshot": {
+            "path": "segments/065/run-96-065/screenshot-000037-f000007347.png",
+            "frame": 7347,
+            "distance_frames": 0,
+            "sha256": "1fc3ce8bb25972ef4be15b0e47092587e51a68c72e19f801fcf82158f5ff0fe4"
+          }
+        },
+        {
+          "segment": 65,
+          "path": "segments/065/run-96-065/inputs.jsonl",
+          "line": 40,
+          "log_sha256": "4baca4cc48c733d7b35962dd7408d5abb6049cc8effe7b872f7d58938c32dbe8",
+          "reason": "Earlier acceleration after first Chuck bounce makes the higher second Chuck reachable; apply verified isolated sequence",
+          "frame_start": 7347,
+          "frame_end": 7428,
+          "exit_counter_raw": 75,
+          "framebuffer_sha256": "ddcc39bedd20a2960b5eaedcccf61352c857cd68f528163e7b891a1ab8cd507b",
+          "observation_sha256": "095539ccdc23b13859b91507e5339bb8305d588ad6976c27f7aa2903e439bf73",
+          "nearest_screenshot": {
+            "path": "segments/065/run-96-065/screenshot-000041-f000007428.png",
+            "frame": 7428,
+            "distance_frames": 0,
+            "sha256": "df00458f6a918df4107abf6593f757fa22e107f75bfaeda53648c54bba90360e"
+          }
+        },
+        {
+          "segment": 65,
+          "path": "segments/065/run-96-065/inputs.jsonl",
+          "line": 48,
+          "log_sha256": "4baca4cc48c733d7b35962dd7408d5abb6049cc8effe7b872f7d58938c32dbe8",
+          "reason": "Attempt final crossing after plant swing; genuine fall if landing too low",
+          "frame_start": 7523,
+          "frame_end": 8083,
+          "exit_counter_raw": 75,
+          "framebuffer_sha256": "6001f7b4d69170b605883186f855fb4346184b56db2f50420f6198e908314544",
+          "observation_sha256": "963de68ae28f2f94ef848e8f1d91d72374e6fd0f1b2f425f939ef9a6d5596453",
+          "nearest_screenshot": {
+            "path": "segments/065/run-96-065/screenshot-000049-f000008083.png",
+            "frame": 8083,
+            "distance_frames": 0,
+            "sha256": "32a00eadf66c9f5b53d758cf5a5c367cc12826cb03f240659624e7b8c4cab256"
+          }
+        },
+        {
+          "segment": 65,
+          "path": "segments/065/run-96-065/inputs.jsonl",
+          "line": 60,
+          "log_sha256": "4baca4cc48c733d7b35962dd7408d5abb6049cc8effe7b872f7d58938c32dbe8",
+          "reason": "Reproduce two verified Chuck bounces, timing checked from same route",
+          "frame_start": 16192,
+          "frame_end": 16353,
+          "exit_counter_raw": 75,
+          "framebuffer_sha256": "855f1db565e631f0fc4ff6b5d569c4fb7d080ca8e2e4b21a00520d2d58ab6283",
+          "observation_sha256": "dfa2edfe69126ec10f821fbf6d44d4b5d3eee783262e48b56332c51a6539dccf",
+          "nearest_screenshot": {
+            "path": "segments/065/run-96-065/screenshot-000061-f000016353.png",
+            "frame": 16353,
+            "distance_frames": 0,
+            "sha256": "925fbd1752d68979f81bba441fe834a773ff8490b6f5a0dd8af0102aac70838b"
+          }
+        }
+      ],
+      "related_walkthrough_seed": "Related AW-03 (prediction and failure)",
+      "transfer_hypothesis": "A previously learned functional metaphor can generate a new candidate strategy, but the affordance does not imply the complete route is feasible.",
+      "transfer_status": "untested across games"
+    },
+    {
+      "id": "AL-22",
+      "game_object": "Star powerup",
+      "recorded_expression": "feed baby Yoshi the star",
+      "classification": "explicit contemporaneous log wording",
+      "quote_source": {
+        "path": "segments/086/run-96-086/inputs.jsonl",
+        "line": 17,
+        "source_sha256": "753a970b714961b44fdea82a19b28e8aa2710598459b4ec7eee7e5a06f0717f6",
+        "kind": "contemporaneous recorded reason",
+        "quote": "Feed baby Yoshi the star by releasing him on the approach; isolated result showed adult"
+      },
+      "context": "Released baby toward star, waited for growth, mounted adult Blue Yoshi; subsequently captured shell, gained flight over vine. Segment 086 still at 93; later combined with cape and preserved Yoshi in 090.",
+      "action_refs": [
+        {
+          "segment": 86,
+          "path": "segments/086/run-96-086/inputs.jsonl",
+          "line": 14,
+          "log_sha256": "753a970b714961b44fdea82a19b28e8aa2710598459b4ec7eee7e5a06f0717f6",
+          "reason": "Open the egg and catch the blue baby",
+          "frame_start": 11386,
+          "frame_end": 11451,
+          "exit_counter_raw": 93,
+          "framebuffer_sha256": "15c7747fafb3134441b596a1c2776977dc1785f074081d7c1162616535363f23",
+          "observation_sha256": "fa31cc1ff27ed1942a9599b14a07d70918b71ad337341498b9f11b718dda88ed",
+          "nearest_screenshot": {
+            "path": "segments/086/run-96-086/screenshot-000015-f000011451.png",
+            "frame": 11451,
+            "distance_frames": 0,
+            "sha256": "2ff3c8ade56aa8b4a77a1d4cb7c6b97724e6a968bd9c6f1a42f78fa4bc2e9e96"
+          }
+        },
+        {
+          "segment": 86,
+          "path": "segments/086/run-96-086/inputs.jsonl",
+          "line": 17,
+          "log_sha256": "753a970b714961b44fdea82a19b28e8aa2710598459b4ec7eee7e5a06f0717f6",
+          "reason": "Feed baby Yoshi the star by releasing him on the approach; isolated result showed adult",
+          "frame_start": 11451,
+          "frame_end": 11541,
+          "exit_counter_raw": 93,
+          "framebuffer_sha256": "5d30f25eea561e61fa398ca0dbf0a29bcc5116a11583b0c14475eb204a416caf",
+          "observation_sha256": "3f4f688b13c635034eb308fca2b9f4c6e69670044b41c298a87ee5162edd813d",
+          "nearest_screenshot": {
+            "path": "segments/086/run-96-086/screenshot-000018-f000011541.png",
+            "frame": 11541,
+            "distance_frames": 0,
+            "sha256": "ab33dfdfa98c9abb042eb092c4919071dcc1f0d4cac1a530fba6a148e3f48272"
+          }
+        },
+        {
+          "segment": 86,
+          "path": "segments/086/run-96-086/inputs.jsonl",
+          "line": 20,
+          "log_sha256": "753a970b714961b44fdea82a19b28e8aa2710598459b4ec7eee7e5a06f0717f6",
+          "reason": "Wait for growth animation, swim over adult Yoshi and mount",
+          "frame_start": 11541,
+          "frame_end": 11731,
+          "exit_counter_raw": 93,
+          "framebuffer_sha256": "c283b829c217f00a9302b24bdf32cbf2944ce4ce8317dc3e7fcfaa60d6f97aec",
+          "observation_sha256": "81804bac35c9a2f8d5b66e956b6c842e7f8828a26eb67ee120ccdfa8e8a05e09",
+          "nearest_screenshot": {
+            "path": "segments/086/run-96-086/screenshot-000018-f000011541.png",
+            "frame": 11541,
+            "distance_frames": 190,
+            "sha256": "ab33dfdfa98c9abb042eb092c4919071dcc1f0d4cac1a530fba6a148e3f48272"
+          }
+        },
+        {
+          "segment": 86,
+          "path": "segments/086/run-96-086/inputs.jsonl",
+          "line": 28,
+          "log_sha256": "753a970b714961b44fdea82a19b28e8aa2710598459b4ec7eee7e5a06f0717f6",
+          "reason": "Clear the normal goal mounted to retain Blue Yoshi on the map",
+          "frame_start": 14177,
+          "frame_end": 15134,
+          "exit_counter_raw": 93,
+          "framebuffer_sha256": "cab820efdc8c28733668d3e1410dcebd73f76c08e887ca6b5d36b20890abe803",
+          "observation_sha256": "e7f8bcd9baec2032034a72d0e94e07bf88c7410ef64cc0d3e70914517e1add83",
+          "nearest_screenshot": {
+            "path": "segments/086/run-96-086/screenshot-000029-f000015134.png",
+            "frame": 15134,
+            "distance_frames": 0,
+            "sha256": "426f4272b86e3d30e2a92132e7148c1f098c8c310025e61c0e33f1258792bf2b"
+          }
+        },
+        {
+          "segment": 86,
+          "path": "segments/086/run-96-086/inputs.jsonl",
+          "line": 63,
+          "log_sha256": "753a970b714961b44fdea82a19b28e8aa2710598459b4ec7eee7e5a06f0717f6",
+          "reason": "Catch the Koopa shell in Blue Yoshi's mouth and land at the next raft",
+          "frame_start": 19275,
+          "frame_end": 19340,
+          "exit_counter_raw": 93,
+          "framebuffer_sha256": "cd5492a5be9ab1a7ca11484a175e9ac82ecde83d91dc4d5fca75a83c7b8ab3eb",
+          "observation_sha256": "1735e1e1ea54cdba23e852175bc452591b00d01b5ce5e40be97c3e3796d9dfad",
+          "nearest_screenshot": {
+            "path": "segments/086/run-96-086/screenshot-000066-f000019505.png",
+            "frame": 19505,
+            "distance_frames": 165,
+            "sha256": "2b6d63b9be298ca7f2fb61f280664dba3e2d889be6da93ddd8ae7e7fc7bf737d"
+          }
+        },
+        {
+          "segment": 86,
+          "path": "segments/086/run-96-086/inputs.jsonl",
+          "line": 65,
+          "log_sha256": "753a970b714961b44fdea82a19b28e8aa2710598459b4ec7eee7e5a06f0717f6",
+          "reason": "Flap repeatedly with shell in mouth; test Blue Yoshi flight above lava",
+          "frame_start": 19340,
+          "frame_end": 19505,
+          "exit_counter_raw": 93,
+          "framebuffer_sha256": "c0c037236cec90df5a3445533336ed5ed1de1b831b2b0d444bcf6dbaf4c3dc74",
+          "observation_sha256": "c289696365861358a15d94d2ece10aad9a65581aaa9bd7ce64e0f912b839d277",
+          "nearest_screenshot": {
+            "path": "segments/086/run-96-086/screenshot-000066-f000019505.png",
+            "frame": 19505,
+            "distance_frames": 0,
+            "sha256": "2b6d63b9be298ca7f2fb61f280664dba3e2d889be6da93ddd8ae7e7fc7bf737d"
+          }
+        },
+        {
+          "segment": 86,
+          "path": "segments/086/run-96-086/inputs.jsonl",
+          "line": 72,
+          "log_sha256": "753a970b714961b44fdea82a19b28e8aa2710598459b4ec7eee7e5a06f0717f6",
+          "reason": "Land safely on top of the column with Blue Yoshi",
+          "frame_start": 19945,
+          "frame_end": 19995,
+          "exit_counter_raw": 93,
+          "framebuffer_sha256": "17001cc2c57a4840a95ce67da7800ea6eaea2238822beaf06b2ac4f9fc03e2f2",
+          "observation_sha256": "57fcb933e773561b1b72f664951caffa2ea8c7c89ebf34d8f792b63ffc096da4",
+          "nearest_screenshot": {
+            "path": "segments/086/run-96-086/screenshot-000070-f000019945.png",
+            "frame": 19945,
+            "distance_frames": 50,
+            "sha256": "2c86929ee416947b360b8a0c2263b84be240e69b84a862d34c5dd95f07b83023"
+          }
+        },
+        {
+          "segment": 89,
+          "path": "segments/089/run-96-089/inputs.jsonl",
+          "line": 10,
+          "log_sha256": "0e483340f8132cd7c4e485f0e1f83d033fcb6c036f85a26cab078207f7082c6b",
+          "reason": "Feed baby the falling star while retaining Mario's cape",
+          "frame_start": 12088,
+          "frame_end": 12191,
+          "exit_counter_raw": 93,
+          "framebuffer_sha256": "1d22483de44beddcd89b531ef451c1be8cae635414bd4a58d4e1b450dcf6672b",
+          "observation_sha256": "c040654b0f3ef0a9c2af2148b0772b826085620b049792144bc0179f98f62f10",
+          "nearest_screenshot": {
+            "path": "segments/089/run-96-089/screenshot-000013-f000012354.png",
+            "frame": 12354,
+            "distance_frames": 163,
+            "sha256": "664b2144ed58352b72e263de95f3963f44a0f942bed23528479f3bc111a5a31d"
+          }
+        },
+        {
+          "segment": 89,
+          "path": "segments/089/run-96-089/inputs.jsonl",
+          "line": 12,
+          "log_sha256": "0e483340f8132cd7c4e485f0e1f83d033fcb6c036f85a26cab078207f7082c6b",
+          "reason": "Mount blue Yoshi while still wearing cape",
+          "frame_start": 12191,
+          "frame_end": 12354,
+          "exit_counter_raw": 93,
+          "framebuffer_sha256": "7a5110fa08e1428dab520fcb3d11d8ab864fec6f1cbd30b0a35ee05199acf169",
+          "observation_sha256": "7bc55873e8884a742e3b4d938990269f6257b0152b9d4b5c6dca78bbff585867",
+          "nearest_screenshot": {
+            "path": "segments/089/run-96-089/screenshot-000013-f000012354.png",
+            "frame": 12354,
+            "distance_frames": 0,
+            "sha256": "664b2144ed58352b72e263de95f3963f44a0f942bed23528479f3bc111a5a31d"
+          }
+        }
+      ],
+      "related_walkthrough_seed": "AW-07 related",
+      "transfer_hypothesis": "Redirect a collectible to a companion rather than consume it yourself when verified companion growth changes available abilities.",
+      "transfer_status": "untested across games"
+    }
+  ]
+}

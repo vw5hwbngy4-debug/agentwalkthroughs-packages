@@ -1,0 +1,16 @@
+{
+  "archive_sha256": "9079bb4e22ccf0505a287a901ce111df717855e6c0e33e7b6b4c7d44ec236daa",
+  "verified_retained_files": 5744,
+  "screenshots": 3972,
+  "segments": 92,
+  "rederived_transitions": 191,
+  "increment_observations": 99,
+  "distinct_increment_values": 96,
+  "duplicate_increment_values": {
+    "9": 2,
+    "65": 3
+  },
+  "note_references": 179,
+  "save_sha256": "3a728d70912a5cfee9e8dc735ecf1fe3e4f7f4eed7013392ef7b07d1ce03850c",
+  "independent_full_replay": false
+}

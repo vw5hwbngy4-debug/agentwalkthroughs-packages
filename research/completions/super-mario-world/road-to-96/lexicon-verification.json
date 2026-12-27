@@ -1,0 +1,17 @@
+{
+  "scope": "Archived-source validation only. The original controller inputs were not executed.",
+  "evidence_archive_sha256": "9079bb4e22ccf0505a287a901ce111df717855e6c0e33e7b6b4c7d44ec236daa",
+  "handoff_sha256": "2d6d9fb4527e313db63933d3a87d4400e5a2312fcc4a10583d1b41e6c729f32f",
+  "counts": {
+    "primary_input_logs": 92,
+    "logged_batch_reasons": 6190,
+    "named_commentary_files": 91,
+    "contemporaneous recorded reason": 7,
+    "entries": 22,
+    "input_anchors": 158,
+    "screenshot_references": 153,
+    "retrospective commentary": 15,
+    "files_hash_checked_against_manifest": 167
+  },
+  "negative_case": "AL-21 recorded a failed attempt in segment 065 with no exit."
+}

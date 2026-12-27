@@ -1,0 +1,3949 @@
+{
+  "schemaVersion": 1,
+  "createdUtc": "2026-12-24T10:15:49.587934+00:00",
+  "verificationType": "independent recorded-input emulator replay",
+  "independentReplication": false,
+  "unassistedGameplay": false,
+  "romSha256": "b5be1dba3012b6811a5660fbf2981cb23cdd1e48f845a42df00f0f55b19f0392",
+  "coreSha256": "ad83043f394df66d635b5e44c8038b2906ffbe737c8d0cef19fdf5d8c8edfcae",
+  "harnessSha256": {
+    "harness.py": "5313e3a455e1dd3fa3be4b5386cb15a6f397f14fe94b42a7db1812bdb5a66d99",
+    "observer.py": "33de99b8b025fc7afb1f1e34f8bbec4d706212bf2a4bce98f744aa571840256e",
+    "libretro_harness.py": "d0b2e5843f67f8991bd65d80814e6dfdc2508872a4244eabe419dc21298ecfc1"
+  },
+  "evidenceScope": {
+    "inputLogsModified": false,
+    "h264UsedForVerification": false,
+    "suppliedFfv1ContainerDecodedInThisPass": false,
+    "frameVerification": "Exact per-batch frame stream, whole-run raw RGB565 stream and terminal framebuffer against source-manifest hashes, plus pixel comparison of supplied screenshot artifacts where available.",
+    "simulatedBranchesExecutedAsLiveInputs": false,
+    "sourceCheckpointAndRomBytesPublished": false
+  },
+  "agents": {
+    "OpenAI Dot": {
+      "publishedEpisodesVerified": 12,
+      "publishedEpisodesTotal": 12,
+      "allSuppliedSegmentsVerified": true,
+      "missingOrDivergentRuns": [],
+      "transitionsWithoutIndependentReplay": [],
+      "completeRecordedRunVerified": true,
+      "finale": "star-road-24-restore",
+      "finaleIndependentlyReplayed": true,
+      "nativeEndingIndependentlyVerified": true,
+      "segmentsReplayed": 24,
+      "checkpointTransitionsReplayed": 23,
+      "emulatedFramesReplayed": 99533,
+      "recordedEventsChecked": 1041,
+      "screenshotPixelComparisons": 118,
+      "screenshotArtifactsUnavailable": 3,
+      "nativeExitCount": 11
+    },
+    "Muse A": {
+      "publishedEpisodesVerified": 12,
+      "publishedEpisodesTotal": 12,
+      "allSuppliedSegmentsVerified": true,
+      "missingOrDivergentRuns": [],
+      "transitionsWithoutIndependentReplay": [
+        "practice-19",
+        "practice-26",
+        "practice-27",
+        "practice-29",
+        "practice-30",
+        "practice-31",
+        "practice-32",
+        "practice-33",
+        "practice-34",
+        "practice-35",
+        "practice-36"
+      ],
+      "completeRecordedRunVerified": false,
+      "finale": "practice-36",
+      "finaleIndependentlyReplayed": true,
+      "nativeEndingIndependentlyVerified": true,
+      "recordedEvidenceRuns": 36,
+      "recordedEvidenceRunsVerified": 36,
+      "checkpointTransitionsReplayed": 22,
+      "openSourceManifests": [
+        "calibration-01",
+        "calibration-03",
+        "practice-08"
+      ],
+      "verifiedResearchSegment": {
+        "run": "practice-26",
+        "frames": 554,
+        "nativeExitCount": 4,
+        "secretExit": false,
+        "independentReplay": true
+      },
+      "closedRunsMatched": 33,
+      "emulatedFramesReplayed": 100561,
+      "publishedEpisodeNumbersWithMatchedStartsAndInputs": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "publishedEpisodeTransitionsNotReproduced": [
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "bowserRecovery": {
+        "nominalParent": "practice-35",
+        "parentFrame": 13361,
+        "parentScene": "overworld",
+        "parentCheckpointSha256": "e49d41582d6136694a2f6759e973657791eba920d42ea607f003af0cf509e394",
+        "actualInitialStateFileInBundle": "runs/beam/sw4cape-fetch/loop3-top.state",
+        "actualInitialSha256": "4bf914493506ffc54b116b2390fc907170631f8676b4241f2e2845542e33b00d",
+        "actualInitialScene": "Bowser arena, in the Front Door translevel",
+        "gap": "No continuous original input log links the parent overworld checkpoint to loop3-top.state. The first map-travel segment to valley-warp.state has no recovered input record."
+      },
+      "incompleteEvidenceNotes": [
+        "Three runs have only an open manifest. All recorded events in those prefixes matched. There are no closed source-manifest final hashes for those runs.",
+        "Several parent labels refer to an earlier run instead of a byte-identical parent state. Independent replay of each recorded segment does not verify the unlogged transitions.",
+        "Original lossless framebuffer containers were excluded from the recovery bundle. For closed runs the replayed RGB565 streams matched their recorded SHA-256 values."
+      ]
+    }
+  },
+  "runs": {
+    "star-road-01": {
+      "archive": "Dot-SMW-YI2-handoff.zip",
+      "manifestSha256": "72f601a809f4d9648250ddc6fd3e55b5bfeebedf06d89c89e7ac94d791e14ff6",
+      "inputSha256": "edcee03d638667d2181ae7d081106bc387d96137cefa6aace2fe3121131f1d53",
+      "ffv1InSource": false,
+      "episode": 1,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 53,
+        "frames": 5899,
+        "run_id": "star-road-01",
+        "type": "verified"
+      },
+      "expectedFrameCount": 5899,
+      "expectedEventCount": 53,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "cold-boot"
+      },
+      "expectedStartStateSha256": null,
+      "recordedFinalFrameHash": "f0c191c9ba3a9d6f0becf24ce0afdba26da2c3ef469eb1b36c8120dfb3eb8201",
+      "recordedRawStreamHash": "7c96167e9cde3ba5e5b7146d97525e8928c36e619d6b82af842f875043a98734",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 5
+      },
+      "startStateSource": "cold boot",
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 5899,
+      "checkpointHashesMatch": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 2,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 85,
+      "exitCounterAtEnd": 1,
+      "exitTransitions": [
+        {
+          "frame": 16,
+          "count": 0,
+          "exitCode": 0
+        },
+        {
+          "frame": 5802,
+          "count": 1,
+          "exitCode": 1
+        }
+      ],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "star-road-02": {
+      "archive": "Dot-SMW-YI3-handoff.zip",
+      "manifestSha256": "f1b632604b23bc547992a52044211dc19a4b3104f66f741293431c0fb643e876",
+      "inputSha256": "da56c1fe6f650e3052f20ed5fc1de8ff07ff950b803d7d6453106965f1d5548d",
+      "ffv1InSource": false,
+      "episode": 2,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 99,
+        "frames": 4591,
+        "run_id": "star-road-02",
+        "type": "verified"
+      },
+      "expectedFrameCount": 4591,
+      "expectedEventCount": 99,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "star-road-01",
+        "parent_frame": 5899
+      },
+      "expectedStartStateSha256": "dffdf1876a7c8cad443ddfe0b81a107e13a4a3d14de838d36714bec1e76f24f3",
+      "recordedFinalFrameHash": "3fa72df118307be07f3f5740793c6617193e854aa22e04ec0c5b670b7b8d0ed5",
+      "recordedRawStreamHash": "9226833c08eb3e218cc57264e8f1f6230ef2cc406611cf62a5f684cd3e0e4c73",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 23
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "dffdf1876a7c8cad443ddfe0b81a107e13a4a3d14de838d36714bec1e76f24f3"
+        ],
+        "replayedSha256": "dffdf1876a7c8cad443ddfe0b81a107e13a4a3d14de838d36714bec1e76f24f3"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 4591,
+      "checkpointHashesMatch": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 15,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 1,
+      "exitCounterAtEnd": 2,
+      "exitTransitions": [
+        {
+          "frame": 4467,
+          "count": 2,
+          "exitCode": 1
+        }
+      ],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "star-road-03": {
+      "archive": "Dot-SMW-YI4-handoff.zip",
+      "manifestSha256": "73230d5875206eec68b6982b16152d53f9768e7c08b1d6181d59e46b9a744458",
+      "inputSha256": "380bb099bb75642a494280abe694d2388aba0a26d25b465843893f0de1d42f95",
+      "ffv1InSource": false,
+      "episode": null,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 32,
+        "frames": 2067,
+        "run_id": "star-road-03",
+        "type": "verified"
+      },
+      "expectedFrameCount": 2067,
+      "expectedEventCount": 32,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "star-road-02",
+        "parent_frame": 4591
+      },
+      "expectedStartStateSha256": "02058738e027d4423cca4f623d171897a62f798a55d383c8efdddc2802a7ed33",
+      "recordedFinalFrameHash": "3898f43f53de73d634eba9d188aeef57507471faf453e43630194da42b57214c",
+      "recordedRawStreamHash": "aea4a3202b0408d94e21eec15ab8e26a075c48432bc247f87d3c0348e965bd3f",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 5
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "02058738e027d4423cca4f623d171897a62f798a55d383c8efdddc2802a7ed33"
+        ],
+        "replayedSha256": "02058738e027d4423cca4f623d171897a62f798a55d383c8efdddc2802a7ed33"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 2067,
+      "checkpointHashesMatch": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [
+        "757c765f6d0ade68cda6917be405f2c9e7f1d0eb291afcf610ded70292758f66",
+        "39b5efb3d92970c659fd3e264d1246e916be1de75f1d061b39b0ffbff63002ff",
+        "b98a0e8ee712547f7b4ce1f68b68f804280a3a7d663d5419f5ac43ee262bbb8d"
+      ],
+      "exitCounterAtStart": 2,
+      "exitCounterAtEnd": 2,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "star-road-04": {
+      "archive": "Dot-SMW-YI4-handoff.zip",
+      "manifestSha256": "e7c2810316b9b01c45079d1504925580b2f82c11681cf8e1be3df0fa4b06ac1d",
+      "inputSha256": "23852e24dbbeaa9f258eae2e96f4e834217608beb6d0084eb59a00240cad4a6a",
+      "ffv1InSource": false,
+      "episode": 3,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 40,
+        "frames": 3014,
+        "run_id": "star-road-04",
+        "type": "verified"
+      },
+      "expectedFrameCount": 3014,
+      "expectedEventCount": 40,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "star-road-03",
+        "parent_frame": 2067
+      },
+      "expectedStartStateSha256": "e0dcd97881e992968ada8d000e22ef5f3b6cc41e57c38eee465a2934db17d863",
+      "recordedFinalFrameHash": "95da25335fa66f368c6a42d81f45657c9398ce65c2248558b9144e822c16a393",
+      "recordedRawStreamHash": "f8443c1f4094c364e2111fc7aef92ebee0d5ea041aba93bdea236f852a2b39d2",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 10
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "e0dcd97881e992968ada8d000e22ef5f3b6cc41e57c38eee465a2934db17d863"
+        ],
+        "replayedSha256": "e0dcd97881e992968ada8d000e22ef5f3b6cc41e57c38eee465a2934db17d863"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 3014,
+      "checkpointHashesMatch": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 3,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 2,
+      "exitCounterAtEnd": 3,
+      "exitTransitions": [
+        {
+          "frame": 2836,
+          "count": 3,
+          "exitCode": 1
+        }
+      ],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "star-road-05": {
+      "archive": "Dot-SMW-Iggy-handoff.zip",
+      "manifestSha256": "ec084c8f03936eb7ec7532b4a7809540fd426c30b062d56d2c66146df46923f7",
+      "inputSha256": "a477a0957eafe9ff6cf7349dc6b2a6872cc04e504fc3deccc77da5bcf1ad7d4f",
+      "ffv1InSource": false,
+      "episode": null,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 56,
+        "frames": 4416,
+        "run_id": "star-road-05",
+        "type": "verified"
+      },
+      "expectedFrameCount": 4416,
+      "expectedEventCount": 56,
+      "expectedFinalScene": "file select",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "star-road-04",
+        "parent_frame": 3014
+      },
+      "expectedStartStateSha256": "fda69a49fd6980bfb3ac81ee57897f8f2d25adb5eed48f78a24af81a8df1fa30",
+      "recordedFinalFrameHash": "5d19536c63567e998bf521c91942a842eca449f71c6bedb618c46d265c149c36",
+      "recordedRawStreamHash": "1c5cc000eb393ffb7a6110d7e060da3a30b73a3a5b544105e6c7d79107e1a48c",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 15
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "fda69a49fd6980bfb3ac81ee57897f8f2d25adb5eed48f78a24af81a8df1fa30"
+        ],
+        "replayedSha256": "fda69a49fd6980bfb3ac81ee57897f8f2d25adb5eed48f78a24af81a8df1fa30"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 4416,
+      "checkpointHashesMatch": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 8,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 3,
+      "exitCounterAtEnd": 0,
+      "exitTransitions": [
+        {
+          "frame": 4040,
+          "count": 0,
+          "exitCode": 128
+        }
+      ],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "file select"
+    },
+    "star-road-06-restore": {
+      "archive": "Dot-SMW-Iggy-handoff.zip",
+      "manifestSha256": "2af44f82e08a5bda4de90b7cebdeaf72329b358e0cbbd40486c3c594316163a8",
+      "inputSha256": "9fb84ffc8977fb2a90229c656b89e27292ebccc3bb43880b227ae995f6a931cc",
+      "ffv1InSource": false,
+      "episode": null,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 7,
+        "frames": 790,
+        "run_id": "star-road-06-restore",
+        "type": "verified"
+      },
+      "expectedFrameCount": 790,
+      "expectedEventCount": 7,
+      "expectedFinalScene": "level",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "star-road-05",
+        "parent_frame": 3062
+      },
+      "expectedStartStateSha256": "66c3d4c16c0f2136c565389d88ed52019bc888e174bc3854a9e09f39666167f7",
+      "recordedFinalFrameHash": "f4808a5a4740e169254ca97720265645f694dc43772d12ff18204b5fccbd966c",
+      "recordedRawStreamHash": "bfc385e91be51fab24e94d4bea4cd668369b61c94a64e1840dcdf672d765a961",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 2
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "66c3d4c16c0f2136c565389d88ed52019bc888e174bc3854a9e09f39666167f7"
+        ],
+        "replayedSha256": "66c3d4c16c0f2136c565389d88ed52019bc888e174bc3854a9e09f39666167f7"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 790,
+      "checkpointHashesMatch": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 1,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 3,
+      "exitCounterAtEnd": 3,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "level"
+    },
+    "star-road-07-restore": {
+      "archive": "Dot-SMW-Iggy-handoff.zip",
+      "manifestSha256": "c258270a6f0d1b4e9cce88c4ba5eebdc2cc246fbdd400451b28610c5fb494c5b",
+      "inputSha256": "3e52b978214adf7a49611d7c4bd21334ab209938ed51bf1963e695bc93933d2f",
+      "ffv1InSource": false,
+      "episode": 4,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 42,
+        "frames": 3679,
+        "run_id": "star-road-07-restore",
+        "type": "verified"
+      },
+      "expectedFrameCount": 3679,
+      "expectedEventCount": 42,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "star-road-06-restore",
+        "parent_frame": 620
+      },
+      "expectedStartStateSha256": "536eb4fd9bd69db2e6c84c68aac48cda0d2f2c12661593ebb14ebd6ea1238e6d",
+      "recordedFinalFrameHash": "39f4a9b941248c93477c16e6f9cc79a1b6d695d46763c03368d68b75475a114b",
+      "recordedRawStreamHash": "5b556ede357df0b15c3f0b5861fb6e0d47a9e27b749684ea6f041c1f77b3a1e1",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 12
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "536eb4fd9bd69db2e6c84c68aac48cda0d2f2c12661593ebb14ebd6ea1238e6d"
+        ],
+        "replayedSha256": "536eb4fd9bd69db2e6c84c68aac48cda0d2f2c12661593ebb14ebd6ea1238e6d"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 3679,
+      "checkpointHashesMatch": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 8,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 3,
+      "exitCounterAtEnd": 4,
+      "exitTransitions": [
+        {
+          "frame": 3384,
+          "count": 4,
+          "exitCode": 1
+        }
+      ],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": true,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "star-road-08": {
+      "archive": "Dot-SMW-DP1-handoff.zip",
+      "manifestSha256": "686bcd5e5e962793529aa5860a0b682ff30e32f9bb7e36d21202a50e6e7ebd23",
+      "inputSha256": "ab68d42234eddd5f5860b00b01cc8015abd864f105362bde72c3cd8e53ae3a08",
+      "ffv1InSource": false,
+      "episode": null,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 36,
+        "frames": 1761,
+        "run_id": "star-road-08",
+        "type": "verified"
+      },
+      "expectedFrameCount": 1761,
+      "expectedEventCount": 36,
+      "expectedFinalScene": "game over",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "star-road-07-restore",
+        "parent_frame": 3679
+      },
+      "expectedStartStateSha256": "2cade34d22470cfbde6d42f1151d7b3ffc9212aa6e370f4fdf01aaf3c5a45cc9",
+      "recordedFinalFrameHash": "e6d51d8608fd068368ddc76863cfa65c573277873b4e3d0040fe18b778353012",
+      "recordedRawStreamHash": "a85a751b9b5e41eb9a76a41612aa73d60b06e96e9a3a4d4d2c1e2cc48801c34c",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 10
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "2cade34d22470cfbde6d42f1151d7b3ffc9212aa6e370f4fdf01aaf3c5a45cc9"
+        ],
+        "replayedSha256": "2cade34d22470cfbde6d42f1151d7b3ffc9212aa6e370f4fdf01aaf3c5a45cc9"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 1761,
+      "checkpointHashesMatch": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 4,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 4,
+      "exitCounterAtEnd": 4,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "game over"
+    },
+    "star-road-09-restore": {
+      "archive": "Dot-SMW-DP1-handoff.zip",
+      "manifestSha256": "6a47e66575d5d5c5403bdbc306621ed3d6f8fd144963be4f4b7172d30b5ab5c0",
+      "inputSha256": "81f68122e62859eeb3214326282af8c372d2e9a90a5d5f142330b2183e2fc1da",
+      "ffv1InSource": false,
+      "episode": 5,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 45,
+        "frames": 2522,
+        "run_id": "star-road-09-restore",
+        "type": "verified"
+      },
+      "expectedFrameCount": 2522,
+      "expectedEventCount": 45,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "star-road-08",
+        "parent_frame": 266
+      },
+      "expectedStartStateSha256": "600bc6bc92873d2e263b4e267ab2d3d3813c295e983d9380bf3475cf95d84e5c",
+      "recordedFinalFrameHash": "a00f5b9db6e9c678e2e02351be5f7e25368b060262a007efcc25d191e8049bbb",
+      "recordedRawStreamHash": "84fd0dbfef6e0f09272b705444351c0da733d28d36f6db48c53efa770498b93b",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 12
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "600bc6bc92873d2e263b4e267ab2d3d3813c295e983d9380bf3475cf95d84e5c"
+        ],
+        "replayedSha256": "600bc6bc92873d2e263b4e267ab2d3d3813c295e983d9380bf3475cf95d84e5c"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 2522,
+      "checkpointHashesMatch": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 3,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 4,
+      "exitCounterAtEnd": 5,
+      "exitTransitions": [
+        {
+          "frame": 2219,
+          "count": 5,
+          "exitCode": 2
+        }
+      ],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "star-road-10": {
+      "archive": "Dot-SMW-DS1-handoff.zip",
+      "manifestSha256": "4b7ca0c6f2d2337fbf68f7477855faea8710d72dc6f0bb2e5f156cb8a157daf9",
+      "inputSha256": "70acb7bf16724bb3954472f7f22018e19a5509538a80ce3c4d13e36d62c9e074",
+      "ffv1InSource": false,
+      "episode": 6,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 65,
+        "frames": 4784,
+        "run_id": "star-road-10",
+        "type": "verified"
+      },
+      "expectedFrameCount": 4784,
+      "expectedEventCount": 65,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "star-road-09-restore",
+        "parent_frame": 2522
+      },
+      "expectedStartStateSha256": "269c5ada1646932eb5b795a46b55ad986d993398c19874f0572f68e7033ce4fc",
+      "recordedFinalFrameHash": "6a1fd4e056a09584b228df4f716d5702c68e0588e187c488e12d562e2cd9daa8",
+      "recordedRawStreamHash": "72f70c797cccf254c3de572655ab32de0ac8e9065b4e12593db87a9bd1ca715e",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 25
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "269c5ada1646932eb5b795a46b55ad986d993398c19874f0572f68e7033ce4fc"
+        ],
+        "replayedSha256": "269c5ada1646932eb5b795a46b55ad986d993398c19874f0572f68e7033ce4fc"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 4784,
+      "checkpointHashesMatch": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 4,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 5,
+      "exitCounterAtEnd": 6,
+      "exitTransitions": [
+        {
+          "frame": 4621,
+          "count": 6,
+          "exitCode": 2
+        }
+      ],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "star-road-11": {
+      "archive": "Dot-SMW-Boo-handoff.zip",
+      "manifestSha256": "9fc20a94644eeca817d6aed3c5f1abd4a25408dbefe8e4af9472f644a5a06f26",
+      "inputSha256": "025e0bd2acd3449dc08ebdd20c8942f3676c28bbda6660a0016e3aeec2877f35",
+      "ffv1InSource": false,
+      "episode": null,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 10,
+        "frames": 1161,
+        "run_id": "star-road-11",
+        "type": "verified"
+      },
+      "expectedFrameCount": 1161,
+      "expectedEventCount": 10,
+      "expectedFinalScene": "game over",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "star-road-10",
+        "parent_frame": 4784
+      },
+      "expectedStartStateSha256": "2dd17660e1969f2fdb0e75a125c7d4760c0965b68df18985ac232e314639c265",
+      "recordedFinalFrameHash": "e6d51d8608fd068368ddc76863cfa65c573277873b4e3d0040fe18b778353012",
+      "recordedRawStreamHash": "dd0d4e23365d95a97607df0bc9d6a53aa59ce79c5d8fe708ff198603cf5291b1",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 0
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "2dd17660e1969f2fdb0e75a125c7d4760c0965b68df18985ac232e314639c265"
+        ],
+        "replayedSha256": "2dd17660e1969f2fdb0e75a125c7d4760c0965b68df18985ac232e314639c265"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 1161,
+      "checkpointHashesMatch": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 6,
+      "exitCounterAtEnd": 6,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "game over"
+    },
+    "star-road-12-restore": {
+      "archive": "Dot-SMW-Boo-handoff.zip",
+      "manifestSha256": "9dfb96286d13c06ca31bb615450c6381f36a79127576de253c72a74bca54c6b8",
+      "inputSha256": "8d56c45c76d9024a378e8ae2b858b0700f644aa2a3dbc7656203e095d8322ce7",
+      "ffv1InSource": false,
+      "episode": null,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 91,
+        "frames": 4064,
+        "run_id": "star-road-12-restore",
+        "type": "verified"
+      },
+      "expectedFrameCount": 4064,
+      "expectedEventCount": 91,
+      "expectedFinalScene": "level",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "star-road-11",
+        "parent_frame": 0
+      },
+      "expectedStartStateSha256": "2dd17660e1969f2fdb0e75a125c7d4760c0965b68df18985ac232e314639c265",
+      "recordedFinalFrameHash": "6f871cdc08f455aa62fea26bf75fb6111d84a567c8d320efb8d64fa32f600252",
+      "recordedRawStreamHash": "9abb36e035a03eef0f71a6322c3a5b6420d2b5e4f0d565f4852c659dae76d20d",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 29
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [],
+        "replayedSha256": "2dd17660e1969f2fdb0e75a125c7d4760c0965b68df18985ac232e314639c265"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 4064,
+      "checkpointHashesMatch": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 19,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 6,
+      "exitCounterAtEnd": 6,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "level"
+    },
+    "star-road-13-restore": {
+      "archive": "Dot-SMW-Boo-handoff.zip",
+      "manifestSha256": "53b3db96651910dadf05f6070d4ac1c2d87dc5e4fb803dee593216a9abfb4012",
+      "inputSha256": "87249124dd035543605e672e982a7f726bb83a10f74155602e91514cd1c8febe",
+      "ffv1InSource": false,
+      "episode": 7,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 23,
+        "frames": 2496,
+        "run_id": "star-road-13-restore",
+        "type": "verified"
+      },
+      "expectedFrameCount": 2496,
+      "expectedEventCount": 23,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "star-road-12-restore",
+        "parent_frame": 3323
+      },
+      "expectedStartStateSha256": "35bad9b4a7df18a097dc8423acb28b1c6b6fd759563f3b755245c258a9f99037",
+      "recordedFinalFrameHash": "b018c1ed2e440a1ea20ec694df7f1415f9f3a4f6ff007a1a3a0e618f00ecd3f5",
+      "recordedRawStreamHash": "da0acbf543f70f18a3d71bf77576bf8b98b305b2ade4ab161b763824d472ada9",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 7
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "35bad9b4a7df18a097dc8423acb28b1c6b6fd759563f3b755245c258a9f99037"
+        ],
+        "replayedSha256": "35bad9b4a7df18a097dc8423acb28b1c6b6fd759563f3b755245c258a9f99037"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 2496,
+      "checkpointHashesMatch": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 3,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 6,
+      "exitCounterAtEnd": 7,
+      "exitTransitions": [
+        {
+          "frame": 2320,
+          "count": 7,
+          "exitCode": 2
+        }
+      ],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "star-road-14": {
+      "archive": "Dot-SMW-Star1-attempt1-FFV1.zip",
+      "manifestSha256": "f3df8a9ca06fb9089f58540767af7abd0c4bb466eae093ef353cc33bee10e6c4",
+      "inputSha256": "0705de9c53fb162821b268693f7a90b8a75935b67f1d1f418c32c56402199843",
+      "ffv1InSource": true,
+      "episode": null,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 42,
+        "frames": 6217,
+        "run_id": "star-road-14",
+        "type": "verified"
+      },
+      "expectedFrameCount": 6217,
+      "expectedEventCount": 42,
+      "expectedFinalScene": "level",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "star-road-13-restore",
+        "parent_frame": 2496
+      },
+      "expectedStartStateSha256": "32248bc667090278546b4a8fcd73fe7b3fe1e7820aee86b28f1ba3f6a7713b9e",
+      "recordedFinalFrameHash": "928ddfc44d17983e549e37e172344261099f2198068f5b161676b495f9dd1af5",
+      "recordedRawStreamHash": "0668c5c1a90c4046f287782bfde437d3bca23a1156e778de3ae795c3e9f784f8",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 2
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "32248bc667090278546b4a8fcd73fe7b3fe1e7820aee86b28f1ba3f6a7713b9e"
+        ],
+        "replayedSha256": "32248bc667090278546b4a8fcd73fe7b3fe1e7820aee86b28f1ba3f6a7713b9e"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 6217,
+      "checkpointHashesMatch": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 4,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 7,
+      "exitCounterAtEnd": 7,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "level"
+    },
+    "star-road-15-restore": {
+      "archive": "Dot-SMW-Star1-attempt2-3-FFV1.zip",
+      "manifestSha256": "a0c9616f8d18a3c1350fe0999899a65165b62da42311944562102a5918eedc73",
+      "inputSha256": "fd28e1bcd8e66dec122ce08bb455684b92dc23f3f85427554344467a8ed78184",
+      "ffv1InSource": true,
+      "episode": null,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 12,
+        "frames": 1778,
+        "run_id": "star-road-15-restore",
+        "type": "verified"
+      },
+      "expectedFrameCount": 1778,
+      "expectedEventCount": 12,
+      "expectedFinalScene": "level",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "star-road-14",
+        "parent_frame": 3367
+      },
+      "expectedStartStateSha256": "8d37d6fa7a8ae877368cbb19dc30139a7253b483bd17d6b92be53a47e7b6dda2",
+      "recordedFinalFrameHash": "eaca172548725fec77e8d920bd5eb533774c5c916d30db278678416222813941",
+      "recordedRawStreamHash": "20f5b697eaee6afb22cd8cec1ec317aa8de90e50e7266be8a83a87fa2fa4bd41",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 0
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "8d37d6fa7a8ae877368cbb19dc30139a7253b483bd17d6b92be53a47e7b6dda2"
+        ],
+        "replayedSha256": "8d37d6fa7a8ae877368cbb19dc30139a7253b483bd17d6b92be53a47e7b6dda2"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 1778,
+      "checkpointHashesMatch": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 1,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 7,
+      "exitCounterAtEnd": 7,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "level"
+    },
+    "star-road-16-restore": {
+      "archive": "Dot-SMW-Star1-attempt2-3-FFV1.zip",
+      "manifestSha256": "b7f85ea545eb9946edf959e4f697ac4863377bedc9dfc2fbd859da1894dad586",
+      "inputSha256": "16b38b10bedbdf7498cf20daae328cd364badb6b26dde4a89b40dd9212001972",
+      "ffv1InSource": true,
+      "episode": null,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 11,
+        "frames": 1986,
+        "run_id": "star-road-16-restore",
+        "type": "verified"
+      },
+      "expectedFrameCount": 1986,
+      "expectedEventCount": 11,
+      "expectedFinalScene": "level",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "star-road-14",
+        "parent_frame": 3367
+      },
+      "expectedStartStateSha256": "8d37d6fa7a8ae877368cbb19dc30139a7253b483bd17d6b92be53a47e7b6dda2",
+      "recordedFinalFrameHash": "871c01935b731da244a98bfa750ee94bc9a313fa3bf1cd003e03d73e8a20d2d5",
+      "recordedRawStreamHash": "936aef989c712d6eaec6a7a4d723e38052726cfce5c1f1f79be092888f46bd4a",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 1
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "8d37d6fa7a8ae877368cbb19dc30139a7253b483bd17d6b92be53a47e7b6dda2"
+        ],
+        "replayedSha256": "8d37d6fa7a8ae877368cbb19dc30139a7253b483bd17d6b92be53a47e7b6dda2"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 1986,
+      "checkpointHashesMatch": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 7,
+      "exitCounterAtEnd": 7,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "level"
+    },
+    "star-road-17-restore": {
+      "archive": "Dot-SMW-Star1-clear-FFV1.zip",
+      "manifestSha256": "52c47e7c782315945ffde512d774e380a75e3799bac4e7192881daea16b65620",
+      "inputSha256": "30e3c4dc72aa489c2374cdf4883e59755a70c17bf5f775f373ff1af4cca55f9b",
+      "ffv1InSource": true,
+      "episode": 8,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 14,
+        "frames": 2551,
+        "run_id": "star-road-17-restore",
+        "type": "verified"
+      },
+      "expectedFrameCount": 2551,
+      "expectedEventCount": 14,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "star-road-13-restore",
+        "parent_frame": 2496
+      },
+      "expectedStartStateSha256": "32248bc667090278546b4a8fcd73fe7b3fe1e7820aee86b28f1ba3f6a7713b9e",
+      "recordedFinalFrameHash": "86f536f970ec14bf5753481243ab1dc7a82e19af9d2a53aeccebe74302944ac4",
+      "recordedRawStreamHash": "474717f6ec2174a79584197c545ae58dd69f5ae1e446422a3d39c0c76aa17976",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 1
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "32248bc667090278546b4a8fcd73fe7b3fe1e7820aee86b28f1ba3f6a7713b9e"
+        ],
+        "replayedSha256": "32248bc667090278546b4a8fcd73fe7b3fe1e7820aee86b28f1ba3f6a7713b9e"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 2551,
+      "checkpointHashesMatch": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 2,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 7,
+      "exitCounterAtEnd": 8,
+      "exitTransitions": [
+        {
+          "frame": 2465,
+          "count": 8,
+          "exitCode": 2
+        }
+      ],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "star-road-18": {
+      "archive": "Dot-SMW-Star2-clear-FFV1.zip",
+      "manifestSha256": "ee05f1b4c1ff381d142d69d7af79201f9663623efe5ced7a6e58d257abb45f46",
+      "inputSha256": "caa67363c9feb7b7b59e36681144800de4ea2fd9cab4a2cbcfb19feea9054754",
+      "ffv1InSource": true,
+      "episode": 9,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 30,
+        "frames": 2905,
+        "run_id": "star-road-18",
+        "type": "verified"
+      },
+      "expectedFrameCount": 2905,
+      "expectedEventCount": 30,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "star-road-17-restore",
+        "parent_frame": 2551
+      },
+      "expectedStartStateSha256": "c52ae93b00a716b802787dbc434bc28a49177e87c2bfb312106725291dbd75aa",
+      "recordedFinalFrameHash": "7c05f73623216d249b483f213cdda68fda4581a10295dc404170eb3de02d4781",
+      "recordedRawStreamHash": "e1336adc8889dd517d05c864577355d769fc8e89ac13fba2f9f3c8ff84b2cd7f",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 7
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "c52ae93b00a716b802787dbc434bc28a49177e87c2bfb312106725291dbd75aa"
+        ],
+        "replayedSha256": "c52ae93b00a716b802787dbc434bc28a49177e87c2bfb312106725291dbd75aa"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 2905,
+      "checkpointHashesMatch": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 3,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 8,
+      "exitCounterAtEnd": 9,
+      "exitTransitions": [
+        {
+          "frame": 2703,
+          "count": 9,
+          "exitCode": 2
+        }
+      ],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "star-road-19": {
+      "archive": "Dot-SMW-Star3-clear-FFV1.zip",
+      "manifestSha256": "e497dbf146c6a77d44911a20109eec0f542e5873a02e4a3d3a04343db6daf35c",
+      "inputSha256": "e6d061236ab92fe792d94a9ba1128fadf70756f8950369e07f3a54a2aee0a0a8",
+      "ffv1InSource": true,
+      "episode": 10,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 34,
+        "frames": 2220,
+        "run_id": "star-road-19",
+        "type": "verified"
+      },
+      "expectedFrameCount": 2220,
+      "expectedEventCount": 34,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "star-road-18",
+        "parent_frame": 2905
+      },
+      "expectedStartStateSha256": "0e586abaae387d19f75c8e7b5aa07d7c3c4512b6e8c8e02f637e2af73acc5783",
+      "recordedFinalFrameHash": "35631c8fcf9c08f6ecfc9023b0160270aa5ee83b2333f99e6833793d60f48fa8",
+      "recordedRawStreamHash": "2d87f8444c6cccf309332ca0ed3e3a849dfc66fe0c582ee6ffe2f27c4dc03ad7",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 10
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "0e586abaae387d19f75c8e7b5aa07d7c3c4512b6e8c8e02f637e2af73acc5783"
+        ],
+        "replayedSha256": "0e586abaae387d19f75c8e7b5aa07d7c3c4512b6e8c8e02f637e2af73acc5783"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 2220,
+      "checkpointHashesMatch": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 4,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 9,
+      "exitCounterAtEnd": 10,
+      "exitTransitions": [
+        {
+          "frame": 1981,
+          "count": 10,
+          "exitCode": 2
+        }
+      ],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "star-road-20": {
+      "archive": "Dot-SMW-Star4-attempt1-FFV1.zip",
+      "manifestSha256": "045c4f9fe197f1f5f930daea441045231242f976b02c7087614b7ef4323f7804",
+      "inputSha256": "669a30fe4041794f95341b07b05702df72c302b26920d6635348ef5217726bf6",
+      "ffv1InSource": true,
+      "episode": null,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 55,
+        "frames": 2821,
+        "run_id": "star-road-20",
+        "type": "verified"
+      },
+      "expectedFrameCount": 2821,
+      "expectedEventCount": 55,
+      "expectedFinalScene": "level",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "star-road-19",
+        "parent_frame": 2220
+      },
+      "expectedStartStateSha256": "4f8822daef934eee32a9d6267ad0cdf7e35f6c20f8bbe13b2b430d713d2e3fb5",
+      "recordedFinalFrameHash": "72bde046298df7bd613aa9e70b65ac4dff73147b6c33d39d4356069e65ae1f7a",
+      "recordedRawStreamHash": "12833cc7fd7b3852dfffbe605df33dae72daecd5f0488af9743c9aedbfd1188d",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 21
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "4f8822daef934eee32a9d6267ad0cdf7e35f6c20f8bbe13b2b430d713d2e3fb5"
+        ],
+        "replayedSha256": "4f8822daef934eee32a9d6267ad0cdf7e35f6c20f8bbe13b2b430d713d2e3fb5"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 2821,
+      "checkpointHashesMatch": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 3,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 10,
+      "exitCounterAtEnd": 10,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "level"
+    },
+    "star-road-21-restore": {
+      "archive": "Dot-SMW-Star4-attempt2-FFV1.zip",
+      "manifestSha256": "8d9cf090bdca4516ce0c9663337e96cc34a12dfba03448648d67a4e26d910f64",
+      "inputSha256": "a8e1bdb8e9533a08187d62ba4c0dba79e5f3c66bb8ea82a140c9c38e265b060c",
+      "ffv1InSource": true,
+      "episode": null,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 21,
+        "frames": 889,
+        "run_id": "star-road-21-restore",
+        "type": "verified"
+      },
+      "expectedFrameCount": 889,
+      "expectedEventCount": 21,
+      "expectedFinalScene": "level",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "star-road-20",
+        "parent_frame": 2679
+      },
+      "expectedStartStateSha256": "0ac930a6fdac71c48d229268fbbaa2ff7f72b14c737757a1edf1d7b9af54a40a",
+      "recordedFinalFrameHash": "dca8df363f53f19068eb9b423d5b30b8c08cf95d95f1909fc34690accdab92a9",
+      "recordedRawStreamHash": "2c8464599a34b9d8cd9363661d39c55ca82d003d33c57c75e49d0f4eadffae02",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 8
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "0ac930a6fdac71c48d229268fbbaa2ff7f72b14c737757a1edf1d7b9af54a40a"
+        ],
+        "replayedSha256": "0ac930a6fdac71c48d229268fbbaa2ff7f72b14c737757a1edf1d7b9af54a40a"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 889,
+      "checkpointHashesMatch": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 2,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 10,
+      "exitCounterAtEnd": 10,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "level"
+    },
+    "star-road-22-restore": {
+      "archive": "Dot-SMW-Star4-clear-FFV1.zip",
+      "manifestSha256": "7bd7b6429d46eb8800ba5ed72451adcf0e759ce6c605f4eebb3da495a9c8a5a8",
+      "inputSha256": "c87e396cd0da036c056c01c1d08d0bb252f5c548055bde897066f0c7dc399d18",
+      "ffv1InSource": true,
+      "episode": 11,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 16,
+        "frames": 1320,
+        "run_id": "star-road-22-restore",
+        "type": "verified"
+      },
+      "expectedFrameCount": 1320,
+      "expectedEventCount": 16,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "star-road-21-restore",
+        "parent_frame": 346
+      },
+      "expectedStartStateSha256": "0f18424f9ce1660575f8072fcbacbef7b471f0c1a41205e3b0587e64628f11b3",
+      "recordedFinalFrameHash": "a1074fc190f91996c7afec4f03d6e9d71c3747f8dd09e275f610210cfc505d84",
+      "recordedRawStreamHash": "027828ef2fe98d6efce456ec32074b1fedc80846f57c3caf43983883860404f1",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 3
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "0f18424f9ce1660575f8072fcbacbef7b471f0c1a41205e3b0587e64628f11b3"
+        ],
+        "replayedSha256": "0f18424f9ce1660575f8072fcbacbef7b471f0c1a41205e3b0587e64628f11b3"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 1320,
+      "checkpointHashesMatch": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 2,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 10,
+      "exitCounterAtEnd": 11,
+      "exitTransitions": [
+        {
+          "frame": 1133,
+          "count": 11,
+          "exitCode": 2
+        }
+      ],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "star-road-23": {
+      "archive": "Dot-SMW-Bowser-AUDIT-handoff.zip",
+      "manifestSha256": "a8e2912b3a40bb1ba780978dcb059a54fa8ea417443ac2894a39f4a5a7e9b051",
+      "inputSha256": "436066e93cdee97f9016e47d2cbba0067e7e86269c8ec894ded9218253f6d43a",
+      "ffv1InSource": false,
+      "episode": null,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 142,
+        "frames": 11216,
+        "run_id": "star-road-23",
+        "type": "verified"
+      },
+      "expectedFrameCount": 11216,
+      "expectedEventCount": 142,
+      "expectedFinalScene": "game over",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "star-road-22-restore",
+        "parent_frame": 1320
+      },
+      "expectedStartStateSha256": "8f55377794bf947b91a596144834ee9aba55f6981005ef5a803c4f221dccc1f9",
+      "recordedFinalFrameHash": "ff305565114b0817fd12552a1d70e053b0d20d7eb0a486d6ddbd8539cd6ab7a1",
+      "recordedRawStreamHash": "9a2b1cbceb4b60926dd8921ba288dd59734ea7beffd9f358e78e6e6fbc912bf6",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 30
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "8f55377794bf947b91a596144834ee9aba55f6981005ef5a803c4f221dccc1f9"
+        ],
+        "replayedSha256": "8f55377794bf947b91a596144834ee9aba55f6981005ef5a803c4f221dccc1f9"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 11216,
+      "checkpointHashesMatch": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 18,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 11,
+      "exitCounterAtEnd": 11,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "game over"
+    },
+    "star-road-24-restore": {
+      "archive": "Dot-SMW-Bowser-AUDIT-handoff.zip",
+      "manifestSha256": "9c27c89fc4297d95d5328ab945e0f9577124585a7e6a48499a61b5b133f373f6",
+      "inputSha256": "79f8e952e9a925e8cc03c932c55a76d697325654da1c143e4d2c8ea88c579c13",
+      "ffv1InSource": false,
+      "episode": 12,
+      "sourceReplayReceipt": {
+        "ending_recorded": true,
+        "events": 65,
+        "frames": 24386,
+        "run_id": "star-road-24-restore",
+        "type": "verified"
+      },
+      "expectedFrameCount": 24386,
+      "expectedEventCount": 65,
+      "expectedFinalScene": "The End",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "star-road-23",
+        "parent_frame": 10326
+      },
+      "expectedStartStateSha256": "7187a19763048d1d1bb8c2ac7f850cfd1455420893ea0b71bd44ab15011c268c",
+      "recordedFinalFrameHash": "0c861456afc9f586ee5cc963455ef977755fd57a049143fc0fd4101f5367d120",
+      "recordedRawStreamHash": "87744c3dad2a1bce73a89c70436f76ca7036b5637a37fab5a7230dcca940df8d",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 23
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "7187a19763048d1d1bb8c2ac7f850cfd1455420893ea0b71bd44ab15011c268c"
+        ],
+        "replayedSha256": "7187a19763048d1d1bb8c2ac7f850cfd1455420893ea0b71bd44ab15011c268c"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 24386,
+      "checkpointHashesMatch": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 9,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 11,
+      "exitCounterAtEnd": 11,
+      "exitTransitions": [],
+      "firstTheEndFrame": 19855,
+      "endingRecorded": true,
+      "creditsModeObserved": true,
+      "enemyParadeModeObserved": true,
+      "finalScene": "The End"
+    },
+    "calibration-01": {
+      "archive": "smw-complete-evidence-recovery.zip",
+      "manifestSha256": "589d303fd1efe3633857ca691c91790da96d81d623f242d35d34af93e26278bc",
+      "inputSha256": "88bc68f97faf87550dca8aaaf1e5290b4432616bf3a5fde62fa91fb85ddc8a9e",
+      "episode": null,
+      "ffv1InSource": false,
+      "sourceReplayReceipt": null,
+      "recoveredOriginal": true,
+      "openManifest": true,
+      "bundleInitialStateSha256": null,
+      "expectedFrameCount": null,
+      "expectedEventCount": null,
+      "expectedFinalScene": null,
+      "start": {
+        "kind": "cold-boot"
+      },
+      "expectedStartStateSha256": null,
+      "recordedFinalFrameHash": null,
+      "recordedRawStreamHash": null,
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 0
+      },
+      "startStateSource": "cold boot",
+      "initialObservationMatches": true,
+      "status": "verified-recorded-prefix",
+      "independentReplay": true,
+      "framesReplayed": 2620,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 22,
+      "closedSourceManifest": false,
+      "finalFramebufferAndRawStreamMatch": null,
+      "sourceScreenshotPixelMatches": 1,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 85,
+      "exitCounterAtEnd": 0,
+      "exitTransitions": [
+        {
+          "frame": 16,
+          "count": 0,
+          "exitCode": 0
+        }
+      ],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "level"
+    },
+    "calibration-02": {
+      "archive": "smw-complete-evidence-recovery.zip",
+      "manifestSha256": "aa7816e7bdc99915efbe5150fad43d24782d13f3c14220b9ec4ae4ad8322fc47",
+      "inputSha256": "41ba60441966d396924dda38fde1c80463fac0c03f205a7140f97ba1cf36f909",
+      "episode": null,
+      "ffv1InSource": false,
+      "sourceReplayReceipt": null,
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": null,
+      "expectedFrameCount": 4295,
+      "expectedEventCount": 20,
+      "expectedFinalScene": "level",
+      "start": {
+        "kind": "cold-boot"
+      },
+      "expectedStartStateSha256": null,
+      "recordedFinalFrameHash": "5f11e99c1e882f9528dcd3f935bc08057db17b1c7ec1b99b2f776936da44b0dd",
+      "recordedRawStreamHash": "f94993b4a76a5279185486106212d9e6007de6b0bcb56fb2665b28200fb306f7",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 0
+      },
+      "startStateSource": "cold boot",
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 4295,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 20,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 85,
+      "exitCounterAtEnd": 0,
+      "exitTransitions": [
+        {
+          "frame": 16,
+          "count": 0,
+          "exitCode": 0
+        }
+      ],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "level"
+    },
+    "calibration-03": {
+      "archive": "smw-complete-evidence-recovery.zip",
+      "manifestSha256": "5c1ea40b7be2c6a0d94e86767c13434c8e760dbc9adbe23165815acaf8c89175",
+      "inputSha256": "b9ad6aa6749d0cbca16eb61ee5379cbf48e466ae1036c6cfcae70e17caf31c54",
+      "episode": null,
+      "ffv1InSource": false,
+      "sourceReplayReceipt": null,
+      "recoveredOriginal": true,
+      "openManifest": true,
+      "bundleInitialStateSha256": null,
+      "expectedFrameCount": null,
+      "expectedEventCount": null,
+      "expectedFinalScene": null,
+      "start": {
+        "kind": "cold-boot"
+      },
+      "expectedStartStateSha256": null,
+      "recordedFinalFrameHash": null,
+      "recordedRawStreamHash": null,
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 5
+      },
+      "startStateSource": "cold boot",
+      "initialObservationMatches": true,
+      "status": "verified-recorded-prefix",
+      "independentReplay": true,
+      "framesReplayed": 3475,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 18,
+      "closedSourceManifest": false,
+      "finalFramebufferAndRawStreamMatch": null,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 85,
+      "exitCounterAtEnd": 0,
+      "exitTransitions": [
+        {
+          "frame": 16,
+          "count": 0,
+          "exitCode": 0
+        }
+      ],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "level"
+    },
+    "practice-04": {
+      "archive": "smw-letsplay-yi2.zip",
+      "manifestSha256": "6880a8fec701f84724384ec4ef196b159f9e3010c527a2e72b552995ed4b6617",
+      "inputSha256": "0b425f902676508027ea16ab11bfe8da98ad0ddfd8476d6135384fe89c5a75f1",
+      "ffv1InSource": false,
+      "episode": 1,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 43,
+        "frames": 3330,
+        "run_id": "practice-04",
+        "type": "verified"
+      },
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "2309722b9ab71431aaa8173b6e5475ae49ebd9e1534732064263090a0e1b51c8",
+      "expectedFrameCount": 3330,
+      "expectedEventCount": 43,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "calibration-03",
+        "parent_frame": 3395
+      },
+      "expectedStartStateSha256": "2309722b9ab71431aaa8173b6e5475ae49ebd9e1534732064263090a0e1b51c8",
+      "recordedFinalFrameHash": "f76db327069d88b497bcbf64d2c2d7acf4bd4279c547b0d5ec2f06383826e338",
+      "recordedRawStreamHash": "1e8757047f690f5046f780c0525d22f51744f2d997bd16b6cd2dd756ff746ccc",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 17
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [],
+        "replayedSha256": "2309722b9ab71431aaa8173b6e5475ae49ebd9e1534732064263090a0e1b51c8"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 3330,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 43,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 0,
+      "exitCounterAtEnd": 1,
+      "exitTransitions": [
+        {
+          "frame": 1936,
+          "count": 1,
+          "exitCode": 1
+        }
+      ],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "practice-05": {
+      "archive": "smw-complete-evidence-recovery.zip",
+      "manifestSha256": "1055c402def12a120b34a17b4527298cbd28869f1cd18faf11eb439eb7eecf3d",
+      "inputSha256": "237d14e30dbf633411dae8e3940c524838708708cc438c720d0603e904ae6ecb",
+      "episode": null,
+      "ffv1InSource": false,
+      "sourceReplayReceipt": null,
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "a4cb5a03bbbc57d421ffb85b649298b0d32469df6fa979a73b9b47755a9b076a",
+      "expectedFrameCount": 765,
+      "expectedEventCount": 7,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-04",
+        "parent_frame": 2505
+      },
+      "expectedStartStateSha256": "a4cb5a03bbbc57d421ffb85b649298b0d32469df6fa979a73b9b47755a9b076a",
+      "recordedFinalFrameHash": "992f3ff931794598f75d26c2be29d2a1e6f88c1f25f40de65e7d09b528e94d15",
+      "recordedRawStreamHash": "dcfac9d52e0c46ab129bb728b06176c513beff774d581be9fffed0868fd49169",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 2
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "a4cb5a03bbbc57d421ffb85b649298b0d32469df6fa979a73b9b47755a9b076a"
+        ],
+        "replayedSha256": "a4cb5a03bbbc57d421ffb85b649298b0d32469df6fa979a73b9b47755a9b076a"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 765,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 7,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 1,
+      "exitCounterAtEnd": 1,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "practice-06": {
+      "archive": "smw-complete-evidence-recovery.zip",
+      "manifestSha256": "a2027c41dd76e6b8b49c455f4b089bfdf5269bc8d7afda7c1dc23d05bcd5bcb0",
+      "inputSha256": "553274fed3fb1a284851ef55862da3d3e60d2cc6dbdd862b3d3e8849e17cb436",
+      "episode": null,
+      "ffv1InSource": false,
+      "sourceReplayReceipt": null,
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "a4cb5a03bbbc57d421ffb85b649298b0d32469df6fa979a73b9b47755a9b076a",
+      "expectedFrameCount": 805,
+      "expectedEventCount": 9,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-04",
+        "parent_frame": 2505
+      },
+      "expectedStartStateSha256": "a4cb5a03bbbc57d421ffb85b649298b0d32469df6fa979a73b9b47755a9b076a",
+      "recordedFinalFrameHash": "2a414f15974f7ce21164ff4fce4c1067b5d99278cab05c422abfb2cb0921cabf",
+      "recordedRawStreamHash": "6fd84aa8d8850486751ce7105b25d21dc75ace4c64c29148ba6d3497e5865d79",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 3
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "a4cb5a03bbbc57d421ffb85b649298b0d32469df6fa979a73b9b47755a9b076a"
+        ],
+        "replayedSha256": "a4cb5a03bbbc57d421ffb85b649298b0d32469df6fa979a73b9b47755a9b076a"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 805,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 9,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 1,
+      "exitCounterAtEnd": 1,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "practice-07": {
+      "archive": "smw-complete-evidence-recovery.zip",
+      "manifestSha256": "69570e10c5d83b5914d53a4c2aa55fc7fcc62ba0b288cc18f01d6839a91ebbfa",
+      "inputSha256": "a7c3db623e57956c867a6b126bfc5ec2cd432263f7991d488a273a777103d012",
+      "episode": null,
+      "ffv1InSource": false,
+      "sourceReplayReceipt": null,
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "a4cb5a03bbbc57d421ffb85b649298b0d32469df6fa979a73b9b47755a9b076a",
+      "expectedFrameCount": 805,
+      "expectedEventCount": 9,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-04",
+        "parent_frame": 2505
+      },
+      "expectedStartStateSha256": "a4cb5a03bbbc57d421ffb85b649298b0d32469df6fa979a73b9b47755a9b076a",
+      "recordedFinalFrameHash": "2a414f15974f7ce21164ff4fce4c1067b5d99278cab05c422abfb2cb0921cabf",
+      "recordedRawStreamHash": "6fd84aa8d8850486751ce7105b25d21dc75ace4c64c29148ba6d3497e5865d79",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 3
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "a4cb5a03bbbc57d421ffb85b649298b0d32469df6fa979a73b9b47755a9b076a"
+        ],
+        "replayedSha256": "a4cb5a03bbbc57d421ffb85b649298b0d32469df6fa979a73b9b47755a9b076a"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 805,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 9,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 1,
+      "exitCounterAtEnd": 1,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "practice-08": {
+      "archive": "smw-complete-evidence-recovery.zip",
+      "manifestSha256": "59a714c78180da3787f7d0ed6569d1a1231ab09b3c287b4da056a62c0d0ebe7a",
+      "inputSha256": "f38a612345e4c9c5abe3d1d213a1818044d15c4c079afd9ad82a4abff97467bd",
+      "episode": null,
+      "ffv1InSource": false,
+      "sourceReplayReceipt": null,
+      "recoveredOriginal": true,
+      "openManifest": true,
+      "bundleInitialStateSha256": "a4cb5a03bbbc57d421ffb85b649298b0d32469df6fa979a73b9b47755a9b076a",
+      "expectedFrameCount": null,
+      "expectedEventCount": null,
+      "expectedFinalScene": null,
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-04",
+        "parent_frame": 2505
+      },
+      "expectedStartStateSha256": "a4cb5a03bbbc57d421ffb85b649298b0d32469df6fa979a73b9b47755a9b076a",
+      "recordedFinalFrameHash": null,
+      "recordedRawStreamHash": null,
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 8
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "a4cb5a03bbbc57d421ffb85b649298b0d32469df6fa979a73b9b47755a9b076a"
+        ],
+        "replayedSha256": "a4cb5a03bbbc57d421ffb85b649298b0d32469df6fa979a73b9b47755a9b076a"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified-recorded-prefix",
+      "independentReplay": true,
+      "framesReplayed": 410,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 16,
+      "closedSourceManifest": false,
+      "finalFramebufferAndRawStreamMatch": null,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 1,
+      "exitCounterAtEnd": 1,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "level"
+    },
+    "practice-09": {
+      "archive": "1-smw-private-replay-bundle.zip",
+      "manifestSha256": "78f3a1f90201d5f3227ef3e151ef85bca4de1466e5eefff72ad9481f3d4c67ee",
+      "inputSha256": "9d91be39a5424b7a797482b76efaceeb0f946664aff694b054c3e28b072d2080",
+      "episode": null,
+      "ffv1InSource": false,
+      "sourceReplayReceipt": null,
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "a4cb5a03bbbc57d421ffb85b649298b0d32469df6fa979a73b9b47755a9b076a",
+      "expectedFrameCount": 1105,
+      "expectedEventCount": 17,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-04",
+        "parent_frame": 2505
+      },
+      "expectedStartStateSha256": "a4cb5a03bbbc57d421ffb85b649298b0d32469df6fa979a73b9b47755a9b076a",
+      "recordedFinalFrameHash": "0577bea5df1d20eb41145a70b47d76b450e5f5226f58a112bb12bcfd1e6a4c2c",
+      "recordedRawStreamHash": "2e674fcd026845d0faf7725789ea6ce9777e91bf8c7cbca45329abf766386f21",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 6
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "a4cb5a03bbbc57d421ffb85b649298b0d32469df6fa979a73b9b47755a9b076a"
+        ],
+        "replayedSha256": "a4cb5a03bbbc57d421ffb85b649298b0d32469df6fa979a73b9b47755a9b076a"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 1105,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 17,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 1,
+      "exitCounterAtEnd": 1,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "practice-10": {
+      "archive": "smw-complete-evidence-recovery.zip",
+      "manifestSha256": "067b9a4be02d618b2eeb496d4188d8cfd9e92b1da88d687ebbd6fbaa379e39c6",
+      "inputSha256": "1b855b68b345d30a720144e7b2e766b4ca46bd2cf84ae5c8dff805dac1a8b316",
+      "episode": null,
+      "ffv1InSource": false,
+      "sourceReplayReceipt": null,
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "c7a69a6c22445c730ef46b683eff6ba43cc0876afb5d2eb96da2d54c47adc9de",
+      "expectedFrameCount": 660,
+      "expectedEventCount": 6,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-09",
+        "parent_frame": 345
+      },
+      "expectedStartStateSha256": "c7a69a6c22445c730ef46b683eff6ba43cc0876afb5d2eb96da2d54c47adc9de",
+      "recordedFinalFrameHash": "75cd7e3bfb24723e9db4479684f0aaa826f5d4efa11072dcc3e7ed3866d4c2ba",
+      "recordedRawStreamHash": "e23832bda307ff78e49c7273b1a4e7af2e0d18a81b8628ba3775a7487d1e42c2",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 1
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "c7a69a6c22445c730ef46b683eff6ba43cc0876afb5d2eb96da2d54c47adc9de"
+        ],
+        "replayedSha256": "c7a69a6c22445c730ef46b683eff6ba43cc0876afb5d2eb96da2d54c47adc9de"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 660,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 6,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 1,
+      "exitCounterAtEnd": 1,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "practice-11": {
+      "archive": "smw-complete-evidence-recovery.zip",
+      "manifestSha256": "fe75c0d9a5351ddce83ab1f126cf06f762d0f99ec5966ae1468fd836810a1e2d",
+      "inputSha256": "562fb9a832aa736857eeeb847d91324fb2a885d8378267a29bd0732c6cfb05f7",
+      "episode": null,
+      "ffv1InSource": false,
+      "sourceReplayReceipt": null,
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "d6116a2c65f8fadbd6f997cc1523bdf87a1ed3b87bb912d0db8e94d14371b6a8",
+      "expectedFrameCount": 1000,
+      "expectedEventCount": 7,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-10",
+        "parent_frame": 245
+      },
+      "expectedStartStateSha256": "d6116a2c65f8fadbd6f997cc1523bdf87a1ed3b87bb912d0db8e94d14371b6a8",
+      "recordedFinalFrameHash": "75fd28bba4e12ee59ff50e2ecf1f74fb1b12ec246df3298450467e85e534b8b0",
+      "recordedRawStreamHash": "73d7b3b555543789484f8fb030527bbe91be1c44936fe06f6f2bafe98559c323",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 0
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "d6116a2c65f8fadbd6f997cc1523bdf87a1ed3b87bb912d0db8e94d14371b6a8"
+        ],
+        "replayedSha256": "d6116a2c65f8fadbd6f997cc1523bdf87a1ed3b87bb912d0db8e94d14371b6a8"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 1000,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 7,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 1,
+      "exitCounterAtEnd": 1,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "practice-12": {
+      "archive": "smw-complete-evidence-recovery.zip",
+      "manifestSha256": "d3fa9b9a2ce33ea181bc14386a1fa4e3b48773e90d55c61ea4e753fd9662d919",
+      "inputSha256": "cfb696c26ca463a5f746504bf3c99d180d638de4fd1b7dadc365c3e8eb77f0d5",
+      "episode": null,
+      "ffv1InSource": false,
+      "sourceReplayReceipt": null,
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "d6116a2c65f8fadbd6f997cc1523bdf87a1ed3b87bb912d0db8e94d14371b6a8",
+      "expectedFrameCount": 1360,
+      "expectedEventCount": 10,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-10",
+        "parent_frame": 245
+      },
+      "expectedStartStateSha256": "d6116a2c65f8fadbd6f997cc1523bdf87a1ed3b87bb912d0db8e94d14371b6a8",
+      "recordedFinalFrameHash": "ea8f873a3b9d12ef3bbf8f92d92f1dca362c2715cee281ed549c1cbbbbca9834",
+      "recordedRawStreamHash": "b80181384a1897f5e6ea66771452d5f4a4a650c04c9d42216ea0d256a7642d83",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 1
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "d6116a2c65f8fadbd6f997cc1523bdf87a1ed3b87bb912d0db8e94d14371b6a8"
+        ],
+        "replayedSha256": "d6116a2c65f8fadbd6f997cc1523bdf87a1ed3b87bb912d0db8e94d14371b6a8"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 1360,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 10,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 1,
+      "exitCounterAtEnd": 1,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "practice-13": {
+      "archive": "smw-complete-evidence-recovery.zip",
+      "manifestSha256": "f252b632ef43e34b2e38435e528e72566f278f23504b0339ca105d4d4dda864d",
+      "inputSha256": "287c18ddfd699655599ca91563793c22149f9338953be7fbb7966d52733f8b93",
+      "episode": null,
+      "ffv1InSource": false,
+      "sourceReplayReceipt": null,
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "323dad4175f95c4bf5e3bb47e94cb5e60460f1cde2d59af672041e981fc81a7a",
+      "expectedFrameCount": 445,
+      "expectedEventCount": 7,
+      "expectedFinalScene": "level",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-12",
+        "parent_frame": 1360
+      },
+      "expectedStartStateSha256": "323dad4175f95c4bf5e3bb47e94cb5e60460f1cde2d59af672041e981fc81a7a",
+      "recordedFinalFrameHash": "ddaa5c4f3b346810706f3f7190f8cb080f66aabf58cb91482d6838b2d296a260",
+      "recordedRawStreamHash": "691a18a356a88725f9cc6f5ec7df3dcbfa5b225df2944c00003eba2a12861845",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 3
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "323dad4175f95c4bf5e3bb47e94cb5e60460f1cde2d59af672041e981fc81a7a"
+        ],
+        "replayedSha256": "323dad4175f95c4bf5e3bb47e94cb5e60460f1cde2d59af672041e981fc81a7a"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 445,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 7,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 1,
+      "exitCounterAtEnd": 1,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "level"
+    },
+    "practice-14": {
+      "archive": "smw-complete-evidence-recovery.zip",
+      "manifestSha256": "64c9626468c541189458eb4f4ce1e4d0d19791304addb5bb833e6f9cffbaeaae",
+      "inputSha256": "50c4a86bededb65cd619aee51c72b9b712e3ce1f17edc3737cc24c46524fb8b1",
+      "episode": null,
+      "ffv1InSource": false,
+      "sourceReplayReceipt": null,
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "ad0deb5f3e406f609a7832c7ca7f3f36616f56d4aace38f1d18b814637c90900",
+      "expectedFrameCount": 420,
+      "expectedEventCount": 10,
+      "expectedFinalScene": "level",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-13",
+        "parent_frame": 445
+      },
+      "expectedStartStateSha256": "ad0deb5f3e406f609a7832c7ca7f3f36616f56d4aace38f1d18b814637c90900",
+      "recordedFinalFrameHash": "1371a03519a1cfd2cac895ca226485ee6b4216bde2dca09445dcd8418bbb692e",
+      "recordedRawStreamHash": "098aaaa7b99c9a13bf75eb8a77222edae7b59fc507a0eb7bb335f7150563a066",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 3
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "ad0deb5f3e406f609a7832c7ca7f3f36616f56d4aace38f1d18b814637c90900",
+          "ad0deb5f3e406f609a7832c7ca7f3f36616f56d4aace38f1d18b814637c90900"
+        ],
+        "replayedSha256": "ad0deb5f3e406f609a7832c7ca7f3f36616f56d4aace38f1d18b814637c90900"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 420,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 10,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 1,
+      "exitCounterAtEnd": 1,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "level"
+    },
+    "practice-15": {
+      "archive": "smw-complete-evidence-recovery.zip",
+      "manifestSha256": "fb66d3a39498e5e52f50292a1b79485ace88367e1f25f9b9e0ab66ec6d6ffccc",
+      "inputSha256": "78098be55f94812ef4ce1464919cfb6d6fec81d26cfd874055573fe4ae222c82",
+      "episode": null,
+      "ffv1InSource": false,
+      "sourceReplayReceipt": null,
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "d1516e2dd03bda9bebb1c9fd50392c2dc049ac090437d3d748941c3971299dde",
+      "expectedFrameCount": 245,
+      "expectedEventCount": 5,
+      "expectedFinalScene": "level",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-14",
+        "parent_frame": 420
+      },
+      "expectedStartStateSha256": "d1516e2dd03bda9bebb1c9fd50392c2dc049ac090437d3d748941c3971299dde",
+      "recordedFinalFrameHash": "1ec536929a4171a3515a9a859efe451d0ff1cfd680efd234ded1ff74b505cbb3",
+      "recordedRawStreamHash": "2939751e4be5a579d0038898dd1c3f90cef6c7657e240bef4505adeef9f69d43",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 1
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "d1516e2dd03bda9bebb1c9fd50392c2dc049ac090437d3d748941c3971299dde",
+          "d1516e2dd03bda9bebb1c9fd50392c2dc049ac090437d3d748941c3971299dde"
+        ],
+        "replayedSha256": "d1516e2dd03bda9bebb1c9fd50392c2dc049ac090437d3d748941c3971299dde"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 245,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 5,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 1,
+      "exitCounterAtEnd": 1,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "level"
+    },
+    "practice-16": {
+      "archive": "smw-complete-evidence-recovery.zip",
+      "manifestSha256": "5e19396fa24107a6d8210ed15be289232fa0a08e26de19dbb3cda1bd4ca7ae10",
+      "inputSha256": "f4cfc2707c62275807855c8bcf24ffcc4269ee3bc7d0eb965ebd963ad2ee80e9",
+      "episode": null,
+      "ffv1InSource": false,
+      "sourceReplayReceipt": null,
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "d1516e2dd03bda9bebb1c9fd50392c2dc049ac090437d3d748941c3971299dde",
+      "expectedFrameCount": 165,
+      "expectedEventCount": 10,
+      "expectedFinalScene": "level",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-14",
+        "parent_frame": 420
+      },
+      "expectedStartStateSha256": "d1516e2dd03bda9bebb1c9fd50392c2dc049ac090437d3d748941c3971299dde",
+      "recordedFinalFrameHash": "0f26332b5695f5f411a67ecf713a43f5eb1a43a2975cc4e7ef02b31e18436108",
+      "recordedRawStreamHash": "a12f30b09950e06f4573352a1afec80fd62f5b353f061974f39206febcb9f4ab",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 3
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "d1516e2dd03bda9bebb1c9fd50392c2dc049ac090437d3d748941c3971299dde",
+          "d1516e2dd03bda9bebb1c9fd50392c2dc049ac090437d3d748941c3971299dde"
+        ],
+        "replayedSha256": "d1516e2dd03bda9bebb1c9fd50392c2dc049ac090437d3d748941c3971299dde"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 165,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 10,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 1,
+      "exitCounterAtEnd": 1,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "level"
+    },
+    "practice-17": {
+      "archive": "smw-complete-evidence-recovery.zip",
+      "manifestSha256": "2994d14efc3b327ee4c2abedad58e3574f1b1c6046a27b10958f04d9b2321abb",
+      "inputSha256": "dd3bf002cf0c03bc1c887448ea6aec28c0611c66b55b604b33ea9303ad5c5015",
+      "episode": null,
+      "ffv1InSource": false,
+      "sourceReplayReceipt": null,
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "b95e83462f858e8212ca80d18caa2b498bebe6042255cb8ca0efcc078295cae9",
+      "expectedFrameCount": 1755,
+      "expectedEventCount": 31,
+      "expectedFinalScene": "level",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-16",
+        "parent_frame": 155
+      },
+      "expectedStartStateSha256": "b95e83462f858e8212ca80d18caa2b498bebe6042255cb8ca0efcc078295cae9",
+      "recordedFinalFrameHash": "fa3b0451dfb67ff5aefb629e862cf9ac4a1e8f0a912fc738f4427de568a452c9",
+      "recordedRawStreamHash": "f1b77a3be4202a15030d7d671bd2877307f207371d4b28fb4cd5f728eb154c40",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 10
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "b95e83462f858e8212ca80d18caa2b498bebe6042255cb8ca0efcc078295cae9"
+        ],
+        "replayedSha256": "b95e83462f858e8212ca80d18caa2b498bebe6042255cb8ca0efcc078295cae9"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 1755,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 31,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 1,
+      "exitCounterAtEnd": 1,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "level"
+    },
+    "practice-18": {
+      "archive": "smw-complete-evidence-recovery.zip",
+      "manifestSha256": "fe8d39170504f510d39b6d9b68962127367471cfa452c9fa44b96150d5d44d42",
+      "inputSha256": "dd575f232320d8602b8acabba407a2494006f670d6efbd6be2656bac5b276f2a",
+      "episode": null,
+      "ffv1InSource": false,
+      "sourceReplayReceipt": null,
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "47d5dd564b9e277d73e92e6a19c847f08a46cfa7725d61156fde44dcae91b8c4",
+      "expectedFrameCount": 305,
+      "expectedEventCount": 3,
+      "expectedFinalScene": "level",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-17",
+        "parent_frame": 1755
+      },
+      "expectedStartStateSha256": "47d5dd564b9e277d73e92e6a19c847f08a46cfa7725d61156fde44dcae91b8c4",
+      "recordedFinalFrameHash": "a761874fc4990d061521b5fd5133e30fd89501d83bd0aa5d9a3efe41cb9253e3",
+      "recordedRawStreamHash": "5dfad3861e0f780bbd090729e3e177891afc1289c6c5e6360dcb09fadc8bc255",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 1
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "47d5dd564b9e277d73e92e6a19c847f08a46cfa7725d61156fde44dcae91b8c4"
+        ],
+        "replayedSha256": "47d5dd564b9e277d73e92e6a19c847f08a46cfa7725d61156fde44dcae91b8c4"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 305,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 3,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 1,
+      "exitCounterAtEnd": 1,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "level"
+    },
+    "practice-19": {
+      "archive": "smw-complete-evidence-recovery.zip",
+      "manifestSha256": "88bf62673cedd53d0e76bc1e33d7edbf0b0c3e9386df16fab359438e65dc7e84",
+      "inputSha256": "5a7ad9b2827d83722cc21c0f61a9db0ad9975092c51c09d552343d9f9dd0cffe",
+      "episode": null,
+      "ffv1InSource": false,
+      "sourceReplayReceipt": null,
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "78ad9a8a3f2604df8e2e9ad8455d7df7e62f0e0598d70c7e305b68b513da4120",
+      "expectedFrameCount": 0,
+      "expectedEventCount": 4,
+      "expectedFinalScene": "level",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-18",
+        "parent_frame": 135
+      },
+      "expectedStartStateSha256": "78ad9a8a3f2604df8e2e9ad8455d7df7e62f0e0598d70c7e305b68b513da4120",
+      "recordedFinalFrameHash": null,
+      "recordedRawStreamHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 1
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [],
+        "replayedSha256": null
+      },
+      "startStateSource": "supplied original state",
+      "checkpointTransitionReplayed": false,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 0,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 4,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 1,
+      "exitCounterAtEnd": 1,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "level"
+    },
+    "practice-20": {
+      "archive": "smw-letsplay-ep002-yi3.zip",
+      "manifestSha256": "8cff5379cf5f23ef217309a0d38081d8f6c52a14f4988a924331e5f56849e24b",
+      "inputSha256": "cbe00b1b8e4fcc8ac339fb31280b75dbb75991d512db873f4db742431e1eff83",
+      "ffv1InSource": false,
+      "episode": 2,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 32,
+        "frames": 3025,
+        "run_id": "practice-20",
+        "type": "verified"
+      },
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "c7a69a6c22445c730ef46b683eff6ba43cc0876afb5d2eb96da2d54c47adc9de",
+      "expectedFrameCount": 3025,
+      "expectedEventCount": 32,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-09",
+        "parent_frame": 345
+      },
+      "expectedStartStateSha256": "c7a69a6c22445c730ef46b683eff6ba43cc0876afb5d2eb96da2d54c47adc9de",
+      "recordedFinalFrameHash": "1b3c9cb2c49ed59325c67ba6c0e6c915e7b8854d60e7f00c5ec6168eb6f483df",
+      "recordedRawStreamHash": "421bc1e0d2722fec3f70bf4b0761bceb1040ecd3bb1b6f193223ec15ec497623",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 0
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "c7a69a6c22445c730ef46b683eff6ba43cc0876afb5d2eb96da2d54c47adc9de"
+        ],
+        "replayedSha256": "c7a69a6c22445c730ef46b683eff6ba43cc0876afb5d2eb96da2d54c47adc9de"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 3025,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 32,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 1,
+      "exitCounterAtEnd": 2,
+      "exitTransitions": [
+        {
+          "frame": 2830,
+          "count": 2,
+          "exitCode": 1
+        }
+      ],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "practice-21": {
+      "archive": "smw-complete-evidence-recovery.zip",
+      "manifestSha256": "f3bbf1d6697c90df3df6f3e2175b3b36e2148f014fb5a58984de69d7f921a204",
+      "inputSha256": "58c13e5dbc833d49bf12fe706dd3479844147dcde4271aa18374b41c161facdb",
+      "episode": null,
+      "ffv1InSource": false,
+      "sourceReplayReceipt": null,
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "3b578acc422751b05ab3e04fa399c0fb6ae1d02254a12a987f8d6cb45721cc95",
+      "expectedFrameCount": 0,
+      "expectedEventCount": 2,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-20",
+        "parent_frame": 3025
+      },
+      "expectedStartStateSha256": "3b578acc422751b05ab3e04fa399c0fb6ae1d02254a12a987f8d6cb45721cc95",
+      "recordedFinalFrameHash": null,
+      "recordedRawStreamHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 0
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [],
+        "replayedSha256": "3b578acc422751b05ab3e04fa399c0fb6ae1d02254a12a987f8d6cb45721cc95"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 0,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 2,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 2,
+      "exitCounterAtEnd": 2,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "practice-22": {
+      "archive": "smw-complete-evidence-recovery.zip",
+      "manifestSha256": "5905ce7f00e89622748f7f7b978112aeb498535dea97cbc42df8314c3aaa4a2c",
+      "inputSha256": "bcf0ce1449908cb895756690a5a95bda5ab60a405cc211146918e89732e814e7",
+      "episode": null,
+      "ffv1InSource": false,
+      "sourceReplayReceipt": null,
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "3b578acc422751b05ab3e04fa399c0fb6ae1d02254a12a987f8d6cb45721cc95",
+      "expectedFrameCount": 0,
+      "expectedEventCount": 1,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-20",
+        "parent_frame": 3025
+      },
+      "expectedStartStateSha256": "3b578acc422751b05ab3e04fa399c0fb6ae1d02254a12a987f8d6cb45721cc95",
+      "recordedFinalFrameHash": null,
+      "recordedRawStreamHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 0
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [],
+        "replayedSha256": "3b578acc422751b05ab3e04fa399c0fb6ae1d02254a12a987f8d6cb45721cc95"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 0,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 1,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 2,
+      "exitCounterAtEnd": 2,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "practice-23": {
+      "archive": "smw-letsplay-ep003-yi4.zip",
+      "manifestSha256": "94e0c65681abc678a6f3b5fa102b6d162867724c819f945e5565f7da9e66d51b",
+      "inputSha256": "297e4167094bb07cd7ba545e5bfe5f37414c4aa2ab508cd849a0b8825a7f6229",
+      "ffv1InSource": false,
+      "episode": 3,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 49,
+        "frames": 4307,
+        "run_id": "practice-23",
+        "type": "verified"
+      },
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "3b578acc422751b05ab3e04fa399c0fb6ae1d02254a12a987f8d6cb45721cc95",
+      "expectedFrameCount": 4307,
+      "expectedEventCount": 49,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-20",
+        "parent_frame": 3025
+      },
+      "expectedStartStateSha256": "3b578acc422751b05ab3e04fa399c0fb6ae1d02254a12a987f8d6cb45721cc95",
+      "recordedFinalFrameHash": "68d906d1f4dff755e5702d64f6a185028c9afcfbf3197dbf34a313d750ea9d0c",
+      "recordedRawStreamHash": "e98ad3ad2af4e4e91ed6e3d7dde21da285d9110eedcc263cecd9453d6e2b95ff",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 0
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [],
+        "replayedSha256": "3b578acc422751b05ab3e04fa399c0fb6ae1d02254a12a987f8d6cb45721cc95"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 4307,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 49,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 2,
+      "exitCounterAtEnd": 3,
+      "exitTransitions": [
+        {
+          "frame": 4047,
+          "count": 3,
+          "exitCode": 1
+        }
+      ],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "practice-24": {
+      "archive": "smw-letsplay-ep004-iggy.zip",
+      "manifestSha256": "aa4b81745d62a72598fdcb73775816c547e8468721028fe8a9d712134768a2d6",
+      "inputSha256": "028617b003b49154700c4f7ac8496814405e4dd0df173716ba71bd1998b7ba1f",
+      "ffv1InSource": false,
+      "episode": 4,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 11,
+        "frames": 6161,
+        "run_id": "practice-24",
+        "type": "verified"
+      },
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "0e79d9cad75def900b79dd97eef11bb28721271835575f75d19fa2c1a8f4e0a4",
+      "expectedFrameCount": 6161,
+      "expectedEventCount": 11,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-23",
+        "parent_frame": 4307
+      },
+      "expectedStartStateSha256": "0e79d9cad75def900b79dd97eef11bb28721271835575f75d19fa2c1a8f4e0a4",
+      "recordedFinalFrameHash": "7df81ffcbd42bf6d77995661491b936edfb5ff04dc01c171fe2df4733677921c",
+      "recordedRawStreamHash": "801496039f104e04abf038b7cdf8837e93e11e06f643e7d0768e22936ab9fed4",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 0
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [],
+        "replayedSha256": "0e79d9cad75def900b79dd97eef11bb28721271835575f75d19fa2c1a8f4e0a4"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 6161,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 11,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 3,
+      "exitCounterAtEnd": 4,
+      "exitTransitions": [
+        {
+          "frame": 5647,
+          "count": 4,
+          "exitCode": 1
+        }
+      ],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": true,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "practice-25": {
+      "archive": "dp1-comparison-codex.zip",
+      "manifestSha256": "af3982f014b38f72ed9d4ed59f33b6c75ae26f6b652cfaed23b7bf3dc578daf8",
+      "inputSha256": "36482bb3570d66561d60ceb2c2576f121c71f4d092f3e778ac18825b8040a31e",
+      "ffv1InSource": false,
+      "episode": null,
+      "sourceReplayReceipt": null,
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "7ad6aeda269ab2643e0feee68fd03b1b4624078248cee3b1cafddee433bba461",
+      "expectedFrameCount": 5200,
+      "expectedEventCount": 47,
+      "expectedFinalScene": "level",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-24",
+        "parent_frame": 6161
+      },
+      "expectedStartStateSha256": "7ad6aeda269ab2643e0feee68fd03b1b4624078248cee3b1cafddee433bba461",
+      "recordedFinalFrameHash": "12e150e933d0393521517fcdba9a2fd8e65371d51e17ead8871438db6652b044",
+      "recordedRawStreamHash": "0c00c90bc63f713d1fe8ceedf8bfa46ce0725aedf008cc397b54ad96e9d5a26a",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 0
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [],
+        "replayedSha256": "7ad6aeda269ab2643e0feee68fd03b1b4624078248cee3b1cafddee433bba461"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 5200,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 47,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 4,
+      "exitCounterAtEnd": 4,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "level"
+    },
+    "practice-26": {
+      "archive": "dp1-walkthrough-attempt-codex.zip",
+      "manifestSha256": "b6e1cbc82982e3764a08f4815bded95de93b63aefbbca2561daed4f9bf613542",
+      "inputSha256": "019663f92e8c4dbdd1fdb0106cee36dcdbf9eb8960007c442420417e8a051ed0",
+      "ffv1InSource": false,
+      "episode": null,
+      "sourceReplayReceipt": null,
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "893faa40dd66a7e3b9a709b8939b116ae05adcdc58c878cf7f0b125b773f423b",
+      "expectedFrameCount": 554,
+      "expectedEventCount": 18,
+      "expectedFinalScene": "level",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-25",
+        "parent_frame": 5200
+      },
+      "expectedStartStateSha256": "893faa40dd66a7e3b9a709b8939b116ae05adcdc58c878cf7f0b125b773f423b",
+      "recordedFinalFrameHash": "e4d7619fecf499263c1ded2873adc882b472ce7f1ad7be6b5a4fedcffb4cdb84",
+      "recordedRawStreamHash": "835f1451a0246979e5e360bc4f5c818575c1f8710a3a7b86c09f32fb6ae7fa99",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 0
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [],
+        "replayedSha256": "a5d9d045d272990fa09a280741997654ce9048e625ea65c88e7d48e20ea2fe81"
+      },
+      "startStateSource": "supplied original state",
+      "checkpointTransitionReplayed": false,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 554,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 18,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 4,
+      "exitCounterAtEnd": 4,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "level"
+    },
+    "practice-27": {
+      "archive": "smw-letsplay-ep005-dp1-secret.zip",
+      "manifestSha256": "783725e113b6631490cb10a24aa123b0f09c91e80629bb4129166b4ac56e8885",
+      "inputSha256": "eee8f7aaed9413e8cfed43029d82d8633e7508cacb3450a25379af34cf0a9cef",
+      "ffv1InSource": false,
+      "episode": 5,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 34,
+        "frames": 2776,
+        "run_id": "practice-27",
+        "type": "verified"
+      },
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "f2f90abe64302bab8a021efedc400ce55215abc3495772a66675e890ecf50589",
+      "expectedFrameCount": 2776,
+      "expectedEventCount": 34,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-24",
+        "parent_frame": 6161
+      },
+      "expectedStartStateSha256": "f2f90abe64302bab8a021efedc400ce55215abc3495772a66675e890ecf50589",
+      "recordedFinalFrameHash": "635f1488128f4f74bbf7acceda8e7cbb873821a11f7cb2f35b59705d9580a095",
+      "recordedRawStreamHash": "dbfa5f64680ded6cba3f3f9e8c623672e0ad6d51ed8905a1662b9c5eeac0bdde",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 0
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [],
+        "replayedSha256": "7ad6aeda269ab2643e0feee68fd03b1b4624078248cee3b1cafddee433bba461"
+      },
+      "startStateSource": "supplied original state",
+      "checkpointTransitionReplayed": false,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 2776,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 34,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 1,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 4,
+      "exitCounterAtEnd": 5,
+      "exitTransitions": [
+        {
+          "frame": 2380,
+          "count": 5,
+          "exitCode": 2
+        }
+      ],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "practice-28": {
+      "archive": "smw-letsplay-ep006-donut-secret1.zip",
+      "manifestSha256": "d9521b72fbbfe1797ba32d15054a6446b47f4637e85824d9171850c1d174c8a6",
+      "inputSha256": "19e957860b8ea3096a41dbd0caa1e8fdfb40593c848d2c56b9d564e210eed377",
+      "ffv1InSource": false,
+      "episode": 6,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 95,
+        "frames": 3570,
+        "run_id": "practice-28",
+        "type": "verified"
+      },
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "bc013a3dbb0a6054672994ef13b232cfe35740693d44e3fbd521cb31245c37ec",
+      "expectedFrameCount": 3570,
+      "expectedEventCount": 95,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-27",
+        "parent_frame": 2776
+      },
+      "expectedStartStateSha256": "bc013a3dbb0a6054672994ef13b232cfe35740693d44e3fbd521cb31245c37ec",
+      "recordedFinalFrameHash": "ae32075c72eda551bd20db1f07614b9304b984e235a3df854b55d853df2218d5",
+      "recordedRawStreamHash": "9c8b840344ccc162a7eacf995435c8d8d6cd7c73eafbe6c6e21972dfd8a0ff14",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 0
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [],
+        "replayedSha256": "bc013a3dbb0a6054672994ef13b232cfe35740693d44e3fbd521cb31245c37ec"
+      },
+      "startStateSource": "independently replayed parent",
+      "checkpointTransitionReplayed": true,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 3570,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 95,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 1,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 5,
+      "exitCounterAtEnd": 6,
+      "exitTransitions": [
+        {
+          "frame": 3464,
+          "count": 6,
+          "exitCode": 2
+        }
+      ],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "practice-29": {
+      "archive": "smw-letsplay-ep007-big-boo.zip",
+      "manifestSha256": "11a12229dda98e4b0f81a07ca2da80ade43c0e71fc4e875ec7c4e8f486f66c0b",
+      "inputSha256": "615710570437176889c67a6a398436408ca92d090b98f2aa436b6438889098e8",
+      "ffv1InSource": false,
+      "episode": 7,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 57,
+        "frames": 5409,
+        "run_id": "practice-29",
+        "type": "verified"
+      },
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "e66638cf30a4755f2423c35a98d0c4d55c91fb8d8b67d0e24847e3770774417a",
+      "expectedFrameCount": 5409,
+      "expectedEventCount": 57,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-28",
+        "parent_frame": 3570
+      },
+      "expectedStartStateSha256": "e66638cf30a4755f2423c35a98d0c4d55c91fb8d8b67d0e24847e3770774417a",
+      "recordedFinalFrameHash": "8285c797a76fc96a1501730c9760e656700bbd361ee3e84ca3ff1883280abc6b",
+      "recordedRawStreamHash": "9363bb4fcf13f4c4cb2a30361023a24a6694cbc923aef712c97954d2c98028dd",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 0
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [],
+        "replayedSha256": "d0f5ad7d6395abd35a493c0f3fe3e211a418a9610937bc6006e561b4a526972c"
+      },
+      "startStateSource": "supplied original state",
+      "checkpointTransitionReplayed": false,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 5409,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 57,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 1,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 6,
+      "exitCounterAtEnd": 7,
+      "exitTransitions": [
+        {
+          "frame": 4829,
+          "count": 7,
+          "exitCode": 2
+        }
+      ],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "practice-30": {
+      "archive": "smw-letsplay-ep008-star-world1.zip",
+      "manifestSha256": "0eee7c7d18e30f6c7c2752aca380782bbce85f5ebad735ff5fef6bbe4c23ded3",
+      "inputSha256": "1af7edf046362e2b2929d14c8c700763833df6982e252bfc088e20dc6cdc950c",
+      "ffv1InSource": false,
+      "episode": 8,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 19,
+        "frames": 1956,
+        "run_id": "practice-30",
+        "type": "verified"
+      },
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "a48f07f603f31cbca0394b4cf7488b1268bcb3e316fe426834659d65929dffbf",
+      "expectedFrameCount": 1956,
+      "expectedEventCount": 19,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-29",
+        "parent_frame": 5409
+      },
+      "expectedStartStateSha256": "a48f07f603f31cbca0394b4cf7488b1268bcb3e316fe426834659d65929dffbf",
+      "recordedFinalFrameHash": "53f5ef712db8e5b3549f76e6ffde7b4cbb07b15a34fbdb604f1ed2457358b232",
+      "recordedRawStreamHash": "a03030250f8f45c6bb80038b91dd0c96d3e4759675e8ee80b0247744660d5662",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 0
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [],
+        "replayedSha256": "4a1faf027b80f19de6201e423e1403b86d48368cf03f8217dc01133c8335cb95"
+      },
+      "startStateSource": "supplied original state",
+      "checkpointTransitionReplayed": false,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 1956,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 19,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 1,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 7,
+      "exitCounterAtEnd": 8,
+      "exitTransitions": [
+        {
+          "frame": 1742,
+          "count": 8,
+          "exitCode": 2
+        }
+      ],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "practice-31": {
+      "archive": "smw-letsplay-ep009-star-world2.zip",
+      "manifestSha256": "2968f233b0f1eab05e49bc4d8f9739f47d9fcab5b350e03a08a61b2b69ffb28e",
+      "inputSha256": "69e1a5e7f6813cfa81117b94aa3e93841aa4f2d901078e28f82ab5fbdc4e9171",
+      "ffv1InSource": false,
+      "episode": 9,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 40,
+        "frames": 3308,
+        "run_id": "practice-31",
+        "type": "verified"
+      },
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "d9a0a30b0316230936e19453785221c8b09bf8b06019a53f6cbb35f6caf0bd6e",
+      "expectedFrameCount": 3308,
+      "expectedEventCount": 40,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-30",
+        "parent_frame": 1956
+      },
+      "expectedStartStateSha256": "d9a0a30b0316230936e19453785221c8b09bf8b06019a53f6cbb35f6caf0bd6e",
+      "recordedFinalFrameHash": "1f3bb19522fb94ab2e147fa101b02be115e1d22a07414376ca47821e29fc1ffb",
+      "recordedRawStreamHash": "b9e93f11ebb82ec41e3b34bfccd5ca2ffc3df9cf0d024085b5cdda174edbbd7b",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 0
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [],
+        "replayedSha256": "c43969678fe1f72ce220ca17d8f05ffddbc840c39eb984fe23a104248e57ac09"
+      },
+      "startStateSource": "supplied original state",
+      "checkpointTransitionReplayed": false,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 3308,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 40,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 1,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 8,
+      "exitCounterAtEnd": 9,
+      "exitTransitions": [
+        {
+          "frame": 3053,
+          "count": 9,
+          "exitCode": 2
+        }
+      ],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "practice-32": {
+      "archive": "smw-complete-evidence-recovery.zip",
+      "manifestSha256": "457ead9b9087c2d12b36742d02340ef93b7ffa734cc063a64e9b74c599b6b3ed",
+      "inputSha256": "c26185b03558aeb4ab6af1dbe750b9ea98eb441c3a8837b88c8282c65e0fffe7",
+      "episode": null,
+      "ffv1InSource": false,
+      "sourceReplayReceipt": null,
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "ab6cea77914c8f4c6d72fd39bccebcb9fa2e0f6e81bd046cdc6b436d86742540",
+      "expectedFrameCount": 0,
+      "expectedEventCount": 1,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-31",
+        "parent_frame": 3308
+      },
+      "expectedStartStateSha256": "ab6cea77914c8f4c6d72fd39bccebcb9fa2e0f6e81bd046cdc6b436d86742540",
+      "recordedFinalFrameHash": null,
+      "recordedRawStreamHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 0
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [],
+        "replayedSha256": "36d2817139d2e299d610875fd57411f8c807c117176167796c2cf17c8ae417c8"
+      },
+      "startStateSource": "supplied original state",
+      "checkpointTransitionReplayed": false,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 0,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 1,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 0,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 9,
+      "exitCounterAtEnd": 9,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "practice-33": {
+      "archive": "smw-complete-evidence-recovery.zip",
+      "manifestSha256": "1d92e5a5d7ca484f9ba05fea3c65e12a54edabf7a2e7fe26cba5befe6ab33423",
+      "inputSha256": "061075864d8b2037a81976bbba72d4a0b5a269ae0b6b2cae14b42655d4309d53",
+      "episode": null,
+      "ffv1InSource": false,
+      "sourceReplayReceipt": null,
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "ab6cea77914c8f4c6d72fd39bccebcb9fa2e0f6e81bd046cdc6b436d86742540",
+      "expectedFrameCount": 3456,
+      "expectedEventCount": 40,
+      "expectedFinalScene": "level",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-31",
+        "parent_frame": 3308
+      },
+      "expectedStartStateSha256": "ab6cea77914c8f4c6d72fd39bccebcb9fa2e0f6e81bd046cdc6b436d86742540",
+      "recordedFinalFrameHash": "71757187409f425b2f6bc973f77c88b86f3289b86e4a145935adfbff19c8e9d2",
+      "recordedRawStreamHash": "fe1e5fd3909c9acb979c27172fe3d2fd421e9a0a2203d6ce30edcfaad73c916d",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 0
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [],
+        "replayedSha256": "36d2817139d2e299d610875fd57411f8c807c117176167796c2cf17c8ae417c8"
+      },
+      "startStateSource": "supplied original state",
+      "checkpointTransitionReplayed": false,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 3456,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 40,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 1,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 9,
+      "exitCounterAtEnd": 9,
+      "exitTransitions": [],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "level"
+    },
+    "practice-34": {
+      "archive": "smw-letsplay-ep010-star-world3.zip",
+      "manifestSha256": "ac0c9704cbe93d105cd09441fecb0b14b0d52bbd8bc8161fdab249a6fca3dcae",
+      "inputSha256": "fe987ad533fe9abd4f5753a2cb49d1561094dda3b9c30a6fb2114274e8b26429",
+      "ffv1InSource": false,
+      "episode": 10,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 40,
+        "frames": 4056,
+        "run_id": "practice-34",
+        "type": "verified"
+      },
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "ab6cea77914c8f4c6d72fd39bccebcb9fa2e0f6e81bd046cdc6b436d86742540",
+      "expectedFrameCount": 4056,
+      "expectedEventCount": 40,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-31",
+        "parent_frame": 3308
+      },
+      "expectedStartStateSha256": "ab6cea77914c8f4c6d72fd39bccebcb9fa2e0f6e81bd046cdc6b436d86742540",
+      "recordedFinalFrameHash": "19bb749123355b04cb5abe7c3de5d727681521e827d0beddba07856b00d81f6f",
+      "recordedRawStreamHash": "5613c5edcaa9907e4b2c12b5f6a7bfec4f0127ecdbabd8681602dc5c87f1a04f",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 0
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [],
+        "replayedSha256": "36d2817139d2e299d610875fd57411f8c807c117176167796c2cf17c8ae417c8"
+      },
+      "startStateSource": "supplied original state",
+      "checkpointTransitionReplayed": false,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 4056,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 40,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 1,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 9,
+      "exitCounterAtEnd": 10,
+      "exitTransitions": [
+        {
+          "frame": 3548,
+          "count": 10,
+          "exitCode": 2
+        }
+      ],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "practice-35": {
+      "archive": "smw-letsplay-ep011-star-world4.zip",
+      "manifestSha256": "107234c39358cbdee93e4e4782417d1276f8dc3128cbb65fa525b3e1ca460fda",
+      "inputSha256": "6f7f15a30e355f3e100dd2a0eb5df06dacd34da14661157c3b848ba261eb0ed4",
+      "ffv1InSource": false,
+      "episode": 11,
+      "sourceReplayReceipt": {
+        "ending_recorded": false,
+        "events": 156,
+        "frames": 13361,
+        "run_id": "practice-35",
+        "type": "verified"
+      },
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "271d834acffcf8c209d2a2ff23a88d145118620e19ecf37dac29dea54e32e820",
+      "expectedFrameCount": 13361,
+      "expectedEventCount": 156,
+      "expectedFinalScene": "overworld",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-34",
+        "parent_frame": 4056
+      },
+      "expectedStartStateSha256": "271d834acffcf8c209d2a2ff23a88d145118620e19ecf37dac29dea54e32e820",
+      "recordedFinalFrameHash": "6ce6a8c9b77789cf78accb4d1095e6fd52f151a85a6a104ec57e37d3911f6b97",
+      "recordedRawStreamHash": "1b00d9e74186b297ab8536933d5541066cc159ea228559a1e22f955e5766e3d2",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 10
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [],
+        "replayedSha256": "74dda23f83333b53df1b642145ea9dc9341b8177c780ddcdbbc96b4e65c970e8"
+      },
+      "startStateSource": "supplied original state",
+      "checkpointTransitionReplayed": false,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 13361,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 156,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 1,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 10,
+      "exitCounterAtEnd": 11,
+      "exitTransitions": [
+        {
+          "frame": 13294,
+          "count": 11,
+          "exitCode": 2
+        }
+      ],
+      "firstTheEndFrame": null,
+      "endingRecorded": false,
+      "creditsModeObserved": false,
+      "enemyParadeModeObserved": false,
+      "finalScene": "overworld"
+    },
+    "practice-36": {
+      "archive": "ep012.zip",
+      "manifestSha256": "49895801eed85ac01c54b94a3bfd909dd794d39118cd3482cfa86cc8b8bf143b",
+      "inputSha256": "a8f2af9363b3d3989afd394f1d41469e495cd6b23162799bc7100b55afcf788b",
+      "ffv1InSource": false,
+      "episode": 12,
+      "sourceReplayReceipt": {
+        "ending_recorded": true,
+        "events": 16,
+        "frames": 19457,
+        "run_id": "practice-36",
+        "type": "verified"
+      },
+      "recoveredOriginal": true,
+      "openManifest": false,
+      "bundleInitialStateSha256": "4bf914493506ffc54b116b2390fc907170631f8676b4241f2e2845542e33b00d",
+      "expectedFrameCount": 19457,
+      "expectedEventCount": 16,
+      "expectedFinalScene": "The End",
+      "start": {
+        "kind": "checkpoint",
+        "path": "initial.state",
+        "parent_run_id": "practice-35",
+        "parent_frame": 13361
+      },
+      "expectedStartStateSha256": "4bf914493506ffc54b116b2390fc907170631f8676b4241f2e2845542e33b00d",
+      "recordedFinalFrameHash": "0c861456afc9f586ee5cc963455ef977755fd57a049143fc0fd4101f5367d120",
+      "recordedRawStreamHash": "8513b0bdbfaa5d0fd2977b228ca24f4b126700e941505200a769eced2ffd3d8a",
+      "romChecksumMatches": true,
+      "coreChecksumMatches": true,
+      "harnessChecksumsMatch": true,
+      "runtimeConfigurationMatches": true,
+      "staticChecks": {
+        "controllerTimelineMatches": true,
+        "loggedCheckpoints": 0
+      },
+      "parentCheckpoint": {
+        "metadataHashes": [
+          "e49d41582d6136694a2f6759e973657791eba920d42ea607f003af0cf509e394"
+        ],
+        "replayedSha256": "e49d41582d6136694a2f6759e973657791eba920d42ea607f003af0cf509e394"
+      },
+      "lineageDiscrepancy": "The selected parent checkpoint has a different digest from the child initial state.",
+      "startStateSource": "supplied original state",
+      "checkpointTransitionReplayed": false,
+      "initialObservationMatches": true,
+      "status": "verified",
+      "independentReplay": true,
+      "framesReplayed": 19457,
+      "checkpointHashesMatch": true,
+      "eventsReplayed": 16,
+      "closedSourceManifest": true,
+      "finalFramebufferAndRawStreamMatch": true,
+      "sourceScreenshotPixelMatches": 1,
+      "sourceScreenshotsNotSupplied": [],
+      "exitCounterAtStart": 11,
+      "exitCounterAtEnd": 11,
+      "exitTransitions": [],
+      "firstTheEndFrame": 19307,
+      "endingRecorded": true,
+      "creditsModeObserved": true,
+      "enemyParadeModeObserved": true,
+      "finalScene": "The End"
+    }
+  },
+  "calibrationLogReplay": null,
+  "supplementalPackage": {
+    "sha256": "39ff219bb1bd9c352b5b7be029dd3c6d03d707c3640bc8c34add86adad0f8704",
+    "memberChecksumsMatched": 16,
+    "calibrationInputSha256": "b9ad6aa6749d0cbca16eb61ee5379cbf48e466ae1036c6cfcae70e17caf31c54"
+  },
+  "recoveryPackage": {
+    "sha256": "406c2431ea697da7ef617f21b228ba5a41656b2dbcd52132c3bd8a6d0eb92a89",
+    "memberChecksumsMatched": 600,
+    "inventoryEntriesMatched": 596,
+    "includedRunManifests": 36
+  },
+  "recordedSimulationReplays": {
+    "executedSeparateFromLiveInputs": true,
+    "scope": "Four explicitly paired Bowser simulation chains from the recovery bundle. These do not connect the Star World overworld checkpoint to the Bowser arena start.",
+    "records": [
+      {
+        "segmentFile": "child-hit-segments.json",
+        "inputSha256": "f032149294bca8f25b09942c0ccadcd6106ad69e8a93331a79e7c6af35e8b1aa",
+        "startState": "sw4cape-fetch/loop3-top.state",
+        "startSha256": "4bf914493506ffc54b116b2390fc907170631f8676b4241f2e2845542e33b00d",
+        "targetState": "sw4cape-fetch/child-hit.state",
+        "expectedStateSha256": "2e66c1a155e9c7898108694e87aa25d9af44cc143f8c8b0c7249aac80cc788d3",
+        "resultStateSha256": "2e66c1a155e9c7898108694e87aa25d9af44cc143f8c8b0c7249aac80cc788d3",
+        "exactStateMatch": true,
+        "framesReplayed": 360,
+        "nativeExitCounter": 11,
+        "finalGameMode": 20,
+        "source": "original recorded simulation segments"
+      },
+      {
+        "segmentFile": "child2-hit-segments.json",
+        "inputSha256": "d0d61ebb68a94542a468c037b3fd50fde18b5194fd4b8efd20128f601294e6ac",
+        "startState": "sw4cape-fetch/child-hit.state",
+        "startSha256": "2e66c1a155e9c7898108694e87aa25d9af44cc143f8c8b0c7249aac80cc788d3",
+        "targetState": "sw4cape-fetch/child2-hit.state",
+        "expectedStateSha256": "d366126f320014996fd4e6d95a6b7a2af97fa11ca5b77607239d591b3dbf11bb",
+        "resultStateSha256": "d366126f320014996fd4e6d95a6b7a2af97fa11ca5b77607239d591b3dbf11bb",
+        "exactStateMatch": true,
+        "framesReplayed": 1452,
+        "nativeExitCounter": 11,
+        "finalGameMode": 20,
+        "source": "original recorded simulation segments"
+      },
+      {
+        "segmentFile": "child3-finale-segments.json",
+        "inputSha256": "7cc9517720da9d13b3a41516cfd352ed67bc159bc06fe82c2d0013f26948c96e",
+        "startState": "sw4cape-fetch/child2-hit.state",
+        "startSha256": "d366126f320014996fd4e6d95a6b7a2af97fa11ca5b77607239d591b3dbf11bb",
+        "targetState": "sw4cape-fetch/child3-finale.state",
+        "expectedStateSha256": "8f3f962f73a026c37c01b19217f205f76a3918b84e4be5de77ed8596052feb22",
+        "resultStateSha256": "8f3f962f73a026c37c01b19217f205f76a3918b84e4be5de77ed8596052feb22",
+        "exactStateMatch": true,
+        "framesReplayed": 17645,
+        "nativeExitCounter": 11,
+        "finalGameMode": 41,
+        "source": "original recorded simulation segments"
+      },
+      {
+        "segmentFile": "child3-hit1-segments.json",
+        "inputSha256": "d5605f457ed14747d71b150ddad183eed3ff4033dd82e3dd49de14a32326b2ac",
+        "startState": "sw4cape-fetch/child2-hit.state",
+        "startSha256": "d366126f320014996fd4e6d95a6b7a2af97fa11ca5b77607239d591b3dbf11bb",
+        "targetState": "sw4cape-fetch/child3-hit1.state",
+        "expectedStateSha256": "76b705ec9693c3ac31eb98912d7c98423735d23b7813957f2f28abdffc9d81f2",
+        "resultStateSha256": "76b705ec9693c3ac31eb98912d7c98423735d23b7813957f2f28abdffc9d81f2",
+        "exactStateMatch": true,
+        "framesReplayed": 1318,
+        "nativeExitCounter": 11,
+        "finalGameMode": 20,
+        "source": "original recorded simulation segments"
+      }
+    ]
+  },
+  "bowserSegmentMap": {
+    "archiveSha256": "724bbee2a2410fd81dc3e6ce186b32faa16108cd4e7b54b456dac01de3d16971",
+    "memberChecksumsVerified": 103,
+    "startMatchesIndependentlyReplayedPractice35": true,
+    "endMatchesOriginalPractice36Start": true,
+    "statusCounts": {
+      "MISSING_INPUTS": 9,
+      "SEGMENTS_PRESENT_BEGIN_INFERRED": 3,
+      "ALTERNATE_NO_END_STATE": 1,
+      "SEGMENTS_PRESENT_BEGIN_EXACT_BY_INFO": 1,
+      "EXACT_SCRIPT": 1,
+      "MISSING_SEGMENT_FILE_STATES_PRESERVED": 5,
+      "ACTION_NAMES_ONLY_PLUS_SCRIPT": 1,
+      "ACTION_NAMES_ONLY": 1,
+      "ACTION_NAMES_ONLY_BEGIN_INFERRED": 8,
+      "EXACT_SCRIPT_ACTION_NAMES": 3,
+      "EXACT_SCRIPT_ACTION_NAMES_PARTIAL_DEPTH": 1
+    },
+    "missingInputSegments": [
+      {
+        "id": "00-missing-map-to-valley-warp",
+        "startSha256": "e49d41582d6136694a2f6759e973657791eba920d42ea607f003af0cf509e394",
+        "endSha256": "9f80c7bb6d0ed2cb8304357601e8eb846d3432ad9778742330d7058a6ad04149"
+      },
+      {
+        "id": "01-valley-warp-to-front-door-node",
+        "startSha256": "9f80c7bb6d0ed2cb8304357601e8eb846d3432ad9778742330d7058a6ad04149",
+        "endSha256": "78ca2f8a16d45a5121091395a1edeed8a3ea9fc24495ef013fa0080f64ac0a23"
+      },
+      {
+        "id": "02-front-door-node-to-front-door-in",
+        "startSha256": "78ca2f8a16d45a5121091395a1edeed8a3ea9fc24495ef013fa0080f64ac0a23",
+        "endSha256": "8fcf795a05ebf0839d2d6aa8a8788a809df60a394c0a3df499191e727b282711"
+      },
+      {
+        "id": "03-front-door-in-to-corridor-start",
+        "startSha256": "8fcf795a05ebf0839d2d6aa8a8788a809df60a394c0a3df499191e727b282711",
+        "endSha256": "d9f373dcd436dfa7c0ef5d245f83a398808abfc9cdc70c8c95503485f4ce0061"
+      },
+      {
+        "id": "05-door2-to-door2-in",
+        "startSha256": "d03b2c93e4aa8633f27ea5356558d157f9b3f88a7792e3e49a0116d68c979304",
+        "endSha256": "c102c46c6b9864540432a2a05b7d49466d2b7d399cedf1b4594435d9baa1f597"
+      },
+      {
+        "id": "06-door2-in-to-fence-climb",
+        "startSha256": "c102c46c6b9864540432a2a05b7d49466d2b7d399cedf1b4594435d9baa1f597",
+        "endSha256": "7f5a058538a9e0a01dc9527ca079c4812a563bf7758e6f322e432277559b3906"
+      },
+      {
+        "id": "08-bowser-fence-to-fence-exit",
+        "startSha256": "c5d23bf66232b04b1c5f804cfefe77819009747ad4d9cbe4af321da02cfa0796",
+        "endSha256": "b45fc84aab8a48e0cbf4589cdd2678fc005dcbe12f6fddfc7b92ddf0e5c3b963"
+      },
+      {
+        "id": "09-fence-exit-to-door7-in",
+        "startSha256": "b45fc84aab8a48e0cbf4589cdd2678fc005dcbe12f6fddfc7b92ddf0e5c3b963",
+        "endSha256": "da44163078b99618fdc2833208de3b5ec0ac56706e57d97f78cb444b4c041a50"
+      },
+      {
+        "id": "12-darkhall-to-boss-intro",
+        "startSha256": "6a3d0ad4d63861a0be10bceac8cb93afbcf6d6ad51c31b62fbbde875e5408e1e",
+        "endSha256": "f1116e57ad168ff30573814cfb9c730cfa5a406bb48eccdf9165ac88f9c4c2e5"
+      },
+      {
+        "id": "14-boss-after-hit1-to-hit2",
+        "startSha256": "d1f01b37afb645ecb26af2e22041664640444f0af7a75096e56ff0cc89219750",
+        "endSha256": "10c07bb2fb609f7a00fa905022739a91e06700800421605203e84ec01809b0bb"
+      },
+      {
+        "id": "15-boss-after-hit2-to-hit3",
+        "startSha256": "10c07bb2fb609f7a00fa905022739a91e06700800421605203e84ec01809b0bb",
+        "endSha256": "581754d68013214f2286d95d765baae3a9c28f7491193838b05b9d1b12b4c717"
+      },
+      {
+        "id": "16-boss-after-hit3-to-hit4",
+        "startSha256": "581754d68013214f2286d95d765baae3a9c28f7491193838b05b9d1b12b4c717",
+        "endSha256": "f4c7bb45fadfa3d33cc34f9f551ffc2f13fe4d68b6ee56f42b832062a4170258"
+      },
+      {
+        "id": "17-boss-after-hit4-to-boss-final",
+        "startSha256": "f4c7bb45fadfa3d33cc34f9f551ffc2f13fe4d68b6ee56f42b832062a4170258",
+        "endSha256": "8d5946f3fd21cc5866e1603f7ef453ceae0d5766035d4cac379eb44087291185"
+      },
+      {
+        "id": "18-boss-final-to-after-hit5",
+        "startSha256": "8d5946f3fd21cc5866e1603f7ef453ceae0d5766035d4cac379eb44087291185",
+        "endSha256": "00e1390ecdcc312bbd67e92ad48478ea56c13ea3a1a63b3a8c4fc8b43f843881"
+      }
+    ],
+    "segmentReplays": [
+      {
+        "id": "04-corridor-to-door2",
+        "sourceStatus": "SEGMENTS_PRESENT_BEGIN_INFERRED",
+        "inputSha256": "d8adc1bbd3fbb35b08cb5308822c6ab0966eb298847b2e2a9f5ddeb2d9643ee3",
+        "startSha256": "d9f373dcd436dfa7c0ef5d245f83a398808abfc9cdc70c8c95503485f4ce0061",
+        "expectedEndSha256": "d03b2c93e4aa8633f27ea5356558d157f9b3f88a7792e3e49a0116d68c979304",
+        "observedEndSha256": "d03b2c93e4aa8633f27ea5356558d157f9b3f88a7792e3e49a0116d68c979304",
+        "framesReplayed": 290,
+        "exactStateMatch": true
+      },
+      {
+        "id": "07-fence-beam",
+        "sourceStatus": "SEGMENTS_PRESENT_BEGIN_INFERRED",
+        "inputSha256": "8b1592d23af4cdca20af2fbd707e6d89fc693838c81271753a2e55180a9a2e99",
+        "startSha256": "7f5a058538a9e0a01dc9527ca079c4812a563bf7758e6f322e432277559b3906",
+        "expectedEndSha256": "c5d23bf66232b04b1c5f804cfefe77819009747ad4d9cbe4af321da02cfa0796",
+        "observedEndSha256": "c5d23bf66232b04b1c5f804cfefe77819009747ad4d9cbe4af321da02cfa0796",
+        "framesReplayed": 310,
+        "exactStateMatch": true
+      },
+      {
+        "id": "10-lava-door7",
+        "sourceStatus": "SEGMENTS_PRESENT_BEGIN_INFERRED",
+        "inputSha256": "63e24b44b437fd3c019f659a85f229beb05368cd99d6420bebb8fb636d2c97ed",
+        "startSha256": "da44163078b99618fdc2833208de3b5ec0ac56706e57d97f78cb444b4c041a50",
+        "expectedEndSha256": "5b923977d43bdd279c9b2f083b0c8676214c6cf0c1f663591e3e41454f001e76",
+        "observedEndSha256": "5b923977d43bdd279c9b2f083b0c8676214c6cf0c1f663591e3e41454f001e76",
+        "framesReplayed": 600,
+        "exactStateMatch": true
+      },
+      {
+        "id": "11-darkhall",
+        "sourceStatus": "SEGMENTS_PRESENT_BEGIN_EXACT_BY_INFO",
+        "inputSha256": "9b2f482f9a4653f5d311544518add4ccb4994829a7708d9da8f7c36baa3f78cc",
+        "startSha256": "5b923977d43bdd279c9b2f083b0c8676214c6cf0c1f663591e3e41454f001e76",
+        "expectedEndSha256": "6a3d0ad4d63861a0be10bceac8cb93afbcf6d6ad51c31b62fbbde875e5408e1e",
+        "observedEndSha256": "6a3d0ad4d63861a0be10bceac8cb93afbcf6d6ad51c31b62fbbde875e5408e1e",
+        "framesReplayed": 1261,
+        "exactStateMatch": true
+      },
+      {
+        "id": "13-boss-hit1-seq",
+        "sourceStatus": "EXACT_SCRIPT",
+        "inputSha256": "bbf7cb1e1ecb4bf430ac7fb3da847488c3b013cbfea6446bf5e5b3a8b56e4bd7",
+        "startSha256": "f1116e57ad168ff30573814cfb9c730cfa5a406bb48eccdf9165ac88f9c4c2e5",
+        "expectedEndSha256": "d1f01b37afb645ecb26af2e22041664640444f0af7a75096e56ff0cc89219750",
+        "observedEndSha256": "237e44e6cd62851ab8a06390c25a72652002c9eea2c024ee2fb6a253714d518f",
+        "framesReplayed": 3889,
+        "exactStateMatch": false
+      }
+    ],
+    "continuousReplayVerified": false
+  }
+}

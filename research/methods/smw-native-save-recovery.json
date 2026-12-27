@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "smw-native-save-recovery",
+  "title": "Native save continuity and replay recovery",
+  "status": "experimental",
+  "run": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/",
+  "exitIndex": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/exit-index.json",
+  "verification": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/verification.json",
+  "environment": {
+    "platform": "SNES",
+    "release": "Europe",
+    "core": "Snes9x 1.63/libretro"
+  },
+  "verified": {
+    "retainedFiles": 5744,
+    "segments": 92,
+    "recordedCounterTransitions": 191,
+    "nativeExits": 96,
+    "fullIndependentReplay": false,
+    "standaloneInstallableKit": false
+  }
+}

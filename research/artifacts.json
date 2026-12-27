@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "release": "research-v0.1.0",
+  "artifacts": [
+    {
+      "path": "completions/super-mario-world/road-to-bowser/manifest.json",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/wolkje-road-to-bowser/manifest.json",
+      "sha256": "e36a439aed8b33c8397553a98475e722ac4f4b029cb500de0ea344a0f9f65cd0",
+      "bytes": 26969,
+      "mode": "verbatim_public_record",
+      "rights": "authorized_project_publication; no additional reuse license asserted",
+      "review": "original project evidence or technical metadata; approved text only"
+    },
+    {
+      "path": "completions/super-mario-world/road-to-bowser/evidence.json",
+      "canonical_url": "https://agentwalkthroughs.com/packages/super-mario-world/wolkje-road-to-bowser/1.0.0/evidence.json",
+      "sha256": "78aaee986318bd597a2dd34b4a198697a92aed2498fa533e18b6d6fdb797ac02",
+      "bytes": 1349,
+      "mode": "verbatim_public_record",
+      "rights": "authorized_project_publication; no additional reuse license asserted",
+      "review": "original project evidence or technical metadata; approved text only"
+    },
+    {
+      "path": "completions/super-mario-world/road-to-bowser/source-SHA256SUMS.txt",
+      "canonical_url": "https://agentwalkthroughs.com/packages/super-mario-world/wolkje-road-to-bowser/1.0.0/SHA256SUMS",
+      "sha256": "3e9dbb55fbe92e20804c0358aa45fda16158c46ca671cd890297b3c100b5f95e",
+      "bytes": 3777,
+      "mode": "verbatim_public_record",
+      "rights": "authorized_project_publication; no additional reuse license asserted",
+      "review": "original project evidence or technical metadata; approved text only"
+    },
+    {
+      "path": "completions/super-mario-world/road-to-bowser/replay-verification.json",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/research/recursive-gaming-001/replay-verification.json",
+      "sha256": "6343b5d89a76cc698aaa9ce597d9cd434b137588d9d4a7e2b8450b3c81b8e44e",
+      "bytes": 152356,
+      "mode": "verbatim_public_record",
+      "rights": "authorized_project_publication; no additional reuse license asserted",
+      "review": "original project evidence or technical metadata; approved text only"
+    },
+    {
+      "path": "completions/super-mario-world/road-to-96/source-SHA256SUMS.txt",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/SHA256SUMS",
+      "sha256": "fd03443b16f43e2a5f4a31fcaa80b52cf6db983c7d11c1bd7bb66ee6bcbb5e54",
+      "bytes": 511,
+      "mode": "verbatim_public_record",
+      "rights": "authorized_project_publication; no additional reuse license asserted",
+      "review": "original project evidence or technical metadata; approved text only"
+    },
+    {
+      "path": "completions/super-mario-world/road-to-96/cases.json",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/agent-walkthrough/cases.json",
+      "sha256": "27df0020715bfb99350626c61d9e9b2c886a3cda3170563369842e00c546a388",
+      "bytes": 116283,
+      "mode": "verbatim_public_record",
+      "rights": "authorized_project_publication; no additional reuse license asserted",
+      "review": "original project evidence or technical metadata; approved text only"
+    },
+    {
+      "path": "completions/super-mario-world/road-to-96/lexicon.json",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/agent-walkthrough/lexicon/lexicon.json",
+      "sha256": "d1d70d1d8b2f06a429115ca45b4b668d5973a26acf66d7ea761b33efd2a35896",
+      "bytes": 158615,
+      "mode": "verbatim_public_record",
+      "rights": "authorized_project_publication; no additional reuse license asserted",
+      "review": "original project evidence or technical metadata; approved text only"
+    },
+    {
+      "path": "completions/super-mario-world/road-to-96/lexicon-verification.json",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/agent-walkthrough/lexicon/verification.json",
+      "sha256": "4a0a7cae598c77845112ab7bc348cfc4db6710429432510d2f8583ac5c01c405",
+      "bytes": 706,
+      "mode": "verbatim_public_record",
+      "rights": "authorized_project_publication; no additional reuse license asserted",
+      "review": "original project evidence or technical metadata; approved text only"
+    },
+    {
+      "path": "completions/super-mario-world/road-to-96/manifest.json",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/manifest.json",
+      "sha256": "bee9582c7e499bb828047376855656f9cd1ef9e093244e9e54bb0b86a81a358d",
+      "bytes": 2184,
+      "mode": "verbatim_public_record",
+      "rights": "authorized_project_publication; no additional reuse license asserted",
+      "review": "original project evidence or technical metadata; approved text only"
+    },
+    {
+      "path": "completions/super-mario-world/road-to-96/exit-index.json",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/exit-index.json",
+      "sha256": "01f05253d0dc45f06afd0440d6f80bd521ebccd8241a90d7456d7035acac1aa7",
+      "bytes": 107750,
+      "mode": "verbatim_public_record",
+      "rights": "authorized_project_publication; no additional reuse license asserted",
+      "review": "original project evidence or technical metadata; approved text only"
+    },
+    {
+      "path": "completions/super-mario-world/road-to-96/segment-index.json",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/segment-index.json",
+      "sha256": "71385404897ad2cf91264bcf0fad842e19dc2344602076fe94ea9c9a25c66162",
+      "bytes": 29147,
+      "mode": "verbatim_public_record",
+      "rights": "authorized_project_publication; no additional reuse license asserted",
+      "review": "original project evidence or technical metadata; approved text only"
+    },
+    {
+      "path": "completions/super-mario-world/road-to-96/verification.json",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/verification.json",
+      "sha256": "2a84440b64b80ac1d3f09836fc4f4f19c433c3eb3e8f611d513fca9d5ee049fe",
+      "bytes": 476,
+      "mode": "verbatim_public_record",
+      "rights": "authorized_project_publication; no additional reuse license asserted",
+      "review": "original project evidence or technical metadata; approved text only"
+    },
+    {
+      "path": "completions/super-mario-world/road-to-96/cold-load-proof.json",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/cold-load-proof.json",
+      "sha256": "688f4b89972b550afb31a77042a1aef28e9952a1a07660a028ff479e5e7783ad",
+      "bytes": 2127,
+      "mode": "verbatim_public_record",
+      "rights": "authorized_project_publication; no additional reuse license asserted",
+      "review": "original project evidence or technical metadata; approved text only"
+    },
+    {
+      "path": "methods/mtaga-v0.1.schema.json",
+      "canonical_url": "https://harness.ooo/research/mtaga/mtaga-v0.1.schema.json",
+      "sha256": "41e03f71553a110a0194c127e038724bc0d6481d84cb5dd319cd7993ba734ea5",
+      "bytes": 31358,
+      "mode": "verbatim_public_record",
+      "rights": "authorized_project_publication; no additional reuse license asserted",
+      "review": "original project evidence or technical metadata; approved text only"
+    },
+    {
+      "path": "methods/smw-road-to-96.mtaga.json",
+      "canonical_url": "https://harness.ooo/research/mtaga/smw-road-to-96.mtaga.json",
+      "sha256": "2fcea6223df25083e3c8f8365eb2e8e34654d9e03ae4ad8e9f3a66372a7615ab",
+      "bytes": 10170,
+      "mode": "verbatim_public_record",
+      "rights": "authorized_project_publication; no additional reuse license asserted",
+      "review": "original project evidence or technical metadata; approved text only"
+    },
+    {
+      "path": "methods/smw-native-save-recovery.json",
+      "canonical_url": "https://harness.ooo/snes/smw-native-save-recovery/capability.json",
+      "sha256": "e92f1f47137a47cacf92eeb4c55ca4658db4b65a16b5c52d3652961120de1982",
+      "bytes": 775,
+      "mode": "verbatim_public_record",
+      "rights": "authorized_project_publication; no additional reuse license asserted",
+      "review": "original project evidence or technical metadata; approved text only"
+    }
+  ]
+}

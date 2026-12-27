@@ -1,0 +1,54 @@
+{
+  "records": {
+    "episode-01": {
+      "log": "star-road-01-inputs.jsonl",
+      "run": "star-road-01"
+    },
+    "episode-02": {
+      "log": "star-road-02-inputs.jsonl",
+      "run": "star-road-02"
+    },
+    "episode-03": {
+      "log": "star-road-04-inputs.jsonl",
+      "run": "star-road-04"
+    },
+    "episode-04": {
+      "log": "star-road-07-restore-inputs.jsonl",
+      "run": "star-road-07-restore"
+    },
+    "episode-05": {
+      "log": "star-road-09-restore-inputs.jsonl",
+      "run": "star-road-09-restore"
+    },
+    "episode-06": {
+      "log": "star-road-10-inputs.jsonl",
+      "run": "star-road-10"
+    },
+    "episode-07": {
+      "log": "star-road-13-restore-inputs.jsonl",
+      "run": "star-road-13-restore"
+    },
+    "episode-08": {
+      "log": "star-road-17-restore-inputs.jsonl",
+      "run": "star-road-17-restore"
+    },
+    "episode-09": {
+      "log": "star-road-18-inputs.jsonl",
+      "run": "star-road-18"
+    },
+    "episode-10": {
+      "log": "star-road-19-inputs.jsonl",
+      "run": "star-road-19"
+    },
+    "episode-11": {
+      "log": "star-road-22-restore-inputs.jsonl",
+      "run": "star-road-22-restore"
+    },
+    "episode-12": {
+      "log": "star-road-24-restore-inputs.jsonl",
+      "run": "star-road-24-restore"
+    }
+  },
+  "audit": "audit.json",
+  "sourceReceipt": "source-receipt.json"
+}

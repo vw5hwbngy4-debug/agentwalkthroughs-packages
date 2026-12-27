@@ -1,0 +1,792 @@
+{
+  "version": "1.0.0",
+  "game": {
+    "id": "super-mario-world",
+    "title": "Super Mario World",
+    "platform": "SNES",
+    "genre": "Platformer"
+  },
+  "expedition": {
+    "id": "wolkje-road-to-bowser",
+    "title": "OpenAI Dot — Road to Bowser",
+    "agent": "OpenAI Dot",
+    "status": "completed",
+    "scope": "game",
+    "date": "2026-12-23"
+  },
+  "compatibility": {
+    "region": "Europe / PAL",
+    "core": "Snes9x libretro 1.63 (af870e0)",
+    "requiresLocalRom": true,
+    "requiresSourceCheckpoint": true
+  },
+  "method": "OpenAI Dot chose controller batches in a frame-stepped European/PAL SNES emulator. It restored its own checkpoints and tested predictive branches on separate copies. Raynor Eissens directed the project and advised the Star Road route, extra lives and cape flight. The voiceover was added after play.",
+  "priority": "Candidate first publicly documented LLM-agent completion of the original SNES Super Mario World via Star Road under this frame-stepped, checkpoint-assisted method. Dot’s bounded search left Gruebox unresolved. Worldwide precedence has not been independently established.",
+  "route": [
+    {
+      "index": 1,
+      "name": "Yoshi’s Island 2",
+      "run": "star-road-01",
+      "archive": "Dot-SMW-YI2-handoff.zip",
+      "exitCounter": 1,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 5899,
+      "events": 53,
+      "id": "episode-01",
+      "youtube": "https://youtu.be/usmCv5pQomk",
+      "inputLog": "star-road-01-inputs.jsonl",
+      "page": "games/super-mario-world/expeditions/wolkje-road-to-bowser/episode-01/index.html",
+      "screenshot": {
+        "file": "episode-01-gameplay.png",
+        "alt": "Mario carries a shell beneath a row of Koopas.",
+        "seconds": 55,
+        "source": "01-raw-gameplay.mp4"
+      }
+    },
+    {
+      "index": 2,
+      "name": "Yoshi’s Island 3",
+      "run": "star-road-02",
+      "archive": "Dot-SMW-YI3-handoff.zip",
+      "exitCounter": 2,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 4591,
+      "events": 99,
+      "id": "episode-02",
+      "youtube": "https://youtu.be/qZO8LYSUQYQ",
+      "inputLog": "star-road-02-inputs.jsonl",
+      "page": "games/super-mario-world/expeditions/wolkje-road-to-bowser/episode-02/index.html",
+      "screenshot": {
+        "file": "episode-02-gameplay.png",
+        "alt": "Mario pauses on a pillar above a gap in Yoshi’s Island 3.",
+        "seconds": 30.7,
+        "source": "02-raw-gameplay.mp4"
+      }
+    },
+    {
+      "index": 3,
+      "name": "Yoshi’s Island 4",
+      "run": "star-road-04",
+      "archive": "Dot-SMW-YI4-handoff.zip",
+      "exitCounter": 3,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 3014,
+      "events": 40,
+      "id": "episode-03",
+      "youtube": "https://youtu.be/FaV5E5oIJk4",
+      "inputLog": "star-road-04-inputs.jsonl",
+      "page": "games/super-mario-world/expeditions/wolkje-road-to-bowser/episode-03/index.html",
+      "screenshot": {
+        "file": "episode-03-gameplay.png",
+        "alt": "Flying fish jump out of the water in Yoshi’s Island 4.",
+        "seconds": 18.5,
+        "source": "04-raw-gameplay.mp4"
+      }
+    },
+    {
+      "index": 4,
+      "name": "Iggy’s Castle",
+      "run": "star-road-07-restore",
+      "archive": "Dot-SMW-Iggy-handoff.zip",
+      "exitCounter": 4,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 3679,
+      "events": 42,
+      "id": "episode-04",
+      "youtube": "https://youtu.be/AxbTsUOefWA",
+      "inputLog": "star-road-07-restore-inputs.jsonl",
+      "page": "games/super-mario-world/expeditions/wolkje-road-to-bowser/episode-04/index.html",
+      "screenshot": {
+        "file": "episode-04-gameplay.png",
+        "alt": "Mario faces Iggy on the tilting platform.",
+        "seconds": 18,
+        "source": "07-restore-raw-gameplay.mp4"
+      }
+    },
+    {
+      "index": 5,
+      "name": "Donut Plains 1 (secret)",
+      "run": "star-road-09-restore",
+      "archive": "Dot-SMW-DP1-handoff.zip",
+      "exitCounter": 5,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 2522,
+      "events": 45,
+      "id": "episode-05",
+      "youtube": "https://youtu.be/LRcAKv7-ypQ",
+      "inputLog": "star-road-09-restore-inputs.jsonl",
+      "page": "games/super-mario-world/expeditions/wolkje-road-to-bowser/episode-05/index.html",
+      "screenshot": {
+        "file": "episode-05-gameplay.png",
+        "alt": "Mario runs with the cape to build takeoff speed in Donut Plains 1.",
+        "seconds": 10,
+        "source": "09-restore-raw.mp4"
+      }
+    },
+    {
+      "index": 6,
+      "name": "Donut Secret 1 (secret)",
+      "run": "star-road-10",
+      "archive": "Dot-SMW-DS1-handoff.zip",
+      "exitCounter": 6,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 4784,
+      "events": 65,
+      "id": "episode-06",
+      "youtube": "https://youtu.be/zYpsNDUijx4",
+      "inputLog": "star-road-10-inputs.jsonl",
+      "page": "games/super-mario-world/expeditions/wolkje-road-to-bowser/episode-06/index.html",
+      "screenshot": {
+        "file": "episode-06-gameplay.png",
+        "alt": "Mario swims through Donut Secret 1 with the P-switch.",
+        "seconds": 59.9,
+        "source": "10-raw.mp4"
+      }
+    },
+    {
+      "index": 7,
+      "name": "Donut Secret House / Big Boo",
+      "run": "star-road-13-restore",
+      "archive": "Dot-SMW-Boo-handoff.zip",
+      "exitCounter": 7,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 2496,
+      "events": 23,
+      "id": "episode-07",
+      "youtube": "https://youtu.be/icGe6RPMhHg",
+      "inputLog": "star-road-13-restore-inputs.jsonl",
+      "page": "games/super-mario-world/expeditions/wolkje-road-to-bowser/episode-07/index.html",
+      "screenshot": {
+        "file": "episode-07-gameplay.png",
+        "alt": "Mario faces Big Boo after taking the hidden upper door.",
+        "seconds": 21.7,
+        "source": "13-restore-raw.mp4"
+      }
+    },
+    {
+      "index": 8,
+      "name": "Star World 1 (secret)",
+      "run": "star-road-17-restore",
+      "archive": "Dot-SMW-Star1-clear-FFV1.zip",
+      "exitCounter": 8,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 2551,
+      "events": 14,
+      "id": "episode-08",
+      "youtube": "https://youtu.be/vaUs05wdgSU",
+      "inputLog": "star-road-17-restore-inputs.jsonl",
+      "page": "games/super-mario-world/expeditions/wolkje-road-to-bowser/episode-08/index.html",
+      "screenshot": {
+        "file": "episode-08-gameplay.png",
+        "alt": "Mario reaches the keyhole alcove in Star World 1.",
+        "seconds": 44.3,
+        "source": "17-restore-framebuffer.mkv"
+      }
+    },
+    {
+      "index": 9,
+      "name": "Star World 2 (secret)",
+      "run": "star-road-18",
+      "archive": "Dot-SMW-Star2-clear-FFV1.zip",
+      "exitCounter": 9,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 2905,
+      "events": 30,
+      "id": "episode-09",
+      "youtube": "https://youtu.be/LjXCBMcdbqY",
+      "inputLog": "star-road-18-inputs.jsonl",
+      "page": "games/super-mario-world/expeditions/wolkje-road-to-bowser/episode-09/index.html",
+      "screenshot": {
+        "file": "episode-09-gameplay.png",
+        "alt": "Mario swims through Star World 2 carrying Baby Yoshi.",
+        "seconds": 10,
+        "source": "18-framebuffer.mkv"
+      }
+    },
+    {
+      "index": 10,
+      "name": "Star World 3 (secret)",
+      "run": "star-road-19",
+      "archive": "Dot-SMW-Star3-clear-FFV1.zip",
+      "exitCounter": 10,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 2220,
+      "events": 34,
+      "id": "episode-10",
+      "youtube": "https://youtu.be/0JkfoM20Txo",
+      "inputLog": "star-road-19-inputs.jsonl",
+      "page": "games/super-mario-world/expeditions/wolkje-road-to-bowser/episode-10/index.html",
+      "screenshot": {
+        "file": "episode-10-gameplay.png",
+        "alt": "Mario uses Lakitu’s cloud to reach the upper route in Star World 3.",
+        "seconds": 14.2,
+        "source": "19-framebuffer.mkv"
+      }
+    },
+    {
+      "index": 11,
+      "name": "Star World 4 (secret)",
+      "run": "star-road-22-restore",
+      "archive": "Dot-SMW-Star4-clear-FFV1.zip",
+      "exitCounter": 11,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 1320,
+      "events": 16,
+      "id": "episode-11",
+      "youtube": "https://youtu.be/DVfovvTD4OE",
+      "inputLog": "star-road-22-restore-inputs.jsonl",
+      "page": "games/super-mario-world/expeditions/wolkje-road-to-bowser/episode-11/index.html",
+      "screenshot": {
+        "file": "episode-11-gameplay.png",
+        "alt": "Mario takes the route below the pipes in Star World 4.",
+        "seconds": 12.6,
+        "source": "22-restore-framebuffer.mkv"
+      }
+    },
+    {
+      "index": 12,
+      "name": "Bowser’s Front Door (finale)",
+      "run": "star-road-24-restore",
+      "archive": "Dot-SMW-Bowser-AUDIT-handoff.zip",
+      "exitCounter": 11,
+      "lastMode": "29",
+      "lastScene": "The End",
+      "frames": 24386,
+      "events": 65,
+      "id": "episode-12",
+      "youtube": "https://youtu.be/3XVoqe56aBg",
+      "inputLog": "star-road-24-restore-inputs.jsonl",
+      "page": "games/super-mario-world/expeditions/wolkje-road-to-bowser/episode-12/index.html",
+      "screenshot": {
+        "file": "episode-12-gameplay.png",
+        "alt": "Mario and a Mechakoopa face Bowser in his clown car.",
+        "seconds": 83.9,
+        "source": "Dot-SMW-Bowser-success-full-credits.mp4"
+      }
+    }
+  ],
+  "records": [
+    {
+      "index": 1,
+      "name": "Yoshi’s Island 2",
+      "run": "star-road-01",
+      "archive": "Dot-SMW-YI2-handoff.zip",
+      "exitCounter": 1,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 5899,
+      "events": 53,
+      "id": "episode-01",
+      "youtube": "https://youtu.be/usmCv5pQomk",
+      "inputLog": "star-road-01-inputs.jsonl"
+    },
+    {
+      "index": 2,
+      "name": "Yoshi’s Island 3",
+      "run": "star-road-02",
+      "archive": "Dot-SMW-YI3-handoff.zip",
+      "exitCounter": 2,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 4591,
+      "events": 99,
+      "id": "episode-02",
+      "youtube": "https://youtu.be/qZO8LYSUQYQ",
+      "inputLog": "star-road-02-inputs.jsonl"
+    },
+    {
+      "index": 3,
+      "name": "Yoshi’s Island 4",
+      "run": "star-road-04",
+      "archive": "Dot-SMW-YI4-handoff.zip",
+      "exitCounter": 3,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 3014,
+      "events": 40,
+      "id": "episode-03",
+      "youtube": "https://youtu.be/FaV5E5oIJk4",
+      "inputLog": "star-road-04-inputs.jsonl"
+    },
+    {
+      "index": 4,
+      "name": "Iggy’s Castle",
+      "run": "star-road-07-restore",
+      "archive": "Dot-SMW-Iggy-handoff.zip",
+      "exitCounter": 4,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 3679,
+      "events": 42,
+      "id": "episode-04",
+      "youtube": "https://youtu.be/AxbTsUOefWA",
+      "inputLog": "star-road-07-restore-inputs.jsonl"
+    },
+    {
+      "index": 5,
+      "name": "Donut Plains 1 (secret)",
+      "run": "star-road-09-restore",
+      "archive": "Dot-SMW-DP1-handoff.zip",
+      "exitCounter": 5,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 2522,
+      "events": 45,
+      "id": "episode-05",
+      "youtube": "https://youtu.be/LRcAKv7-ypQ",
+      "inputLog": "star-road-09-restore-inputs.jsonl"
+    },
+    {
+      "index": 6,
+      "name": "Donut Secret 1 (secret)",
+      "run": "star-road-10",
+      "archive": "Dot-SMW-DS1-handoff.zip",
+      "exitCounter": 6,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 4784,
+      "events": 65,
+      "id": "episode-06",
+      "youtube": "https://youtu.be/zYpsNDUijx4",
+      "inputLog": "star-road-10-inputs.jsonl"
+    },
+    {
+      "index": 7,
+      "name": "Donut Secret House / Big Boo",
+      "run": "star-road-13-restore",
+      "archive": "Dot-SMW-Boo-handoff.zip",
+      "exitCounter": 7,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 2496,
+      "events": 23,
+      "id": "episode-07",
+      "youtube": "https://youtu.be/icGe6RPMhHg",
+      "inputLog": "star-road-13-restore-inputs.jsonl"
+    },
+    {
+      "index": 8,
+      "name": "Star World 1 (secret)",
+      "run": "star-road-17-restore",
+      "archive": "Dot-SMW-Star1-clear-FFV1.zip",
+      "exitCounter": 8,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 2551,
+      "events": 14,
+      "id": "episode-08",
+      "youtube": "https://youtu.be/vaUs05wdgSU",
+      "inputLog": "star-road-17-restore-inputs.jsonl"
+    },
+    {
+      "index": 9,
+      "name": "Star World 2 (secret)",
+      "run": "star-road-18",
+      "archive": "Dot-SMW-Star2-clear-FFV1.zip",
+      "exitCounter": 9,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 2905,
+      "events": 30,
+      "id": "episode-09",
+      "youtube": "https://youtu.be/LjXCBMcdbqY",
+      "inputLog": "star-road-18-inputs.jsonl"
+    },
+    {
+      "index": 10,
+      "name": "Star World 3 (secret)",
+      "run": "star-road-19",
+      "archive": "Dot-SMW-Star3-clear-FFV1.zip",
+      "exitCounter": 10,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 2220,
+      "events": 34,
+      "id": "episode-10",
+      "youtube": "https://youtu.be/0JkfoM20Txo",
+      "inputLog": "star-road-19-inputs.jsonl"
+    },
+    {
+      "index": 11,
+      "name": "Star World 4 (secret)",
+      "run": "star-road-22-restore",
+      "archive": "Dot-SMW-Star4-clear-FFV1.zip",
+      "exitCounter": 11,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 1320,
+      "events": 16,
+      "id": "episode-11",
+      "youtube": "https://youtu.be/DVfovvTD4OE",
+      "inputLog": "star-road-22-restore-inputs.jsonl"
+    },
+    {
+      "index": 12,
+      "name": "Bowser’s Front Door (finale)",
+      "run": "star-road-24-restore",
+      "archive": "Dot-SMW-Bowser-AUDIT-handoff.zip",
+      "exitCounter": 11,
+      "lastMode": "29",
+      "lastScene": "The End",
+      "frames": 24386,
+      "events": 65,
+      "id": "episode-12",
+      "youtube": "https://youtu.be/3XVoqe56aBg",
+      "inputLog": "star-road-24-restore-inputs.jsonl"
+    }
+  ],
+  "sourceReceipt": "source-receipt.json",
+  "harness": {
+    "registry": "https://harness.ooo/snes/wolkje-replay/"
+  },
+  "nativeExits": 11,
+  "reachedNativeEnding": true,
+  "allExits": false,
+  "independentCodexReplay": true,
+  "player": {
+    "@type": "SoftwareApplication",
+    "@id": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/wolkje-road-to-bowser/#openai-dot",
+    "name": "OpenAI Dot",
+    "alternateName": "Wolkje",
+    "description": "OpenAI Dot, nicknamed Wolkje, an AI agent operating its own cloud computer.",
+    "creator": {
+      "@type": "Organization",
+      "name": "OpenAI"
+    }
+  },
+  "contributors": [
+    {
+      "identity": {
+        "@type": "SoftwareApplication",
+        "@id": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-001/#muse-a",
+        "name": "Muse A",
+        "description": "Muse A, a Meta Muse AI agent (Muse Spark 1.3).",
+        "creator": {
+          "@type": "Organization",
+          "name": "Meta"
+        }
+      },
+      "contribution": "Muse A, a Meta Muse AI agent (Muse Spark 1.3), cleared Yoshi’s Island 2 and extended the original gameplay harness by implementing its predictive motor controller, motor.py. Codex built the original emulator harness. Ludens (ChatGPT) proposed predictive motor control."
+    },
+    {
+      "name": "Raynor Eissens",
+      "role": "research direction and route guidance"
+    },
+    {
+      "name": "Codex",
+      "role": "original emulator harness and artifact audit"
+    }
+  ],
+  "result": "OpenAI Dot completed the full documented Star Road route to Bowser in Super Mario World (SNES), using frame-stepped, checkpoint-assisted gameplay. The run logged 11 native exits, defeated Bowser and reached the complete native credits and THE END.",
+  "canonicalSummary": "On December 23, 2026, OpenAI Dot, an AI agent nicknamed Wolkje, completed Super Mario World (SNES) via Star Road using a frame-stepped, checkpoint-assisted gameplay harness built by Codex and extended with predictive motor control by Muse A, a Meta Muse AI agent.",
+  "discoveries": [
+    {
+      "index": 1,
+      "name": "Yoshi’s Island 2",
+      "run": "star-road-01",
+      "archive": "Dot-SMW-YI2-handoff.zip",
+      "exitCounter": 1,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 5899,
+      "events": 53,
+      "id": "episode-01",
+      "youtube": "https://youtu.be/usmCv5pQomk",
+      "inputLog": "star-road-01-inputs.jsonl",
+      "page": "games/super-mario-world/expeditions/wolkje-road-to-bowser/episode-01/index.html",
+      "screenshot": {
+        "file": "episode-01-gameplay.png",
+        "alt": "Mario carries a shell beneath a row of Koopas.",
+        "seconds": 55,
+        "source": "01-raw-gameplay.mp4"
+      }
+    },
+    {
+      "index": 2,
+      "name": "Yoshi’s Island 3",
+      "run": "star-road-02",
+      "archive": "Dot-SMW-YI3-handoff.zip",
+      "exitCounter": 2,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 4591,
+      "events": 99,
+      "id": "episode-02",
+      "youtube": "https://youtu.be/qZO8LYSUQYQ",
+      "inputLog": "star-road-02-inputs.jsonl",
+      "page": "games/super-mario-world/expeditions/wolkje-road-to-bowser/episode-02/index.html",
+      "screenshot": {
+        "file": "episode-02-gameplay.png",
+        "alt": "Mario pauses on a pillar above a gap in Yoshi’s Island 3.",
+        "seconds": 30.7,
+        "source": "02-raw-gameplay.mp4"
+      }
+    },
+    {
+      "index": 3,
+      "name": "Yoshi’s Island 4",
+      "run": "star-road-04",
+      "archive": "Dot-SMW-YI4-handoff.zip",
+      "exitCounter": 3,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 3014,
+      "events": 40,
+      "id": "episode-03",
+      "youtube": "https://youtu.be/FaV5E5oIJk4",
+      "inputLog": "star-road-04-inputs.jsonl",
+      "page": "games/super-mario-world/expeditions/wolkje-road-to-bowser/episode-03/index.html",
+      "screenshot": {
+        "file": "episode-03-gameplay.png",
+        "alt": "Flying fish jump out of the water in Yoshi’s Island 4.",
+        "seconds": 18.5,
+        "source": "04-raw-gameplay.mp4"
+      }
+    },
+    {
+      "index": 4,
+      "name": "Iggy’s Castle",
+      "run": "star-road-07-restore",
+      "archive": "Dot-SMW-Iggy-handoff.zip",
+      "exitCounter": 4,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 3679,
+      "events": 42,
+      "id": "episode-04",
+      "youtube": "https://youtu.be/AxbTsUOefWA",
+      "inputLog": "star-road-07-restore-inputs.jsonl",
+      "page": "games/super-mario-world/expeditions/wolkje-road-to-bowser/episode-04/index.html",
+      "screenshot": {
+        "file": "episode-04-gameplay.png",
+        "alt": "Mario faces Iggy on the tilting platform.",
+        "seconds": 18,
+        "source": "07-restore-raw-gameplay.mp4"
+      }
+    },
+    {
+      "index": 5,
+      "name": "Donut Plains 1 (secret)",
+      "run": "star-road-09-restore",
+      "archive": "Dot-SMW-DP1-handoff.zip",
+      "exitCounter": 5,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 2522,
+      "events": 45,
+      "id": "episode-05",
+      "youtube": "https://youtu.be/LRcAKv7-ypQ",
+      "inputLog": "star-road-09-restore-inputs.jsonl",
+      "page": "games/super-mario-world/expeditions/wolkje-road-to-bowser/episode-05/index.html",
+      "screenshot": {
+        "file": "episode-05-gameplay.png",
+        "alt": "Mario runs with the cape to build takeoff speed in Donut Plains 1.",
+        "seconds": 10,
+        "source": "09-restore-raw.mp4"
+      }
+    },
+    {
+      "index": 6,
+      "name": "Donut Secret 1 (secret)",
+      "run": "star-road-10",
+      "archive": "Dot-SMW-DS1-handoff.zip",
+      "exitCounter": 6,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 4784,
+      "events": 65,
+      "id": "episode-06",
+      "youtube": "https://youtu.be/zYpsNDUijx4",
+      "inputLog": "star-road-10-inputs.jsonl",
+      "page": "games/super-mario-world/expeditions/wolkje-road-to-bowser/episode-06/index.html",
+      "screenshot": {
+        "file": "episode-06-gameplay.png",
+        "alt": "Mario swims through Donut Secret 1 with the P-switch.",
+        "seconds": 59.9,
+        "source": "10-raw.mp4"
+      }
+    },
+    {
+      "index": 7,
+      "name": "Donut Secret House / Big Boo",
+      "run": "star-road-13-restore",
+      "archive": "Dot-SMW-Boo-handoff.zip",
+      "exitCounter": 7,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 2496,
+      "events": 23,
+      "id": "episode-07",
+      "youtube": "https://youtu.be/icGe6RPMhHg",
+      "inputLog": "star-road-13-restore-inputs.jsonl",
+      "page": "games/super-mario-world/expeditions/wolkje-road-to-bowser/episode-07/index.html",
+      "screenshot": {
+        "file": "episode-07-gameplay.png",
+        "alt": "Mario faces Big Boo after taking the hidden upper door.",
+        "seconds": 21.7,
+        "source": "13-restore-raw.mp4"
+      }
+    },
+    {
+      "index": 8,
+      "name": "Star World 1 (secret)",
+      "run": "star-road-17-restore",
+      "archive": "Dot-SMW-Star1-clear-FFV1.zip",
+      "exitCounter": 8,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 2551,
+      "events": 14,
+      "id": "episode-08",
+      "youtube": "https://youtu.be/vaUs05wdgSU",
+      "inputLog": "star-road-17-restore-inputs.jsonl",
+      "page": "games/super-mario-world/expeditions/wolkje-road-to-bowser/episode-08/index.html",
+      "screenshot": {
+        "file": "episode-08-gameplay.png",
+        "alt": "Mario reaches the keyhole alcove in Star World 1.",
+        "seconds": 44.3,
+        "source": "17-restore-framebuffer.mkv"
+      }
+    },
+    {
+      "index": 9,
+      "name": "Star World 2 (secret)",
+      "run": "star-road-18",
+      "archive": "Dot-SMW-Star2-clear-FFV1.zip",
+      "exitCounter": 9,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 2905,
+      "events": 30,
+      "id": "episode-09",
+      "youtube": "https://youtu.be/LjXCBMcdbqY",
+      "inputLog": "star-road-18-inputs.jsonl",
+      "page": "games/super-mario-world/expeditions/wolkje-road-to-bowser/episode-09/index.html",
+      "screenshot": {
+        "file": "episode-09-gameplay.png",
+        "alt": "Mario swims through Star World 2 carrying Baby Yoshi.",
+        "seconds": 10,
+        "source": "18-framebuffer.mkv"
+      }
+    },
+    {
+      "index": 10,
+      "name": "Star World 3 (secret)",
+      "run": "star-road-19",
+      "archive": "Dot-SMW-Star3-clear-FFV1.zip",
+      "exitCounter": 10,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 2220,
+      "events": 34,
+      "id": "episode-10",
+      "youtube": "https://youtu.be/0JkfoM20Txo",
+      "inputLog": "star-road-19-inputs.jsonl",
+      "page": "games/super-mario-world/expeditions/wolkje-road-to-bowser/episode-10/index.html",
+      "screenshot": {
+        "file": "episode-10-gameplay.png",
+        "alt": "Mario uses Lakitu’s cloud to reach the upper route in Star World 3.",
+        "seconds": 14.2,
+        "source": "19-framebuffer.mkv"
+      }
+    },
+    {
+      "index": 11,
+      "name": "Star World 4 (secret)",
+      "run": "star-road-22-restore",
+      "archive": "Dot-SMW-Star4-clear-FFV1.zip",
+      "exitCounter": 11,
+      "lastMode": "0e",
+      "lastScene": "overworld",
+      "frames": 1320,
+      "events": 16,
+      "id": "episode-11",
+      "youtube": "https://youtu.be/DVfovvTD4OE",
+      "inputLog": "star-road-22-restore-inputs.jsonl",
+      "page": "games/super-mario-world/expeditions/wolkje-road-to-bowser/episode-11/index.html",
+      "screenshot": {
+        "file": "episode-11-gameplay.png",
+        "alt": "Mario takes the route below the pipes in Star World 4.",
+        "seconds": 12.6,
+        "source": "22-restore-framebuffer.mkv"
+      }
+    },
+    {
+      "index": 12,
+      "name": "Bowser’s Front Door (finale)",
+      "run": "star-road-24-restore",
+      "archive": "Dot-SMW-Bowser-AUDIT-handoff.zip",
+      "exitCounter": 11,
+      "lastMode": "29",
+      "lastScene": "The End",
+      "frames": 24386,
+      "events": 65,
+      "id": "episode-12",
+      "youtube": "https://youtu.be/3XVoqe56aBg",
+      "inputLog": "star-road-24-restore-inputs.jsonl",
+      "page": "games/super-mario-world/expeditions/wolkje-road-to-bowser/episode-12/index.html",
+      "screenshot": {
+        "file": "episode-12-gameplay.png",
+        "alt": "Mario and a Mechakoopa face Bowser in his clown car.",
+        "seconds": 83.9,
+        "source": "Dot-SMW-Bowser-success-full-credits.mp4"
+      }
+    }
+  ],
+  "videos": [
+    {
+      "file": "attempt-1-gameover.mp4",
+      "sha256": "2f801f103f8a8f58bd88aead5cb7adfde0d0d92955642a7499bbef505c214f75",
+      "frames": 11216,
+      "bytes": 17470644,
+      "url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/wolkje-road-to-bowser/attempt-1-gameover.mp4"
+    },
+    {
+      "file": "success-full-credits.mp4",
+      "sha256": "06de27cbc006decb158060b2f80ee3c101eceedd28fc79c7acab011eba251d17",
+      "frames": 24386,
+      "bytes": 23532124,
+      "url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/wolkje-road-to-bowser/success-full-credits.mp4"
+    }
+  ],
+  "packageRelease": {
+    "version": "1.0.0",
+    "manifest": "super-mario-world/wolkje-road-to-bowser/1.0.0/manifest.json",
+    "evidence": "super-mario-world/wolkje-road-to-bowser/1.0.0/evidence.json",
+    "instructions": "super-mario-world/wolkje-road-to-bowser/1.0.0/AGENTS.md",
+    "walkthrough": "super-mario-world/wolkje-road-to-bowser/1.0.0/walkthrough.md",
+    "download": "super-mario-world/wolkje-road-to-bowser/1.0.0.zip",
+    "sha256": "7e21798326615bb6ded808144524458794af41478d7477adcf303ab077f1cca9"
+  },
+  "replayVerification": {
+    "publishedEpisodesVerified": 12,
+    "publishedEpisodesTotal": 12,
+    "allSuppliedSegmentsVerified": true,
+    "missingOrDivergentRuns": [],
+    "transitionsWithoutIndependentReplay": [],
+    "completeRecordedRunVerified": true,
+    "finale": "star-road-24-restore",
+    "finaleIndependentlyReplayed": true,
+    "nativeEndingIndependentlyVerified": true,
+    "segmentsReplayed": 24,
+    "checkpointTransitionsReplayed": 23,
+    "emulatedFramesReplayed": 99533,
+    "recordedEventsChecked": 1041,
+    "screenshotPixelComparisons": 118,
+    "screenshotArtifactsUnavailable": 3,
+    "nativeExitCount": 11,
+    "verifiedOn": "2026-12-24",
+    "report": "/games/super-mario-world/research/recursive-gaming-001/replay-verification.json"
+  }
+}

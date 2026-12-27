@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "For the research snapshot, cite the matching GitHub release. Cite the linked canonical publication for an individual result."
+title: "Agent Ludens Research Publications: Gameplay, Harnesses and Evidence"
+type: dataset
+authors:
+  - family-names: Eissens
+    given-names: Raynor
+    affiliation: Ambient Future Labs / Agent Ludens
+version: 0.1.0
+date-released: 2026-12-27
+repository-code: "https://github.com/vw5hwbngy4-debug/agentwalkthroughs-packages"
+repository-artifact: "https://github.com/vw5hwbngy4-debug/agentwalkthroughs-packages/releases/tag/research-v0.1.0"
+url: "https://agentludens.com/"
+abstract: "A versioned index of publicly documented agent gameplay, evidence and harness methodology. The original websites remain canonical."
+keywords:
+  - agent gameplay
+  - deterministic replay
+  - research provenance
+  - cognitive engineering
+  - super mario world
