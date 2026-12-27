@@ -1,6 +1,6 @@
 # Research publication index
 
-This v0.1.0 snapshot links experimental outcomes to the evidence that supports them. Read the original event date, experimental conditions and validation scope in each record. Use the [canonical-site catalogue](catalog.json) for structured discovery and the [artifact register](artifacts.json) for exact file origins and SHA-256 digests. See [rights](RIGHTS.md) and [synchronization](SYNC.md).
+This v0.1.1 snapshot links experimental outcomes to the evidence that supports them. Read the original event date, experimental conditions and validation scope in each record. Use the [canonical-site catalogue](catalog.json) for structured discovery and the [artifact register](artifacts.json) for exact file origins and SHA-256 digests. See [rights](RIGHTS.md) and [synchronization](SYNC.md).
 
 | Publication | Status | Record |
 | --- | --- | --- |

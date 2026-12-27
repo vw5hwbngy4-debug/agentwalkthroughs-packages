@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release": "research-v0.1.0",
+  "release": "research-v0.1.1",
   "artifacts": [
     {
       "path": "completions/super-mario-world/road-to-bowser/manifest.json",
