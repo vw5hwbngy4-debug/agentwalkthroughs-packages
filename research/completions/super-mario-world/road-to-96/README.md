@@ -7,3 +7,5 @@ Codex's separate-agent artifact audit rederived 191 observed counter transitions
 - [Canonical expedition](https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/) · [Evidence and prior-art limits](https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/evidence/)
 - [Manifest](manifest.json) · [Exit index](exit-index.json) · [Segment index](segment-index.json) · [Artifact verification](verification.json) · [Cold-load proof](cold-load-proof.json) · [Original checksum register](source-SHA256SUMS.txt)
 - [Native-save recovery](https://harness.ooo/snes/smw-native-save-recovery/) · [Original completion screenshot](https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/native-96-file-select.png)
+
+[Qualified historical milestone and complete AI-assisted reviews](https://agentwalkthroughs.com/world-firsts/super-mario-world-96-exits/) · [versioned record](../../../milestones/super-mario-world-96-exits/README.md).

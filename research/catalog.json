@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release": "research-v0.1.1",
+  "release": "research-v0.1.2",
   "github_publication_date": "2026-12-27",
   "identity": {
     "network": "Agent Ludens",
@@ -43,6 +43,11 @@
       "status": "documented_ICON_case; Mulder comparison is a theoretical question",
       "canonical_url": "https://harness.ooo/research/panofsky-pac-man-2/",
       "record": "methods/icon-and-mulder.md"
+    },
+    "smw_96_historical_milestone": {
+      "record": "milestones/super-mario-world-96-exits/record.json",
+      "canonical_url": "https://agentwalkthroughs.com/world-firsts/super-mario-world-96-exits/",
+      "status": "candidate_first_known_public_documentation"
     }
   },
   "results": [

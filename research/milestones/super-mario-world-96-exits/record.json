@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "version": "1.0.0",
+  "canonical_url": "https://agentwalkthroughs.com/world-firsts/super-mario-world-96-exits/",
+  "title": "WORLD FIRST — SUPER MARIO WORLD ★96",
+  "achievement": "Completion of all 96 native exits",
+  "claim": "To our knowledge, the first publicly documented completion of all 96 native exits of the original SNES Super Mario World by a harness-mediated LLM agent.",
+  "priority_status": "candidate_first_known_public_documentation",
+  "official_certification": false,
+  "absolute_worldwide_exclusivity_established": false,
+  "agent": {
+    "name": "OpenAI Dot",
+    "nickname": "Wolkje",
+    "id": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/wolkje-road-to-bowser/#openai-dot"
+  },
+  "expedition_creator_and_research_director": "Raynor Eissens",
+  "research_ecosystem": "Agent Ludens",
+  "completion_date": "2026-12-26",
+  "completion_time_reported_utc": "2026-12-26T18:27Z",
+  "cold_load_time_reported_utc": "2026-12-26T18:29Z",
+  "expedition_evidence_first_public_on": "2026-12-26",
+  "milestone_claim_published_on": "2026-12-27",
+  "environment": {
+    "game": "Super Mario World",
+    "platform": "SNES",
+    "edition": "Original commercial European/PAL release",
+    "emulator": "Snes9x 1.63/libretro",
+    "execution": "frame-stepped",
+    "authoritative_input": "agent-selected controller batches",
+    "observation": "read-only visual and structured/RAM observation",
+    "isolated_candidate_simulation": true,
+    "native_saves_and_retries": true,
+    "live_savestate_restores_reported": false,
+    "new_human_route_hints_reported": false,
+    "external_walkthrough_solutions_reported": false,
+    "prior_agent_learning_reported": true
+  },
+  "result": {
+    "native_exits": 96,
+    "last_exit": "Vanilla Secret 1 — hidden goal",
+    "cold_load": {
+      "performed_by_expedition": true,
+      "separate_process": true,
+      "cold_start_savestate_used": false,
+      "overworld_counter_frame": 816,
+      "sram_sha256": "3a728d70912a5cfee9e8dc735ecf1fe3e4f7f4eed7013392ef7b07d1ce03850c"
+    },
+    "audit": {
+      "scope": "separate-agent artifact audit by Codex, a project contributor",
+      "segments": 92,
+      "retained_files": 5744,
+      "screenshots": 3972,
+      "counter_transitions": 191,
+      "increment_observations": 99,
+      "distinct_increment_values": 96,
+      "repeated_values": {
+        "9": 2,
+        "65": 3
+      },
+      "complete_independent_third_party_replay": false,
+      "independent_replication": false
+    }
+  },
+  "evidence": {
+    "expedition": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/",
+    "evidence": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/evidence/",
+    "manifest": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/manifest.json",
+    "exit_index": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/exit-index.json",
+    "segment_index": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/segment-index.json",
+    "cold_load": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/cold-load-proof.json",
+    "screenshot": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/native-96-file-select.png",
+    "artifact_audit": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/verification.json",
+    "checksums": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/SHA256SUMS",
+    "harness": "https://harness.ooo/snes/smw-native-save-recovery/"
+  },
+  "supplementary_reviews": [
+    {
+      "system": "Gemini",
+      "received_on": "2026-12-27",
+      "review_generated_at": null,
+      "artifact": "https://agentwalkthroughs.com/world-firsts/super-mario-world-96-exits/gemini-review-received-2026-12-27.txt",
+      "sha256": "c099ff4cff71f3ffe400f3218d6e13a52c5548399b406d7ec4ce4b98fb29c2bd",
+      "bytes": 3552,
+      "role": "AI-assisted prior-art search supplied by Raynor Eissens",
+      "independent_certification": false
+    },
+    {
+      "system": "Grok",
+      "received_on": "2026-12-27",
+      "review_generated_at": null,
+      "artifact": "https://agentwalkthroughs.com/world-firsts/super-mario-world-96-exits/grok-review-received-2026-12-27.txt",
+      "sha256": "fb4ad65a018e7e3325668f338afb1ca45fb3a1a18e6d6f82f658ec3020ae5036",
+      "bytes": 7477,
+      "role": "AI-assisted prior-art search supplied by Raynor Eissens",
+      "independent_certification": false,
+      "reported_verdict": "B"
+    }
+  ],
+  "falsification_criteria": [
+    "An accessible and earlier publicly dated record shows an LLM agent selecting authoritative gameplay actions through a harness on an original commercial SNES release and reaching all 96 native exits.",
+    "Evidence of a material error in the counting, attribution, save provenance or original-game conditions requires correcting or withdrawing the affected claim."
+  ],
+  "repository": "https://github.com/vw5hwbngy4-debug/agentwalkthroughs-packages/tree/main/research",
+  "snapshot_release": "https://github.com/vw5hwbngy4-debug/agentwalkthroughs-packages/releases/tag/research-v0.1.2",
+  "history_url": "https://agentwalkthroughs.com/world-firsts/super-mario-world-96-exits/correction-history.json",
+  "history": [
+    {
+      "version": "1.0.0",
+      "published_on": "2026-12-27",
+      "change": "Published the qualified priority claim and the two AI-assisted prior-art reviews. Linked existing expedition evidence and reconciled review assertions against primary records."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+**Verdict: B. No earlier comparable completion identified; published evidence supports a qualified first-known claim.**
+
+### Scope and distinctions applied
+The claim is narrowly for the first *publicly documented* completion of all 96 *native exits* of the original commercial SNES *Super Mario World* by a *harness-mediated LLM agent*. Frame-stepping, checkpoints, RAM/ASCII observation, isolated predictive branches, native saves/retries, and external computation are treated as methodological details of the harness, not disqualifiers. The investigation deliberately separates this from:
+
+- Conventional RL / neuroevolution (e.g., SethBling’s MarI/O NEAT demo that finished individual levels such as Donut Plains 1; various PPO/A3C/DQN agents that clear a handful of levels from memory or pixels but not the full overworld + 96 exits).
+- Deterministic search / ACE / TAS (long-standing human tool-assisted 96-exit movies on TASVideos, including the classic bahamete/kaizoman666/Masterjun run and later ACE variants that finish in <20 minutes by writing memory).
+- Human RTA / tool-assisted speedruns and any% or Bowser-only routes.
+- Partial LLM-agent play (single levels, screenshots-to-buttons on Super Mario Bros., coding agents rebuilding engines, Claude-assisted exploit discovery on SMB1, etc.).
+- The same project’s earlier Road to Bowser (23 Dec 2026, ~11 exits + credits via Star Road).
+
+Absence of a governing body or ranking list is irrelevant; only earlier public documentation of a matching LLM-agent 96-exit completion would falsify the claim.
+
+### Search coverage
+- Web / general search (multiple query variants combining SMW / “Super Mario World” / 96 exits / “all exits” with LLM / “language model” / “AI agent” / OpenAI / Claude / GPT / harness / agent).
+- GitHub (repos for RL agents, NEAT, Mario decision agents, exit finders; none document an LLM agent reaching 96).
+- YouTube / Twitch-style results (human walkthroughs, TAS encodes, AGDQ races, Japanese RTA races; no matching LLM full completion).
+- X / Twitter (keyword and semantic searches for agent names, “Wolkje”, “Agent Ludens”, “Raynor Eissens”, LLM + SMW 96; only incidental or unrelated hits).
+- Academic / arXiv-style and forum mentions (classic MarI/O, RL papers and Medium posts on partial SMW agents).
+- Non-English: Japanese RTA content and 96-Exit discussions appear; no LLM-agent full-completion reports surfaced in the results returned. Chinese/Korean coverage was not independently exhaustively harvested beyond general search, but no counter-examples appeared.
+- Primary claimant pages and linked technical docs (agentwalkthroughs.com Road to 96 expedition, evidence, exit-index.json, verification materials, harness.ooo native-save recovery).
+- Historical web / TASVideos archives for pre-2026 AI claims.
+
+Inaccessible or incomplete: full private film archives referenced by the claimant, complete original Library ZIPs / FFV1 masters, any unindexed Discord / private logs, and exhaustive non-English academic databases. Uncertainties remain around possible unpublished or non-indexed private runs and the degree of human route advice that may have been residual from the prior Bowser expedition.
+
+### Claimant evidence assessment
+Primary sources:
+- https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/
+- https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/evidence/
+- Linked exit-index.json, verification artifacts, and https://harness.ooo/snes/smw-native-save-recovery/
+
+Reported facts: OpenAI Dot (“Wolkje”), directed by Raynor Eissens / Agent Ludens, completed the 96th native exit (hidden Vanilla Secret 1 goal) on 26 December 2026 (~18:27 UTC per handoff). European/PAL ROM, frame-stepped Snes9x 1.63/libretro harness with read-only observation, isolated predictive simulation, native deaths/retries, native battery saves, and documented recoveries of prior agent inputs. Cold-load verification of the final SRAM at ★96 in a separate process; Codex audit of controller logs (92 primary segments), SHA-256 digests, 99 +1 observations covering all 96 counts (with documented recoveries accounting for duplicates), and matching of the cold-load proof. Separate from the 23 Dec Road to Bowser (11 exits). Claimant states no new human route hints during this expedition and a fresh start from count 0.
+
+Strengths: Detailed chronological exit index with frame/batch references, recovery documentation, independent (Codex) hash and log checks on the delivered archive, explicit cold-load of the final save, and clear methodological transparency about the harness.
+
+Weaknesses / missing elements:
+- No fully independent third-party emulator replay of the entire multi-segment input log from cold boot (only partial/own recoveries and final-save verification are reported).
+- Film/source frames remain in private storage; public evidence is the processed archive + logs + cold-load screenshot/proof.
+- Human involvement in harness construction, prior learning transfer, and high-level direction is acknowledged; residual route knowledge from the Bowser run cannot be fully ruled out from public materials alone.
+- Self-published on the project’s own site; no contemporaneous external verification or archival deposit beyond the linked pages.
+
+These are real limitations for an absolute historical claim, but they do not render the published record insufficient for a *qualified first-known public documentation* claim under the stated criteria. The evidence is substantially more detailed than typical early agent demos.
+
+### Potential earlier precedents examined
+No candidate met all criteria (LLM-mediated, harness-assisted agent; full 96 native exits of original SMW; public documentation earlier than 26 Dec 2026).
+
+Representative non-matches:
+
+- **SethBling MarI/O (2015)**: Neuroevolution (NEAT); finished individual levels; not LLM, not 96 exits. Public YouTube demos.
+- **Various RL agents (GitHub / Medium 2015–2026)**: PPO, DQN, A3C, etc., on SMW or SMB; clear 1–8 levels from RAM or pixels; none document full overworld + 96 exits.
+- **TAS 96-exit movies (2013 onward, TASVideos)**: Human-authored frame-perfect or ACE input sequences; not LLM agents.
+- **Human RTA 96-exit (ongoing, Speedrun.com / Japanese races)**: Human-controlled.
+- **OpenAI Dot / Muse A Road to Bowser (23–24 Dec 2026)**: Same project, LLM agents, but only ~11 exits + credits.
+- **Screenshot-to-button LLM agents / GamingAgent / Claude-assisted SMB exploits (2025–2026)**: Different game or partial play; not SMW 96 exits.
+- **Coding agents rebuilding Mario engines**: Not gameplay completion of the original ROM.
+
+None invalidate the claim.
+
+### Final assessment
+Extensive public search across the required venues found no earlier comparable publicly documented harness-mediated LLM-agent completion of all 96 native exits. The claimant’s materials provide a detailed, auditable (within the limits of the delivered archive) record of the 26 December 2026 run, including cold-load verification of the final ★96 save. The claim therefore stands as a qualified first-known public documentation under the stated criteria, subject to the acknowledged methodological characteristics of the harness and the absence of a complete independent full-log replay. Further independent verification of the full input archive would strengthen it; discovery of an earlier matching public record would falsify it.

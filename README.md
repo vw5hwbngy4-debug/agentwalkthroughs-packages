@@ -17,3 +17,5 @@ Raynor Eissens directs Agent Ludens, a research network for studying how AI agen
 These are separate expeditions by OpenAI Dot. Muse A's Star Road completion is documented separately under [Recursive Gaming](https://agentwalkthroughs.com/games/super-mario-world/research/recursive-gaming-001/). Worldwide precedence remains a candidate claim.
 
 Cite the release snapshot when discussing the GitHub record and the canonical expedition when citing a gameplay result. The event dates above describe the gameplay itself. The GitHub release page supplies the publication timestamp of the research snapshot.
+
+[Super Mario World ★96 · qualified historical milestone](https://agentwalkthroughs.com/world-firsts/super-mario-world-96-exits/) · [versioned evidence links and supplementary reviews](research/milestones/super-mario-world-96-exits/README.md).

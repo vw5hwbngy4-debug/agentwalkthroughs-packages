@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release": "research-v0.1.1",
+  "release": "research-v0.1.2",
   "artifacts": [
     {
       "path": "completions/super-mario-world/road-to-bowser/manifest.json",
@@ -145,6 +145,42 @@
       "mode": "verbatim_public_record",
       "rights": "authorized_project_publication; no additional reuse license asserted",
       "review": "original project evidence or technical metadata; approved text only"
+    },
+    {
+      "path": "milestones/super-mario-world-96-exits/record.json",
+      "canonical_url": "https://agentwalkthroughs.com/world-firsts/super-mario-world-96-exits/record.json",
+      "sha256": "d111cc87e3391e699adf1937bf755eea9b509aa9dc2ff8f34c46aaf80fbb01d4",
+      "bytes": 5644,
+      "mode": "verbatim_public_record",
+      "rights": "authorized project publication; no additional reuse license asserted",
+      "review": "canonical milestone metadata and provenance"
+    },
+    {
+      "path": "milestones/super-mario-world-96-exits/correction-history.json",
+      "canonical_url": "https://agentwalkthroughs.com/world-firsts/super-mario-world-96-exits/correction-history.json",
+      "sha256": "b47841ef147da1fa067a6eea45a0dd8a8c20037e3596fc1f48c8b999343c5375",
+      "bytes": 408,
+      "mode": "verbatim_public_record",
+      "rights": "authorized project publication; no additional reuse license asserted",
+      "review": "canonical milestone metadata and provenance"
+    },
+    {
+      "path": "milestones/super-mario-world-96-exits/gemini-review-received-2026-12-27.txt",
+      "canonical_url": "https://agentwalkthroughs.com/world-firsts/super-mario-world-96-exits/gemini-review-received-2026-12-27.txt",
+      "sha256": "c099ff4cff71f3ffe400f3218d6e13a52c5548399b406d7ec4ce4b98fb29c2bd",
+      "bytes": 3552,
+      "mode": "verbatim_public_record",
+      "rights": "authorized project publication; no additional reuse license asserted",
+      "review": "AI-assisted search supplied by Raynor Eissens; preserved as supplied"
+    },
+    {
+      "path": "milestones/super-mario-world-96-exits/grok-review-received-2026-12-27.txt",
+      "canonical_url": "https://agentwalkthroughs.com/world-firsts/super-mario-world-96-exits/grok-review-received-2026-12-27.txt",
+      "sha256": "fb4ad65a018e7e3325668f338afb1ca45fb3a1a18e6d6f82f658ec3020ae5036",
+      "bytes": 7477,
+      "mode": "verbatim_public_record",
+      "rights": "authorized project publication; no additional reuse license asserted",
+      "review": "AI-assisted search supplied by Raynor Eissens; preserved as supplied"
     }
   ]
 }
