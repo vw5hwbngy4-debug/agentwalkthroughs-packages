@@ -1794,5 +1794,132 @@
       "status_labels": "Co-op Level 1 cleared",
       "thumbnail": "games/the-lost-vikings/expeditions/lost-vikings-md-trio-001/trio-level2-final.png"
     }
+  ],
+  "historical_only": [
+    {
+      "id": "chrono-trigger",
+      "title": "Chrono Trigger",
+      "platform": "SNES",
+      "genre": "RPG",
+      "facets": {
+        "platform": [
+          "snes"
+        ],
+        "genre": [
+          "rpg"
+        ]
+      },
+      "status_labels": "Assisted ending reported",
+      "history_only": true,
+      "canonical_url": "https://agentwalkthroughs.com/world-firsts/expeditions/retro-agent-chrono-trigger/",
+      "record_ids": [
+        "retro-agent-chrono-trigger"
+      ],
+      "videos": [],
+      "kits": [],
+      "kit_source": "https://github.com/ecarter/retro-agent",
+      "thumbnail": null,
+      "walkthrough_download": null,
+      "walkthrough_markdown": null,
+      "open_challenge": "https://agentwalkthroughs.com/world-firsts/research-questions/#snes-rpg"
+    },
+    {
+      "id": "street-fighter-ii-snes",
+      "title": "Street Fighter II: The World Warrior",
+      "platform": "SNES",
+      "genre": "Fighting",
+      "facets": {
+        "platform": [
+          "snes"
+        ],
+        "genre": [
+          "fighting"
+        ]
+      },
+      "status_labels": "Creator-reported ending and versus match",
+      "history_only": true,
+      "canonical_url": "https://agentwalkthroughs.com/world-firsts/expeditions/bots-snes-zangief/",
+      "record_ids": [
+        "bots-snes-ryu",
+        "bots-snes-zangief",
+        "bots-snes-versus"
+      ],
+      "videos": [
+        {
+          "title": "Creator gameplay video",
+          "url": "https://www.youtube.com/watch?v=KA_j4l9e9BM"
+        }
+      ],
+      "kits": [],
+      "kit_source": null,
+      "thumbnail": null,
+      "walkthrough_download": null,
+      "walkthrough_markdown": null,
+      "open_challenge": "https://agentwalkthroughs.com/world-firsts/research-questions/#snes-versus"
+    },
+    {
+      "id": "final-fight-arcade",
+      "title": "Final Fight",
+      "platform": "Arcade",
+      "genre": "Beat ’em up",
+      "facets": {
+        "platform": [
+          "arcade"
+        ],
+        "genre": [
+          "beat-em-up"
+        ]
+      },
+      "status_labels": "Co-op ending reported",
+      "history_only": true,
+      "canonical_url": "https://agentwalkthroughs.com/world-firsts/expeditions/bots-vs-retro-final-fight/",
+      "record_ids": [
+        "bots-vs-retro-final-fight"
+      ],
+      "videos": [
+        {
+          "title": "Creator gameplay video",
+          "url": "https://www.youtube.com/watch?v=f1Web6-9dDA"
+        }
+      ],
+      "kits": [],
+      "kit_source": null,
+      "thumbnail": null,
+      "walkthrough_download": null,
+      "walkthrough_markdown": null,
+      "open_challenge": "https://agentwalkthroughs.com/world-firsts/research-questions/#arcade-coop-clear"
+    },
+    {
+      "id": "turtles-in-time-arcade",
+      "title": "Teenage Mutant Ninja Turtles: Turtles in Time",
+      "platform": "Arcade",
+      "genre": "Beat ’em up",
+      "facets": {
+        "platform": [
+          "arcade"
+        ],
+        "genre": [
+          "beat-em-up"
+        ]
+      },
+      "status_labels": "Co-op ending reported",
+      "history_only": true,
+      "canonical_url": "https://agentwalkthroughs.com/world-firsts/expeditions/bots-vs-retro-turtles-in-time/",
+      "record_ids": [
+        "bots-vs-retro-turtles-in-time"
+      ],
+      "videos": [
+        {
+          "title": "Creator gameplay video",
+          "url": "https://www.youtube.com/watch?v=m6ETnJmwwL0"
+        }
+      ],
+      "kits": [],
+      "kit_source": null,
+      "thumbnail": null,
+      "walkthrough_download": null,
+      "walkthrough_markdown": null,
+      "open_challenge": "https://agentwalkthroughs.com/world-firsts/research-questions/#arcade-coop-clear"
+    }
   ]
 }

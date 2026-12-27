@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release": "research-v0.1.6",
+  "release": "research-v0.1.7",
   "artifacts": [
     {
       "path": "completions/super-mario-world/road-to-bowser/manifest.json",
@@ -185,8 +185,8 @@
     {
       "path": "registries/achievements.json",
       "canonical_url": "https://agentwalkthroughs.com/world-firsts/registry.json",
-      "sha256": "9034e334c1656ae0965b2a081e300dcb698a70d24d754f7203352790177a5d26",
-      "bytes": 149265,
+      "sha256": "9261efab2afa8e2c492d33e0afb8bbe6da6c3c9d174808987e75e155ef771513",
+      "bytes": 242627,
       "mode": "verbatim_public_record",
       "rights": "authorized project publication; no blanket reuse license asserted",
       "review": "Public registry projection, original editorial synthesis and linked sources."
@@ -221,8 +221,8 @@
     {
       "path": "registries/game-starters.json",
       "canonical_url": "https://agentwalkthroughs.com/world-firsts/game-starters.json",
-      "sha256": "48a148be873f7b9d1c2e2471246fb9bafc46cb54a2ed3e9ab5a501e8cf2d06b7",
-      "bytes": 86028,
+      "sha256": "e9918dfa4255d0d0f1be8b7b9ef86e92f373bddbb7be3944ee7d97bb455d7f2b",
+      "bytes": 89859,
       "mode": "verbatim_public_record",
       "rights": "authorized project publication; no blanket reuse license asserted",
       "review": "Public registry projection, original editorial synthesis and linked sources."
@@ -230,8 +230,8 @@
     {
       "path": "registries/research-questions.json",
       "canonical_url": "https://agentwalkthroughs.com/world-firsts/research-questions/index.json",
-      "sha256": "348b0045972762c2c2f2b112bc90595bc472f03d895349af42af59e7cc0c762a",
-      "bytes": 41976,
+      "sha256": "95b1dbafb42074554853aa49c9f5274a1efc49eabb66ce28406cf2373b41390d",
+      "bytes": 121652,
       "mode": "verbatim_public_record",
       "rights": "authorized project publication; no blanket reuse license asserted",
       "review": "Public registry projection, original editorial synthesis and linked sources."

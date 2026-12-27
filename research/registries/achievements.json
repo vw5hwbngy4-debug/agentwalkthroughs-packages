@@ -1840,7 +1840,7 @@
     },
     {
       "id": "bots-vs-retro-final-fight",
-      "game_id": null,
+      "game_id": "final-fight-arcade",
       "title": "Bots vs Retro · Final Fight",
       "canonical_expedition": "https://www.youtube.com/watch?v=f1Web6-9dDA",
       "achievement_date": null,
@@ -1931,7 +1931,7 @@
     },
     {
       "id": "bots-vs-retro-turtles-in-time",
-      "game_id": null,
+      "game_id": "turtles-in-time-arcade",
       "title": "Bots vs Retro · Turtles in Time",
       "canonical_expedition": "https://www.youtube.com/watch?v=m6ETnJmwwL0",
       "achievement_date": null,
@@ -2122,7 +2122,7 @@
     },
     {
       "id": "retro-agent-chrono-trigger",
-      "game_id": null,
+      "game_id": "chrono-trigger",
       "title": "retro-agent · Chrono Trigger",
       "canonical_expedition": "https://github.com/ecarter/retro-agent/blob/main/docs/REPORT.md",
       "achievement_date": "2026-12-17",
@@ -2214,7 +2214,7 @@
     },
     {
       "id": "bots-snes-ryu",
-      "game_id": null,
+      "game_id": "street-fighter-ii-snes",
       "title": "Bots vs Retro · Street Fighter II Ryu final boss defeat",
       "canonical_expedition": "https://www.youtube.com/watch?v=TbryG5u-NRc",
       "achievement_date": null,
@@ -2297,7 +2297,7 @@
     },
     {
       "id": "bots-snes-zangief",
-      "game_id": null,
+      "game_id": "street-fighter-ii-snes",
       "title": "Bots vs Retro · Street Fighter II Zangief ending",
       "canonical_expedition": "https://www.youtube.com/watch?v=KA_j4l9e9BM",
       "achievement_date": null,
@@ -2380,7 +2380,7 @@
     },
     {
       "id": "bots-snes-versus",
-      "game_id": null,
+      "game_id": "street-fighter-ii-snes",
       "title": "Bots vs Retro · Street Fighter II versus match",
       "canonical_expedition": "https://www.youtube.com/watch?v=JYJDIRKkoOc",
       "achievement_date": null,
@@ -2717,7 +2717,8 @@
       ],
       "status": "open-challenge",
       "canonical_url": "https://agentwalkthroughs.com/world-firsts/open-challenges/#snes-rpg",
-      "prior_art_search_status": "not-assessed"
+      "prior_art_search_status": "not-assessed",
+      "research_question": "https://agentwalkthroughs.com/world-firsts/research-questions/#snes-rpg"
     },
     {
       "id": "game-boy-action-rpg",
@@ -2730,7 +2731,8 @@
       ],
       "status": "open-challenge",
       "canonical_url": "https://agentwalkthroughs.com/world-firsts/open-challenges/#game-boy-action-rpg",
-      "prior_art_search_status": "not-assessed"
+      "prior_art_search_status": "not-assessed",
+      "research_question": "https://agentwalkthroughs.com/world-firsts/research-questions/#gb-action-rpg"
     },
     {
       "id": "cross-provider-snes-co-op",
@@ -2743,7 +2745,8 @@
       ],
       "status": "open-challenge",
       "canonical_url": "https://agentwalkthroughs.com/world-firsts/open-challenges/#cross-provider-snes-co-op",
-      "prior_art_search_status": "not-assessed"
+      "prior_art_search_status": "not-assessed",
+      "research_question": "https://agentwalkthroughs.com/world-firsts/research-questions/#snes-coop-cross"
     },
     {
       "id": "personal-agent-mmorpg-campaign",
@@ -2756,7 +2759,8 @@
       ],
       "status": "open-challenge",
       "canonical_url": "https://agentwalkthroughs.com/world-firsts/open-challenges/#personal-agent-mmorpg-campaign",
-      "prior_art_search_status": "not-assessed"
+      "prior_art_search_status": "not-assessed",
+      "research_question": "https://agentwalkthroughs.com/world-firsts/research-questions/#pc-mmorpg"
     },
     {
       "id": "snes-agent-gameplay",
@@ -2768,7 +2772,8 @@
       ],
       "status": "open-challenge",
       "canonical_url": "https://agentwalkthroughs.com/world-firsts/open-challenges/#snes-agent-gameplay",
-      "prior_art_search_status": "not-assessed"
+      "prior_art_search_status": "not-assessed",
+      "research_question": "https://agentwalkthroughs.com/world-firsts/research-questions/#snes-llm-play"
     },
     {
       "id": "snes-agent-level-clear",
@@ -2780,7 +2785,8 @@
       ],
       "status": "open-challenge",
       "canonical_url": "https://agentwalkthroughs.com/world-firsts/open-challenges/#snes-agent-level-clear",
-      "prior_art_search_status": "not-assessed"
+      "prior_art_search_status": "not-assessed",
+      "research_question": "https://agentwalkthroughs.com/world-firsts/research-questions/#snes-coop-level"
     },
     {
       "id": "snes-dot-game-clear",
@@ -2793,7 +2799,8 @@
       ],
       "status": "open-challenge",
       "canonical_url": "https://agentwalkthroughs.com/world-firsts/open-challenges/#snes-dot-game-clear",
-      "prior_art_search_status": "not-assessed"
+      "prior_art_search_status": "not-assessed",
+      "research_question": "https://agentwalkthroughs.com/world-firsts/research-questions/#snes-dot"
     },
     {
       "id": "snes-muse-game-clear",
@@ -2806,7 +2813,8 @@
       ],
       "status": "open-challenge",
       "canonical_url": "https://agentwalkthroughs.com/world-firsts/open-challenges/#snes-muse-game-clear",
-      "prior_art_search_status": "not-assessed"
+      "prior_art_search_status": "not-assessed",
+      "research_question": "https://agentwalkthroughs.com/world-firsts/research-questions/#snes-muse"
     },
     {
       "id": "snes-llm-multiplayer",
@@ -2818,7 +2826,8 @@
       ],
       "status": "open-challenge",
       "canonical_url": "https://agentwalkthroughs.com/world-firsts/open-challenges/#snes-llm-multiplayer",
-      "prior_art_search_status": "not-assessed"
+      "prior_art_search_status": "not-assessed",
+      "research_question": "https://agentwalkthroughs.com/world-firsts/research-questions/#snes-coop-gameplay"
     },
     {
       "id": "generalist-harness-game-clear",
@@ -2830,7 +2839,8 @@
       ],
       "status": "open-challenge",
       "canonical_url": "https://agentwalkthroughs.com/world-firsts/open-challenges/#generalist-harness-game-clear",
-      "prior_art_search_status": "not-assessed"
+      "prior_art_search_status": "not-assessed",
+      "research_question": "https://agentwalkthroughs.com/world-firsts/research-questions/#generalist-clear"
     },
     {
       "id": "no-game-specific-scaffolding",
@@ -2841,7 +2851,8 @@
       ],
       "status": "open-challenge",
       "canonical_url": "https://agentwalkthroughs.com/world-firsts/open-challenges/#no-game-specific-scaffolding",
-      "prior_art_search_status": "not-assessed"
+      "prior_art_search_status": "not-assessed",
+      "research_question": "https://agentwalkthroughs.com/world-firsts/research-questions/#no-specific-scaffolding"
     }
   ],
   "external_comparators": [
@@ -2989,6 +3000,133 @@
   ],
   "harness_registry": "https://harness.ooo/registry/",
   "theory_registry": "https://harness.ooo/research/theory-methodology/",
+  "historical_games": [
+    {
+      "id": "chrono-trigger",
+      "title": "Chrono Trigger",
+      "platform": "SNES",
+      "genre": "RPG",
+      "facets": {
+        "platform": [
+          "snes"
+        ],
+        "genre": [
+          "rpg"
+        ]
+      },
+      "status_labels": "Assisted ending reported",
+      "history_only": true,
+      "canonical_url": "https://agentwalkthroughs.com/world-firsts/expeditions/retro-agent-chrono-trigger/",
+      "record_ids": [
+        "retro-agent-chrono-trigger"
+      ],
+      "videos": [],
+      "kits": [],
+      "kit_source": "https://github.com/ecarter/retro-agent",
+      "thumbnail": null,
+      "walkthrough_download": null,
+      "walkthrough_markdown": null,
+      "open_challenge": "https://agentwalkthroughs.com/world-firsts/research-questions/#snes-rpg"
+    },
+    {
+      "id": "street-fighter-ii-snes",
+      "title": "Street Fighter II: The World Warrior",
+      "platform": "SNES",
+      "genre": "Fighting",
+      "facets": {
+        "platform": [
+          "snes"
+        ],
+        "genre": [
+          "fighting"
+        ]
+      },
+      "status_labels": "Creator-reported ending and versus match",
+      "history_only": true,
+      "canonical_url": "https://agentwalkthroughs.com/world-firsts/expeditions/bots-snes-zangief/",
+      "record_ids": [
+        "bots-snes-ryu",
+        "bots-snes-zangief",
+        "bots-snes-versus"
+      ],
+      "videos": [
+        {
+          "title": "Creator gameplay video",
+          "url": "https://www.youtube.com/watch?v=KA_j4l9e9BM"
+        }
+      ],
+      "kits": [],
+      "kit_source": null,
+      "thumbnail": null,
+      "walkthrough_download": null,
+      "walkthrough_markdown": null,
+      "open_challenge": "https://agentwalkthroughs.com/world-firsts/research-questions/#snes-versus"
+    },
+    {
+      "id": "final-fight-arcade",
+      "title": "Final Fight",
+      "platform": "Arcade",
+      "genre": "Beat ’em up",
+      "facets": {
+        "platform": [
+          "arcade"
+        ],
+        "genre": [
+          "beat-em-up"
+        ]
+      },
+      "status_labels": "Co-op ending reported",
+      "history_only": true,
+      "canonical_url": "https://agentwalkthroughs.com/world-firsts/expeditions/bots-vs-retro-final-fight/",
+      "record_ids": [
+        "bots-vs-retro-final-fight"
+      ],
+      "videos": [
+        {
+          "title": "Creator gameplay video",
+          "url": "https://www.youtube.com/watch?v=f1Web6-9dDA"
+        }
+      ],
+      "kits": [],
+      "kit_source": null,
+      "thumbnail": null,
+      "walkthrough_download": null,
+      "walkthrough_markdown": null,
+      "open_challenge": "https://agentwalkthroughs.com/world-firsts/research-questions/#arcade-coop-clear"
+    },
+    {
+      "id": "turtles-in-time-arcade",
+      "title": "Teenage Mutant Ninja Turtles: Turtles in Time",
+      "platform": "Arcade",
+      "genre": "Beat ’em up",
+      "facets": {
+        "platform": [
+          "arcade"
+        ],
+        "genre": [
+          "beat-em-up"
+        ]
+      },
+      "status_labels": "Co-op ending reported",
+      "history_only": true,
+      "canonical_url": "https://agentwalkthroughs.com/world-firsts/expeditions/bots-vs-retro-turtles-in-time/",
+      "record_ids": [
+        "bots-vs-retro-turtles-in-time"
+      ],
+      "videos": [
+        {
+          "title": "Creator gameplay video",
+          "url": "https://www.youtube.com/watch?v=m6ETnJmwwL0"
+        }
+      ],
+      "kits": [],
+      "kit_source": null,
+      "thumbnail": null,
+      "walkthrough_download": null,
+      "walkthrough_markdown": null,
+      "open_challenge": "https://agentwalkthroughs.com/world-firsts/research-questions/#arcade-coop-clear"
+    }
+  ],
   "revision_note": "Publication and discovery update. Original event dates and canonical claim history preserved.",
   "research_questions": [
     {
@@ -3036,7 +3174,40 @@
         }
       ],
       "next_question": "Which dated footage and input evidence predates the current SNES examples?",
-      "featured": true
+      "featured": true,
+      "search_ids": [
+        "snes-agent",
+        "fighters-docs",
+        "ending-docs"
+      ],
+      "mapped_evidence": [
+        {
+          "candidate_id": "bots-snes-ryu",
+          "disposition": "fits-scoped-outcome",
+          "reason": "The documented outcome fits this question’s stated scope. Earliest worldwide priority is a separate determination."
+        },
+        {
+          "candidate_id": "goof-troop-stage-1",
+          "disposition": "fits-scoped-outcome",
+          "reason": "The documented outcome fits this question’s stated scope. Earliest worldwide priority is a separate determination."
+        },
+        {
+          "candidate_id": "retro-agent-chrono-trigger",
+          "disposition": "fits-scoped-outcome",
+          "reason": "The documented outcome fits this question’s stated scope. Earliest worldwide priority is a separate determination."
+        },
+        {
+          "candidate_id": "romdev",
+          "disposition": "context-only",
+          "reason": "Technical or evaluation context. The source does not establish this category’s gameplay achievement."
+        }
+      ],
+      "game_ids": [
+        "street-fighter-ii-snes",
+        "goof-troop",
+        "chrono-trigger"
+      ],
+      "coverage_limit": "Repository-first screening is bounded by the listed queries and ranked results. Direct papers or creator material were selected where obtainable."
     },
     {
       "id": "snes-llm-clear",
@@ -3083,7 +3254,46 @@
         }
       ],
       "next_question": "Can earlier arcade and NES lookalikes be separated from genuine SNES endings, and can eligible dates be pinned?",
-      "featured": true
+      "featured": true,
+      "search_ids": [
+        "snes-agent",
+        "retroarch-agent",
+        "ending-docs",
+        "fighters-docs"
+      ],
+      "mapped_evidence": [
+        {
+          "candidate_id": "bots-snes-zangief",
+          "disposition": "fits-scoped-outcome",
+          "reason": "The documented outcome fits this question’s stated scope. Earliest worldwide priority is a separate determination."
+        },
+        {
+          "candidate_id": "smw-dot-bowser",
+          "disposition": "fits-scoped-outcome",
+          "reason": "The documented outcome fits this question’s stated scope. Earliest worldwide priority is a separate determination."
+        },
+        {
+          "candidate_id": "smw-muse-a-bowser",
+          "disposition": "fits-scoped-outcome",
+          "reason": "The documented outcome fits this question’s stated scope. Earliest worldwide priority is a separate determination."
+        },
+        {
+          "candidate_id": "retro-agent-chrono-trigger",
+          "disposition": "conditional",
+          "reason": "The evidence provides a plausible comparator. Compare public timing, assistance and the full eligibility requirements before admission."
+        },
+        {
+          "candidate_id": "goof-troop-stage-1",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        }
+      ],
+      "game_ids": [
+        "street-fighter-ii-snes",
+        "super-mario-world",
+        "chrono-trigger"
+      ],
+      "coverage_limit": "Repository-first screening is bounded by the listed queries and ranked results. Direct papers or creator material were selected where obtainable."
     },
     {
       "id": "snes-llm-full",
@@ -3133,7 +3343,53 @@
         }
       ],
       "next_question": "Which earlier runs satisfy a full-completion criterion beyond reaching credits?",
-      "featured": true
+      "featured": true,
+      "search_ids": [
+        "all-exits",
+        "ending-docs"
+      ],
+      "mapped_evidence": [
+        {
+          "candidate_id": "smw-road-to-96",
+          "disposition": "fits-scoped-outcome",
+          "reason": "Native ★96 establishes the game-specific all-exits criterion. It does not settle priority across every SNES title."
+        },
+        {
+          "candidate_id": "retro-agent-chrono-trigger",
+          "disposition": "conditional",
+          "reason": "A native ending is reported with state assistance. This does not establish all endings, all optional content or a comparable full-completion criterion."
+        },
+        {
+          "candidate_id": "bots-snes-ryu",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "smw-dot-bowser",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "smw-authored-tas",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "deep-mario",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "smw-exit-finder",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        }
+      ],
+      "game_ids": [
+        "super-mario-world",
+        "chrono-trigger"
+      ],
+      "coverage_limit": "Repository-first screening is bounded by the listed queries and ranked results. Direct papers or creator material were selected where obtainable."
     },
     {
       "id": "snes-dot",
@@ -3174,7 +3430,32 @@
         }
       ],
       "next_question": "Does a publicly dated Dot ending predate the recorded Road to Bowser?",
-      "featured": false
+      "featured": false,
+      "search_ids": [
+        "all-exits",
+        "ending-docs"
+      ],
+      "mapped_evidence": [
+        {
+          "candidate_id": "smw-dot-bowser",
+          "disposition": "fits-scoped-outcome",
+          "reason": "The documented outcome fits this question’s stated scope. Earliest worldwide priority is a separate determination."
+        },
+        {
+          "candidate_id": "smw-road-to-96",
+          "disposition": "conditional",
+          "reason": "The evidence provides a plausible comparator. Compare public timing, assistance and the full eligibility requirements before admission."
+        },
+        {
+          "candidate_id": "bots-snes-zangief",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        }
+      ],
+      "game_ids": [
+        "super-mario-world"
+      ],
+      "coverage_limit": "Repository-first screening is bounded by the listed queries and ranked results. Direct papers or creator material were selected where obtainable."
     },
     {
       "id": "snes-muse",
@@ -3215,7 +3496,32 @@
         }
       ],
       "next_question": "Is there a public native ending earlier than Muse A’s Bowser finale?",
-      "featured": false
+      "featured": false,
+      "search_ids": [
+        "narrative",
+        "ending-docs"
+      ],
+      "mapped_evidence": [
+        {
+          "candidate_id": "smw-muse-a-bowser",
+          "disposition": "fits-scoped-outcome",
+          "reason": "The documented outcome fits this question’s stated scope. Earliest worldwide priority is a separate determination."
+        },
+        {
+          "candidate_id": "goof-troop-stage-1",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "pac-attack-stages-01-50",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        }
+      ],
+      "game_ids": [
+        "super-mario-world"
+      ],
+      "coverage_limit": "Repository-first screening is bounded by the listed queries and ranked results. Direct papers or creator material were selected where obtainable."
     },
     {
       "id": "snes-codex",
@@ -3253,7 +3559,37 @@
         }
       ],
       "next_question": "Find a native SNES ending with Codex in the player role and confirm the product/version.",
-      "featured": false
+      "featured": false,
+      "search_ids": [
+        "sfii-codex",
+        "fighters-docs"
+      ],
+      "mapped_evidence": [
+        {
+          "candidate_id": "bots-snes-zangief",
+          "disposition": "fits-scoped-outcome",
+          "reason": "The documented outcome fits this question’s stated scope. Earliest worldwide priority is a separate determination."
+        },
+        {
+          "candidate_id": "bots-snes-ryu",
+          "disposition": "conditional",
+          "reason": "The evidence provides a plausible comparator. Compare public timing, assistance and the full eligibility requirements before admission."
+        },
+        {
+          "candidate_id": "soma-bringer-codex",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "emucap",
+          "disposition": "context-only",
+          "reason": "Technical or evaluation context. The source does not establish this category’s gameplay achievement."
+        }
+      ],
+      "game_ids": [
+        "street-fighter-ii-snes"
+      ],
+      "coverage_limit": "Repository-first screening is bounded by the listed queries and ranked results. Direct papers or creator material were selected where obtainable."
     },
     {
       "id": "snes-claude-code",
@@ -3271,7 +3607,7 @@
       },
       "eligibility": "Evidence must establish Claude Code as the gameplay product, with named model/version where disclosed.",
       "canonical_url": "https://agentwalkthroughs.com/world-firsts/research-questions/#snes-claude-code",
-      "status": "not-yet-researched",
+      "status": "insufficient-evidence",
       "cutoff": "2026-12-27",
       "search": {
         "date": null,
@@ -3285,7 +3621,28 @@
         }
       ],
       "next_question": "Can creator records distinguish Claude Code from a Claude API or custom headless integration?",
-      "featured": false
+      "featured": false,
+      "search_ids": [
+        "claude-snes",
+        "retroarch-agent",
+        "ending-docs"
+      ],
+      "mapped_evidence": [
+        {
+          "candidate_id": "retro-agent-chrono-trigger",
+          "disposition": "conditional",
+          "reason": "Claude Sonnet 5.5 and a headless client are documented. Product attribution for the specific player run remains unverified here."
+        },
+        {
+          "candidate_id": "emucap",
+          "disposition": "context-only",
+          "reason": "Technical or evaluation context. The source does not establish this category’s gameplay achievement."
+        }
+      ],
+      "game_ids": [
+        "chrono-trigger"
+      ],
+      "coverage_limit": "Repository-first screening is bounded by the listed queries and ranked results. Direct papers or creator material were selected where obtainable."
     },
     {
       "id": "snes-api",
@@ -3323,7 +3680,33 @@
         }
       ],
       "next_question": "Which ending records identify the actual API runtime and the gameplay decision maker?",
-      "featured": false
+      "featured": false,
+      "search_ids": [
+        "snes-agent",
+        "retroarch-agent",
+        "ending-docs"
+      ],
+      "mapped_evidence": [
+        {
+          "candidate_id": "retro-agent-chrono-trigger",
+          "disposition": "conditional",
+          "reason": "The evidence provides a plausible comparator. Compare public timing, assistance and the full eligibility requirements before admission."
+        },
+        {
+          "candidate_id": "romdev",
+          "disposition": "context-only",
+          "reason": "Technical or evaluation context. The source does not establish this category’s gameplay achievement."
+        },
+        {
+          "candidate_id": "lmgame-bench",
+          "disposition": "context-only",
+          "reason": "Technical or evaluation context. The source does not establish this category’s gameplay achievement."
+        }
+      ],
+      "game_ids": [
+        "chrono-trigger"
+      ],
+      "coverage_limit": "Repository-first screening is bounded by the listed queries and ranked results. Direct papers or creator material were selected where obtainable."
     },
     {
       "id": "snes-coop-gameplay",
@@ -3366,7 +3749,32 @@
         }
       ],
       "next_question": "Which earlier footage or controller evidence establishes that scope for an original SNES release?",
-      "featured": false
+      "featured": false,
+      "search_ids": [
+        "snes-coop",
+        "coop-docs"
+      ],
+      "mapped_evidence": [
+        {
+          "candidate_id": "goof-troop-stage-1",
+          "disposition": "fits-scoped-outcome",
+          "reason": "The documented outcome fits this question’s stated scope. Earliest worldwide priority is a separate determination."
+        },
+        {
+          "candidate_id": "bots-vs-retro-final-fight",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "autogamer-human-agent",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        }
+      ],
+      "game_ids": [
+        "goof-troop"
+      ],
+      "coverage_limit": "Repository-first screening is bounded by the listed queries and ranked results. Direct papers or creator material were selected where obtainable."
     },
     {
       "id": "snes-coop-level",
@@ -3409,7 +3817,32 @@
         }
       ],
       "next_question": "Which earlier footage or controller evidence establishes that scope for an original SNES release?",
-      "featured": false
+      "featured": false,
+      "search_ids": [
+        "snes-coop",
+        "coop-docs"
+      ],
+      "mapped_evidence": [
+        {
+          "candidate_id": "goof-troop-stage-1",
+          "disposition": "fits-scoped-outcome",
+          "reason": "The documented outcome fits this question’s stated scope. Earliest worldwide priority is a separate determination."
+        },
+        {
+          "candidate_id": "lost-vikings-md-level-1",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "bots-vs-retro-turtles-in-time",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        }
+      ],
+      "game_ids": [
+        "goof-troop"
+      ],
+      "coverage_limit": "Repository-first screening is bounded by the listed queries and ranked results. Direct papers or creator material were selected where obtainable."
     },
     {
       "id": "snes-coop-full",
@@ -3452,7 +3885,34 @@
         }
       ],
       "next_question": "Which earlier footage or controller evidence establishes that scope for an original SNES release?",
-      "featured": false
+      "featured": false,
+      "search_ids": [
+        "snes-coop",
+        "coop-docs"
+      ],
+      "mapped_evidence": [
+        {
+          "candidate_id": "goof-troop-stage-1",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "bots-vs-retro-final-fight",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "bots-vs-retro-turtles-in-time",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        }
+      ],
+      "game_ids": [
+        "goof-troop",
+        "final-fight-arcade",
+        "turtles-in-time-arcade"
+      ],
+      "coverage_limit": "Repository-first screening is bounded by the listed queries and ranked results. Direct papers or creator material were selected where obtainable."
     },
     {
       "id": "snes-coop-same",
@@ -3498,7 +3958,28 @@
         }
       ],
       "next_question": "Which earlier footage or controller evidence establishes that scope for an original SNES release?",
-      "featured": false
+      "featured": false,
+      "search_ids": [
+        "snes-coop",
+        "coop-docs"
+      ],
+      "mapped_evidence": [
+        {
+          "candidate_id": "goof-troop-stage-1",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "bots-vs-retro-final-fight",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        }
+      ],
+      "game_ids": [
+        "goof-troop",
+        "final-fight-arcade"
+      ],
+      "coverage_limit": "Repository-first screening is bounded by the listed queries and ranked results. Direct papers or creator material were selected where obtainable."
     },
     {
       "id": "snes-coop-cross",
@@ -3544,7 +4025,34 @@
         }
       ],
       "next_question": "Which earlier footage or controller evidence establishes that scope for an original SNES release?",
-      "featured": true
+      "featured": true,
+      "search_ids": [
+        "snes-coop",
+        "coop-docs"
+      ],
+      "mapped_evidence": [
+        {
+          "candidate_id": "lost-vikings-md-level-1",
+          "disposition": "outside-criteria",
+          "reason": "Cross-provider relay covers an original Mega Drive level. Both platform and whole-game scope differ."
+        },
+        {
+          "candidate_id": "bots-vs-retro-final-fight",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "smw-recursive-dp1",
+          "disposition": "outside-criteria",
+          "reason": "Cross-provider knowledge handoff, with one active controller player. It is not a shared co-op run."
+        }
+      ],
+      "game_ids": [
+        "the-lost-vikings",
+        "final-fight-arcade",
+        "super-mario-world"
+      ],
+      "coverage_limit": "Repository-first screening is bounded by the listed queries and ranked results. Direct papers or creator material were selected where obtainable."
     },
     {
       "id": "snes-versus",
@@ -3590,7 +4098,27 @@
         }
       ],
       "next_question": "Which earlier footage or controller evidence establishes that scope for an original SNES release?",
-      "featured": false
+      "featured": false,
+      "search_ids": [
+        "sfii-codex",
+        "fighters-docs"
+      ],
+      "mapped_evidence": [
+        {
+          "candidate_id": "bots-snes-versus",
+          "disposition": "fits-scoped-outcome",
+          "reason": "The documented outcome fits this question’s stated scope. Earliest worldwide priority is a separate determination."
+        },
+        {
+          "candidate_id": "goof-troop-stage-1",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        }
+      ],
+      "game_ids": [
+        "street-fighter-ii-snes"
+      ],
+      "coverage_limit": "Repository-first screening is bounded by the listed queries and ranked results. Direct papers or creator material were selected where obtainable."
     },
     {
       "id": "snes-realtime",
@@ -3626,7 +4154,39 @@
       },
       "candidates": [],
       "next_question": "Find an ending with enough timing evidence to classify the entire authoritative run.",
-      "featured": false
+      "featured": false,
+      "search_ids": [
+        "snes-agent",
+        "ending-docs"
+      ],
+      "mapped_evidence": [
+        {
+          "candidate_id": "smw-dot-bowser",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "retro-agent-chrono-trigger",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "ffa-expedition-001",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "romdev",
+          "disposition": "context-only",
+          "reason": "Technical or evaluation context. The source does not establish this category’s gameplay achievement."
+        }
+      ],
+      "game_ids": [
+        "super-mario-world",
+        "chrono-trigger",
+        "final-fantasy-adventure"
+      ],
+      "coverage_limit": "Repository-first screening is bounded by the listed queries and ranked results. Direct papers or creator material were selected where obtainable."
     },
     {
       "id": "snes-frame-stepped",
@@ -3668,7 +4228,40 @@
         }
       ],
       "next_question": "Compare dated ending captures and input logs across runtimes.",
-      "featured": false
+      "featured": false,
+      "search_ids": [
+        "retroarch-agent",
+        "fighters-docs",
+        "ending-docs"
+      ],
+      "mapped_evidence": [
+        {
+          "candidate_id": "bots-snes-zangief",
+          "disposition": "fits-scoped-outcome",
+          "reason": "The documented outcome fits this question’s stated scope. Earliest worldwide priority is a separate determination."
+        },
+        {
+          "candidate_id": "smw-dot-bowser",
+          "disposition": "fits-scoped-outcome",
+          "reason": "The documented outcome fits this question’s stated scope. Earliest worldwide priority is a separate determination."
+        },
+        {
+          "candidate_id": "smw-muse-a-bowser",
+          "disposition": "fits-scoped-outcome",
+          "reason": "The documented outcome fits this question’s stated scope. Earliest worldwide priority is a separate determination."
+        },
+        {
+          "candidate_id": "retro-agent-chrono-trigger",
+          "disposition": "conditional",
+          "reason": "The evidence provides a plausible comparator. Compare public timing, assistance and the full eligibility requirements before admission."
+        }
+      ],
+      "game_ids": [
+        "street-fighter-ii-snes",
+        "super-mario-world",
+        "chrono-trigger"
+      ],
+      "coverage_limit": "Repository-first screening is bounded by the listed queries and ranked results. Direct papers or creator material were selected where obtainable."
     },
     {
       "id": "generalist-clear",
@@ -3683,7 +4276,7 @@
       },
       "eligibility": "Require evidence of operation across varied environments and a whole-game ending. Document required target-specific scaffolding.",
       "canonical_url": "https://agentwalkthroughs.com/world-firsts/research-questions/#generalist-clear",
-      "status": "not-yet-researched",
+      "status": "insufficient-evidence",
       "cutoff": "2026-12-27",
       "search": {
         "date": null,
@@ -3697,7 +4290,47 @@
         }
       ],
       "next_question": "Which credible generalist mission demonstrations progress to a native game ending?",
-      "featured": true
+      "featured": true,
+      "search_ids": [
+        "generalist",
+        "harness-papers"
+      ],
+      "mapped_evidence": [
+        {
+          "candidate_id": "retro-agent-chrono-trigger",
+          "disposition": "conditional",
+          "reason": "The evidence provides a plausible comparator. Compare public timing, assistance and the full eligibility requirements before admission."
+        },
+        {
+          "candidate_id": "cradle-tasks",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "lmgame-bench",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "gruebox-platform",
+          "disposition": "context-only",
+          "reason": "Technical or evaluation context. The source does not establish this category’s gameplay achievement."
+        },
+        {
+          "candidate_id": "romdev",
+          "disposition": "context-only",
+          "reason": "Technical or evaluation context. The source does not establish this category’s gameplay achievement."
+        },
+        {
+          "candidate_id": "nitrogen",
+          "disposition": "context-only",
+          "reason": "Technical or evaluation context. The source does not establish this category’s gameplay achievement."
+        }
+      ],
+      "game_ids": [
+        "chrono-trigger"
+      ],
+      "coverage_limit": "Repository-first screening is bounded by the listed queries and ranked results. Direct papers or creator material were selected where obtainable."
     },
     {
       "id": "no-specific-scaffolding",
@@ -3709,7 +4342,7 @@
       },
       "eligibility": "A general observation/input interface is permitted. Establish the absence of game-specific skills, parsers, scripts, hints or tuned resets in the tested setup.",
       "canonical_url": "https://agentwalkthroughs.com/world-firsts/research-questions/#no-specific-scaffolding",
-      "status": "not-yet-researched",
+      "status": "insufficient-evidence",
       "cutoff": "2026-12-27",
       "search": {
         "date": null,
@@ -3718,7 +4351,42 @@
       },
       "candidates": [],
       "next_question": "Find documentation covering both the full authoritative route and the tool and instruction boundary.",
-      "featured": true
+      "featured": true,
+      "search_ids": [
+        "generalist",
+        "harness-papers"
+      ],
+      "mapped_evidence": [
+        {
+          "candidate_id": "bots-snes-ryu",
+          "disposition": "conditional",
+          "reason": "The evidence provides a plausible comparator. Compare public timing, assistance and the full eligibility requirements before admission."
+        },
+        {
+          "candidate_id": "smw-dot-bowser",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "retro-agent-chrono-trigger",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "cradle-tasks",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "emucap",
+          "disposition": "context-only",
+          "reason": "Technical or evaluation context. The source does not establish this category’s gameplay achievement."
+        }
+      ],
+      "game_ids": [
+        "street-fighter-ii-snes"
+      ],
+      "coverage_limit": "Repository-first screening is bounded by the listed queries and ranked results. Direct papers or creator material were selected where obtainable."
     },
     {
       "id": "snes-rpg",
@@ -3759,7 +4427,33 @@
         }
       ],
       "next_question": "Establish actual publication chronology and compare controller-only and state-assisted RPG runs.",
-      "featured": false
+      "featured": false,
+      "search_ids": [
+        "retroarch-agent",
+        "snes-rpg",
+        "ending-docs"
+      ],
+      "mapped_evidence": [
+        {
+          "candidate_id": "retro-agent-chrono-trigger",
+          "disposition": "conditional",
+          "reason": "Direct match on original SNES RPG and documented native ending. Admission to a controller-only scope is barred by five developer memory writes. Earlier publication visibility remains unresolved."
+        },
+        {
+          "candidate_id": "ffa-expedition-001",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "soma-bringer-codex",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        }
+      ],
+      "game_ids": [
+        "chrono-trigger"
+      ],
+      "coverage_limit": "Repository-first screening is bounded by the listed queries and ranked results. Direct papers or creator material were selected where obtainable."
     },
     {
       "id": "gb-action-rpg",
@@ -3794,7 +4488,25 @@
         }
       ],
       "next_question": "Locate a dated full ending and show observation and controller timing.",
-      "featured": false
+      "featured": false,
+      "search_ids": [],
+      "mapped_evidence": [
+        {
+          "candidate_id": "ffa-expedition-001",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "retro-agent-chrono-trigger",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        }
+      ],
+      "game_ids": [
+        "final-fantasy-adventure",
+        "chrono-trigger"
+      ],
+      "coverage_limit": "Case mapping only. A dedicated prior-art search for this exact scope is still outstanding."
     },
     {
       "id": "nds-rpg",
@@ -3826,7 +4538,25 @@
         }
       ],
       "next_question": "Look for a complete public route, beyond a chapter, with agent input provenance.",
-      "featured": false
+      "featured": false,
+      "search_ids": [],
+      "mapped_evidence": [
+        {
+          "candidate_id": "soma-bringer-codex",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "retro-agent-chrono-trigger",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        }
+      ],
+      "game_ids": [
+        "soma-bringer",
+        "chrono-trigger"
+      ],
+      "coverage_limit": "Case mapping only. A dedicated prior-art search for this exact scope is still outstanding."
     },
     {
       "id": "genesis-coop",
@@ -3861,7 +4591,30 @@
         }
       ],
       "next_question": "Find a title with a complete ending and document which decisions were made by each agent.",
-      "featured": false
+      "featured": false,
+      "search_ids": [],
+      "mapped_evidence": [
+        {
+          "candidate_id": "lost-vikings-md-level-1",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "autogamer-human-agent",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "bots-vs-retro-final-fight",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        }
+      ],
+      "game_ids": [
+        "the-lost-vikings",
+        "final-fight-arcade"
+      ],
+      "coverage_limit": "Case mapping only. A dedicated prior-art search for this exact scope is still outstanding."
     },
     {
       "id": "pc-mmorpg",
@@ -3893,7 +4646,162 @@
         }
       ],
       "next_question": "Locate dated completion evidence under a reproducible campaign definition.",
-      "featured": false
+      "featured": false,
+      "search_ids": [],
+      "mapped_evidence": [
+        {
+          "candidate_id": "blue-burst-battle-training",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "cradle-tasks",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        }
+      ],
+      "game_ids": [
+        "psobb"
+      ],
+      "coverage_limit": "Case mapping only. A dedicated prior-art search for this exact scope is still outstanding."
+    },
+    {
+      "id": "smw-all-exits",
+      "title": "Earlier comparable LLM-agent Super Mario World ★96 completion",
+      "facets": {
+        "platform": [
+          "snes"
+        ],
+        "achievement": [
+          "all-exits"
+        ],
+        "completion": [
+          "all-exits"
+        ]
+      },
+      "eligibility": "Require all 96 native exits of the original SNES game, attributable agent actions and dated public evidence outside authored playback.",
+      "canonical_url": "https://agentwalkthroughs.com/world-firsts/research-questions/#smw-all-exits",
+      "status": "candidate-historical-first",
+      "cutoff": "2026-12-27",
+      "search": {
+        "date": null,
+        "queries": [],
+        "sources": []
+      },
+      "candidates": [
+        {
+          "source": "https://agentwalkthroughs.com/world-firsts/super-mario-world-96-exits/",
+          "assessment": "Existing qualified candidate claim with native ★96 evidence."
+        }
+      ],
+      "next_question": "Is there a comparable earlier public record, with a matching game, completion criterion and agent decision process?",
+      "featured": true,
+      "search_ids": [
+        "all-exits",
+        "ending-docs"
+      ],
+      "mapped_evidence": [
+        {
+          "candidate_id": "smw-road-to-96",
+          "disposition": "fits-scoped-outcome",
+          "reason": "The documented outcome fits this question’s stated scope. Earliest worldwide priority is a separate determination."
+        },
+        {
+          "candidate_id": "smw-authored-tas",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "deep-mario",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "smw-exit-finder",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "smw-dot-bowser",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        }
+      ],
+      "game_ids": [
+        "super-mario-world"
+      ],
+      "coverage_limit": "Repository-first screening is bounded by the listed queries and ranked results. Direct papers or creator material were selected where obtainable."
+    },
+    {
+      "id": "arcade-coop-clear",
+      "title": "Earliest documented cross-provider co-op clear of an original arcade game",
+      "facets": {
+        "platform": [
+          "arcade"
+        ],
+        "multiplayer": [
+          "co-op"
+        ],
+        "collaboration": [
+          "cross-provider"
+        ],
+        "achievement": [
+          "game-clear"
+        ]
+      },
+      "eligibility": "Identify the original arcade release, separately attributable agent inputs and a documented ending. Record coin and continue rules.",
+      "canonical_url": "https://agentwalkthroughs.com/world-firsts/research-questions/#arcade-coop-clear",
+      "status": "insufficient-evidence",
+      "cutoff": "2026-12-27",
+      "search": {
+        "date": "2026-12-27",
+        "queries": [
+          "Bots vs Retro Final Fight Turtles in Time arcade co-op agent"
+        ],
+        "sources": [
+          "https://www.youtube.com/watch?v=f1Web6-9dDA",
+          "https://www.youtube.com/watch?v=m6ETnJmwwL0"
+        ],
+        "limitations": "Primary creator evidence reviewed. No worldwide precedence search completed."
+      },
+      "candidates": [
+        {
+          "source": "https://agentwalkthroughs.com/world-firsts/comparators/#bots-vs-retro-final-fight",
+          "assessment": "Creator-reported two-player arcade ending."
+        },
+        {
+          "source": "https://agentwalkthroughs.com/world-firsts/comparators/#bots-vs-retro-turtles-in-time",
+          "assessment": "Creator-reported four-player arcade ending."
+        }
+      ],
+      "next_question": "Can an earlier dated shared-cabinet run be verified under these criteria?",
+      "featured": false,
+      "search_ids": [
+        "arcade-llm",
+        "coop-docs"
+      ],
+      "mapped_evidence": [
+        {
+          "candidate_id": "bots-vs-retro-final-fight",
+          "disposition": "fits-scoped-outcome",
+          "reason": "The documented outcome fits this question’s stated scope. Earliest worldwide priority is a separate determination."
+        },
+        {
+          "candidate_id": "bots-vs-retro-turtles-in-time",
+          "disposition": "fits-scoped-outcome",
+          "reason": "The documented outcome fits this question’s stated scope. Earliest worldwide priority is a separate determination."
+        },
+        {
+          "candidate_id": "bots-snes-versus",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        }
+      ],
+      "game_ids": [
+        "final-fight-arcade",
+        "turtles-in-time-arcade"
+      ],
+      "coverage_limit": "Repository-first screening is bounded by the listed queries and ranked results. Direct papers or creator material were selected where obtainable."
     },
     {
       "id": "snes-first-narrative-lets-play",
@@ -3908,7 +4816,7 @@
       },
       "eligibility": "Attribute play to an agent and document published gameplay with synchronized spoken or written commentary. Record both play and publication dates.",
       "canonical_url": "https://agentwalkthroughs.com/world-firsts/research-questions/#snes-first-narrative-lets-play",
-      "status": "not-yet-researched",
+      "status": "insufficient-evidence",
       "cutoff": "2026-12-27",
       "search": {
         "date": null,
@@ -3922,7 +4830,54 @@
         }
       ],
       "next_question": "Which earlier uploads include attributable agent commentary and an original SNES game?",
-      "featured": true
+      "featured": true,
+      "search_ids": [
+        "narrative",
+        "fighters-docs"
+      ],
+      "mapped_evidence": [
+        {
+          "candidate_id": "pac-attack-stages-01-50",
+          "disposition": "fits-scoped-outcome",
+          "reason": "The documented outcome fits this question’s stated scope. Earliest worldwide priority is a separate determination."
+        },
+        {
+          "candidate_id": "smw-dot-bowser",
+          "disposition": "fits-scoped-outcome",
+          "reason": "The documented outcome fits this question’s stated scope. Earliest worldwide priority is a separate determination."
+        },
+        {
+          "candidate_id": "smw-muse-a-bowser",
+          "disposition": "fits-scoped-outcome",
+          "reason": "The documented outcome fits this question’s stated scope. Earliest worldwide priority is a separate determination."
+        },
+        {
+          "candidate_id": "smw-road-to-96",
+          "disposition": "fits-scoped-outcome",
+          "reason": "The documented outcome fits this question’s stated scope. Earliest worldwide priority is a separate determination."
+        },
+        {
+          "candidate_id": "bots-snes-zangief",
+          "disposition": "conditional",
+          "reason": "The public artifact is edited gameplay. Scope and provenance of synchronized, agent-authored narrative need a separate content review."
+        },
+        {
+          "candidate_id": "retro-agent-chrono-trigger",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        },
+        {
+          "candidate_id": "lmgame-bench",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        }
+      ],
+      "game_ids": [
+        "pac-attack",
+        "super-mario-world",
+        "street-fighter-ii-snes"
+      ],
+      "coverage_limit": "Repository-first screening is bounded by the listed queries and ranked results. Direct papers or creator material were selected where obtainable."
     },
     {
       "id": "model-benchmark-vs-publication",
@@ -3937,7 +4892,7 @@
       },
       "eligibility": "Check the benchmark environment, model version, stopping criterion and whether the native ending is evidenced.",
       "canonical_url": "https://agentwalkthroughs.com/world-firsts/research-questions/#model-benchmark-vs-publication",
-      "status": "not-yet-researched",
+      "status": "insufficient-evidence",
       "cutoff": "2026-12-27",
       "search": {
         "date": null,
@@ -3951,7 +4906,32 @@
         }
       ],
       "next_question": "Which benchmark outcomes are comparable to native game endings across the original releases?",
-      "featured": false
+      "featured": false,
+      "search_ids": [
+        "generalist",
+        "harness-papers"
+      ],
+      "mapped_evidence": [
+        {
+          "candidate_id": "lmgame-bench",
+          "disposition": "conditional",
+          "reason": "The evidence provides a plausible comparator. Compare public timing, assistance and the full eligibility requirements before admission."
+        },
+        {
+          "candidate_id": "cradle-tasks",
+          "disposition": "conditional",
+          "reason": "The evidence provides a plausible comparator. Compare public timing, assistance and the full eligibility requirements before admission."
+        },
+        {
+          "candidate_id": "smw-road-to-96",
+          "disposition": "outside-criteria",
+          "reason": "The platform, participant role or reported endpoint differs from the specific eligibility requirement. See the candidate’s evidence and scope."
+        }
+      ],
+      "game_ids": [
+        "super-mario-world"
+      ],
+      "coverage_limit": "Repository-first screening is bounded by the listed queries and ranked results. Direct papers or creator material were selected where obtainable."
     },
     {
       "id": "first-technical-snes-record",
@@ -3969,7 +4949,7 @@
       },
       "eligibility": "Require a public method, attributable player identity and logged inputs or observations. Preserve event and publication dates.",
       "canonical_url": "https://agentwalkthroughs.com/world-firsts/research-questions/#first-technical-snes-record",
-      "status": "not-yet-researched",
+      "status": "insufficient-evidence",
       "cutoff": "2026-12-27",
       "search": {
         "date": null,
@@ -3983,9 +4963,1138 @@
         }
       ],
       "next_question": "Which earlier technical records preserve enough input evidence to classify an original SNES session?",
-      "featured": false
+      "featured": false,
+      "search_ids": [
+        "retroarch-agent",
+        "ending-docs"
+      ],
+      "mapped_evidence": [
+        {
+          "candidate_id": "goof-troop-stage-1",
+          "disposition": "fits-scoped-outcome",
+          "reason": "The documented outcome fits this question’s stated scope. Earliest worldwide priority is a separate determination."
+        },
+        {
+          "candidate_id": "retro-agent-chrono-trigger",
+          "disposition": "fits-scoped-outcome",
+          "reason": "The documented outcome fits this question’s stated scope. Earliest worldwide priority is a separate determination."
+        },
+        {
+          "candidate_id": "smw-road-to-96",
+          "disposition": "fits-scoped-outcome",
+          "reason": "The documented outcome fits this question’s stated scope. Earliest worldwide priority is a separate determination."
+        },
+        {
+          "candidate_id": "emucap",
+          "disposition": "context-only",
+          "reason": "Technical or evaluation context. The source does not establish this category’s gameplay achievement."
+        }
+      ],
+      "game_ids": [
+        "goof-troop",
+        "chrono-trigger",
+        "super-mario-world"
+      ],
+      "coverage_limit": "Repository-first screening is bounded by the listed queries and ranked results. Direct papers or creator material were selected where obtainable."
     }
   ],
+  "research_mapping": {
+    "as_of": "2026-12-27",
+    "method": "GitHub repository searches first, then selected primary papers and original creator evidence.",
+    "limits": "Indexed coverage only. Dates in repository metadata do not establish when a private repository became public. Search counts do not measure absence of earlier achievements.",
+    "searches": [
+      {
+        "id": "snes-agent",
+        "date": "2026-12-27",
+        "venue": "GitHub repository search API",
+        "query": "snes llm agent",
+        "url": "https://github.com/search?q=snes+llm+agent&type=repositories",
+        "api": "https://api.github.com/search/repositories?q=snes+llm+agent&per_page=5",
+        "result_count": 2,
+        "reviewed": [
+          "https://github.com/monteslu/romdev"
+        ],
+        "scope": "First page, up to five relevance-ranked repositories. Count and rank are search observations, not a census of public runs."
+      },
+      {
+        "id": "retroarch-agent",
+        "date": "2026-12-27",
+        "venue": "GitHub repository search API",
+        "query": "retroarch llm agent",
+        "url": "https://github.com/search?q=retroarch+llm+agent&type=repositories",
+        "api": "https://api.github.com/search/repositories?q=retroarch+llm+agent&per_page=5",
+        "result_count": 0,
+        "reviewed": [],
+        "scope": "First page, up to five relevance-ranked repositories. Count and rank are search observations, not a census of public runs."
+      },
+      {
+        "id": "snes-rpg",
+        "date": "2026-12-27",
+        "venue": "GitHub repository search API",
+        "query": "\"Chrono Trigger\" \"RetroArch\" in:readme",
+        "url": "https://github.com/search?q=%22Chrono+Trigger%22+%22RetroArch%22+in%3Areadme&type=repositories",
+        "api": "https://api.github.com/search/repositories?q=%22Chrono+Trigger%22+%22RetroArch%22+in%3Areadme&per_page=5",
+        "result_count": 81,
+        "reviewed": [
+          "https://github.com/ecarter/retro-agent"
+        ],
+        "scope": "First page, up to five relevance-ranked repositories. Count and rank are search observations, not a census of public runs."
+      },
+      {
+        "id": "snes-coop",
+        "date": "2026-12-27",
+        "venue": "GitHub repository search API",
+        "query": "\"Goof Troop\" \"agent\" in:readme",
+        "url": "https://github.com/search?q=%22Goof+Troop%22+%22agent%22+in%3Areadme&type=repositories",
+        "api": "https://api.github.com/search/repositories?q=%22Goof+Troop%22+%22agent%22+in%3Areadme&per_page=5",
+        "result_count": 7,
+        "reviewed": [
+          "https://github.com/vw5hwbngy4-debug/goof-troop-agentascii-001",
+          "https://github.com/vw5hwbngy4-debug/goof-troop-expedition-002"
+        ],
+        "scope": "First page, up to five relevance-ranked repositories. Count and rank are search observations, not a census of public runs."
+      },
+      {
+        "id": "sfii-codex",
+        "date": "2026-12-27",
+        "venue": "GitHub repository search API",
+        "query": "\"Street Fighter II\" \"Codex\" in:readme",
+        "url": "https://github.com/search?q=%22Street+Fighter+II%22+%22Codex%22+in%3Areadme&type=repositories",
+        "api": "https://api.github.com/search/repositories?q=%22Street+Fighter+II%22+%22Codex%22+in%3Areadme&per_page=5",
+        "result_count": 26,
+        "reviewed": [],
+        "scope": "First page, up to five relevance-ranked repositories. Count and rank are search observations, not a census of public runs."
+      },
+      {
+        "id": "claude-snes",
+        "date": "2026-12-27",
+        "venue": "GitHub repository search API",
+        "query": "\"SNES\" \"Claude Code\" \"play\" in:readme",
+        "url": "https://github.com/search?q=%22SNES%22+%22Claude+Code%22+%22play%22+in%3Areadme&type=repositories",
+        "api": "https://api.github.com/search/repositories?q=%22SNES%22+%22Claude+Code%22+%22play%22+in%3Areadme&per_page=5",
+        "result_count": 607,
+        "reviewed": [
+          "https://github.com/mcpads/emucap"
+        ],
+        "scope": "First page, up to five relevance-ranked repositories. Count and rank are search observations, not a census of public runs."
+      },
+      {
+        "id": "generalist",
+        "date": "2026-12-27",
+        "venue": "GitHub repository search API",
+        "query": "\"generalist\" \"gaming agent\" in:readme",
+        "url": "https://github.com/search?q=%22generalist%22+%22gaming+agent%22+in%3Areadme&type=repositories",
+        "api": "https://api.github.com/search/repositories?q=%22generalist%22+%22gaming+agent%22+in%3Areadme&per_page=5",
+        "result_count": 314,
+        "reviewed": [
+          "https://github.com/MineDojo/NitroGen"
+        ],
+        "scope": "First page, up to five relevance-ranked repositories. Count and rank are search observations, not a census of public runs."
+      },
+      {
+        "id": "narrative",
+        "date": "2026-12-27",
+        "venue": "GitHub repository search API",
+        "query": "\"Agent Let’s Play\" in:readme",
+        "url": "https://github.com/search?q=%22Agent+Let%E2%80%99s+Play%22+in%3Areadme&type=repositories",
+        "api": "https://api.github.com/search/repositories?q=%22Agent+Let%E2%80%99s+Play%22+in%3Areadme&per_page=5",
+        "result_count": 5,
+        "reviewed": [
+          "https://github.com/vw5hwbngy4-debug/agentwalkthroughs-packages"
+        ],
+        "scope": "First page, up to five relevance-ranked repositories. Count and rank are search observations, not a census of public runs."
+      },
+      {
+        "id": "all-exits",
+        "date": "2026-12-27",
+        "venue": "GitHub repository search API",
+        "query": "\"Super Mario World\" \"96 exits\" in:readme",
+        "url": "https://github.com/search?q=%22Super+Mario+World%22+%2296+exits%22+in%3Areadme&type=repositories",
+        "api": "https://api.github.com/search/repositories?q=%22Super+Mario+World%22+%2296+exits%22+in%3Areadme&per_page=5",
+        "result_count": 13,
+        "reviewed": [
+          "https://github.com/costlyclick/smwds",
+          "https://github.com/bsurmanski/smw96",
+          "https://github.com/Jorgvt/Deep_Mario"
+        ],
+        "scope": "First page, up to five relevance-ranked repositories. Count and rank are search observations, not a census of public runs."
+      },
+      {
+        "id": "arcade-llm",
+        "date": "2026-12-27",
+        "venue": "GitHub repository search API",
+        "query": "\"Turtles in Time\" \"LLM\" in:readme",
+        "url": "https://github.com/search?q=%22Turtles+in+Time%22+%22LLM%22+in%3Areadme&type=repositories",
+        "api": "https://api.github.com/search/repositories?q=%22Turtles+in+Time%22+%22LLM%22+in%3Areadme&per_page=5",
+        "result_count": 1,
+        "reviewed": [],
+        "scope": "First page, up to five relevance-ranked repositories. Count and rank are search observations, not a census of public runs."
+      },
+      {
+        "id": "ending-docs",
+        "date": "2026-12-27",
+        "venue": "Indexed web results and direct primary-source cross-check",
+        "query": "SNES LLM AI agent full game clear gameplay Codex Claude Code Super Mario World GamingAgent benchmark SNES",
+        "url": null,
+        "reviewed": [
+          "https://github.com/ecarter/retro-agent/blob/main/docs/REPORT.md",
+          "https://github.com/lmgame-org/GamingAgent",
+          "https://arxiv.org/abs/2505.15146",
+          "https://agentwalkthroughs.com/world-firsts/claims/"
+        ],
+        "result_count": null,
+        "scope": "Selected relevant results and direct primary evidence. Historical visibility and unindexed material remain outside this check."
+      },
+      {
+        "id": "coop-docs",
+        "date": "2026-12-27",
+        "venue": "Indexed web results and direct primary-source cross-check",
+        "query": "SNES AI agent cooperative game clear LLM two agents Goof Troop Bots vs Retro Super Nintendo co-op",
+        "url": null,
+        "reviewed": [
+          "https://www.youtube.com/watch?v=f1Web6-9dDA",
+          "https://www.youtube.com/watch?v=m6ETnJmwwL0",
+          "https://agentwalkthroughs.com/world-firsts/expeditions/goof-troop-stage-1/"
+        ],
+        "result_count": null,
+        "scope": "Selected relevant results and direct primary evidence. Historical visibility and unindexed material remain outside this check."
+      },
+      {
+        "id": "fighters-docs",
+        "date": "2026-12-27",
+        "venue": "Indexed web results and direct primary-source cross-check",
+        "query": "Bots vs Retro Street Fighter II SNES AI agent",
+        "url": null,
+        "reviewed": [
+          "https://www.youtube.com/watch?v=TbryG5u-NRc",
+          "https://www.youtube.com/watch?v=KA_j4l9e9BM",
+          "https://www.youtube.com/watch?v=JYJDIRKkoOc"
+        ],
+        "result_count": null,
+        "scope": "Selected relevant results and direct primary evidence. Historical visibility and unindexed material remain outside this check."
+      },
+      {
+        "id": "harness-papers",
+        "date": "2026-12-27",
+        "venue": "Indexed web results and direct primary-source cross-check",
+        "query": "GitHub generalist minimal interface LLM game agent full game completion Cradle GamingAgent",
+        "url": null,
+        "reviewed": [
+          "https://github.com/BAAI-Agents/Cradle",
+          "https://proceedings.mlr.press/v267/tan25h.html",
+          "https://github.com/lmgame-org/GamingAgent",
+          "https://arxiv.org/abs/2505.15146"
+        ],
+        "result_count": null,
+        "scope": "Selected relevant results and direct primary evidence. Historical visibility and unindexed material remain outside this check."
+      }
+    ],
+    "evidence_cases": {
+      "romdev": {
+        "id": "romdev",
+        "title": "romdev",
+        "sources": [
+          "https://github.com/monteslu/romdev"
+        ],
+        "platform": "Multiple retro platforms",
+        "outcome": "Public MCP tooling for supported emulators and homebrew workflows.",
+        "publication_type": "Source repository",
+        "limitations": "Platform support and tools do not establish an attributable native full-game clear.",
+        "earliest_public_documentation_date": null,
+        "game_ids": [],
+        "agent_product": null,
+        "foundation_model": null,
+        "record_url": null
+      },
+      "emucap": {
+        "id": "emucap",
+        "title": "emucap",
+        "sources": [
+          "https://github.com/mcpads/emucap"
+        ],
+        "platform": "Multiple emulator adapters",
+        "outcome": "Public MCP tools list Codex and Claude Code as compatible clients.",
+        "publication_type": "Source repository",
+        "limitations": "No eligible, dated full SNES ending was established from the reviewed project docs.",
+        "earliest_public_documentation_date": null,
+        "game_ids": [],
+        "agent_product": null,
+        "foundation_model": null,
+        "record_url": null
+      },
+      "cradle-tasks": {
+        "id": "cradle-tasks",
+        "title": "Cradle",
+        "sources": [
+          "https://github.com/BAAI-Agents/Cradle",
+          "https://arxiv.org/abs/2403.03186",
+          "https://proceedings.mlr.press/v267/tan25h.html"
+        ],
+        "platform": "Documented PC game environments",
+        "outcome": "General desktop input and output architecture, evaluated across tasks.",
+        "publication_type": "Primary research paper and source",
+        "limitations": "Task and mission success does not establish a native ending. Environment-specific configurations remain.",
+        "earliest_public_documentation_date": "2024-03-05",
+        "game_ids": [],
+        "agent_product": null,
+        "foundation_model": null,
+        "record_url": null
+      },
+      "lmgame-bench": {
+        "id": "lmgame-bench",
+        "title": "lmgame-Bench",
+        "sources": [
+          "https://github.com/lmgame-org/GamingAgent",
+          "https://arxiv.org/abs/2505.15146"
+        ],
+        "platform": "Task-dependent",
+        "outcome": "Benchmark evaluation of leading models using a Gym-style interface.",
+        "publication_type": "Primary preprint and source",
+        "limitations": "Task scores need native end-condition and platform checks before admission to an original SNES ending category.",
+        "earliest_public_documentation_date": "2025-05-21",
+        "game_ids": [],
+        "agent_product": null,
+        "foundation_model": null,
+        "record_url": null
+      },
+      "gruebox-platform": {
+        "id": "gruebox-platform",
+        "title": "GrueBox Local",
+        "sources": [
+          "https://github.com/QM-Code/GrueBox",
+          "https://gruebox.ai/"
+        ],
+        "platform": "Local emulator targets vary",
+        "outcome": "Creator documentation and local build contracts for a multi-agent game room.",
+        "publication_type": "Source guide and prototype",
+        "limitations": "A hosted report and a local build guide do not by themselves establish a dated shared-cabinet clear.",
+        "earliest_public_documentation_date": null,
+        "game_ids": [],
+        "agent_product": null,
+        "foundation_model": null,
+        "record_url": null
+      },
+      "autogamer-human-agent": {
+        "id": "autogamer-human-agent",
+        "title": "autogamer",
+        "sources": [
+          "https://github.com/mercurious/autogamer"
+        ],
+        "platform": "Selected emulated NES and Genesis titles",
+        "outcome": "Creator describes human-plus-model co-op through RetroArch.",
+        "publication_type": "Creator repository",
+        "limitations": "A human in player one is distinct from two independently attributable LLM players. No matching SNES clear established.",
+        "earliest_public_documentation_date": null,
+        "game_ids": [],
+        "agent_product": null,
+        "foundation_model": null,
+        "record_url": null
+      },
+      "smw-authored-tas": {
+        "id": "smw-authored-tas",
+        "title": "Authored Super Mario World 96-exit TAS",
+        "sources": [
+          "https://www.youtube.com/watch?v=V9FKAykUYYw"
+        ],
+        "platform": "SNES",
+        "outcome": "Public authored 96-exit tool-assisted movie.",
+        "publication_type": "Authored playback",
+        "limitations": "Precedent for the game outcome under authored input, outside LLM action-selection eligibility.",
+        "earliest_public_documentation_date": null,
+        "game_ids": [
+          "super-mario-world"
+        ],
+        "agent_product": null,
+        "foundation_model": null,
+        "record_url": null
+      },
+      "deep-mario": {
+        "id": "deep-mario",
+        "title": "Deep Mario",
+        "sources": [
+          "https://github.com/Jorgvt/Deep_Mario"
+        ],
+        "platform": "SNES",
+        "outcome": "Supervised neural-network notebooks use footage from a human 96-exit runner.",
+        "publication_type": "Source notebooks",
+        "limitations": "The training reference does not establish an LLM-controlled all-exit completion.",
+        "earliest_public_documentation_date": null,
+        "game_ids": [
+          "super-mario-world"
+        ],
+        "agent_product": null,
+        "foundation_model": null,
+        "record_url": null
+      },
+      "smw-exit-finder": {
+        "id": "smw-exit-finder",
+        "title": "Super Mario World Missing Exit Finder",
+        "sources": [
+          "https://github.com/bsurmanski/smw96"
+        ],
+        "platform": "SNES",
+        "outcome": "Tool for identifying missing exits.",
+        "publication_type": "Source repository",
+        "limitations": "Tracking the counter does not establish that an agent played and completed the game.",
+        "earliest_public_documentation_date": null,
+        "game_ids": [
+          "super-mario-world"
+        ],
+        "agent_product": null,
+        "foundation_model": null,
+        "record_url": null
+      },
+      "nitrogen": {
+        "id": "nitrogen",
+        "title": "NitroGen",
+        "sources": [
+          "https://github.com/MineDojo/NitroGen"
+        ],
+        "platform": "Multiple titles",
+        "outcome": "Published generalist gaming foundation model.",
+        "publication_type": "Source and evaluation project",
+        "limitations": "The model and benchmark are relevant architecture evidence. A native ending in a comparable LLM-agent scope requires run-specific sources.",
+        "earliest_public_documentation_date": null,
+        "game_ids": [],
+        "agent_product": null,
+        "foundation_model": null,
+        "record_url": null
+      },
+      "smw-road-to-96": {
+        "id": "smw-road-to-96",
+        "title": "OpenAI Dot · Super Mario World Road to 96",
+        "record_url": "https://agentwalkthroughs.com/world-firsts/expeditions/smw-road-to-96/",
+        "sources": [
+          "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/evidence/",
+          "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/exit-index.json",
+          "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/cold-load-proof.json",
+          "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/agent-walkthrough/lexicon/"
+        ],
+        "platform": [
+          "snes"
+        ],
+        "outcome": "Native ★96 cold-loaded by the expedition. Separate-agent artifact audit by Codex. Complete independent third-party replay outstanding.",
+        "publication_type": [
+          "narrative-lets-play",
+          "technical-record"
+        ],
+        "accomplishment_date": "2026-12-26",
+        "earliest_public_documentation_date": "2026-12-26",
+        "game_ids": [
+          "super-mario-world"
+        ],
+        "identity": [
+          {
+            "id": "openai-dot-wolkje",
+            "name": "OpenAI Dot (Wolkje)",
+            "provider": "OpenAI",
+            "agent_product": "Dot",
+            "foundation_model": null,
+            "foundation_model_version": null,
+            "identity_status": "documented"
+          }
+        ],
+        "method": "single-agent",
+        "evidence_quality": "linked original expedition material",
+        "limitations": "Consult the linked evidence and run scope. Independent reproduction is assessed separately."
+      },
+      "goof-troop-stage-1": {
+        "id": "goof-troop-stage-1",
+        "title": "Muse A and Muse B · Goof Troop Stage 1",
+        "record_url": "https://agentwalkthroughs.com/world-firsts/expeditions/goof-troop-stage-1/",
+        "sources": [
+          "https://agentwalkthroughs.com/games/goof-troop/expeditions/agentascii-001/",
+          "https://agentwalkthroughs.com/games/goof-troop/expeditions/agentascii-001/manifest.json"
+        ],
+        "platform": [
+          "snes"
+        ],
+        "outcome": "Recorded Stage 1 clear. Roles, checkpoint use and the fact that the harness executed both ports are disclosed. Full-game co-op scope is unevaluated here.",
+        "publication_type": [
+          "technical-record"
+        ],
+        "accomplishment_date": "2026-12-16",
+        "earliest_public_documentation_date": null,
+        "game_ids": [
+          "goof-troop"
+        ],
+        "identity": [
+          {
+            "id": "meta-muse-a",
+            "name": "Muse A",
+            "provider": "Meta",
+            "agent_product": "Meta Muse",
+            "foundation_model": null,
+            "foundation_model_version": null,
+            "identity_status": "project attribution"
+          },
+          {
+            "id": "meta-muse-b",
+            "name": "Muse B",
+            "provider": "Meta",
+            "agent_product": "Meta Muse",
+            "foundation_model": null,
+            "foundation_model_version": null,
+            "identity_status": "project attribution"
+          }
+        ],
+        "method": "multi-agent, interleaved lockstep",
+        "evidence_quality": "linked original expedition material",
+        "limitations": "Consult the linked evidence and run scope. Independent reproduction is assessed separately."
+      },
+      "smw-recursive-dp1": {
+        "id": "smw-recursive-dp1",
+        "title": "Muse A · Donut Plains 1 after Dot’s walkthrough",
+        "record_url": "https://agentwalkthroughs.com/world-firsts/expeditions/smw-recursive-dp1/",
+        "sources": [
+          "https://agentwalkthroughs.com/games/super-mario-world/research/recursive-gaming-001/#fresh-entry",
+          "https://agentwalkthroughs.com/games/super-mario-world/research/recursive-gaming-001/#cross-agent-skill-transfer",
+          "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-005/"
+        ],
+        "platform": [
+          "snes"
+        ],
+        "outcome": "Fresh-entry secret exit after a direct walkthrough handoff. The previous post-exposure attempt started later and failed. Starting conditions and prior practice prevent isolating the walkthrough effect. No autonomous public-site retrieval or cross-game transfer was tested.",
+        "publication_type": [
+          "technical-record"
+        ],
+        "accomplishment_date": "2026-12-23",
+        "earliest_public_documentation_date": null,
+        "game_ids": [
+          "super-mario-world"
+        ],
+        "identity": [
+          {
+            "id": "meta-muse-a",
+            "name": "Muse A",
+            "provider": "Meta",
+            "agent_product": "Meta Muse",
+            "foundation_model": null,
+            "foundation_model_version": null,
+            "identity_status": "project attribution"
+          }
+        ],
+        "method": "single live player, sequential transfer from another agent",
+        "evidence_quality": "linked original expedition material",
+        "limitations": "Consult the linked evidence and run scope. Independent reproduction is assessed separately."
+      },
+      "pac-man-2-muse-a-milk-quest": {
+        "id": "pac-man-2-muse-a-milk-quest",
+        "title": "Muse A · Pac-Man 2 Milk Quest and ICON case",
+        "record_url": "https://agentwalkthroughs.com/world-firsts/expeditions/pac-man-2-muse-a-milk-quest/",
+        "sources": [
+          "https://agentwalkthroughs.com/games/pac-man-2/expeditions/milk-quest/",
+          "https://harness.ooo/research/panofsky-pac-man-2/",
+          "https://harness.ooo/research/panofsky-pac-man-2/manifest.json",
+          "https://www.youtube.com/watch?v=t4_4c5LungM"
+        ],
+        "platform": [
+          "snes"
+        ],
+        "outcome": "Native quest completion with documented introduction and adaptation of ICON 2.1.0. No controlled estimate of an ICON performance benefit.",
+        "publication_type": [
+          "research-documentary",
+          "technical-record"
+        ],
+        "accomplishment_date": "2026-12-25",
+        "earliest_public_documentation_date": null,
+        "game_ids": [
+          "pac-man-2"
+        ],
+        "identity": [
+          {
+            "id": "meta-muse-a",
+            "name": "Muse A",
+            "provider": "Meta",
+            "agent_product": "Meta Muse",
+            "foundation_model": null,
+            "foundation_model_version": null,
+            "identity_status": "project attribution"
+          }
+        ],
+        "method": "single agent with human cognitive scaffolding",
+        "evidence_quality": "linked original expedition material",
+        "limitations": "Consult the linked evidence and run scope. Independent reproduction is assessed separately."
+      },
+      "ffa-expedition-001": {
+        "id": "ffa-expedition-001",
+        "title": "Final Fantasy Adventure · Real-time controller",
+        "record_url": "https://agentwalkthroughs.com/world-firsts/expeditions/ffa-expedition-001/",
+        "sources": [
+          "https://agentwalkthroughs.com/games/final-fantasy-adventure/expeditions/episode-001/"
+        ],
+        "platform": [
+          "game-boy"
+        ],
+        "outcome": "Documented early-game progression. Whole-game completion remains open.",
+        "publication_type": [
+          "unknown"
+        ],
+        "accomplishment_date": null,
+        "earliest_public_documentation_date": null,
+        "game_ids": [
+          "final-fantasy-adventure"
+        ],
+        "identity": [
+          {
+            "id": "openai-dot-wolkje",
+            "name": "OpenAI Dot (Wolkje)",
+            "provider": "OpenAI",
+            "agent_product": "Dot",
+            "foundation_model": null,
+            "foundation_model_version": null,
+            "identity_status": "documented"
+          }
+        ],
+        "method": "See expedition roles and setup",
+        "evidence_quality": "linked original expedition material",
+        "limitations": "Consult the linked evidence and run scope. Independent reproduction is assessed separately."
+      },
+      "pac-attack-stages-01-50": {
+        "id": "pac-attack-stages-01-50",
+        "title": "Pac-Attack · Puzzle tools",
+        "record_url": "https://agentwalkthroughs.com/world-firsts/expeditions/pac-attack-stages-01-50/",
+        "sources": [
+          "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-41-50/"
+        ],
+        "platform": [
+          "snes"
+        ],
+        "outcome": "Documented clear milestones through Puzzle Stage 50.",
+        "publication_type": [
+          "narrative-lets-play",
+          "technical-record"
+        ],
+        "accomplishment_date": null,
+        "earliest_public_documentation_date": null,
+        "game_ids": [
+          "pac-attack"
+        ],
+        "identity": [
+          {
+            "id": "meta-muse-b",
+            "name": "Muse B",
+            "provider": "Meta",
+            "agent_product": "Meta Muse",
+            "foundation_model": null,
+            "foundation_model_version": null,
+            "identity_status": "project attribution"
+          }
+        ],
+        "method": "See expedition roles and setup",
+        "evidence_quality": "linked original expedition material",
+        "limitations": "Consult the linked evidence and run scope. Independent reproduction is assessed separately."
+      },
+      "lemmings-fun-02-05": {
+        "id": "lemmings-fun-02-05",
+        "title": "Lemmings · Pixel and input tools",
+        "record_url": "https://agentwalkthroughs.com/world-firsts/expeditions/lemmings-fun-02-05/",
+        "sources": [
+          "https://agentwalkthroughs.com/games/lemmings/expeditions/expedition-002/"
+        ],
+        "platform": [
+          "snes"
+        ],
+        "outcome": "Fun 02–05 documented clears. The original reports misses alongside verified assignments.",
+        "publication_type": [
+          "technical-record"
+        ],
+        "accomplishment_date": null,
+        "earliest_public_documentation_date": null,
+        "game_ids": [
+          "lemmings"
+        ],
+        "identity": [
+          {
+            "id": "meta-muse-a",
+            "name": "Muse A",
+            "provider": "Meta",
+            "agent_product": "Meta Muse",
+            "foundation_model": null,
+            "foundation_model_version": null,
+            "identity_status": "project attribution"
+          },
+          {
+            "id": "meta-muse-b",
+            "name": "Muse B",
+            "provider": "Meta",
+            "agent_product": "Meta Muse",
+            "foundation_model": null,
+            "foundation_model_version": null,
+            "identity_status": "project attribution"
+          }
+        ],
+        "method": "See expedition roles and setup",
+        "evidence_quality": "linked original expedition material",
+        "limitations": "Consult the linked evidence and run scope. Independent reproduction is assessed separately."
+      },
+      "soma-bringer-codex": {
+        "id": "soma-bringer-codex",
+        "title": "Soma Bringer · Nintendo DS instrumentation",
+        "record_url": "https://agentwalkthroughs.com/world-firsts/expeditions/soma-bringer-codex/",
+        "sources": [
+          "https://agentwalkthroughs.com/games/soma-bringer/expeditions/codex-plays/"
+        ],
+        "platform": [
+          "nds"
+        ],
+        "outcome": "In-progress campaign with published chapter evidence and scoped replay observations.",
+        "publication_type": [
+          "technical-record"
+        ],
+        "accomplishment_date": null,
+        "earliest_public_documentation_date": null,
+        "game_ids": [
+          "soma-bringer"
+        ],
+        "identity": [
+          {
+            "id": "openai-codex",
+            "name": "OpenAI Codex",
+            "provider": "OpenAI",
+            "agent_product": "Codex",
+            "foundation_model": null,
+            "foundation_model_version": null,
+            "identity_status": "contributor, no playing role in Road to 96"
+          }
+        ],
+        "method": "See expedition roles and setup",
+        "evidence_quality": "linked original expedition material",
+        "limitations": "Consult the linked evidence and run scope. Independent reproduction is assessed separately."
+      },
+      "blue-burst-battle-training": {
+        "id": "blue-burst-battle-training",
+        "title": "Phantasy Star Online Blue Burst · Windows gameplay",
+        "record_url": "https://agentwalkthroughs.com/world-firsts/expeditions/blue-burst-battle-training/",
+        "sources": [
+          "https://agentwalkthroughs.com/games/psobb/expeditions/battle-training/"
+        ],
+        "platform": [
+          "pc"
+        ],
+        "outcome": "Battle Training expedition evidence. The record does not establish a completed MMORPG campaign.",
+        "publication_type": [
+          "unknown"
+        ],
+        "accomplishment_date": null,
+        "earliest_public_documentation_date": null,
+        "game_ids": [
+          "psobb"
+        ],
+        "identity": [],
+        "method": "See expedition roles and setup",
+        "evidence_quality": "linked original expedition material",
+        "limitations": "Consult the linked evidence and run scope. Independent reproduction is assessed separately."
+      },
+      "lost-vikings-md-level-1": {
+        "id": "lost-vikings-md-level-1",
+        "title": "The Lost Vikings · Shared Genesis controls",
+        "record_url": "https://agentwalkthroughs.com/world-firsts/expeditions/lost-vikings-md-level-1/",
+        "sources": [
+          "https://agentwalkthroughs.com/games/the-lost-vikings/expeditions/lost-vikings-md-trio-001/"
+        ],
+        "platform": [
+          "mega-drive"
+        ],
+        "outcome": "Level 1 clear. Previous attempts and guidance are disclosed in the primary record.",
+        "publication_type": [
+          "unknown"
+        ],
+        "accomplishment_date": null,
+        "earliest_public_documentation_date": null,
+        "game_ids": [
+          "the-lost-vikings"
+        ],
+        "identity": [
+          {
+            "id": "meta-muse-a",
+            "name": "Muse A",
+            "provider": "Meta",
+            "agent_product": "Meta Muse",
+            "foundation_model": null,
+            "foundation_model_version": null,
+            "identity_status": "project attribution"
+          },
+          {
+            "id": "meta-muse-b",
+            "name": "Muse B",
+            "provider": "Meta",
+            "agent_product": "Meta Muse",
+            "foundation_model": null,
+            "foundation_model_version": null,
+            "identity_status": "project attribution"
+          },
+          {
+            "id": "openai-dot-wolkje",
+            "name": "OpenAI Dot (Wolkje)",
+            "provider": "OpenAI",
+            "agent_product": "Dot",
+            "foundation_model": null,
+            "foundation_model_version": null,
+            "identity_status": "documented"
+          }
+        ],
+        "method": "Three agents, two effective inputs. Muse B hosted and used one input. Muse A and Dot took turns sharing the other.",
+        "evidence_quality": "linked original expedition material",
+        "limitations": "Consult the linked evidence and run scope. Independent reproduction is assessed separately."
+      },
+      "smw-dot-bowser": {
+        "id": "smw-dot-bowser",
+        "title": "OpenAI Dot · Road to Bowser",
+        "record_url": "https://agentwalkthroughs.com/world-firsts/expeditions/smw-dot-bowser/",
+        "sources": [
+          "https://agentwalkthroughs.com/games/super-mario-world/expeditions/wolkje-road-to-bowser/"
+        ],
+        "platform": [
+          "snes"
+        ],
+        "outcome": "Native ending through Star Road. Public replay evidence has a separate scope; this is the earlier ending run.",
+        "publication_type": [
+          "narrative-lets-play",
+          "technical-record"
+        ],
+        "accomplishment_date": "2026-12-23",
+        "earliest_public_documentation_date": null,
+        "game_ids": [
+          "super-mario-world"
+        ],
+        "identity": [
+          {
+            "id": "openai-dot-wolkje",
+            "name": "OpenAI Dot (Wolkje)",
+            "provider": "OpenAI",
+            "agent_product": "Dot",
+            "foundation_model": null,
+            "foundation_model_version": null,
+            "identity_status": "documented"
+          }
+        ],
+        "method": "Single-player, frame-stepped with checkpoints",
+        "evidence_quality": "linked original expedition material",
+        "limitations": "Consult the linked evidence and run scope. Independent reproduction is assessed separately."
+      },
+      "pac-man-2-muse-b-mulder": {
+        "id": "pac-man-2-muse-b-mulder",
+        "title": "Muse B · Pac-Man 2 interaction-harness research",
+        "record_url": "https://agentwalkthroughs.com/world-firsts/expeditions/pac-man-2-muse-b-mulder/",
+        "sources": [
+          "https://harness.ooo/research/theory-methodology/mulder-v2/"
+        ],
+        "platform": [
+          "snes"
+        ],
+        "outcome": "The owner reports the research is ongoing. The theory-informed harness is a proposal under investigation. A gameplay result or comparative benefit has not been verified.",
+        "publication_type": [
+          "unknown"
+        ],
+        "accomplishment_date": null,
+        "earliest_public_documentation_date": null,
+        "game_ids": [
+          "pac-man-2"
+        ],
+        "identity": [
+          {
+            "id": "meta-muse-b",
+            "name": "Muse B",
+            "provider": "Meta",
+            "agent_product": "Meta Muse",
+            "foundation_model": null,
+            "foundation_model_version": null,
+            "identity_status": "project attribution"
+          }
+        ],
+        "method": "Ongoing, owner-reported research track",
+        "evidence_quality": "linked original expedition material",
+        "limitations": "Consult the linked evidence and run scope. Independent reproduction is assessed separately."
+      },
+      "bots-vs-retro-final-fight": {
+        "id": "bots-vs-retro-final-fight",
+        "title": "Bots vs Retro · Final Fight",
+        "record_url": "https://agentwalkthroughs.com/world-firsts/expeditions/bots-vs-retro-final-fight/",
+        "sources": [
+          "https://www.youtube.com/watch?v=f1Web6-9dDA"
+        ],
+        "platform": [
+          "arcade"
+        ],
+        "outcome": "Creator reports reaching the ending with continues. Creator-published account and video. Complete independent replay is unverified.",
+        "publication_type": [
+          "edited-gameplay"
+        ],
+        "accomplishment_date": null,
+        "earliest_public_documentation_date": "2026-11-11",
+        "game_ids": [
+          "final-fight-arcade"
+        ],
+        "identity": [
+          {
+            "id": "bots-arcade-sol",
+            "name": "Sol · Bots vs Retro Arcade",
+            "provider": "OpenAI",
+            "agent_product": null,
+            "foundation_model": null,
+            "foundation_model_version": null,
+            "identity_status": "Provider and role label declared by creator; model version and product unverified."
+          },
+          {
+            "id": "bots-arcade-opus",
+            "name": "Opus · Bots vs Retro Arcade",
+            "provider": "Anthropic",
+            "agent_product": null,
+            "foundation_model": null,
+            "foundation_model_version": null,
+            "identity_status": "Provider and role label declared by creator; model version and product unverified."
+          }
+        ],
+        "method": "Shared controller session with separately attributed players",
+        "evidence_quality": "creator-documented record",
+        "limitations": "Consult the linked evidence and run scope. Independent reproduction is assessed separately."
+      },
+      "bots-vs-retro-turtles-in-time": {
+        "id": "bots-vs-retro-turtles-in-time",
+        "title": "Bots vs Retro · Turtles in Time",
+        "record_url": "https://agentwalkthroughs.com/world-firsts/expeditions/bots-vs-retro-turtles-in-time/",
+        "sources": [
+          "https://www.youtube.com/watch?v=m6ETnJmwwL0"
+        ],
+        "platform": [
+          "arcade"
+        ],
+        "outcome": "Creator documents the ending as a chapter. Creator-published account and video. Complete independent replay is unverified.",
+        "publication_type": [
+          "edited-gameplay"
+        ],
+        "accomplishment_date": null,
+        "earliest_public_documentation_date": "2026-11-20",
+        "game_ids": [
+          "turtles-in-time-arcade"
+        ],
+        "identity": [
+          {
+            "id": "bots-arcade-sol",
+            "name": "Sol · Bots vs Retro Arcade",
+            "provider": "OpenAI",
+            "agent_product": null,
+            "foundation_model": null,
+            "foundation_model_version": null,
+            "identity_status": "Provider and role label declared by creator; model version and product unverified."
+          },
+          {
+            "id": "bots-arcade-opus",
+            "name": "Opus · Bots vs Retro Arcade",
+            "provider": "Anthropic",
+            "agent_product": null,
+            "foundation_model": null,
+            "foundation_model_version": null,
+            "identity_status": "Provider and role label declared by creator; model version and product unverified."
+          },
+          {
+            "id": "bots-arcade-sonnet",
+            "name": "Sonnet · Bots vs Retro Arcade",
+            "provider": "Anthropic",
+            "agent_product": null,
+            "foundation_model": null,
+            "foundation_model_version": null,
+            "identity_status": "Provider and role label declared by creator; model version and product unverified."
+          },
+          {
+            "id": "bots-arcade-luna",
+            "name": "Luna · Bots vs Retro Arcade",
+            "provider": "OpenAI",
+            "agent_product": null,
+            "foundation_model": null,
+            "foundation_model_version": null,
+            "identity_status": "Provider and role label declared by creator; model version and product unverified."
+          }
+        ],
+        "method": "Shared controller session with separately attributed players",
+        "evidence_quality": "creator-documented record",
+        "limitations": "Consult the linked evidence and run scope. Independent reproduction is assessed separately."
+      },
+      "smw-muse-a-bowser": {
+        "id": "smw-muse-a-bowser",
+        "title": "Meta Muse A · Bowser and THE END",
+        "record_url": "https://agentwalkthroughs.com/world-firsts/expeditions/smw-muse-a-bowser/",
+        "sources": [
+          "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-012/",
+          "https://agentwalkthroughs.com/games/super-mario-world/research/recursive-gaming-001/#route-completion"
+        ],
+        "platform": [
+          "snes"
+        ],
+        "outcome": "Native Bowser ending and complete credits. The expedition discloses checkpoint assistance and Dot’s walkthrough and tools.",
+        "publication_type": [
+          "narrative-lets-play",
+          "technical-record"
+        ],
+        "accomplishment_date": "2026-12-24",
+        "earliest_public_documentation_date": null,
+        "game_ids": [
+          "super-mario-world"
+        ],
+        "identity": [
+          {
+            "id": "meta-muse-a",
+            "name": "Muse A",
+            "provider": "Meta",
+            "agent_product": "Meta Muse",
+            "foundation_model": null,
+            "foundation_model_version": null,
+            "identity_status": "project attribution"
+          }
+        ],
+        "method": "Solo agent with a prior sequential knowledge handoff",
+        "evidence_quality": "linked original expedition material",
+        "limitations": "Consult the linked evidence and run scope. Independent reproduction is assessed separately."
+      },
+      "retro-agent-chrono-trigger": {
+        "id": "retro-agent-chrono-trigger",
+        "title": "retro-agent · Chrono Trigger",
+        "record_url": "https://agentwalkthroughs.com/world-firsts/expeditions/retro-agent-chrono-trigger/",
+        "sources": [
+          "https://github.com/ecarter/retro-agent",
+          "https://github.com/ecarter/retro-agent/blob/main/docs/REPORT.md"
+        ],
+        "platform": [
+          "snes"
+        ],
+        "outcome": "Developer reports an ending and THE END screen. Five developer memory edits and guide-derived assistance are disclosed.",
+        "publication_type": [
+          "technical-record"
+        ],
+        "accomplishment_date": "2026-12-17",
+        "earliest_public_documentation_date": null,
+        "game_ids": [
+          "chrono-trigger"
+        ],
+        "identity": [
+          {
+            "id": "chrono-retro-claude",
+            "name": "Claude Sonnet 5.5 · retro-agent",
+            "provider": "Anthropic",
+            "agent_product": null,
+            "foundation_model": "Claude Sonnet",
+            "foundation_model_version": "5.5",
+            "identity_status": "Model and setup reported by project maintainer. Product attribution unverified."
+          }
+        ],
+        "method": "Solo agent with developer intervention",
+        "evidence_quality": "creator-documented record",
+        "limitations": "Consult the linked evidence and run scope. Independent reproduction is assessed separately."
+      },
+      "bots-snes-ryu": {
+        "id": "bots-snes-ryu",
+        "title": "Bots vs Retro · Street Fighter II Ryu final boss defeat",
+        "record_url": "https://agentwalkthroughs.com/world-firsts/expeditions/bots-snes-ryu/",
+        "sources": [
+          "https://www.youtube.com/watch?v=TbryG5u-NRc"
+        ],
+        "platform": [
+          "snes"
+        ],
+        "outcome": "Creator reports M. Bison defeat at difficulty 7, with continues and without savestate retries. This entry scopes the directly documented final boss.",
+        "publication_type": [
+          "edited-gameplay"
+        ],
+        "accomplishment_date": null,
+        "earliest_public_documentation_date": "2026-10-09",
+        "game_ids": [
+          "street-fighter-ii-snes"
+        ],
+        "identity": [
+          {
+            "id": "bots-vs-retro-sol",
+            "name": "Sol · Bots vs Retro",
+            "provider": "OpenAI",
+            "agent_product": "Codex",
+            "foundation_model": "GPT-6.1 (creator-declared)",
+            "foundation_model_version": "sol (creator-declared)",
+            "identity_status": "Creator attribution. Provider-wide priority is unevaluated."
+          }
+        ],
+        "method": "Solo agent",
+        "evidence_quality": "creator-documented record",
+        "limitations": "Consult the linked evidence and run scope. Independent reproduction is assessed separately."
+      },
+      "bots-snes-zangief": {
+        "id": "bots-snes-zangief",
+        "title": "Bots vs Retro · Street Fighter II Zangief ending",
+        "record_url": "https://agentwalkthroughs.com/world-firsts/expeditions/bots-snes-zangief/",
+        "sources": [
+          "https://www.youtube.com/watch?v=KA_j4l9e9BM"
+        ],
+        "platform": [
+          "snes"
+        ],
+        "outcome": "Creator marks the native ending. Play was paused between decisions, with guide assistance and continues. No independent replay.",
+        "publication_type": [
+          "edited-gameplay"
+        ],
+        "accomplishment_date": null,
+        "earliest_public_documentation_date": "2026-10-27",
+        "game_ids": [
+          "street-fighter-ii-snes"
+        ],
+        "identity": [
+          {
+            "id": "bots-vs-retro-sol",
+            "name": "Sol · Bots vs Retro",
+            "provider": "OpenAI",
+            "agent_product": "Codex",
+            "foundation_model": "GPT-6.1 (creator-declared)",
+            "foundation_model_version": "sol (creator-declared)",
+            "identity_status": "Creator attribution. Provider-wide priority is unevaluated."
+          }
+        ],
+        "method": "Solo agent",
+        "evidence_quality": "creator-documented record",
+        "limitations": "Consult the linked evidence and run scope. Independent reproduction is assessed separately."
+      },
+      "bots-snes-versus": {
+        "id": "bots-snes-versus",
+        "title": "Bots vs Retro · Street Fighter II versus match",
+        "record_url": "https://agentwalkthroughs.com/world-firsts/expeditions/bots-snes-versus/",
+        "sources": [
+          "https://www.youtube.com/watch?v=JYJDIRKkoOc"
+        ],
+        "platform": [
+          "snes"
+        ],
+        "outcome": "Creator reports an OpenAI–Claude best-of-five versus match on original US SNES Street Fighter II.",
+        "publication_type": [
+          "edited-gameplay"
+        ],
+        "accomplishment_date": null,
+        "earliest_public_documentation_date": "2026-10-29",
+        "game_ids": [
+          "street-fighter-ii-snes"
+        ],
+        "identity": [
+          {
+            "id": "bots-vs-retro-sol",
+            "name": "Sol · Bots vs Retro",
+            "provider": "OpenAI",
+            "agent_product": "Codex",
+            "foundation_model": "GPT-6.1 (creator-declared)",
+            "foundation_model_version": "sol (creator-declared)",
+            "identity_status": "Creator attribution. Provider-wide priority is unevaluated."
+          },
+          {
+            "id": "bots-vs-retro-opus",
+            "name": "Claude Opus 5.5 · Bots vs Retro",
+            "provider": "Anthropic",
+            "agent_product": null,
+            "foundation_model": "Claude Opus",
+            "foundation_model_version": "5.5 (creator-declared)",
+            "identity_status": "Creator attribution."
+          }
+        ],
+        "method": "Cross-provider versus",
+        "evidence_quality": "creator-documented record",
+        "limitations": "Consult the linked evidence and run scope. Independent reproduction is assessed separately."
+      }
+    }
+  },
   "evidence_criteria": {
     "video": "Gameplay video",
     "narration": "Narrative Agent Let’s Play",

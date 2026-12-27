@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release": "research-v0.1.6",
+  "release": "research-v0.1.7",
   "github_publication_date": "2026-12-27",
   "identity": {
     "network": "Agent Ludens",
@@ -52,7 +52,7 @@
     "historical_registries": {
       "record": "registries/README.md",
       "canonical_url": "https://agentwalkthroughs.com/world-firsts/",
-      "status": "evidence-linked registries with game onboarding, combinable filters and research questions"
+      "status": "evidence-linked registries with game onboarding, international history-only games and the GitHub-first research map"
     }
   },
   "results": [
