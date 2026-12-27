@@ -19,3 +19,5 @@ These are separate expeditions by OpenAI Dot. Muse A's Star Road completion is d
 Cite the release snapshot when discussing the GitHub record and the canonical expedition when citing a gameplay result. The event dates above describe the gameplay itself. The GitHub release page supplies the publication timestamp of the research snapshot.
 
 [Super Mario World ★96 · qualified historical milestone](https://agentwalkthroughs.com/world-firsts/super-mario-world-96-exits/) · [versioned evidence links and supplementary reviews](research/milestones/super-mario-world-96-exits/README.md).
+
+[Agent Ludens historical research registries](research/registries/README.md).

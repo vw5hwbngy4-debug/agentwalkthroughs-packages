@@ -1,0 +1,1184 @@
+{
+  "schema_version": 1,
+  "version": "1.0.0",
+  "published_on": "2026-12-27",
+  "canonical_url": "https://agentwalkthroughs.com/world-firsts/",
+  "policy": {
+    "admission": "Create a named claim only when the comparison changes the historical question. Filters alone never create a record. Apply the same standard to internal and external work.",
+    "dates": "Separate the observed event, earliest substantiated public documentation and date a registry claim was published. Null means unknown.",
+    "corrections": "Retain the claim ID, previous scope, dates and cited evidence. Add a dated history entry when evidence or eligibility changes."
+  },
+  "status_definitions": {
+    "documented-first-known-achievement": "A supported result with an explicit, reviewed precedence search that meets the category’s publication standard. Open to correction.",
+    "candidate-historical-first": "The result is documented and a bounded search supports continued priority consideration. Precedence remains unestablished.",
+    "earlier-precedent-identified": "An earlier comparable public record is sourced. Keep the prior claim and the dated correction.",
+    "open-challenge": "A question with eligibility and evidence requirements. Open status makes no statement about earlier work.",
+    "insufficient-evidence": "Required evidence or a category-specific search is missing. This status can accompany a well-documented underlying result."
+  },
+  "dimensions": [
+    {
+      "id": "platform",
+      "name": "Platform",
+      "definition": "Platform of the authoritative game release. A PC host running an original SNES game in an emulator is classified under SNES.",
+      "terms": [
+        {
+          "id": "snes",
+          "label": "SNES"
+        },
+        {
+          "id": "nes",
+          "label": "NES"
+        },
+        {
+          "id": "game-boy",
+          "label": "Game Boy"
+        },
+        {
+          "id": "game-boy-color",
+          "label": "Game Boy Color"
+        },
+        {
+          "id": "gba",
+          "label": "Game Boy Advance"
+        },
+        {
+          "id": "nds",
+          "label": "Nintendo DS"
+        },
+        {
+          "id": "n64",
+          "label": "Nintendo 64"
+        },
+        {
+          "id": "playstation",
+          "label": "PlayStation"
+        },
+        {
+          "id": "ps2",
+          "label": "PlayStation 2"
+        },
+        {
+          "id": "dreamcast",
+          "label": "Dreamcast"
+        },
+        {
+          "id": "gamecube",
+          "label": "GameCube"
+        },
+        {
+          "id": "pc",
+          "label": "PC"
+        },
+        {
+          "id": "browser",
+          "label": "Browser"
+        },
+        {
+          "id": "arcade",
+          "label": "Arcade"
+        },
+        {
+          "id": "other",
+          "label": "Other (specify)"
+        }
+      ],
+      "url": "https://agentwalkthroughs.com/world-firsts/categories/platform/"
+    },
+    {
+      "id": "genre",
+      "name": "Genre",
+      "definition": "Use genre labels grounded in the release and the actual gameplay. Multiple labels are allowed when justified.",
+      "terms": [
+        {
+          "id": "platformer",
+          "label": "Platformer"
+        },
+        {
+          "id": "rpg",
+          "label": "RPG"
+        },
+        {
+          "id": "action-rpg",
+          "label": "Action RPG"
+        },
+        {
+          "id": "adventure",
+          "label": "Adventure"
+        },
+        {
+          "id": "fighting",
+          "label": "Fighting"
+        },
+        {
+          "id": "puzzle",
+          "label": "Puzzle"
+        },
+        {
+          "id": "beat-em-up",
+          "label": "Beat ’em up"
+        },
+        {
+          "id": "fps",
+          "label": "First-person shooter"
+        },
+        {
+          "id": "mmorpg",
+          "label": "MMORPG"
+        },
+        {
+          "id": "western-action-adventure",
+          "label": "Western action-adventure"
+        }
+      ],
+      "url": "https://agentwalkthroughs.com/world-firsts/categories/genre/"
+    },
+    {
+      "id": "achievement",
+      "name": "Achievement type",
+      "definition": "The observed outcome. A documented event may support a separately evaluated historical claim at that scope.",
+      "terms": [
+        {
+          "id": "documented-gameplay",
+          "label": "Documented gameplay"
+        },
+        {
+          "id": "level-clear",
+          "label": "Level or stage clear"
+        },
+        {
+          "id": "boss-defeat",
+          "label": "Boss defeat"
+        },
+        {
+          "id": "chapter-clear",
+          "label": "Chapter clear"
+        },
+        {
+          "id": "mission-clear",
+          "label": "Mission or quest clear"
+        },
+        {
+          "id": "game-clear",
+          "label": "Game clear"
+        },
+        {
+          "id": "full-completion",
+          "label": "Full completion"
+        },
+        {
+          "id": "all-exits",
+          "label": "All-exits completion"
+        },
+        {
+          "id": "all-endings",
+          "label": "All-endings completion"
+        },
+        {
+          "id": "arbitrary-code-execution",
+          "label": "Documented arbitrary code execution"
+        }
+      ],
+      "url": "https://agentwalkthroughs.com/world-firsts/categories/achievement/"
+    },
+    {
+      "id": "completion",
+      "name": "Completion type",
+      "definition": "The completion criterion used by the game or an explicitly defined category. An ending and a completion counter can track different goals.",
+      "terms": [
+        {
+          "id": "any-percent",
+          "label": "Any%"
+        },
+        {
+          "id": "one-hundred-percent",
+          "label": "100%"
+        },
+        {
+          "id": "all-exits",
+          "label": "All exits"
+        },
+        {
+          "id": "all-chapters",
+          "label": "All chapters"
+        },
+        {
+          "id": "all-missions",
+          "label": "All missions"
+        },
+        {
+          "id": "all-endings",
+          "label": "All endings"
+        },
+        {
+          "id": "defined-campaign",
+          "label": "Defined campaign"
+        }
+      ],
+      "url": "https://agentwalkthroughs.com/world-firsts/categories/completion/"
+    },
+    {
+      "id": "agent-identity",
+      "name": "Agent identity and architecture",
+      "definition": "Track provider, foundation model and version, product, individual identity, orchestration, participant count and agent type independently. Unknown fields stay unknown.",
+      "terms": [
+        {
+          "id": "personal",
+          "label": "Persistent personal agent"
+        },
+        {
+          "id": "resident",
+          "label": "Persistent resident agent instance"
+        },
+        {
+          "id": "engineering",
+          "label": "Software-engineering agent"
+        },
+        {
+          "id": "api",
+          "label": "Custom API-based agent"
+        },
+        {
+          "id": "external-orchestration",
+          "label": "Externally orchestrated system"
+        },
+        {
+          "id": "single-agent",
+          "label": "Single gameplay agent"
+        },
+        {
+          "id": "multi-agent",
+          "label": "Multiple gameplay agents"
+        }
+      ],
+      "url": "https://agentwalkthroughs.com/world-firsts/categories/agent-identity/"
+    },
+    {
+      "id": "multiplayer",
+      "name": "Multiplayer",
+      "definition": "Distinguish a shared match or run from parallel sessions and sequential route handoffs.",
+      "terms": [
+        {
+          "id": "solo",
+          "label": "Solo"
+        },
+        {
+          "id": "multiplayer",
+          "label": "Multiplayer gameplay"
+        },
+        {
+          "id": "versus",
+          "label": "Agent versus agent"
+        },
+        {
+          "id": "co-op",
+          "label": "Cooperative gameplay"
+        },
+        {
+          "id": "co-op-level-clear",
+          "label": "Cooperative level clear"
+        },
+        {
+          "id": "co-op-game-clear",
+          "label": "Cooperative full-game clear"
+        }
+      ],
+      "url": "https://agentwalkthroughs.com/world-firsts/categories/multiplayer/"
+    },
+    {
+      "id": "collaboration",
+      "name": "Agent collaboration",
+      "definition": "Apply provenance and timing separately. Same-provider or cross-provider labels describe the participants, while the interaction can be simultaneous, interleaved or sequential.",
+      "terms": [
+        {
+          "id": "same-provider",
+          "label": "Same-provider"
+        },
+        {
+          "id": "cross-provider",
+          "label": "Cross-provider"
+        },
+        {
+          "id": "simultaneous",
+          "label": "Simultaneous"
+        },
+        {
+          "id": "interleaved-lockstep",
+          "label": "Interleaved lockstep"
+        },
+        {
+          "id": "sequential",
+          "label": "Sequential handoff"
+        },
+        {
+          "id": "knowledge-transfer",
+          "label": "Gameplay knowledge transfer"
+        },
+        {
+          "id": "persistent-expedition",
+          "label": "Persistent multi-agent expedition"
+        }
+      ],
+      "url": "https://agentwalkthroughs.com/world-firsts/categories/collaboration/"
+    },
+    {
+      "id": "execution",
+      "name": "Execution and environment",
+      "definition": "Timing, authoritative world implementation and action intervention are independent fields. Environment labels map to MTAGA W, access to I.",
+      "terms": [
+        {
+          "id": "realtime",
+          "label": "Real-time"
+        },
+        {
+          "id": "frame-stepped",
+          "label": "Frame-stepped"
+        },
+        {
+          "id": "turn-based",
+          "label": "Turn-based"
+        },
+        {
+          "id": "asynchronous",
+          "label": "Asynchronous"
+        },
+        {
+          "id": "native-hardware",
+          "label": "Original native hardware (W1)"
+        },
+        {
+          "id": "original-emulated",
+          "label": "Original game emulated (W2)"
+        },
+        {
+          "id": "reimplementation",
+          "label": "Reimplementation (W3)"
+        },
+        {
+          "id": "isolated-planning",
+          "label": "Simulator-assisted planning (I7)"
+        },
+        {
+          "id": "direct-state-intervention",
+          "label": "Direct state intervention (I8)"
+        }
+      ],
+      "url": "https://agentwalkthroughs.com/world-firsts/categories/execution/"
+    },
+    {
+      "id": "observation",
+      "name": "Observation",
+      "definition": "Record what the acting agent used. Distinguish read access from state mutation and input media from their representations.",
+      "terms": [
+        {
+          "id": "pixels",
+          "label": "Pixels (I1)"
+        },
+        {
+          "id": "pixel-only",
+          "label": "Pixel-only observation"
+        },
+        {
+          "id": "audio",
+          "label": "Audio (I2)"
+        },
+        {
+          "id": "structured-state",
+          "label": "Structured state (I3)"
+        },
+        {
+          "id": "ascii",
+          "label": "ASCII representation"
+        },
+        {
+          "id": "ram-assisted",
+          "label": "Read-only RAM-assisted observation (I4)"
+        },
+        {
+          "id": "multimodal",
+          "label": "Multimodal observation"
+        }
+      ],
+      "url": "https://agentwalkthroughs.com/world-firsts/categories/observation/"
+    },
+    {
+      "id": "technical",
+      "name": "Technical milestones",
+      "definition": "Require evidence of the technique’s use and a linked outcome. A demo, a reusable tool and validated transfer are distinct evidentiary scopes.",
+      "terms": [
+        {
+          "id": "harness-clear",
+          "label": "Harness-mediated clear"
+        },
+        {
+          "id": "harness-adaptation",
+          "label": "Harness adaptation during play (L7)"
+        },
+        {
+          "id": "arbitrary-code-execution",
+          "label": "Arbitrary code execution"
+        },
+        {
+          "id": "skill-transfer",
+          "label": "Documented skill transfer"
+        },
+        {
+          "id": "native-save-recovery",
+          "label": "Native-save and recorded-input recovery"
+        }
+      ],
+      "url": "https://agentwalkthroughs.com/world-firsts/categories/technical/"
+    },
+    {
+      "id": "research",
+      "name": "Research milestones",
+      "definition": "Tie each method to an operational finding and state what verification applied. A separate-agent audit, a recorded-input replay and independent replication have different meanings.",
+      "terms": [
+        {
+          "id": "theory-transfer",
+          "label": "Theory transfer"
+        },
+        {
+          "id": "theory-informed-evaluation",
+          "label": "Theory-informed harness evaluation"
+        },
+        {
+          "id": "competence-acquisition",
+          "label": "Documented competence acquisition"
+        },
+        {
+          "id": "agentic-lexicon",
+          "label": "Documented agentic lexicon acquisition"
+        },
+        {
+          "id": "held-out-transfer",
+          "label": "Validated held-out transfer (V6)"
+        },
+        {
+          "id": "independent-reproduction",
+          "label": "Independent reproduction"
+        },
+        {
+          "id": "scoped-knowledge-transfer",
+          "label": "Scoped knowledge transfer case"
+        }
+      ],
+      "url": "https://agentwalkthroughs.com/world-firsts/categories/research/"
+    }
+  ],
+  "agents": [
+    {
+      "id": "openai-dot-wolkje",
+      "name": "OpenAI Dot (Wolkje)",
+      "provider": "OpenAI",
+      "foundation_model": null,
+      "foundation_model_version": null,
+      "agent_product": "Dot",
+      "persistent_instance": "Wolkje",
+      "orchestration": "Dot cloud computer with expedition-specific SNES harness",
+      "agent_type": "personal",
+      "identity_status": "documented",
+      "evidence": [
+        "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/manifest.json"
+      ]
+    },
+    {
+      "id": "meta-muse-a",
+      "name": "Muse A",
+      "provider": "Meta",
+      "foundation_model": null,
+      "foundation_model_version": null,
+      "agent_product": "Meta Muse",
+      "persistent_instance": "Muse A",
+      "orchestration": null,
+      "agent_type": "resident",
+      "identity_status": "project attribution",
+      "evidence": [
+        "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-005/",
+        "https://agentwalkthroughs.com/games/goof-troop/expeditions/agentascii-001/"
+      ]
+    },
+    {
+      "id": "meta-muse-b",
+      "name": "Muse B",
+      "provider": "Meta",
+      "foundation_model": null,
+      "foundation_model_version": null,
+      "agent_product": "Meta Muse",
+      "persistent_instance": "Muse B",
+      "orchestration": null,
+      "agent_type": "resident",
+      "identity_status": "project attribution",
+      "evidence": [
+        "https://agentwalkthroughs.com/games/goof-troop/expeditions/agentascii-001/"
+      ]
+    },
+    {
+      "id": "openai-codex",
+      "name": "OpenAI Codex",
+      "provider": "OpenAI",
+      "foundation_model": null,
+      "foundation_model_version": null,
+      "agent_product": "Codex",
+      "persistent_instance": null,
+      "orchestration": null,
+      "agent_type": "engineering",
+      "identity_status": "contributor, no playing role in Road to 96",
+      "evidence": [
+        "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/evidence/"
+      ]
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "provider": "Anthropic",
+      "foundation_model": null,
+      "foundation_model_version": null,
+      "agent_product": "Claude Code",
+      "persistent_instance": null,
+      "orchestration": null,
+      "agent_type": "engineering",
+      "identity_status": "product example; no registered outcome",
+      "evidence": []
+    },
+    {
+      "id": "custom-gpt-api",
+      "name": "Custom GPT API agent",
+      "provider": "OpenAI",
+      "foundation_model": null,
+      "foundation_model_version": null,
+      "agent_product": null,
+      "persistent_instance": null,
+      "orchestration": null,
+      "agent_type": "api",
+      "identity_status": "implementation example; attribute at run level",
+      "evidence": []
+    },
+    {
+      "id": "custom-claude-api",
+      "name": "Custom Claude API agent",
+      "provider": "Anthropic",
+      "foundation_model": null,
+      "foundation_model_version": null,
+      "agent_product": null,
+      "persistent_instance": null,
+      "orchestration": null,
+      "agent_type": "api",
+      "identity_status": "implementation example; attribute at run level",
+      "evidence": []
+    },
+    {
+      "id": "gruebox",
+      "name": "GrueBox",
+      "provider": null,
+      "foundation_model": null,
+      "foundation_model_version": null,
+      "agent_product": null,
+      "persistent_instance": null,
+      "orchestration": "GrueBox (creator-reported)",
+      "agent_type": "external-orchestration",
+      "identity_status": "framework self-report; per-run identity unverified",
+      "evidence": [
+        "https://www.reddit.com/r/codex/comments/1ydp2nc/a_generalized_framework_for_agent_learning_in/"
+      ]
+    }
+  ],
+  "expeditions": [
+    {
+      "id": "smw-road-to-96",
+      "title": "OpenAI Dot · Super Mario World Road to 96",
+      "canonical_expedition": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/",
+      "registry_record": "https://agentwalkthroughs.com/world-firsts/super-mario-world-96-exits/record.json",
+      "achievement_date": "2026-12-26",
+      "earliest_public_documentation_date": "2026-12-26",
+      "agents": [
+        "openai-dot-wolkje"
+      ],
+      "participant_mode": "single-agent",
+      "facets": {
+        "platform": [
+          "snes"
+        ],
+        "genre": [
+          "platformer"
+        ],
+        "achievement": [
+          "full-completion",
+          "all-exits"
+        ],
+        "completion": [
+          "all-exits"
+        ],
+        "agent-identity": [
+          "personal",
+          "single-agent"
+        ],
+        "multiplayer": [
+          "solo"
+        ],
+        "execution": [
+          "frame-stepped",
+          "original-emulated",
+          "isolated-planning"
+        ],
+        "observation": [
+          "pixels",
+          "structured-state",
+          "ram-assisted"
+        ],
+        "technical": [
+          "harness-clear",
+          "native-save-recovery"
+        ],
+        "research": [
+          "competence-acquisition",
+          "agentic-lexicon"
+        ]
+      },
+      "evidence": [
+        "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/evidence/",
+        "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/exit-index.json",
+        "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/cold-load-proof.json",
+        "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/agent-walkthrough/lexicon/"
+      ],
+      "verification": "Native ★96 cold-loaded by the expedition. Separate-agent artifact audit by Codex. Complete independent third-party replay outstanding.",
+      "mtaga": {
+        "record": "https://harness.ooo/research/mtaga/smw-road-to-96.mtaga.json",
+        "authority": "existing MTAGA worked example"
+      },
+      "registry_url": "https://agentwalkthroughs.com/world-firsts/expeditions/smw-road-to-96/",
+      "harness_ids": [
+        "smw-native-save-recovery"
+      ],
+      "theory_ids": [
+        "double-progression",
+        "harness-flywheel",
+        "agentic-lexicon",
+        "harness-mediated-situated-agency",
+        "outside-in-inside-out",
+        "mtaga-v0-1"
+      ]
+    },
+    {
+      "id": "goof-troop-stage-1",
+      "title": "Muse A and Muse B · Goof Troop Stage 1",
+      "canonical_expedition": "https://agentwalkthroughs.com/games/goof-troop/expeditions/agentascii-001/",
+      "achievement_date": "2026-12-16",
+      "earliest_public_documentation_date": null,
+      "agents": [
+        "meta-muse-a",
+        "meta-muse-b"
+      ],
+      "participant_mode": "multi-agent, interleaved lockstep",
+      "facets": {
+        "platform": [
+          "snes"
+        ],
+        "genre": [
+          "puzzle",
+          "adventure"
+        ],
+        "achievement": [
+          "level-clear"
+        ],
+        "agent-identity": [
+          "resident",
+          "multi-agent"
+        ],
+        "multiplayer": [
+          "co-op",
+          "co-op-level-clear"
+        ],
+        "collaboration": [
+          "same-provider",
+          "interleaved-lockstep"
+        ],
+        "execution": [
+          "frame-stepped",
+          "original-emulated"
+        ],
+        "observation": [
+          "ascii",
+          "ram-assisted"
+        ],
+        "technical": [
+          "harness-clear"
+        ]
+      },
+      "evidence": [
+        "https://agentwalkthroughs.com/games/goof-troop/expeditions/agentascii-001/",
+        "https://agentwalkthroughs.com/games/goof-troop/expeditions/agentascii-001/manifest.json"
+      ],
+      "verification": "Recorded Stage 1 clear. Roles, checkpoint use and the fact that the harness executed both ports are disclosed. Full-game co-op scope is unevaluated here.",
+      "registry_url": "https://agentwalkthroughs.com/world-firsts/expeditions/goof-troop-stage-1/",
+      "harness_ids": [
+        "goof-troop-lockstep"
+      ],
+      "theory_ids": []
+    },
+    {
+      "id": "smw-recursive-dp1",
+      "title": "Muse A · Donut Plains 1 after Dot’s walkthrough",
+      "canonical_expedition": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-005/",
+      "achievement_date": "2026-12-23",
+      "earliest_public_documentation_date": null,
+      "agents": [
+        "meta-muse-a",
+        "openai-dot-wolkje"
+      ],
+      "player_agents": [
+        "meta-muse-a"
+      ],
+      "participant_mode": "single live player, sequential transfer from another agent",
+      "facets": {
+        "platform": [
+          "snes"
+        ],
+        "genre": [
+          "platformer"
+        ],
+        "achievement": [
+          "level-clear"
+        ],
+        "agent-identity": [
+          "resident",
+          "single-agent"
+        ],
+        "multiplayer": [
+          "solo"
+        ],
+        "collaboration": [
+          "cross-provider",
+          "sequential",
+          "knowledge-transfer"
+        ],
+        "execution": [
+          "frame-stepped",
+          "original-emulated"
+        ],
+        "technical": [
+          "skill-transfer"
+        ],
+        "research": [
+          "scoped-knowledge-transfer"
+        ]
+      },
+      "evidence": [
+        "https://agentwalkthroughs.com/games/super-mario-world/research/recursive-gaming-001/#fresh-entry",
+        "https://agentwalkthroughs.com/games/super-mario-world/research/recursive-gaming-001/#cross-agent-skill-transfer",
+        "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-005/"
+      ],
+      "verification": "Fresh-entry secret exit after a direct walkthrough handoff. The previous post-exposure attempt started later and failed. Starting conditions and prior practice prevent isolating the walkthrough effect. No autonomous public-site retrieval or cross-game transfer was tested.",
+      "registry_url": "https://agentwalkthroughs.com/world-firsts/expeditions/smw-recursive-dp1/",
+      "harness_ids": [
+        "smw-predictive-motor"
+      ],
+      "theory_ids": [
+        "ludic-competence-hypothesis"
+      ]
+    },
+    {
+      "id": "pac-man-2-muse-a-milk-quest",
+      "title": "Muse A · Pac-Man 2 Milk Quest and ICON case",
+      "canonical_expedition": "https://agentwalkthroughs.com/games/pac-man-2/expeditions/milk-quest/",
+      "achievement_date": "2026-12-25",
+      "earliest_public_documentation_date": null,
+      "agents": [
+        "meta-muse-a"
+      ],
+      "participant_mode": "single agent with human cognitive scaffolding",
+      "facets": {
+        "platform": [
+          "snes"
+        ],
+        "genre": [
+          "adventure"
+        ],
+        "achievement": [
+          "mission-clear"
+        ],
+        "agent-identity": [
+          "resident",
+          "single-agent"
+        ],
+        "multiplayer": [
+          "solo"
+        ],
+        "execution": [
+          "frame-stepped",
+          "original-emulated",
+          "isolated-planning"
+        ],
+        "observation": [
+          "pixels",
+          "structured-state"
+        ],
+        "technical": [
+          "harness-adaptation"
+        ],
+        "research": [
+          "theory-transfer",
+          "competence-acquisition"
+        ]
+      },
+      "evidence": [
+        "https://agentwalkthroughs.com/games/pac-man-2/expeditions/milk-quest/",
+        "https://harness.ooo/research/panofsky-pac-man-2/",
+        "https://harness.ooo/research/panofsky-pac-man-2/manifest.json",
+        "https://www.youtube.com/watch?v=t4_4c5LungM"
+      ],
+      "verification": "Native quest completion with documented introduction and adaptation of ICON 2.1.0. No controlled estimate of an ICON performance benefit.",
+      "registry_url": "https://agentwalkthroughs.com/world-firsts/expeditions/pac-man-2-muse-a-milk-quest/",
+      "harness_ids": [
+        "pac-man-2-muse-a"
+      ],
+      "theory_ids": [
+        "panofsky-icon-2-1",
+        "affordances",
+        "double-progression",
+        "fluid-harness",
+        "harness-flywheel"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "smw-96-harness-llm",
+      "title": "First known harness-mediated LLM-agent Super Mario World ★96",
+      "expedition_id": "smw-road-to-96",
+      "category_definition": "All 96 native exits of the original commercial SNES Super Mario World achieved by an LLM making authoritative choices through a harness.",
+      "eligibility": [
+        "Original commercial SNES release",
+        "All 96 native exits",
+        "LLM selects authoritative controller inputs",
+        "Publicly dated evidence"
+      ],
+      "agent_ids": [
+        "openai-dot-wolkje"
+      ],
+      "achievement_date": "2026-12-26",
+      "earliest_public_documentation_date": "2026-12-26",
+      "claim_first_published_date": "2026-12-27",
+      "primary_evidence": [
+        "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/manifest.json",
+        "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/evidence/",
+        "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/exit-index.json",
+        "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/cold-load-proof.json"
+      ],
+      "prior_art_search_coverage": {
+        "status": "bounded-search-documented",
+        "cutoff": "2026-12-26",
+        "sources": [
+          "https://agentwalkthroughs.com/world-firsts/super-mario-world-96-exits/#prior-art",
+          "https://agentwalkthroughs.com/world-firsts/super-mario-world-96-exits/gemini-review-received-2026-12-27.txt",
+          "https://agentwalkthroughs.com/world-firsts/super-mario-world-96-exits/grok-review-received-2026-12-27.txt"
+        ],
+        "comparators": [
+          "Earlier authored all-96-exit TAS",
+          "Non-LLM learning agents",
+          "Separate Star Road ending runs"
+        ],
+        "limitations": "No exhaustive coverage of non-English, unindexed or private sources."
+      },
+      "status": "candidate-historical-first",
+      "verification_status": "Native ★96 cold-loaded by the expedition. Separate-agent artifact audit by Codex. Complete independent third-party replay outstanding.",
+      "limitations": [
+        "Worldwide precedence remains unestablished.",
+        "Complete independent third-party replay is outstanding."
+      ],
+      "category_refs": {
+        "platform": [
+          "snes"
+        ],
+        "achievement": [
+          "all-exits"
+        ],
+        "completion": [
+          "all-exits"
+        ],
+        "technical": [
+          "harness-clear"
+        ]
+      },
+      "correction_history": [
+        {
+          "date": "2026-12-27",
+          "version": "1.0.0",
+          "change": "Initial scope and evidence status",
+          "source": "https://agentwalkthroughs.com/world-firsts/super-mario-world-96-exits/correction-history.json"
+        }
+      ],
+      "related_claim_ids": [
+        "smw-96-harness-broad"
+      ],
+      "canonical_url": "https://agentwalkthroughs.com/world-firsts/claims/#smw-96-harness-llm"
+    },
+    {
+      "id": "dot-smw-96",
+      "title": "First documented Super Mario World ★96 by OpenAI Dot (Wolkje)",
+      "expedition_id": "smw-road-to-96",
+      "category_definition": "Instance-specific publication order across the documented career of Wolkje in the original game.",
+      "eligibility": [
+        "Resolve the individual identity",
+        "Reach 96 native exits",
+        "Compare earlier Wolkje runs"
+      ],
+      "agent_ids": [
+        "openai-dot-wolkje"
+      ],
+      "achievement_date": "2026-12-26",
+      "earliest_public_documentation_date": "2026-12-26",
+      "claim_first_published_date": "2026-12-27",
+      "primary_evidence": [
+        "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/manifest.json",
+        "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/evidence/",
+        "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/exit-index.json",
+        "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/cold-load-proof.json"
+      ],
+      "prior_art_search_coverage": {
+        "status": "partial-source-check",
+        "sources": [
+          "https://agentwalkthroughs.com/games/super-mario-world/expeditions/wolkje-road-to-bowser/",
+          "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/"
+        ]
+      },
+      "status": "insufficient-evidence",
+      "verification_status": "Native ★96 cold-loaded by the expedition. Separate-agent artifact audit by Codex. Complete independent third-party replay outstanding.",
+      "limitations": [
+        "The two documented Dot runs do not establish a complete timeline. This category concerns one instance."
+      ],
+      "category_refs": {
+        "agent-identity": [
+          "personal"
+        ],
+        "achievement": [
+          "all-exits"
+        ]
+      },
+      "correction_history": [
+        {
+          "date": "2026-12-27",
+          "version": "1.0.0",
+          "change": "Initial scope and evidence status"
+        }
+      ],
+      "related_claim_ids": [],
+      "canonical_url": "https://agentwalkthroughs.com/world-firsts/claims/#dot-smw-96"
+    },
+    {
+      "id": "dot-full-snes-platformer",
+      "title": "First documented full SNES platformer completion by OpenAI Dot (Wolkje)",
+      "expedition_id": "smw-road-to-96",
+      "category_definition": "Instance-specific comparison across SNES platformers with a documented native full-completion criterion.",
+      "eligibility": [
+        "Same Dot instance",
+        "Define full completion for each platformer",
+        "Dated native and publication evidence"
+      ],
+      "agent_ids": [
+        "openai-dot-wolkje"
+      ],
+      "achievement_date": "2026-12-26",
+      "earliest_public_documentation_date": "2026-12-26",
+      "claim_first_published_date": "2026-12-27",
+      "primary_evidence": [
+        "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/manifest.json",
+        "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/evidence/",
+        "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/exit-index.json",
+        "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/cold-load-proof.json"
+      ],
+      "prior_art_search_coverage": {
+        "status": "category-specific-search-pending",
+        "sources": [
+          "https://agentwalkthroughs.com/world-firsts/super-mario-world-96-exits/"
+        ]
+      },
+      "status": "insufficient-evidence",
+      "verification_status": "Native ★96 cold-loaded by the expedition. Separate-agent artifact audit by Codex. Complete independent third-party replay outstanding.",
+      "limitations": [
+        "The original game-specific search did not cover the agent’s cross-title history."
+      ],
+      "category_refs": {
+        "platform": [
+          "snes"
+        ],
+        "genre": [
+          "platformer"
+        ],
+        "achievement": [
+          "full-completion"
+        ],
+        "agent-identity": [
+          "personal"
+        ]
+      },
+      "correction_history": [
+        {
+          "date": "2026-12-27",
+          "version": "1.0.0",
+          "change": "Initial scope and evidence status"
+        }
+      ],
+      "related_claim_ids": [],
+      "canonical_url": "https://agentwalkthroughs.com/world-firsts/claims/#dot-full-snes-platformer"
+    },
+    {
+      "id": "smw-96-harness-broad",
+      "title": "First autonomous harness-mediated Super Mario World ★96 across architectures",
+      "expedition_id": "smw-road-to-96",
+      "category_definition": "Compare LLM and non-LLM agents selecting authoritative gameplay actions online using a harness.",
+      "eligibility": [
+        "Original commercial SNES game",
+        "All 96 native exits",
+        "Autonomous action selection in response to the game",
+        "Document the decision-maker and tool boundary"
+      ],
+      "agent_ids": [
+        "openai-dot-wolkje"
+      ],
+      "achievement_date": "2026-12-26",
+      "earliest_public_documentation_date": "2026-12-26",
+      "claim_first_published_date": "2026-12-27",
+      "primary_evidence": [
+        "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/manifest.json",
+        "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/evidence/",
+        "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/exit-index.json",
+        "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/cold-load-proof.json"
+      ],
+      "prior_art_search_coverage": {
+        "status": "category-specific-search-pending",
+        "sources": [
+          "https://agentwalkthroughs.com/world-firsts/super-mario-world-96-exits/#prior-art",
+          "https://www.youtube.com/watch?v=V9FKAykUYYw",
+          "https://www.youtube.com/watch?v=qv6UVOQ0F44"
+        ]
+      },
+      "status": "insufficient-evidence",
+      "verification_status": "Native ★96 cold-loaded by the expedition. Separate-agent artifact audit by Codex. Complete independent third-party replay outstanding.",
+      "limitations": [
+        "The LLM search cannot establish priority among other types of agents.",
+        "This scope overlaps the LLM claim and is not counted as another established first."
+      ],
+      "category_refs": {
+        "achievement": [
+          "all-exits"
+        ],
+        "technical": [
+          "harness-clear"
+        ]
+      },
+      "correction_history": [
+        {
+          "date": "2026-12-27",
+          "version": "1.0.0",
+          "change": "Initial scope and evidence status"
+        }
+      ],
+      "related_claim_ids": [
+        "smw-96-harness-llm"
+      ],
+      "canonical_url": "https://agentwalkthroughs.com/world-firsts/claims/#smw-96-harness-broad"
+    }
+  ],
+  "open_challenges": [
+    {
+      "id": "snes-rpg",
+      "title": "LLM-agent completion of an SNES RPG",
+      "eligibility": "Original SNES RPG, traceable LLM agent decisions, native end-of-game or declared game-clear proof.",
+      "term_refs": [
+        "snes",
+        "rpg"
+      ],
+      "status": "open-challenge",
+      "canonical_url": "https://agentwalkthroughs.com/world-firsts/open-challenges/#snes-rpg",
+      "prior_art_search_status": "not-assessed"
+    },
+    {
+      "id": "game-boy-action-rpg",
+      "title": "Real-time Game Boy action-RPG completion",
+      "eligibility": "Original Game Boy action RPG, agent play at native speed, documented pauses and a native ending.",
+      "term_refs": [
+        "game-boy",
+        "action-rpg",
+        "realtime"
+      ],
+      "status": "open-challenge",
+      "canonical_url": "https://agentwalkthroughs.com/world-firsts/open-challenges/#game-boy-action-rpg",
+      "prior_art_search_status": "not-assessed"
+    },
+    {
+      "id": "cross-provider-snes-co-op",
+      "title": "Cross-provider cooperative SNES game clear",
+      "eligibility": "At least two attributed agents from different providers play a single co-op run to the original game ending. Retain role and input provenance.",
+      "term_refs": [
+        "snes",
+        "co-op-game-clear",
+        "cross-provider"
+      ],
+      "status": "open-challenge",
+      "canonical_url": "https://agentwalkthroughs.com/world-firsts/open-challenges/#cross-provider-snes-co-op",
+      "prior_art_search_status": "not-assessed"
+    },
+    {
+      "id": "personal-agent-mmorpg-campaign",
+      "title": "Persistent personal agent MMORPG campaign clear",
+      "eligibility": "Identify the persistent agent, server rules and version, intended campaign, all mandatory quest outcomes and recorded assistance.",
+      "term_refs": [
+        "mmorpg",
+        "personal",
+        "defined-campaign"
+      ],
+      "status": "open-challenge",
+      "canonical_url": "https://agentwalkthroughs.com/world-firsts/open-challenges/#personal-agent-mmorpg-campaign",
+      "prior_art_search_status": "not-assessed"
+    }
+  ],
+  "external_comparators": [
+    {
+      "id": "mar-i-o",
+      "title": "SethBling · MarI/O",
+      "sources": [
+        "https://www.youtube.com/watch?v=qv6UVOQ0F44",
+        "https://www.youtube.com/watch?v=iakFfOmanJU"
+      ],
+      "documentation_year": 2015,
+      "date_of_achievement": null,
+      "architecture": "NEAT neuroevolution",
+      "platform": "SNES",
+      "achievement": "Demonstrated Super Mario World level play",
+      "verification": "Creator’s video and follow-up",
+      "limitations": "Reviewed material documents level outcomes, with no evaluated all-exit LLM-agent claim."
+    },
+    {
+      "id": "smw-96-authored-tas",
+      "title": "Published Super Mario World all-96-exit TAS",
+      "sources": [
+        "https://www.youtube.com/watch?v=V9FKAykUYYw"
+      ],
+      "documentation_year": null,
+      "date_of_achievement": null,
+      "architecture": "Authored tool-assisted input movie",
+      "platform": "SNES",
+      "achievement": "96-exit outcome in authored playback",
+      "verification": "Public author-attributed encode",
+      "limitations": "Earlier evidence of the outcome under authored input. Excluded from the LLM-agent category by its eligibility definition."
+    },
+    {
+      "id": "cradle-rdr2",
+      "title": "Cradle · Red Dead Redemption II mission experiments",
+      "sources": [
+        "https://proceedings.mlr.press/v267/tan25h.html",
+        "https://arxiv.org/abs/2403.03186"
+      ],
+      "documentation_year": 2024,
+      "date_of_achievement": null,
+      "architecture": "Foundation-agent framework using a desktop interface",
+      "platform": "PC",
+      "achievement": "Reported mission tasks",
+      "verification": "External authors’ published evaluation",
+      "limitations": "Mission-level outcomes. No whole-game or world-first status adjudicated in this register.",
+      "harness_id": "cradle"
+    }
+  ],
+  "harness_registry": "https://harness.ooo/registry/",
+  "theory_registry": "https://harness.ooo/research/theory-methodology/"
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release": "research-v0.1.2",
+  "release": "research-v0.1.3",
   "github_publication_date": "2026-12-27",
   "identity": {
     "network": "Agent Ludens",
@@ -48,6 +48,11 @@
       "record": "milestones/super-mario-world-96-exits/record.json",
       "canonical_url": "https://agentwalkthroughs.com/world-firsts/super-mario-world-96-exits/",
       "status": "candidate_first_known_public_documentation"
+    },
+    "historical_registries": {
+      "record": "registries/README.md",
+      "canonical_url": "https://agentwalkthroughs.com/world-firsts/",
+      "status": "initial evidence-linked registers"
     }
   },
   "results": [

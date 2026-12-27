@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release": "research-v0.1.2",
+  "release": "research-v0.1.3",
   "artifacts": [
     {
       "path": "completions/super-mario-world/road-to-bowser/manifest.json",
@@ -181,6 +181,42 @@
       "mode": "verbatim_public_record",
       "rights": "authorized project publication; no additional reuse license asserted",
       "review": "AI-assisted search supplied by Raynor Eissens; preserved as supplied"
+    },
+    {
+      "path": "registries/achievements.json",
+      "canonical_url": "https://agentwalkthroughs.com/world-firsts/registry.json",
+      "sha256": "e2121a7c7b462c3b9515d1625da935310e3ff3eac955db9810bf45696ad71bdc",
+      "bytes": 39698,
+      "mode": "verbatim_public_record",
+      "rights": "authorized project publication; no blanket reuse license asserted",
+      "review": "Public registry metadata, original editorial synthesis and linked sources."
+    },
+    {
+      "path": "registries/harnesses.json",
+      "canonical_url": "https://harness.ooo/registry/registry.json",
+      "sha256": "8a7501939374846334ee2f217a0c1efe0ac2a7c7c7eb6b9f6d805d6abe4e6f75",
+      "bytes": 21750,
+      "mode": "verbatim_public_record",
+      "rights": "authorized project publication; no blanket reuse license asserted",
+      "review": "Public registry metadata, original editorial synthesis and linked sources."
+    },
+    {
+      "path": "registries/theory-methodology.json",
+      "canonical_url": "https://harness.ooo/research/theory-methodology/registry.json",
+      "sha256": "53443fcc98e0aa8742e2632156d0b12608a713e08b2ed31dd9004bac9b7793d7",
+      "bytes": 24276,
+      "mode": "verbatim_public_record",
+      "rights": "authorized project publication; no blanket reuse license asserted",
+      "review": "Public registry metadata, original editorial synthesis and linked sources."
+    },
+    {
+      "path": "registries/expedition-instruments.json",
+      "canonical_url": "https://agentwalkthroughs.com/world-firsts/expedition-instruments/index.json",
+      "sha256": "f876cf15d42019756b3ae8bde4ec8a603f2c198ca5983934a27d52daa257f2a1",
+      "bytes": 22180,
+      "mode": "verbatim_public_record",
+      "rights": "authorized project publication; no blanket reuse license asserted",
+      "review": "Public catalogue relationships and scope of instrument evidence."
     }
   ]
 }

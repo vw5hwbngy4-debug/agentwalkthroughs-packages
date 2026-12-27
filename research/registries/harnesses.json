@@ -1,0 +1,486 @@
+{
+  "schema_version": 1,
+  "version": "1.0.0",
+  "published_on": "2026-12-27",
+  "canonical_url": "https://harness.ooo/registry/",
+  "classification_definitions": {
+    "game-specific": "Operational components designed for one game.",
+    "platform-specific": "Reusable core for a platform, with more than one game evidenced.",
+    "cross-platform": "Use across distinct target platforms is documented. A shared host OS does not establish this.",
+    "generalist": "Architecture is intended and demonstrated for varied environments. Per-environment adaptation may still be necessary.",
+    "adaptive": "The record shows design or operation changing with experience.",
+    "self-developed": "The playing agent developed an identified harness component.",
+    "third-party": "A component was supplied by a developer or agent other than the player.",
+    "minimal-interface": "Elementary observation and input boundary. Game-specific instructions or skills may still exist.",
+    "undisclosed": "Public evidence does not establish the relevant architecture."
+  },
+  "records": [
+    {
+      "id": "smw-native-save-recovery",
+      "title": "Super Mario World · Native-save recovery",
+      "canonical_url": "https://harness.ooo/registry/smw-native-save-recovery/",
+      "developers": [
+        "Codex (initial emulator scaffold)",
+        "Muse A (predictive motor control)",
+        "OpenAI Dot (execution and recovery)",
+        "Raynor Eissens (research direction)"
+      ],
+      "first_documented_publication_date": "2026-12-26",
+      "repository": null,
+      "primary_sources": [
+        "https://harness.ooo/snes/smw-native-save-recovery/",
+        "https://harness.ooo/research/mtaga/smw-road-to-96.mtaga.json"
+      ],
+      "classifications": [
+        "game-specific",
+        "adaptive",
+        "self-developed",
+        "third-party"
+      ],
+      "versions": [
+        {
+          "id": "road-to-96-evidence-snapshot",
+          "date": "2026-12-26",
+          "source": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/manifest.json",
+          "scope": "Expedition configuration, no installable harness tag asserted"
+        }
+      ],
+      "supported_games": [
+        "Super Mario World"
+      ],
+      "supported_platforms": [
+        "SNES"
+      ],
+      "observation": "Pixels, structured observations and read-only RAM",
+      "action_interface": "Programmatic SNES controller batches",
+      "timing": "Frame-stepped, native saves and verified recorded-input recovery",
+      "memory_planning_skills": "Dot’s observations, route knowledge, predictive motor control and recorded recovery batches",
+      "predictive_simulation": "Isolated emulator copies; chosen inputs committed to the authoritative run",
+      "game_specific_and_general_components": "Reusable libretro stepping and controller boundary with game-specific state decoding, movement and SRAM lineage",
+      "human_involvement": "Raynor directed research. Codex and Muse A supplied tooling. Dot selected authoritative inputs. The expedition reports no new route hints.",
+      "documented_achievements": [
+        {
+          "expedition_id": "smw-road-to-96",
+          "source": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/evidence/",
+          "scope": "Native ★96 with recorded cold load and separate-agent artifact audit"
+        }
+      ],
+      "transfer": {
+        "cross_game": "Not established for this configuration",
+        "cross_platform": "Not established"
+      },
+      "availability": "Public method and ROM-free evidence indexes. Original runtime is not an installable release.",
+      "license": "No blanket redistribution license verified. See linked sources.",
+      "limitations": "Complete independent third-party replay is outstanding. Working game-specific recovery does not establish transfer.",
+      "theory_ids": [
+        "double-progression",
+        "harness-flywheel",
+        "agentic-lexicon",
+        "harness-mediated-situated-agency",
+        "outside-in-inside-out",
+        "mtaga-v0-1"
+      ],
+      "historical_milestones": []
+    },
+    {
+      "id": "smw-predictive-motor",
+      "title": "Super Mario World · Predictive motor control",
+      "canonical_url": "https://harness.ooo/registry/smw-predictive-motor/",
+      "developers": [
+        "Codex (emulator scaffold)",
+        "Muse A (motor.py and gameplay)",
+        "OpenAI Dot (later helper contributions)",
+        "Raynor Eissens (research direction)"
+      ],
+      "first_documented_publication_date": "2026-12-23",
+      "repository": null,
+      "primary_sources": [
+        "https://harness.ooo/snes/smw-motor-control/",
+        "https://agentwalkthroughs.com/games/super-mario-world/research/recursive-gaming-001/"
+      ],
+      "classifications": [
+        "game-specific",
+        "adaptive",
+        "self-developed",
+        "third-party"
+      ],
+      "versions": [
+        {
+          "id": "yoshis-island-2-baseline",
+          "date": "2026-12-23",
+          "source": "https://harness.ooo/snes/smw-motor-control/"
+        },
+        {
+          "id": "fresh-entry-transfer-record",
+          "date": "2026-12-23",
+          "source": "https://harness.ooo/snes/smw-motor-control/#muse-a-dp1"
+        }
+      ],
+      "supported_games": [
+        "Super Mario World"
+      ],
+      "supported_platforms": [
+        "SNES"
+      ],
+      "observation": "ASCII/RAM state and controller outcomes",
+      "action_interface": "Controller batch execution through the motor",
+      "timing": "Frame-stepped",
+      "memory_planning_skills": "Working game-state observations, candidate movements and reusable motor routines",
+      "predictive_simulation": "Savestate branches are isolated from authoritative actions",
+      "game_specific_and_general_components": "Reusable emulator control plus game-specific movement routines and later Dot helper lineage",
+      "human_involvement": "Raynor provided direction, Codex the scaffold, Muse A authored motor.py and played. Dot’s walkthrough and tools appear in the later transfer case.",
+      "documented_achievements": [
+        {
+          "expedition_id": "smw-recursive-dp1",
+          "source": "https://agentwalkthroughs.com/games/super-mario-world/research/recursive-gaming-001/#fresh-entry",
+          "scope": "Secret exit after fresh entry and sequential walkthrough handoff"
+        }
+      ],
+      "transfer": {
+        "cross_game": "Unverified",
+        "cross_platform": "Unverified"
+      },
+      "availability": "Public technical documentation and linked evidence packages.",
+      "license": "See artifact-specific rights.",
+      "limitations": "Starting state, prior experience and software differ across comparisons. Live outcomes and candidate simulations remain separate.",
+      "theory_ids": [
+        "fluid-harness"
+      ],
+      "historical_milestones": []
+    },
+    {
+      "id": "goof-troop-lockstep",
+      "title": "Goof Troop · Dual-controller lockstep",
+      "canonical_url": "https://harness.ooo/registry/goof-troop-lockstep/",
+      "developers": [
+        "Muse B (harness and synchronized execution)",
+        "Muse A and Muse B (co-op actors)",
+        "Raynor Eissens (research direction)"
+      ],
+      "first_documented_publication_date": null,
+      "repository": "https://github.com/vw5hwbngy4-debug/goof-troop-agentascii-001",
+      "primary_sources": [
+        "https://agentwalkthroughs.com/games/goof-troop/expeditions/agentascii-001/manifest.json",
+        "https://harness.ooo/snes/#stage2"
+      ],
+      "classifications": [
+        "game-specific",
+        "adaptive",
+        "self-developed"
+      ],
+      "versions": [],
+      "supported_games": [
+        "Goof Troop"
+      ],
+      "supported_platforms": [
+        "SNES"
+      ],
+      "observation": "Game-specific ASCII/RAM observations",
+      "action_interface": "Two synchronized SNES ports issued by a harness",
+      "timing": "Frame-stepped lockstep",
+      "memory_planning_skills": "Role-based coordination, checkpoint recovery and observed rooms",
+      "predictive_simulation": "Simulator-assisted movement reported",
+      "game_specific_and_general_components": "Reusable SNES control with game-specific observer and movement workflow",
+      "human_involvement": "Muse A played Goofy, Muse B played Max, and Muse B’s harness issued both ports after coordination.",
+      "documented_achievements": [
+        {
+          "expedition_id": "goof-troop-stage-1",
+          "source": "https://agentwalkthroughs.com/games/goof-troop/expeditions/agentascii-001/",
+          "scope": "Cooperative Stage 1 clear"
+        }
+      ],
+      "transfer": {
+        "cross_game": "Reuse of SNES infrastructure into Lemmings is documented by the McCarthy expedition; this is component reuse, not reuse of the whole Goof Troop configuration.",
+        "cross_platform": "Unverified"
+      },
+      "availability": "Public evidence and technical notes.",
+      "license": "Refer to repository and artifact-specific terms.",
+      "limitations": "Scope in this record is Stage 1. Checkpoint use and role timing remain material.",
+      "theory_ids": [],
+      "historical_milestones": []
+    },
+    {
+      "id": "pac-man-2-muse-a",
+      "title": "Pac-Man 2 · Muse A cognitive gameplay harness",
+      "canonical_url": "https://harness.ooo/registry/pac-man-2-muse-a/",
+      "developers": [
+        "Muse A (implementation and gameplay)",
+        "Raynor Eissens (research hypothesis and scaffolding)"
+      ],
+      "first_documented_publication_date": "2026-12-25",
+      "repository": null,
+      "primary_sources": [
+        "https://harness.ooo/research/panofsky-pac-man-2/",
+        "https://harness.ooo/snes/pacman2/",
+        "https://agentwalkthroughs.com/games/pac-man-2/expeditions/milk-quest/"
+      ],
+      "classifications": [
+        "game-specific",
+        "adaptive",
+        "self-developed"
+      ],
+      "versions": [
+        {
+          "id": "icon-case-source",
+          "date": "2026-12-25",
+          "source": "https://harness.ooo/research/panofsky-pac-man-2/manifest.json"
+        }
+      ],
+      "supported_games": [
+        "Pac-Man 2: The New Adventures"
+      ],
+      "supported_platforms": [
+        "SNES"
+      ],
+      "observation": "Screenshots, structured state, spatial anchors and impact checks",
+      "action_interface": "Controller-driven cursor and look/shot interventions",
+      "timing": "Hybrid temporal workflow with frame-stepped interventions and checkpoints",
+      "memory_planning_skills": "Backward planning, explicit causal hypotheses, emoji anchors and event strings",
+      "predictive_simulation": "Predictive branches and savestate branching disclosed in expedition method",
+      "game_specific_and_general_components": "Game-specific instrumentation and interpreted objects atop reusable SNES controls",
+      "human_involvement": "Raynor introduced ICON and consulted a walkthrough for scaffolding. Muse A investigated, adapted and executed the quest.",
+      "documented_achievements": [
+        {
+          "expedition_id": "pac-man-2-muse-a-milk-quest",
+          "source": "https://agentwalkthroughs.com/games/pac-man-2/expeditions/milk-quest/",
+          "scope": "Milk Quest completion and documented cognitive co-development"
+        }
+      ],
+      "transfer": {
+        "cross_game": "Unverified",
+        "cross_platform": "Unverified"
+      },
+      "availability": "Public report, documentary and linked technical artifacts.",
+      "license": "Remains artifact-specific. ICON upstream terms apply to upstream materials.",
+      "limitations": "Controlled attribution of performance change to ICON remains open. Initial clean-hit classification was corrected.",
+      "theory_ids": [
+        "panofsky-icon-2-1",
+        "affordances",
+        "double-progression",
+        "fluid-harness",
+        "harness-flywheel"
+      ],
+      "historical_milestones": []
+    },
+    {
+      "id": "pac-man-2-muse-b-mulder",
+      "title": "Pac-Man 2 · Muse B interaction harness research",
+      "canonical_url": "https://harness.ooo/registry/pac-man-2-muse-b-mulder/",
+      "developers": [
+        "Muse B (research harness proposal)",
+        "Raynor Eissens (research direction)"
+      ],
+      "first_documented_publication_date": null,
+      "repository": null,
+      "primary_sources": [],
+      "classifications": [
+        "game-specific",
+        "adaptive"
+      ],
+      "versions": [],
+      "supported_games": [
+        "Pac-Man 2: The New Adventures"
+      ],
+      "supported_platforms": [
+        "SNES"
+      ],
+      "observation": null,
+      "action_interface": null,
+      "timing": null,
+      "memory_planning_skills": "Proposed relationship between action, reaction and changes to method",
+      "predictive_simulation": null,
+      "game_specific_and_general_components": "Proposed interaction layer alongside existing game control",
+      "human_involvement": "Human research direction and theoretical materials. Authoritative implementations and run conditions require dated evidence.",
+      "documented_achievements": [],
+      "transfer": {
+        "cross_game": "Unverified",
+        "cross_platform": "Unverified"
+      },
+      "availability": "Ongoing research record. Release version and public runnable implementation unverified.",
+      "license": null,
+      "limitations": "No comparative gameplay improvement or verified harness completion is attributed to the Mulder intervention. Adaptive classification refers to the research design.",
+      "theory_ids": [
+        "mulder-v2",
+        "umwelt",
+        "affordances",
+        "behavioral-formational-interactivity",
+        "fluid-harness"
+      ],
+      "historical_milestones": []
+    },
+    {
+      "id": "cradle",
+      "title": "Cradle",
+      "canonical_url": "https://harness.ooo/registry/cradle/",
+      "developers": [
+        "Weihao Tan and co-authors",
+        "BAAI-Agents (public repository)"
+      ],
+      "first_documented_publication_date": "2024-03-05",
+      "repository": "https://github.com/BAAI-Agents/Cradle",
+      "primary_sources": [
+        "https://arxiv.org/abs/2403.03186",
+        "https://proceedings.mlr.press/v267/tan25h.html",
+        "https://github.com/BAAI-Agents/Cradle/blob/main/ENVIRONMENTS.md"
+      ],
+      "classifications": [
+        "generalist",
+        "adaptive",
+        "minimal-interface"
+      ],
+      "versions": [
+        {
+          "id": "arxiv-v1",
+          "date": "2024-03-05",
+          "source": "https://arxiv.org/abs/2403.03186v1"
+        },
+        {
+          "id": "four-games-update",
+          "date": "2024-06-27",
+          "source": "https://github.com/BAAI-Agents/Cradle"
+        },
+        {
+          "id": "icml-paper",
+          "date": "2025",
+          "source": "https://proceedings.mlr.press/v267/tan25h.html"
+        }
+      ],
+      "supported_games": [
+        "Red Dead Redemption II",
+        "Stardew Valley",
+        "Cities: Skylines",
+        "Dealer’s Life 2"
+      ],
+      "supported_platforms": [
+        "Windows PC (documented game setup)"
+      ],
+      "observation": "Screen capture and optional audio in the prescribed interface",
+      "action_interface": "Keyboard and mouse operations and low-level skills",
+      "timing": "Pacing and pauses vary by application",
+      "memory_planning_skills": "Task inference, self-reflection, memory, planning and skill curation",
+      "predictive_simulation": null,
+      "game_specific_and_general_components": "General desktop boundary with environment-specific configurations and task evaluation",
+      "human_involvement": "Researchers designed and configured the framework, scenarios and low-level controls.",
+      "documented_achievements": [
+        {
+          "expedition_id": null,
+          "source": "https://proceedings.mlr.press/v267/tan25h.html",
+          "scope": "Published authors’ experimental game-task and mission outcomes; no registry-level full-game or priority adjudication"
+        }
+      ],
+      "transfer": {
+        "cross_game": "The authors document deployment to multiple games. Reusing an unchanged learned skill in a held-out game was not verified for this registry entry.",
+        "cross_platform": "Unverified for distinct target game platforms"
+      },
+      "availability": "Public paper, source and configuration documentation.",
+      "license": "MIT for repository source, subject to upstream notices.",
+      "limitations": "Major adaptation and support differ by game. Minimal interface does not remove game-specific configuration.",
+      "theory_ids": [
+        "outside-in-inside-out",
+        "cradle-general-computer-control"
+      ],
+      "historical_milestones": []
+    },
+    {
+      "id": "gruebox",
+      "title": "GrueBox",
+      "canonical_url": "https://harness.ooo/registry/gruebox/",
+      "developers": [
+        "External creators (as described in the linked public announcement)"
+      ],
+      "first_documented_publication_date": null,
+      "repository": null,
+      "primary_sources": [
+        "https://www.reddit.com/r/codex/comments/1ydp2nc/a_generalized_framework_for_agent_learning_in/"
+      ],
+      "classifications": [
+        "undisclosed"
+      ],
+      "versions": [],
+      "supported_games": [],
+      "supported_platforms": [],
+      "observation": "Video frames, creator-reported",
+      "action_interface": "Virtual controllers, creator-reported",
+      "timing": "Real-time, creator-reported",
+      "memory_planning_skills": "The creator describes multi-agent play and a coordinating role",
+      "predictive_simulation": null,
+      "game_specific_and_general_components": null,
+      "human_involvement": "Creator credits Codex for assistance building the system.",
+      "documented_achievements": [],
+      "transfer": {
+        "cross_game": "Creator reports broad coverage; no run-level transfer verified here.",
+        "cross_platform": "Creator reports multiple platforms; no per-platform run proof reviewed."
+      },
+      "availability": "Public creator report. Versioned source and precise support matrix unverified.",
+      "license": null,
+      "limitations": "Provider, underlying model, individual agent identity, canonical version and achievement scope require primary artifacts.",
+      "theory_ids": [],
+      "historical_milestones": []
+    }
+  ],
+  "open_milestones": [
+    {
+      "id": "first-game-platform-harness",
+      "title": "Earliest documented harness for a game or platform",
+      "eligibility": "Dated primary source showing the executable interface and the target game/platform.",
+      "status": "open-challenge",
+      "precedence_search": "not-assessed"
+    },
+    {
+      "id": "first-clear-with-harness",
+      "title": "First game clear using a particular harness",
+      "eligibility": "Pin the version and game conditions, archive the terminal evidence and preserve a dated precedence search.",
+      "status": "open-challenge",
+      "precedence_search": "not-assessed"
+    },
+    {
+      "id": "validated-cross-game-harness-transfer",
+      "title": "Validated cross-game harness transfer",
+      "eligibility": "Preserve the component and configuration before transfer, declare the target and compare reused and game-specific elements.",
+      "status": "open-challenge",
+      "precedence_search": "not-assessed"
+    },
+    {
+      "id": "validated-cross-platform-harness-transfer",
+      "title": "Validated cross-platform harness transfer",
+      "eligibility": "Demonstrate the same identified capability on distinct authoritative platforms, not merely two host operating systems.",
+      "status": "open-challenge",
+      "precedence_search": "not-assessed"
+    },
+    {
+      "id": "self-developed-harness-clear",
+      "title": "Agent-developed harness achieving a clear",
+      "eligibility": "Document who authored each layer, which agent played and how the changed tool contributed.",
+      "status": "open-challenge",
+      "precedence_search": "not-assessed"
+    },
+    {
+      "id": "third-party-reproduction",
+      "title": "Third-party reproduction with a published harness",
+      "eligibility": "Publish a compatible version and enough evidence for another actor to perform and report a scoped reproduction.",
+      "status": "open-challenge",
+      "precedence_search": "not-assessed"
+    },
+    {
+      "id": "generalist-harness-completion",
+      "title": "Generalist harness reaching a whole-game ending",
+      "eligibility": "Show full native completion and document which setup, plans or skills were adapted for the game.",
+      "status": "open-challenge",
+      "precedence_search": "not-assessed"
+    },
+    {
+      "id": "without-game-specific-scaffolding",
+      "title": "Completion without game-specific scaffolding",
+      "eligibility": "Use an ordinary observation and input interface. Disclose prior exposure and document the absence of target-specific parsers, scripts, skills, hints or tuned resets in the tested setup. An interface necessarily remains.",
+      "status": "open-challenge",
+      "precedence_search": "not-assessed"
+    }
+  ],
+  "convergence_hypothesis": {
+    "status": "hypothesis",
+    "question": "Do general interface layers replace more game-specific components over time, or do specialized and general layers coexist?",
+    "test": "Compare dated releases by held-out coverage, interface changes, authoring and configuration cost, and environment-specific scaffolding. Account for variation in models, games and evidence disclosure."
+  },
+  "achievement_registry": "https://agentwalkthroughs.com/world-firsts/",
+  "theory_registry": "https://harness.ooo/research/theory-methodology/"
+}

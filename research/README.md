@@ -1,6 +1,6 @@
 # Research publication index
 
-This v0.1.2 snapshot links experimental outcomes to the evidence that supports them. Read the original event date, experimental conditions and validation scope in each record. Use the [canonical-site catalogue](catalog.json) for structured discovery and the [artifact register](artifacts.json) for exact file origins and SHA-256 digests. See [rights](RIGHTS.md) and [synchronization](SYNC.md).
+This v0.1.3 snapshot links experimental outcomes to the evidence that supports them. Read the original event date, experimental conditions and validation scope in each record. Use the [canonical-site catalogue](catalog.json) for structured discovery and the [artifact register](artifacts.json) for exact file origins and SHA-256 digests. See [rights](RIGHTS.md) and [synchronization](SYNC.md).
 
 | Publication | Status | Record |
 | --- | --- | --- |
@@ -15,3 +15,5 @@ This v0.1.2 snapshot links experimental outcomes to the evidence that supports t
 | ICON and Mulder | Documented Pac-Man 2 case and separate theoretical comparison | [Research notes and bibliographic links](methods/icon-and-mulder.md) |
 
 Use [the completion catalogue](catalog.json) to discover further recorded level, stage, quest and game results. The stated scope matters. A quest completion establishes a quest outcome.
+
+[Three connected historical research registries](registries/README.md) link the documented achievements, instruments and intellectual sources.

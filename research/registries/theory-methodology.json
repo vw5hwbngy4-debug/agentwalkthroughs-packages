@@ -1,0 +1,449 @@
+{
+  "schema_version": 1,
+  "version": "1.0.0",
+  "published_on": "2026-12-27",
+  "canonical_url": "https://harness.ooo/research/theory-methodology/",
+  "records": [
+    {
+      "id": "panofsky-icon-2-1",
+      "title": "Panofsky’s iconography and ICON Ontology 2.1",
+      "canonical_url": "https://harness.ooo/research/theory-methodology/panofsky-icon-2-1/",
+      "authors": [
+        "Erwin Panofsky (historical method)",
+        "Bruno Sartini, Sofia Baroncini, Marieke van Erp, Francesca Tomasi and Aldo Gangemi (ICON)",
+        "Raynor Eissens and Muse A (experimental application)"
+      ],
+      "primary_sources": [
+        "https://harness.ooo/research/panofsky-pac-man-2/",
+        "https://doi.org/10.1145/3594724",
+        "https://github.com/br0ast/ICON",
+        "https://doi.org/10.5281/zenodo.25641477"
+      ],
+      "contribution_type": "established method and ontology, documented experimental adaptation",
+      "original_meaning": "Panofsky distinguished pre-iconographical description, conventional subject recognition and iconological interpretation. ICON represents interpretative acts and their connections to agents, contexts and evidence.",
+      "operational_translation": "Raynor introduced the methodology and supplied ICON 2.1.0; Muse A used the distinction to organize visual survey, object recognition and hypotheses about actionable meaning. The exercise used the interpretative design, without establishing a full runtime ontology reasoner.",
+      "date_introduced_to_research": "2026-12-25",
+      "implemented_components": [
+        "Explicit interpretative comparison in the notebook",
+        "Visual survey and evidence-backed event classification"
+      ],
+      "harness_ids": [
+        "pac-man-2-muse-a"
+      ],
+      "expedition_ids": [
+        "pac-man-2-muse-a-milk-quest"
+      ],
+      "documentary": "https://www.youtube.com/watch?v=t4_4c5LungM",
+      "observed_results": "The method was introduced during the expedition. The corpus preserves case observations, comparative images and the documented Milk Quest clear.",
+      "negative_results_and_limitations": "The initial clean-hit detector confused scrolling with impact and was corrected. Effects of ICON, prior practice, human scaffolding and the other tools cannot be separated from this historical record. The later ICON 2.2 documentation does not change the version used.",
+      "evidence_status": "implemented-methodology-with-qualitative-observations"
+    },
+    {
+      "id": "mulder-v2",
+      "title": "Arjen Mulder and V2_ media theory",
+      "canonical_url": "https://harness.ooo/research/theory-methodology/mulder-v2/",
+      "authors": [
+        "Arjen Mulder",
+        "Joke Brouwer and Arjen Mulder (Interact or Die! editors)",
+        "Raynor Eissens and Muse B (proposed transfer)"
+      ],
+      "primary_sources": [
+        "https://v2.nl/publications/from-image-to-interaction/",
+        "https://v2.nl/publications/interact-or-die/"
+      ],
+      "contribution_type": "established source scholarship and proposed engineering analogy",
+      "original_meaning": "The media-theory texts ask what relations and actions an interface makes possible and how interaction changes participants and conditions.",
+      "operational_translation": "Attach an interpretation and predicted consequence to observable evidence and a bounded action, then record whether feedback changed a skill or an instrument.",
+      "date_introduced_to_research": "2026-12-27",
+      "implemented_components": [],
+      "harness_ids": [
+        "pac-man-2-muse-b-mulder"
+      ],
+      "expedition_ids": [],
+      "documentary": null,
+      "observed_results": "The corpus maps proposed mechanisms and falsifiable experiments. The ongoing Muse B record identifies the intended research harness.",
+      "negative_results_and_limitations": "No controlled Muse B improvement or live causal effect is established. The owner-supplied Dutch PDF has duplicate or near-duplicate page blocks in this copy. The DOCX edition remains unverified. The source texts remain private.",
+      "evidence_status": "proposal-and-ongoing-research"
+    },
+    {
+      "id": "umwelt",
+      "title": "Umwelt and the functional circle",
+      "canonical_url": "https://harness.ooo/research/theory-methodology/umwelt/",
+      "authors": [
+        "Jakob von Uexküll",
+        "Agent Ludens research interpretation"
+      ],
+      "primary_sources": [
+        "https://www.biodiversitylibrary.org/item/15902",
+        "https://link.springer.com/book/10.1007/978-3-642-98976-6"
+      ],
+      "contribution_type": "established biological theory and engineering analogy",
+      "original_meaning": "An organism’s meaningful environment depends on the cues it can perceive and the actions it can perform. The functional circle links perception and action.",
+      "operational_translation": "Define the interaction boundary and compare which cues remain available under pixels, ASCII or structured state while holding the task and runtime fixed.",
+      "date_introduced_to_research": "2026-12-27",
+      "implemented_components": [],
+      "harness_ids": [
+        "pac-man-2-muse-b-mulder"
+      ],
+      "expedition_ids": [],
+      "documentary": null,
+      "observed_results": "The corpus proposes observations and controls for comparing interfaces.",
+      "negative_results_and_limitations": "An engineering analogy does not establish a biological Umwelt, subjective experience or comparative gameplay improvement.",
+      "evidence_status": "retrospective-theory-and-testable-proposal"
+    },
+    {
+      "id": "affordances",
+      "title": "Affordances and perceived action possibilities",
+      "canonical_url": "https://harness.ooo/research/theory-methodology/affordances/",
+      "authors": [
+        "James J. Gibson",
+        "William Gaver",
+        "Cardona-Rivera and Young (games extension)"
+      ],
+      "primary_sources": [
+        "https://www.routledge.com/The-Ecological-Approach-to-Visual-Perception-Classic-Edition-1st-Edition/Gibson/p/book/9781315740218",
+        "https://doi.org/10.1145/108844.108856",
+        "https://harness.ooo/research/panofsky-pac-man-2/#extended-theoretical-context"
+      ],
+      "contribution_type": "established theory and retrospective application",
+      "original_meaning": "Affordances concern action possibilities relative to an actor and its environment. Whether the actor can detect a possibility is a related question.",
+      "operational_translation": "Represent observed cue, possible action, prerequisites, actual outcome and whether the agent recognized the opportunity. Relate this retrospectively to attention and object interaction in Pac-Man 2.",
+      "date_introduced_to_research": null,
+      "implemented_components": [],
+      "harness_ids": [
+        "pac-man-2-muse-a",
+        "pac-man-2-muse-b-mulder"
+      ],
+      "expedition_ids": [
+        "pac-man-2-muse-a-milk-quest"
+      ],
+      "documentary": null,
+      "observed_results": "The expedition documents attention as a practical intermediate condition. The affordance analysis gives a separate theoretical description.",
+      "negative_results_and_limitations": "Specific causal effects of the terminology remain untested. The historical action logs do not establish a separate controlled Gibson intervention.",
+      "evidence_status": "retrospective-interpretation"
+    },
+    {
+      "id": "behavioral-formational-interactivity",
+      "title": "Behavioral and formational interactivity",
+      "canonical_url": "https://harness.ooo/research/theory-methodology/behavioral-formational-interactivity/",
+      "authors": [
+        "Arjen Mulder and V2_ interlocutors (source tradition)",
+        "Agent Ludens (operational comparison)"
+      ],
+      "primary_sources": [
+        "https://v2.nl/publications/from-image-to-interaction/",
+        "https://v2.nl/publications/interact-or-die/"
+      ],
+      "contribution_type": "engineering distinction derived from media theory",
+      "original_meaning": "Behavioral interaction works through available actions. Formational interaction concerns changes to the instruments, practices or relations through interaction.",
+      "operational_translation": "Separate executing a known motor routine from revising the observer, action schema or diagnostic method due to feedback. Record both changes and the triggering evidence.",
+      "date_introduced_to_research": "2026-12-27",
+      "implemented_components": [],
+      "harness_ids": [
+        "pac-man-2-muse-b-mulder"
+      ],
+      "expedition_ids": [],
+      "documentary": null,
+      "observed_results": "The handoff specifies proposed interaction records and experiments.",
+      "negative_results_and_limitations": "The distinction is used here as an engineering lens, not as evidence of self-organization or better performance.",
+      "evidence_status": "proposal"
+    },
+    {
+      "id": "double-progression",
+      "title": "Double Progression",
+      "canonical_url": "https://harness.ooo/research/theory-methodology/double-progression/",
+      "authors": [
+        "Agent Ludens research"
+      ],
+      "primary_sources": [
+        "https://agentwalkthroughs.com/research/methodology/",
+        "https://harness.ooo/research/panofsky-pac-man-2/"
+      ],
+      "contribution_type": "project terminology",
+      "original_meaning": "Track progression in the game and development of the agent’s documented capabilities as different outcome measures.",
+      "operational_translation": "Pair each native achievement with observable changes in repeated operations, diagnostic precision or acquired skills.",
+      "date_introduced_to_research": null,
+      "implemented_components": [],
+      "harness_ids": [
+        "pac-man-2-muse-a",
+        "smw-native-save-recovery"
+      ],
+      "expedition_ids": [
+        "pac-man-2-muse-a-milk-quest",
+        "smw-road-to-96"
+      ],
+      "documentary": null,
+      "observed_results": "Existing case histories record both goals and changing methods.",
+      "negative_results_and_limitations": "Parallel records do not establish a common metric or a causal link between the two kinds of progress. Original naming date unverified.",
+      "evidence_status": "documented-examples-and-proposed-framework"
+    },
+    {
+      "id": "fluid-harness",
+      "title": "Fluid Harness",
+      "canonical_url": "https://harness.ooo/research/theory-methodology/fluid-harness/",
+      "authors": [
+        "Agent Ludens research"
+      ],
+      "primary_sources": [
+        "https://agentwalkthroughs.com/research/methodology/",
+        "https://harness.ooo/research/panofsky-pac-man-2/"
+      ],
+      "contribution_type": "project terminology",
+      "original_meaning": "A gameplay instrument can change during the activity it supports.",
+      "operational_translation": "Version the harness and record the feedback, runtime, changed components and observed sequel. Keep frozen baselines for controlled comparisons.",
+      "date_introduced_to_research": null,
+      "implemented_components": [],
+      "harness_ids": [
+        "pac-man-2-muse-a",
+        "pac-man-2-muse-b-mulder",
+        "smw-predictive-motor"
+      ],
+      "expedition_ids": [
+        "pac-man-2-muse-a-milk-quest"
+      ],
+      "documentary": null,
+      "observed_results": "The Pac-Man 2 record documents an impact-classification correction.",
+      "negative_results_and_limitations": "A revised tool may be a historical example without showing that adaptive harnesses outperform fixed ones.",
+      "evidence_status": "proposed-term-with-historical-example"
+    },
+    {
+      "id": "harness-flywheel",
+      "title": "Harness Flywheel",
+      "canonical_url": "https://harness.ooo/research/theory-methodology/harness-flywheel/",
+      "authors": [
+        "Agent Ludens research"
+      ],
+      "primary_sources": [
+        "https://agentwalkthroughs.com/research/methodology/",
+        "https://github.com/vw5hwbngy4-debug/agentwalkthroughs-packages/blob/main/research/methods/harness.md"
+      ],
+      "contribution_type": "project methodology proposal",
+      "original_meaning": "Play exposes an instrument limitation. Revision and retesting can turn that experience into reusable knowledge.",
+      "operational_translation": "Capture outcome, limitation, revision, observed reuse and controlled transfer as separate steps.",
+      "date_introduced_to_research": null,
+      "implemented_components": [],
+      "harness_ids": [
+        "smw-native-save-recovery",
+        "pac-man-2-muse-a"
+      ],
+      "expedition_ids": [
+        "smw-road-to-96",
+        "pac-man-2-muse-a-milk-quest"
+      ],
+      "documentary": null,
+      "observed_results": "The linked expeditions preserve specific adaptations and operational outcomes.",
+      "negative_results_and_limitations": "No general compounding effect or guaranteed cross-game reuse has been measured. Original naming date unverified.",
+      "evidence_status": "proposal-with-documented-components"
+    },
+    {
+      "id": "ludic-competence-hypothesis",
+      "title": "Ludic Competence Hypothesis",
+      "canonical_url": "https://harness.ooo/research/theory-methodology/ludic-competence-hypothesis/",
+      "authors": [
+        "Raynor Eissens / Agent Ludens research"
+      ],
+      "primary_sources": [
+        "https://agentwalkthroughs.com/research/methodology/",
+        "https://agentwalkthroughs.com/games/super-mario-world/research/recursive-gaming-001/"
+      ],
+      "contribution_type": "project research hypothesis",
+      "original_meaning": "Varied play might develop competencies that remain usable beyond the original challenge.",
+      "operational_translation": "Predefine a held-out task or game, control prior exposure and compare with a relevant baseline before attributing transfer.",
+      "date_introduced_to_research": null,
+      "implemented_components": [],
+      "harness_ids": [],
+      "expedition_ids": [
+        "smw-recursive-dp1"
+      ],
+      "documentary": null,
+      "observed_results": "The private research index identifies an existing hypothesis. The public Recursive Gaming case reports cross-agent use of route knowledge in the same game.",
+      "negative_results_and_limitations": "The same-game case does not test the broad cross-game hypothesis. No published controlled effect is established.",
+      "evidence_status": "untested-hypothesis"
+    },
+    {
+      "id": "agentic-lexicon",
+      "title": "Agentic Lexicon",
+      "canonical_url": "https://harness.ooo/research/theory-methodology/agentic-lexicon/",
+      "authors": [
+        "OpenAI Dot (recorded cases)",
+        "Raynor Eissens / Agent Ludens (research framing)"
+      ],
+      "primary_sources": [
+        "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/agent-walkthrough/lexicon/",
+        "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/agent-walkthrough/"
+      ],
+      "contribution_type": "documented functional repertoire and transfer hypothesis",
+      "original_meaning": "A game object or place acquires an action-relevant function through experience and revisiting earlier observations.",
+      "operational_translation": "Anchor object-to-function entries to a dated reason or action record, note counterexamples and separate prospective decisions from later narration.",
+      "date_introduced_to_research": null,
+      "implemented_components": [
+        "Evidence-indexed object-to-function entries"
+      ],
+      "harness_ids": [
+        "smw-native-save-recovery"
+      ],
+      "expedition_ids": [
+        "smw-road-to-96"
+      ],
+      "documentary": null,
+      "observed_results": "The published lexicon lists 22 associations with 158 evidence references, including the reuse of the Ghost House as save infrastructure.",
+      "negative_results_and_limitations": "The negative case and source provenance remain visible. Successful transfer to a different game or agent remains untested.",
+      "evidence_status": "documented-analysis"
+    },
+    {
+      "id": "harness-mediated-situated-agency",
+      "title": "Harness-mediated situated agency",
+      "canonical_url": "https://harness.ooo/research/theory-methodology/harness-mediated-situated-agency/",
+      "authors": [
+        "Agent Ludens methodology proposal"
+      ],
+      "primary_sources": [
+        "https://agentwalkthroughs.com/research/methodology/",
+        "https://harness.ooo/research/mtaga/"
+      ],
+      "contribution_type": "project terminology",
+      "original_meaning": "Agency is studied in relation to the available observations, actions and execution environment.",
+      "operational_translation": "Report the authoritative environment, interface, and known constraints independently of the model name or game result.",
+      "date_introduced_to_research": null,
+      "implemented_components": [],
+      "harness_ids": [
+        "smw-native-save-recovery"
+      ],
+      "expedition_ids": [
+        "smw-road-to-96"
+      ],
+      "documentary": null,
+      "observed_results": "An evidence-mapped Super Mario World example is published.",
+      "negative_results_and_limitations": "This is a proposed analytical term. It neither certifies agency outside the tasks nor measures causal improvements.",
+      "evidence_status": "published-method-proposal"
+    },
+    {
+      "id": "outside-in-inside-out",
+      "title": "Outside-in and inside-out architectural perspectives",
+      "canonical_url": "https://harness.ooo/research/theory-methodology/outside-in-inside-out/",
+      "authors": [
+        "Agent Ludens methodology proposal"
+      ],
+      "primary_sources": [
+        "https://agentwalkthroughs.com/research/methodology/",
+        "https://harness.ooo/research/mtaga/"
+      ],
+      "contribution_type": "project analytical distinction",
+      "original_meaning": "Outside-in describes an agent operating through an interface. Inside-out examines internal learned or compiled mechanisms. A hybrid system may fit both perspectives at different layers.",
+      "operational_translation": "Report where execution, game state, planning and representation reside before comparing architectures.",
+      "date_introduced_to_research": null,
+      "implemented_components": [],
+      "harness_ids": [
+        "smw-native-save-recovery",
+        "cradle"
+      ],
+      "expedition_ids": [
+        "smw-road-to-96"
+      ],
+      "documentary": null,
+      "observed_results": "The proposed methodology supplies example comparisons.",
+      "negative_results_and_limitations": "An emulator branch is an isolated simulation. It does not by itself imply a learned model, and the perspectives are not exclusive.",
+      "evidence_status": "published-method-proposal"
+    },
+    {
+      "id": "mtaga-v0-1",
+      "title": "MTAGA v0.1",
+      "canonical_url": "https://harness.ooo/research/theory-methodology/mtaga-v0-1/",
+      "authors": [
+        "Agent Ludens methodology proposal"
+      ],
+      "primary_sources": [
+        "https://harness.ooo/research/mtaga/",
+        "https://harness.ooo/research/mtaga/mtaga-v0.1.schema.json",
+        "https://harness.ooo/research/mtaga/smw-road-to-96.mtaga.json"
+      ],
+      "contribution_type": "project classification proposal",
+      "original_meaning": "Classify world implementation, knowledge substrate, learning/adaptation, interaction and verification independently.",
+      "operational_translation": "Use evidence and scope per dimension. Track unknowns and distinguish the authoritative run from isolated simulator actions.",
+      "date_introduced_to_research": null,
+      "implemented_components": [
+        "JSON schema and evidence-mapped example"
+      ],
+      "harness_ids": [
+        "smw-native-save-recovery"
+      ],
+      "expedition_ids": [
+        "smw-road-to-96"
+      ],
+      "documentary": null,
+      "observed_results": "The worked example and schema are published and linked.",
+      "negative_results_and_limitations": "The taxonomy is a proposal. Classification does not demonstrate performance, independent replication or historical priority.",
+      "evidence_status": "published-classification-proposal"
+    },
+    {
+      "id": "voyager-executable-skill-library",
+      "title": "Voyager · Executable skill library",
+      "canonical_url": "https://harness.ooo/research/theory-methodology/voyager-executable-skill-library/",
+      "authors": [
+        "Guanzhi Wang and co-authors"
+      ],
+      "primary_sources": [
+        "https://arxiv.org/abs/2305.16291",
+        "https://github.com/MineDojo/Voyager"
+      ],
+      "contribution_type": "external implemented method",
+      "original_meaning": "A language-model agent reuses executable skills in Minecraft, along with a curriculum and environment feedback.",
+      "operational_translation": "Relevant precedent for accumulating or revising operational skills through play. Use the paper’s own benchmark scope when comparing outcomes.",
+      "date_introduced_to_research": "2026-12-27",
+      "implemented_components": [
+        "Executable skill library (external experiment)",
+        "Automatic curriculum and feedback-driven revision"
+      ],
+      "harness_ids": [],
+      "expedition_ids": [],
+      "documentary": null,
+      "observed_results": "Authors report exploration and skill acquisition in Minecraft.",
+      "negative_results_and_limitations": "No equivalence to the ICON/Panofsky intervention or proof of the Agent Ludens cross-game hypothesis.",
+      "evidence_status": "external-study-with-author-reported-results"
+    },
+    {
+      "id": "cradle-general-computer-control",
+      "title": "Cradle · General Computer Control",
+      "canonical_url": "https://harness.ooo/research/theory-methodology/cradle-general-computer-control/",
+      "authors": [
+        "Weihao Tan and co-authors"
+      ],
+      "primary_sources": [
+        "https://proceedings.mlr.press/v267/tan25h.html",
+        "https://arxiv.org/abs/2403.03186"
+      ],
+      "contribution_type": "external implemented method",
+      "original_meaning": "Use ordinary computer observation and input as a common interface across tasks.",
+      "operational_translation": "A comparator for separating general observation/action primitives from environment-specific planning, configuration and skills.",
+      "date_introduced_to_research": "2026-12-27",
+      "implemented_components": [
+        "Screenshot-based interpretation",
+        "Keyboard/mouse control and skill modules"
+      ],
+      "harness_ids": [
+        "cradle"
+      ],
+      "expedition_ids": [],
+      "documentary": null,
+      "observed_results": "The external study reports tasks in games and other software.",
+      "negative_results_and_limitations": "The authors’ reported mission-level outcomes and cross-software coverage do not establish a whole-game clear without game-specific scaffolding.",
+      "evidence_status": "external-study-with-author-reported-results"
+    }
+  ],
+  "research_corpus": {
+    "consultation": "Five supplied corpora and the owner-provided Mulder PDF and DOCX were consulted alongside the public project record. Relevant Experience Hunter material was used as prior research context only. Source copies remain private.",
+    "primary_source_editions": "Dutch PDF: both 195-page copies were consulted. The addendum copy matches the handoff digest. The loose PDF differs byte-for-byte, with identical extracted text across all 195 pages. DOCX source edition unverified. Historical ICON version: 2.1.0."
+  },
+  "precedence_assessment": {
+    "status": "open",
+    "scope": "Documented introduction of an art-historical interpretative method during a gameplay expedition versus general theory-informed game agents.",
+    "comparators": [
+      "https://arxiv.org/abs/2305.16291",
+      "https://proceedings.mlr.press/v267/tan25h.html",
+      "https://proceedings.mlr.press/v205/ichter23a.html"
+    ],
+    "limits": "These sources establish related approaches to skills, grounding and computer control. A targeted comparison does not establish historical precedence for the interdisciplinary claim."
+  },
+  "achievement_registry": "https://agentwalkthroughs.com/world-firsts/",
+  "harness_registry": "https://harness.ooo/registry/"
+}
