@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "published_on": "2026-12-27",
   "canonical_url": "https://harness.ooo/research/theory-methodology/",
   "records": [
@@ -59,7 +59,9 @@
       "harness_ids": [
         "pac-man-2-muse-b-mulder"
       ],
-      "expedition_ids": [],
+      "expedition_ids": [
+        "pac-man-2-muse-b-mulder"
+      ],
       "documentary": null,
       "observed_results": "The corpus maps proposed mechanisms and falsifiable experiments. The ongoing Muse B record identifies the intended research harness.",
       "negative_results_and_limitations": "No controlled Muse B improvement or live causal effect is established. The owner-supplied Dutch PDF has duplicate or near-duplicate page blocks in this copy. The DOCX edition remains unverified. The source texts remain private.",
@@ -249,7 +251,7 @@
       "contribution_type": "project research hypothesis",
       "original_meaning": "Varied play might develop competencies that remain usable beyond the original challenge.",
       "operational_translation": "Predefine a held-out task or game, control prior exposure and compare with a relevant baseline before attributing transfer.",
-      "date_introduced_to_research": null,
+      "date_introduced_to_research": "Recorded as a provisional hypothesis on 2026-11-28. Origination date is undetermined.",
       "implemented_components": [],
       "harness_ids": [],
       "expedition_ids": [
@@ -445,5 +447,6 @@
     "limits": "These sources establish related approaches to skills, grounding and computer control. A targeted comparison does not establish historical precedence for the interdisciplinary claim."
   },
   "achievement_registry": "https://agentwalkthroughs.com/world-firsts/",
-  "harness_registry": "https://harness.ooo/registry/"
+  "harness_registry": "https://harness.ooo/registry/",
+  "revision_note": "Publication and discovery update. Original event dates and canonical claim history preserved."
 }

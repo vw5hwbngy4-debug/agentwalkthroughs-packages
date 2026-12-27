@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "published_on": "2026-12-27",
   "canonical_url": "https://harness.ooo/registry/",
   "classification_definitions": {
@@ -272,7 +272,9 @@
       ],
       "first_documented_publication_date": null,
       "repository": null,
-      "primary_sources": [],
+      "primary_sources": [
+        "https://harness.ooo/research/theory-methodology/mulder-v2/"
+      ],
       "classifications": [
         "game-specific",
         "adaptive"
@@ -291,7 +293,13 @@
       "predictive_simulation": null,
       "game_specific_and_general_components": "Proposed interaction layer alongside existing game control",
       "human_involvement": "Human research direction and theoretical materials. Authoritative implementations and run conditions require dated evidence.",
-      "documented_achievements": [],
+      "documented_achievements": [
+        {
+          "expedition_id": "pac-man-2-muse-b-mulder",
+          "source": "https://agentwalkthroughs.com/world-firsts/expeditions/pac-man-2-muse-b-mulder/",
+          "scope": "Linked ongoing investigation. No achievement attributed."
+        }
+      ],
       "transfer": {
         "cross_game": "Unverified",
         "cross_platform": "Unverified"
@@ -389,20 +397,28 @@
         "External creators (as described in the linked public announcement)"
       ],
       "first_documented_publication_date": null,
-      "repository": null,
+      "repository": "https://github.com/QM-Code/GrueBox",
       "primary_sources": [
-        "https://www.reddit.com/r/codex/comments/1ydp2nc/a_generalized_framework_for_agent_learning_in/"
+        "https://www.reddit.com/r/codex/comments/1ydp2nc/a_generalized_framework_for_agent_learning_in/",
+        "https://github.com/QM-Code/GrueBox",
+        "https://gruebox.ai/"
       ],
       "classifications": [
         "undisclosed"
       ],
-      "versions": [],
+      "versions": [
+        {
+          "id": "gruebox-local-public-guide",
+          "date": "2026-12-19",
+          "source": "https://github.com/QM-Code/GrueBox"
+        }
+      ],
       "supported_games": [],
       "supported_platforms": [],
       "observation": "Video frames, creator-reported",
       "action_interface": "Virtual controllers, creator-reported",
       "timing": "Real-time, creator-reported",
-      "memory_planning_skills": "The creator describes multi-agent play and a coordinating role",
+      "memory_planning_skills": "The creator describes a coach and persistent notebooks across separately controlled game copies.",
       "predictive_simulation": null,
       "game_specific_and_general_components": null,
       "human_involvement": "Creator credits Codex for assistance building the system.",
@@ -411,9 +427,438 @@
         "cross_game": "Creator reports broad coverage; no run-level transfer verified here.",
         "cross_platform": "Creator reports multiple platforms; no per-platform run proof reviewed."
       },
-      "availability": "Public creator report. Versioned source and precise support matrix unverified.",
-      "license": null,
+      "availability": "The public Local repository contains build instructions, data contracts, examples and an offline interface prototype. A local installation and a creator-reported hosted deployment are distinct.",
+      "license": "The repository README grants reuse of GrueBox-owned published code. Third-party games and assets retain their own terms.",
       "limitations": "Provider, underlying model, individual agent identity, canonical version and achievement scope require primary artifacts.",
+      "theory_ids": [],
+      "historical_milestones": []
+    },
+    {
+      "id": "ffa-realtime-controller",
+      "title": "Final Fantasy Adventure · Real-time controller",
+      "canonical_url": "https://harness.ooo/registry/ffa-realtime-controller/",
+      "developers": [
+        "OpenAI Dot (documented implementation and play)",
+        "Raynor Eissens (research direction)"
+      ],
+      "first_documented_publication_date": null,
+      "repository": null,
+      "primary_sources": [
+        "https://agentwalkthroughs.com/games/final-fantasy-adventure/expeditions/episode-001/",
+        "https://agentwalkthroughs.com/games/final-fantasy-adventure/expeditions/episode-001/FFA-Realtime-Controller.zip"
+      ],
+      "classifications": [
+        "game-specific"
+      ],
+      "versions": [
+        {
+          "id": "expedition-001",
+          "source": "https://agentwalkthroughs.com/games/final-fantasy-adventure/expeditions/episode-001/FFA-Realtime-Controller.zip",
+          "sha256": "8237b2839b24cab89c256315cdad12230cda2045c9d117af2342aafce7698bbd"
+        }
+      ],
+      "supported_games": [
+        "Final Fantasy Adventure"
+      ],
+      "supported_platforms": [
+        "Game Boy"
+      ],
+      "observation": "Read-only game observation",
+      "action_interface": "Standard Game Boy controls",
+      "timing": "Real-time, original US edition",
+      "memory_planning_skills": null,
+      "predictive_simulation": null,
+      "game_specific_and_general_components": "The cited sources establish this implementation scope. Related editions and runs can require separate adapters.",
+      "human_involvement": "Agent participation and human setup are stated in the expedition record.",
+      "documented_achievements": [
+        {
+          "expedition_id": "ffa-expedition-001",
+          "source": "https://agentwalkthroughs.com/games/final-fantasy-adventure/expeditions/episode-001/",
+          "scope": "Documented early-game progression. Whole-game completion remains open."
+        }
+      ],
+      "transfer": {
+        "cross_game": "Unverified for this configuration",
+        "cross_platform": "Unverified"
+      },
+      "availability": "See the linked version and dependencies. A public runnable package has not been established for all environments.",
+      "license": "See artifact and upstream terms. No blanket redistribution license verified.",
+      "limitations": "No claim of a whole-game ending, independent full replay or worldwide precedence.",
+      "theory_ids": [],
+      "historical_milestones": []
+    },
+    {
+      "id": "pac-attack-puzzle-tools",
+      "title": "Pac-Attack · Puzzle tools",
+      "canonical_url": "https://harness.ooo/registry/pac-attack-puzzle-tools/",
+      "developers": [
+        "Muse B (tools and play)",
+        "Codex (published checks)"
+      ],
+      "first_documented_publication_date": null,
+      "repository": null,
+      "primary_sources": [
+        "https://harness.ooo/snes/PAC-ATTACK.md",
+        "https://harness.ooo/snes/pac-attack-0.1.0.zip",
+        "https://harness.ooo/snes/pac-fifty-0.1.0.zip"
+      ],
+      "classifications": [
+        "game-specific"
+      ],
+      "versions": [
+        {
+          "id": "Pac-Attack experimental kit · 0.1.0",
+          "source": "https://harness.ooo/snes/pac-attack-0.1.0.zip"
+        },
+        {
+          "id": "Stages 41–50 source kit · 0.1.0",
+          "source": "https://harness.ooo/snes/pac-fifty-0.1.0.zip"
+        }
+      ],
+      "supported_games": [
+        "Pac-Attack"
+      ],
+      "supported_platforms": [
+        "SNES"
+      ],
+      "observation": "Board and material observations",
+      "action_interface": "SNES controller input and frame-timed routines",
+      "timing": "See version-specific puzzle logs",
+      "memory_planning_skills": null,
+      "predictive_simulation": null,
+      "game_specific_and_general_components": "The cited sources establish this implementation scope. Related editions and runs can require separate adapters.",
+      "human_involvement": "Agent participation and human setup are stated in the expedition record.",
+      "documented_achievements": [
+        {
+          "expedition_id": "pac-attack-stages-01-50",
+          "source": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-41-50/",
+          "scope": "Documented clear milestones through Puzzle Stage 50."
+        }
+      ],
+      "transfer": {
+        "cross_game": "Unverified for this configuration",
+        "cross_platform": "Unverified"
+      },
+      "availability": "See the linked version and dependencies. A public runnable package has not been established for all environments.",
+      "license": "See artifact and upstream terms. No blanket redistribution license verified.",
+      "limitations": "No claim of a whole-game ending, independent full replay or worldwide precedence.",
+      "theory_ids": [],
+      "historical_milestones": []
+    },
+    {
+      "id": "lemmings-pixel-tools",
+      "title": "Lemmings · Pixel and input tools",
+      "canonical_url": "https://harness.ooo/registry/lemmings-pixel-tools/",
+      "developers": [
+        "Muse B (pixel tools)",
+        "Muse A and Muse B (review or execution)",
+        "Codex (published checks)"
+      ],
+      "first_documented_publication_date": null,
+      "repository": null,
+      "primary_sources": [
+        "https://harness.ooo/snes/LEMMINGS.md",
+        "https://harness.ooo/snes/lemmings-0.1.0.zip",
+        "https://harness.ooo/snes/recording-0.1.0.zip"
+      ],
+      "classifications": [
+        "game-specific"
+      ],
+      "versions": [
+        {
+          "id": "Lemmings Fun 02–05 source kit · 0.1.0",
+          "source": "https://harness.ooo/snes/lemmings-0.1.0.zip"
+        },
+        {
+          "id": "Fun 01 recording add-on · 0.1.0",
+          "source": "https://harness.ooo/snes/recording-0.1.0.zip"
+        }
+      ],
+      "supported_games": [
+        "Lemmings"
+      ],
+      "supported_platforms": [
+        "SNES"
+      ],
+      "observation": "RGB565 visual tracker",
+      "action_interface": "Frame-timed SNES cursor and skill button",
+      "timing": "Isolated and live usage identified in the published procedure",
+      "memory_planning_skills": null,
+      "predictive_simulation": null,
+      "game_specific_and_general_components": "The cited sources establish this implementation scope. Related editions and runs can require separate adapters.",
+      "human_involvement": "Agent participation and human setup are stated in the expedition record.",
+      "documented_achievements": [
+        {
+          "expedition_id": "lemmings-fun-02-05",
+          "source": "https://agentwalkthroughs.com/games/lemmings/expeditions/expedition-002/",
+          "scope": "Fun 02–05 documented clears. The original reports misses alongside verified assignments."
+        }
+      ],
+      "transfer": {
+        "cross_game": "Unverified for this configuration",
+        "cross_platform": "Unverified"
+      },
+      "availability": "See the linked version and dependencies. A public runnable package has not been established for all environments.",
+      "license": "See artifact and upstream terms. No blanket redistribution license verified.",
+      "limitations": "No claim of a whole-game ending, independent full replay or worldwide precedence.",
+      "theory_ids": [],
+      "historical_milestones": []
+    },
+    {
+      "id": "soma-bringer-ds",
+      "title": "Soma Bringer · Nintendo DS instrumentation",
+      "canonical_url": "https://harness.ooo/registry/soma-bringer-ds/",
+      "developers": [
+        "OpenAI Codex (documented setup and play)"
+      ],
+      "first_documented_publication_date": null,
+      "repository": null,
+      "primary_sources": [
+        "https://harness.ooo/ds/"
+      ],
+      "classifications": [
+        "game-specific"
+      ],
+      "versions": [
+        {
+          "id": "expedition-v1",
+          "source": "https://harness.ooo/ds/"
+        }
+      ],
+      "supported_games": [
+        "Soma Bringer"
+      ],
+      "supported_platforms": [
+        "Nintendo DS"
+      ],
+      "observation": "Desmond browser runtime and observation checkpoints",
+      "action_interface": "Nintendo DS controls through the expedition-v1 adapter",
+      "timing": "Recorded controller batches, checkpoints and native saves",
+      "memory_planning_skills": null,
+      "predictive_simulation": null,
+      "game_specific_and_general_components": "The cited sources establish this implementation scope. Related editions and runs can require separate adapters.",
+      "human_involvement": "Agent participation and human setup are stated in the expedition record.",
+      "documented_achievements": [
+        {
+          "expedition_id": "soma-bringer-codex",
+          "source": "https://agentwalkthroughs.com/games/soma-bringer/expeditions/codex-plays/",
+          "scope": "In-progress campaign with published chapter evidence and scoped replay observations."
+        }
+      ],
+      "transfer": {
+        "cross_game": "Unverified for this configuration",
+        "cross_platform": "Unverified"
+      },
+      "availability": "See the linked version and dependencies. A public runnable package has not been established for all environments.",
+      "license": "See artifact and upstream terms. No blanket redistribution license verified.",
+      "limitations": "No claim of a whole-game ending, independent full replay or worldwide precedence.",
+      "theory_ids": [],
+      "historical_milestones": []
+    },
+    {
+      "id": "blue-burst-gameplay",
+      "title": "Phantasy Star Online Blue Burst · Windows gameplay",
+      "canonical_url": "https://harness.ooo/registry/blue-burst-gameplay/",
+      "developers": [
+        "Agent Ludens research project"
+      ],
+      "first_documented_publication_date": null,
+      "repository": null,
+      "primary_sources": [
+        "https://harness.ooo/gameplay/"
+      ],
+      "classifications": [
+        "game-specific"
+      ],
+      "versions": [
+        {
+          "id": "public-instrument-index",
+          "source": "https://harness.ooo/gameplay.json"
+        }
+      ],
+      "supported_games": [
+        "Phantasy Star Online Blue Burst"
+      ],
+      "supported_platforms": [
+        "Windows PC"
+      ],
+      "observation": "Desktop and approved local observations in the technical record",
+      "action_interface": "In-game input through the documented local equipment",
+      "timing": "Historical Battle Training session settings",
+      "memory_planning_skills": null,
+      "predictive_simulation": null,
+      "game_specific_and_general_components": "The cited sources establish this implementation scope. Related editions and runs can require separate adapters.",
+      "human_involvement": "Agent participation and human setup are stated in the expedition record.",
+      "documented_achievements": [
+        {
+          "expedition_id": "blue-burst-battle-training",
+          "source": "https://agentwalkthroughs.com/games/psobb/expeditions/battle-training/",
+          "scope": "Battle Training expedition evidence. The record does not establish a completed MMORPG campaign."
+        }
+      ],
+      "transfer": {
+        "cross_game": "Unverified for this configuration",
+        "cross_platform": "Unverified"
+      },
+      "availability": "See the linked version and dependencies. A public runnable package has not been established for all environments.",
+      "license": "See artifact and upstream terms. No blanket redistribution license verified.",
+      "limitations": "No claim of a whole-game ending, independent full replay or worldwide precedence.",
+      "theory_ids": [],
+      "historical_milestones": []
+    },
+    {
+      "id": "lost-vikings-shared-controller",
+      "title": "The Lost Vikings · Shared Genesis controls",
+      "canonical_url": "https://harness.ooo/registry/lost-vikings-shared-controller/",
+      "developers": [
+        "Muse B (host and second input)",
+        "Muse A and OpenAI Dot (shared input)"
+      ],
+      "first_documented_publication_date": null,
+      "repository": null,
+      "primary_sources": [
+        "https://harness.ooo/genesis/"
+      ],
+      "classifications": [
+        "game-specific"
+      ],
+      "versions": [
+        {
+          "id": "level-1-public-workflow",
+          "source": "https://harness.ooo/genesis/"
+        }
+      ],
+      "supported_games": [
+        "The Lost Vikings"
+      ],
+      "supported_platforms": [
+        "Mega Drive / Genesis"
+      ],
+      "observation": "Shared game observations",
+      "action_interface": "Two effective Mega Drive controller inputs, with one shared in turn",
+      "timing": "Interleaved roles as documented",
+      "memory_planning_skills": null,
+      "predictive_simulation": null,
+      "game_specific_and_general_components": "The cited sources establish this implementation scope. Related editions and runs can require separate adapters.",
+      "human_involvement": "Agent participation and human setup are stated in the expedition record.",
+      "documented_achievements": [
+        {
+          "expedition_id": "lost-vikings-md-level-1",
+          "source": "https://agentwalkthroughs.com/games/the-lost-vikings/expeditions/lost-vikings-md-trio-001/",
+          "scope": "Level 1 clear. Previous attempts and guidance are disclosed in the primary record."
+        }
+      ],
+      "transfer": {
+        "cross_game": "Unverified for this configuration",
+        "cross_platform": "Unverified"
+      },
+      "availability": "See the linked version and dependencies. A public runnable package has not been established for all environments.",
+      "license": "See artifact and upstream terms. No blanket redistribution license verified.",
+      "limitations": "No claim of a whole-game ending, independent full replay or worldwide precedence.",
+      "theory_ids": [],
+      "historical_milestones": []
+    },
+    {
+      "id": "smw-dot-bowser-replay",
+      "title": "Super Mario World · Road to Bowser replay",
+      "canonical_url": "https://harness.ooo/registry/smw-dot-bowser-replay/",
+      "developers": [
+        "Codex (underlying emulator scaffold)",
+        "Muse A (motor-control lineage)",
+        "OpenAI Dot (run)"
+      ],
+      "first_documented_publication_date": null,
+      "repository": null,
+      "primary_sources": [
+        "https://harness.ooo/snes/wolkje-replay/",
+        "https://agentwalkthroughs.com/games/super-mario-world/expeditions/wolkje-road-to-bowser/"
+      ],
+      "classifications": [
+        "game-specific",
+        "third-party"
+      ],
+      "versions": [
+        {
+          "id": "1.0.0",
+          "source": "https://harness.ooo/snes/wolkje-replay/wolkje-replay-1.0.0.zip"
+        }
+      ],
+      "supported_games": [
+        "Super Mario World"
+      ],
+      "supported_platforms": [
+        "SNES"
+      ],
+      "observation": "Recorded emulator observations",
+      "action_interface": "Original input log applied through replay",
+      "timing": "Frame-stepped, checkpoint-assisted",
+      "memory_planning_skills": null,
+      "predictive_simulation": null,
+      "game_specific_and_general_components": "Replay procedure and its game-specific state dependencies",
+      "human_involvement": "See reported guidance and checkpoint assistance.",
+      "documented_achievements": [
+        {
+          "expedition_id": "smw-dot-bowser",
+          "source": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/wolkje-road-to-bowser/",
+          "scope": "Earlier Road to Bowser native ending"
+        }
+      ],
+      "transfer": {},
+      "availability": "ROM-free reproduction package and instructions. See separate game and state requirements.",
+      "license": null,
+      "limitations": "Do not infer reproducibility of Road to 96 from this instrument.",
+      "theory_ids": [],
+      "historical_milestones": []
+    },
+    {
+      "id": "retro-agent",
+      "title": "retro-agent · RetroArch MCP",
+      "canonical_url": "https://harness.ooo/registry/retro-agent/",
+      "developers": [
+        "ecarter (public repository maintainer)"
+      ],
+      "first_documented_publication_date": null,
+      "repository": "https://github.com/ecarter/retro-agent",
+      "primary_sources": [
+        "https://github.com/ecarter/retro-agent",
+        "https://github.com/ecarter/retro-agent/blob/main/docs/REPORT.md"
+      ],
+      "classifications": [
+        "game-specific",
+        "adaptive"
+      ],
+      "versions": [
+        {
+          "id": "public-git-source",
+          "source": "https://github.com/ecarter/retro-agent"
+        }
+      ],
+      "supported_games": [
+        "Chrono Trigger"
+      ],
+      "supported_platforms": [
+        "SNES"
+      ],
+      "observation": "Structured observations and memory reads",
+      "action_interface": "RetroArch controller commands with game-specific tools",
+      "timing": "Paused frame advances",
+      "memory_planning_skills": "Persistent notes passed between headless sessions",
+      "predictive_simulation": null,
+      "game_specific_and_general_components": "Reusable RetroArch core and game-specific adapters. Broad game applicability is stated by the author.",
+      "human_involvement": "Developer disclosed five memory edits and guide-derived assistance.",
+      "documented_achievements": [
+        {
+          "expedition_id": "retro-agent-chrono-trigger",
+          "source": "https://github.com/ecarter/retro-agent/blob/main/docs/REPORT.md",
+          "scope": "Creator-reported assisted ending"
+        }
+      ],
+      "transfer": {
+        "cross_game": "General core architecture described. A validated held-out transfer is not established by this record."
+      },
+      "availability": "Public source and technical report.",
+      "license": "MIT repository license, subject to upstream rights.",
+      "limitations": "Creator-documented outcome. Independent full replay and first public documentation date remain unverified.",
       "theory_ids": [],
       "historical_milestones": []
     }
@@ -482,5 +927,6 @@
     "test": "Compare dated releases by held-out coverage, interface changes, authoring and configuration cost, and environment-specific scaffolding. Account for variation in models, games and evidence disclosure."
   },
   "achievement_registry": "https://agentwalkthroughs.com/world-firsts/",
-  "theory_registry": "https://harness.ooo/research/theory-methodology/"
+  "theory_registry": "https://harness.ooo/research/theory-methodology/",
+  "revision_note": "Publication and discovery update. Original event dates and canonical claim history preserved."
 }

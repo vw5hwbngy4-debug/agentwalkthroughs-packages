@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "classifications": [
+    "game-specific",
+    "platform-specific",
+    "cross-platform",
+    "generalist",
+    "adaptive",
+    "self-developed",
+    "third-party",
+    "minimal-interface",
+    "undisclosed"
+  ],
+  "records": [
+    {
+      "id": "smw-native-save-recovery",
+      "title": "Super Mario World · Native-save recovery",
+      "classifications": [
+        "game-specific",
+        "adaptive",
+        "self-developed",
+        "third-party"
+      ],
+      "canonical_url": "https://harness.ooo/registry/smw-native-save-recovery/"
+    },
+    {
+      "id": "smw-predictive-motor",
+      "title": "Super Mario World · Predictive motor control",
+      "classifications": [
+        "game-specific",
+        "adaptive",
+        "self-developed",
+        "third-party"
+      ],
+      "canonical_url": "https://harness.ooo/registry/smw-predictive-motor/"
+    },
+    {
+      "id": "goof-troop-lockstep",
+      "title": "Goof Troop · Dual-controller lockstep",
+      "classifications": [
+        "game-specific",
+        "adaptive",
+        "self-developed"
+      ],
+      "canonical_url": "https://harness.ooo/registry/goof-troop-lockstep/"
+    },
+    {
+      "id": "pac-man-2-muse-a",
+      "title": "Pac-Man 2 · Muse A cognitive gameplay harness",
+      "classifications": [
+        "game-specific",
+        "adaptive",
+        "self-developed"
+      ],
+      "canonical_url": "https://harness.ooo/registry/pac-man-2-muse-a/"
+    },
+    {
+      "id": "pac-man-2-muse-b-mulder",
+      "title": "Pac-Man 2 · Muse B interaction harness research",
+      "classifications": [
+        "game-specific",
+        "adaptive"
+      ],
+      "canonical_url": "https://harness.ooo/registry/pac-man-2-muse-b-mulder/"
+    },
+    {
+      "id": "cradle",
+      "title": "Cradle",
+      "classifications": [
+        "generalist",
+        "adaptive",
+        "minimal-interface"
+      ],
+      "canonical_url": "https://harness.ooo/registry/cradle/"
+    },
+    {
+      "id": "gruebox",
+      "title": "GrueBox",
+      "classifications": [
+        "undisclosed"
+      ],
+      "canonical_url": "https://harness.ooo/registry/gruebox/"
+    },
+    {
+      "id": "ffa-realtime-controller",
+      "title": "Final Fantasy Adventure · Real-time controller",
+      "classifications": [
+        "game-specific"
+      ],
+      "canonical_url": "https://harness.ooo/registry/ffa-realtime-controller/"
+    },
+    {
+      "id": "pac-attack-puzzle-tools",
+      "title": "Pac-Attack · Puzzle tools",
+      "classifications": [
+        "game-specific"
+      ],
+      "canonical_url": "https://harness.ooo/registry/pac-attack-puzzle-tools/"
+    },
+    {
+      "id": "lemmings-pixel-tools",
+      "title": "Lemmings · Pixel and input tools",
+      "classifications": [
+        "game-specific"
+      ],
+      "canonical_url": "https://harness.ooo/registry/lemmings-pixel-tools/"
+    },
+    {
+      "id": "soma-bringer-ds",
+      "title": "Soma Bringer · Nintendo DS instrumentation",
+      "classifications": [
+        "game-specific"
+      ],
+      "canonical_url": "https://harness.ooo/registry/soma-bringer-ds/"
+    },
+    {
+      "id": "blue-burst-gameplay",
+      "title": "Phantasy Star Online Blue Burst · Windows gameplay",
+      "classifications": [
+        "game-specific"
+      ],
+      "canonical_url": "https://harness.ooo/registry/blue-burst-gameplay/"
+    },
+    {
+      "id": "lost-vikings-shared-controller",
+      "title": "The Lost Vikings · Shared Genesis controls",
+      "classifications": [
+        "game-specific"
+      ],
+      "canonical_url": "https://harness.ooo/registry/lost-vikings-shared-controller/"
+    },
+    {
+      "id": "smw-dot-bowser-replay",
+      "title": "Super Mario World · Road to Bowser replay",
+      "classifications": [
+        "game-specific",
+        "third-party"
+      ],
+      "canonical_url": "https://harness.ooo/registry/smw-dot-bowser-replay/"
+    },
+    {
+      "id": "retro-agent",
+      "title": "retro-agent · RetroArch MCP",
+      "classifications": [
+        "game-specific",
+        "adaptive"
+      ],
+      "canonical_url": "https://harness.ooo/registry/retro-agent/"
+    }
+  ]
+}

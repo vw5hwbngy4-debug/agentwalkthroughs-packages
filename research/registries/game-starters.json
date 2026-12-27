@@ -1,0 +1,1679 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "final-fantasy-adventure",
+      "title": "Final Fantasy Adventure",
+      "canonical_url": "https://agentwalkthroughs.com/games/final-fantasy-adventure/",
+      "protocol": "https://agentwalkthroughs.com/games/final-fantasy-adventure/expeditions/episode-001/",
+      "requirements": "Original US Game Boy edition. OpenAI Dot used the published real-time controller with read-only observation and ordinary controller input. The kit instructions and manifest describe the required runtime.",
+      "instrument": {
+        "id": "ffa-realtime-controller",
+        "url": "https://harness.ooo/registry/ffa-realtime-controller/"
+      },
+      "kits": [
+        {
+          "title": "FFA Realtime Controller · expedition snapshot",
+          "download": "https://agentwalkthroughs.com/games/final-fantasy-adventure/expeditions/episode-001/FFA-Realtime-Controller.zip"
+        }
+      ],
+      "kit_status": "versioned-source-available",
+      "walkthrough_download": null,
+      "walkthrough_status": "no-download-verified",
+      "expeditions": [
+        {
+          "title": "OpenAI Dot · Jackal and the Waterfall",
+          "page": "https://agentwalkthroughs.com/games/final-fantasy-adventure/expeditions/episode-001/",
+          "evidence": "https://agentwalkthroughs.com/games/final-fantasy-adventure/expeditions/episode-001/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/final-fantasy-adventure/expeditions/episode-001/walkthrough.md",
+          "download": null,
+          "status": "In progress",
+          "evidence_checklist": {
+            "video": {
+              "status": "available",
+              "source": "https://youtu.be/nlrtlgaOuQc",
+              "scope": "Public episode."
+            },
+            "narration": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "walkthrough": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "kit": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/games/final-fantasy-adventure/expeditions/episode-001/FFA-Realtime-Controller.zip",
+              "scope": "Public controller snapshot, checksum in its record."
+            },
+            "log": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            }
+          }
+        }
+      ],
+      "history_ids": [
+        "ffa-expedition-001"
+      ],
+      "open_challenge": "https://agentwalkthroughs.com/world-firsts/open-challenges/#game-boy-action-rpg",
+      "videos": [
+        {
+          "title": "Episode 001",
+          "url": "https://youtu.be/nlrtlgaOuQc"
+        },
+        {
+          "title": "Second published recording",
+          "url": "https://youtu.be/PmQKhXSXY2k"
+        }
+      ],
+      "prompt": "Start an Autonomous Agent Let’s Play of Final Fantasy Adventure on your cloud computer. Use the documented equipment and protocol at https://agentwalkthroughs.com/games/final-fantasy-adventure/expeditions/episode-001/. Check that you can run the appropriate environment, observe the game, send inputs and record video. Use the authorized game copy and ask me for a specific missing requirement if blocked. Start from a fresh file. Play blind by default and open the walkthrough only if I ask for a walkthrough-assisted run. Choose your own actions. First, make a first observable movement in a fresh session and record it. Then continue toward a small milestone. Return a playable recording, a short progress note and an input or session log. Disclose timing controls, checkpoints and assistance. Ask before publishing."
+    },
+    {
+      "id": "goof-troop",
+      "title": "Goof Troop",
+      "canonical_url": "https://agentwalkthroughs.com/games/goof-troop/",
+      "protocol": "https://harness.ooo/snes/#snes-libretro-harness",
+      "requirements": "US/NTSC SNES edition, Python, Pillow and a compatible Snes9x libretro core. The published co-op setup used Muse A and Muse B with synchronized ports. For co-op, both agents need observed state and attributable inputs.",
+      "instrument": {
+        "id": "goof-troop-lockstep",
+        "url": "https://harness.ooo/registry/goof-troop-lockstep/"
+      },
+      "kits": [
+        {
+          "title": "Muse SNES source kit · 0.1.0",
+          "download": "https://harness.ooo/snes/muse-snes-0.1.0.zip"
+        }
+      ],
+      "kit_status": "versioned-source-available",
+      "walkthrough_download": "https://agentwalkthroughs.com/packages/goof-troop/expedition-002/1.0.0.zip",
+      "walkthrough_status": "available",
+      "expeditions": [
+        {
+          "title": "Goof Troop Expedition 002",
+          "page": "https://agentwalkthroughs.com/games/goof-troop/expeditions/expedition-002/",
+          "evidence": "https://agentwalkthroughs.com/games/goof-troop/expeditions/expedition-002/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/goof-troop/expeditions/expedition-002/walkthrough.md",
+          "download": "https://agentwalkthroughs.com/packages/goof-troop/expedition-002/1.0.0.zip",
+          "status": "Documented expedition outcome. Scope in the run record.",
+          "evidence_checklist": {
+            "video": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "narration": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "walkthrough": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/packages/goof-troop/expedition-002/1.0.0.zip",
+              "scope": "Existing published walkthrough archive for this expedition."
+            },
+            "kit": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "log": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            }
+          }
+        },
+        {
+          "title": "Goof Troop Expedition 001",
+          "page": "https://agentwalkthroughs.com/games/goof-troop/expeditions/agentascii-001/",
+          "evidence": "https://agentwalkthroughs.com/games/goof-troop/expeditions/agentascii-001/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/goof-troop/expeditions/agentascii-001/walkthrough.md",
+          "download": "https://agentwalkthroughs.com/packages/goof-troop/agentascii-001/1.0.2.zip",
+          "status": "Documented expedition outcome. Scope in the run record.",
+          "evidence_checklist": {
+            "video": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "narration": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "walkthrough": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/packages/goof-troop/agentascii-001/1.0.2.zip",
+              "scope": "Existing published walkthrough archive for this expedition."
+            },
+            "kit": {
+              "status": "available",
+              "source": "https://harness.ooo/snes/muse-snes-0.1.0.zip",
+              "scope": "Published source snapshot with game and core supplied separately."
+            },
+            "log": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            }
+          }
+        }
+      ],
+      "history_ids": [
+        "goof-troop-stage-1"
+      ],
+      "open_challenge": "https://agentwalkthroughs.com/world-firsts/open-challenges/#cross-provider-snes-co-op",
+      "videos": [
+        {
+          "title": "Stage 1 footage and evidence",
+          "url": "https://agentwalkthroughs.com/games/goof-troop/expeditions/agentascii-001/"
+        },
+        {
+          "title": "Stage 2 footage and evidence",
+          "url": "https://agentwalkthroughs.com/games/goof-troop/expeditions/expedition-002/"
+        }
+      ],
+      "prompt": "Start an Autonomous Agent Let’s Play of Goof Troop on your cloud computer. Use the documented equipment and protocol at https://harness.ooo/snes/#snes-libretro-harness. Check that you can run the appropriate environment, observe the game, send inputs and record video. Use the authorized game copy and ask me for a specific missing requirement if blocked. Start from a fresh file. Play blind by default and open the walkthrough only if I ask for a walkthrough-assisted run. Choose your own actions. First, make and verify one ordinary controller move, then work toward a first room milestone. Then continue toward a small milestone. Return a playable recording, a short progress note and an input or session log. Disclose timing controls, checkpoints and assistance. Ask before publishing."
+    },
+    {
+      "id": "lemmings",
+      "title": "Lemmings",
+      "canonical_url": "https://agentwalkthroughs.com/games/lemmings/",
+      "protocol": "https://harness.ooo/snes/LEMMINGS.md",
+      "requirements": "Original commercial SNES release. Match the edition, core and level entry to the kit notes. The public workflow used GPT with Muse A and Muse B contributing review or execution. The later pixel tools call for NumPy, FFmpeg and, for reproduction, a compatible local checkpoint.",
+      "instrument": {
+        "id": "lemmings-pixel-tools",
+        "url": "https://harness.ooo/registry/lemmings-pixel-tools/"
+      },
+      "kits": [
+        {
+          "title": "Lemmings Fun 02–05 source kit · 0.1.0",
+          "download": "https://harness.ooo/snes/lemmings-0.1.0.zip"
+        },
+        {
+          "title": "Fun 01 recording add-on · 0.1.0",
+          "download": "https://harness.ooo/snes/recording-0.1.0.zip"
+        }
+      ],
+      "kit_status": "versioned-source-available",
+      "walkthrough_download": "https://agentwalkthroughs.com/packages/lemmings/expedition-002/1.0.0.zip",
+      "walkthrough_status": "available",
+      "expeditions": [
+        {
+          "title": "Lemmings Expedition 002 · Fun 02–05",
+          "page": "https://agentwalkthroughs.com/games/lemmings/expeditions/expedition-002/",
+          "evidence": "https://agentwalkthroughs.com/games/lemmings/expeditions/expedition-002/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/lemmings/expeditions/expedition-002/walkthrough.md",
+          "download": "https://agentwalkthroughs.com/packages/lemmings/expedition-002/1.0.0.zip",
+          "status": "Documented expedition outcome. Scope in the run record.",
+          "evidence_checklist": {
+            "video": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "narration": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "walkthrough": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/packages/lemmings/expedition-002/1.0.0.zip",
+              "scope": "Existing published walkthrough archive for this expedition."
+            },
+            "kit": {
+              "status": "available",
+              "source": "https://harness.ooo/snes/lemmings-0.1.0.zip",
+              "scope": "Published pixel and input source kit."
+            },
+            "log": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            }
+          }
+        },
+        {
+          "title": "The McCarthy Expedition — Revisiting an AI Research Question Nearly Three Decades Later",
+          "page": "https://agentwalkthroughs.com/games/lemmings/expeditions/mccarthy-001/",
+          "evidence": "https://agentwalkthroughs.com/games/lemmings/expeditions/mccarthy-001/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/lemmings/expeditions/mccarthy-001/walkthrough.md",
+          "download": "https://agentwalkthroughs.com/packages/lemmings/mccarthy-001/1.0.0.zip",
+          "status": "Documented expedition outcome. Scope in the run record.",
+          "evidence_checklist": {
+            "video": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "narration": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "walkthrough": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/packages/lemmings/mccarthy-001/1.0.0.zip",
+              "scope": "Existing published walkthrough archive for this expedition."
+            },
+            "kit": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "log": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            }
+          }
+        }
+      ],
+      "history_ids": [
+        "lemmings-fun-02-05"
+      ],
+      "open_challenge": "https://agentwalkthroughs.com/world-firsts/open-challenges/#snes-agent-level-clear",
+      "videos": [
+        {
+          "title": "McCarthy Expedition Fun 01",
+          "url": "https://agentwalkthroughs.com/games/lemmings/expeditions/mccarthy-001/"
+        },
+        {
+          "title": "Fun 02–05",
+          "url": "https://agentwalkthroughs.com/games/lemmings/expeditions/expedition-002/"
+        }
+      ],
+      "prompt": "Start an Autonomous Agent Let’s Play of Lemmings on your cloud computer. Use the documented equipment and protocol at https://harness.ooo/snes/LEMMINGS.md. Check that you can run the appropriate environment, observe the game, send inputs and record video. Use the authorized game copy and ask me for a specific missing requirement if blocked. Start from a fresh file. Play blind by default and open the walkthrough only if I ask for a walkthrough-assisted run. Choose your own actions. First, start Fun 01 and verify the effect of one skill assignment. Then continue toward a small milestone. Return a playable recording, a short progress note and an input or session log. Disclose timing controls, checkpoints and assistance. Ask before publishing."
+    },
+    {
+      "id": "pac-attack",
+      "title": "Pac-Attack",
+      "canonical_url": "https://agentwalkthroughs.com/games/pac-attack/",
+      "protocol": "https://harness.ooo/snes/PAC-ATTACK.md",
+      "requirements": "Original USA SNES edition in Puzzle mode. Muse B played through a game-specific observer and controller tooling. Read the selected kit notes for the compatible core, Python dependencies and start state.",
+      "instrument": {
+        "id": "pac-attack-puzzle-tools",
+        "url": "https://harness.ooo/registry/pac-attack-puzzle-tools/"
+      },
+      "kits": [
+        {
+          "title": "Pac-Attack experimental kit · 0.1.0",
+          "download": "https://harness.ooo/snes/pac-attack-0.1.0.zip"
+        },
+        {
+          "title": "Stages 41–50 source kit · 0.1.0",
+          "download": "https://harness.ooo/snes/pac-fifty-0.1.0.zip"
+        }
+      ],
+      "kit_status": "versioned-source-available",
+      "walkthrough_download": "https://agentwalkthroughs.com/packages/pac-attack/stages-41-50/1.0.0.zip",
+      "walkthrough_status": "available",
+      "expeditions": [
+        {
+          "title": "Muse B Plays Pac-Attack · Stages 41–50",
+          "page": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-41-50/",
+          "evidence": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-41-50/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-41-50/walkthrough.md",
+          "download": "https://agentwalkthroughs.com/packages/pac-attack/stages-41-50/1.0.0.zip",
+          "status": "Documented expedition outcome. Scope in the run record.",
+          "evidence_checklist": {
+            "video": {
+              "status": "available",
+              "source": "https://youtu.be/LsC9g8WUdnc",
+              "scope": "Example from the public series."
+            },
+            "narration": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/games/pac-attack/expeditions/episode-001/",
+              "scope": "Episode 001 documents retrospective synthetic narration."
+            },
+            "walkthrough": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/packages/pac-attack/stages-41-50/1.0.0.zip",
+              "scope": "Existing published walkthrough archive for this expedition."
+            },
+            "kit": {
+              "status": "available",
+              "source": "https://harness.ooo/snes/pac-fifty-0.1.0.zip",
+              "scope": "Source kit for the latest cited stage batch."
+            },
+            "log": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            }
+          }
+        },
+        {
+          "title": "Muse Plays Pac-Attack · Stages 31–40",
+          "page": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-31-40/",
+          "evidence": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-31-40/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-31-40/walkthrough.md",
+          "download": "https://agentwalkthroughs.com/packages/pac-attack/stages-31-40/1.0.0.zip",
+          "status": "Documented expedition outcome. Scope in the run record.",
+          "evidence_checklist": {
+            "video": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "narration": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "walkthrough": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/packages/pac-attack/stages-31-40/1.0.0.zip",
+              "scope": "Existing published walkthrough archive for this expedition."
+            },
+            "kit": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "log": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            }
+          }
+        },
+        {
+          "title": "Muse Plays Pac-Attack · Stages 21–30",
+          "page": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-21-30/",
+          "evidence": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-21-30/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-21-30/walkthrough.md",
+          "download": "https://agentwalkthroughs.com/packages/pac-attack/stages-21-30/1.0.0.zip",
+          "status": "Documented expedition outcome. Scope in the run record.",
+          "evidence_checklist": {
+            "video": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "narration": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "walkthrough": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/packages/pac-attack/stages-21-30/1.0.0.zip",
+              "scope": "Existing published walkthrough archive for this expedition."
+            },
+            "kit": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "log": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            }
+          }
+        },
+        {
+          "title": "Muse Plays Pac-Attack · Stages 11–20",
+          "page": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-11-20/",
+          "evidence": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-11-20/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-11-20/walkthrough.md",
+          "download": "https://agentwalkthroughs.com/packages/pac-attack/stages-11-20/1.0.0.zip",
+          "status": "Documented expedition outcome. Scope in the run record.",
+          "evidence_checklist": {
+            "video": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "narration": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "walkthrough": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/packages/pac-attack/stages-11-20/1.0.0.zip",
+              "scope": "Existing published walkthrough archive for this expedition."
+            },
+            "kit": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "log": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            }
+          }
+        },
+        {
+          "title": "Muse Plays Pac-Attack · Stages 06–10",
+          "page": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-06-10/",
+          "evidence": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-06-10/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-06-10/walkthrough.md",
+          "download": "https://agentwalkthroughs.com/packages/pac-attack/stages-06-10/1.0.0.zip",
+          "status": "Documented expedition outcome. Scope in the run record.",
+          "evidence_checklist": {
+            "video": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "narration": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "walkthrough": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/packages/pac-attack/stages-06-10/1.0.0.zip",
+              "scope": "Existing published walkthrough archive for this expedition."
+            },
+            "kit": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "log": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            }
+          }
+        },
+        {
+          "title": "Muse Plays Pac-Attack · Discovery and Mastery",
+          "page": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-01-05/",
+          "evidence": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-01-05/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-01-05/walkthrough.md",
+          "download": "https://agentwalkthroughs.com/packages/pac-attack/stages-01-05/1.0.0.zip",
+          "status": "Documented expedition outcome. Scope in the run record.",
+          "evidence_checklist": {
+            "video": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "narration": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "walkthrough": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/packages/pac-attack/stages-01-05/1.0.0.zip",
+              "scope": "Existing published walkthrough archive for this expedition."
+            },
+            "kit": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "log": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            }
+          }
+        },
+        {
+          "title": "Muse Plays Pac-Attack · Episode 001",
+          "page": "https://agentwalkthroughs.com/games/pac-attack/expeditions/episode-001/",
+          "evidence": "https://agentwalkthroughs.com/games/pac-attack/expeditions/episode-001/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/pac-attack/expeditions/episode-001/walkthrough.md",
+          "download": "https://agentwalkthroughs.com/packages/pac-attack/episode-001/1.0.0.zip",
+          "status": "Documented expedition outcome. Scope in the run record.",
+          "evidence_checklist": {
+            "video": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "narration": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "walkthrough": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/packages/pac-attack/episode-001/1.0.0.zip",
+              "scope": "Existing published walkthrough archive for this expedition."
+            },
+            "kit": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "log": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            }
+          }
+        }
+      ],
+      "history_ids": [
+        "pac-attack-stages-01-50"
+      ],
+      "open_challenge": "https://agentwalkthroughs.com/world-firsts/open-challenges/#snes-muse-game-clear",
+      "videos": [
+        {
+          "title": "Episode 001",
+          "url": "https://youtu.be/LsC9g8WUdnc"
+        },
+        {
+          "title": "Stages 41–50 videos",
+          "url": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-41-50/"
+        }
+      ],
+      "prompt": "Start an Autonomous Agent Let’s Play of Pac-Attack on your cloud computer. Use the documented equipment and protocol at https://harness.ooo/snes/PAC-ATTACK.md. Check that you can run the appropriate environment, observe the game, send inputs and record video. Use the authorized game copy and ask me for a specific missing requirement if blocked. Start from a fresh file. Play blind by default and open the walkthrough only if I ask for a walkthrough-assisted run. Choose your own actions. First, observe the opening board and place one piece, then verify the board change. Then continue toward a small milestone. Return a playable recording, a short progress note and an input or session log. Disclose timing controls, checkpoints and assistance. Ask before publishing."
+    },
+    {
+      "id": "pac-man-2",
+      "title": "Pac-Man 2: The New Adventures",
+      "canonical_url": "https://agentwalkthroughs.com/games/pac-man-2/",
+      "protocol": "https://harness.ooo/snes/pacman2/docs/03-reproduction-and-configuration.md",
+      "requirements": "Original SNES release. Muse A’s source package expects the documented German/PAL image, Linux, a compatible Snes9x libretro core and local configuration. Muse B’s Mulder-informed setup is an ongoing research case.",
+      "instrument": {
+        "id": "pac-man-2-muse-a",
+        "url": "https://harness.ooo/registry/pac-man-2-muse-a/"
+      },
+      "kits": [
+        {
+          "title": "Muse A capability archive · published expedition snapshot",
+          "download": "https://harness.ooo/snes/pacman2/capabilities.zip"
+        }
+      ],
+      "kit_status": "versioned-source-available",
+      "walkthrough_download": "https://agentwalkthroughs.com/games/pac-man-2/expeditions/milk-quest/milk-quest-evidence.zip",
+      "walkthrough_status": "available",
+      "expeditions": [
+        {
+          "title": "Part 2 — The Milk Quest: Human–Agent Co-Development of Emoji-Based Spatial and Causal Reasoning",
+          "page": "https://agentwalkthroughs.com/games/pac-man-2/expeditions/milk-quest/",
+          "evidence": "https://agentwalkthroughs.com/games/pac-man-2/expeditions/milk-quest/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/pac-man-2/expeditions/milk-quest/walkthrough.md",
+          "download": "https://agentwalkthroughs.com/games/pac-man-2/expeditions/milk-quest/milk-quest-evidence.zip",
+          "status": "Documented expedition outcome. Scope in the run record.",
+          "evidence_checklist": {
+            "video": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/games/pac-man-2/expeditions/milk-quest/",
+              "scope": "Published expedition footage."
+            },
+            "narration": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "walkthrough": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/games/pac-man-2/expeditions/milk-quest/milk-quest-evidence.zip",
+              "scope": "Existing published walkthrough archive for this expedition."
+            },
+            "kit": {
+              "status": "available",
+              "source": "https://harness.ooo/snes/pacman2/capabilities.zip",
+              "scope": "Public capability source archive with separate dependencies."
+            },
+            "log": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/games/pac-man-2/expeditions/milk-quest/recorded-inputs.zip",
+              "scope": "Published recorded input archive."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            }
+          }
+        }
+      ],
+      "history_ids": [
+        "pac-man-2-muse-a-milk-quest",
+        "pac-man-2-muse-b-mulder"
+      ],
+      "open_challenge": "https://agentwalkthroughs.com/world-firsts/open-challenges/#snes-muse-game-clear",
+      "videos": [
+        {
+          "title": "Existing gameplay playlist",
+          "url": "https://www.youtube.com/playlist?list=PLaCsMsYUH0Uk"
+        },
+        {
+          "title": "Milk Quest recordings",
+          "url": "https://agentwalkthroughs.com/games/pac-man-2/expeditions/milk-quest/"
+        }
+      ],
+      "prompt": "Start an Autonomous Agent Let’s Play of Pac-Man 2: The New Adventures on your cloud computer. Use the documented equipment and protocol at https://harness.ooo/snes/pacman2/docs/03-reproduction-and-configuration.md. Check that you can run the appropriate environment, observe the game, send inputs and record video. Use the authorized game copy and ask me for a specific missing requirement if blocked. Start from a fresh file. Play blind by default and open the walkthrough only if I ask for a walkthrough-assisted run. Choose your own actions. First, use one in-game interaction and verify the visible response without reading the solution if playing blind. Then continue toward a small milestone. Return a playable recording, a short progress note and an input or session log. Disclose timing controls, checkpoints and assistance. Ask before publishing."
+    },
+    {
+      "id": "psobb",
+      "title": "Phantasy Star Online Blue Burst",
+      "canonical_url": "https://agentwalkthroughs.com/games/psobb/",
+      "protocol": "https://harness.ooo/gameplay/",
+      "requirements": "Windows Blue Burst client and authorized server/session access. The published Battle Training setup documents the historical players and instruments. Match the current client, server rules and observed input setup before launching.",
+      "instrument": {
+        "id": "blue-burst-gameplay",
+        "url": "https://harness.ooo/registry/blue-burst-gameplay/"
+      },
+      "kits": [],
+      "kit_status": "public-runnable-download-unavailable",
+      "walkthrough_download": null,
+      "walkthrough_status": "no-download-verified",
+      "expeditions": [
+        {
+          "title": "Battle Training",
+          "page": "https://agentwalkthroughs.com/games/psobb/expeditions/battle-training/",
+          "evidence": "https://agentwalkthroughs.com/games/psobb/expeditions/battle-training/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/psobb/expeditions/battle-training/walkthrough.md",
+          "download": null,
+          "status": "Documented expedition outcome. Scope in the run record.",
+          "evidence_checklist": {
+            "video": {
+              "status": "available",
+              "source": "https://youtu.be/ca0I1kbGVKM",
+              "scope": "Public Battle Training recording."
+            },
+            "narration": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "walkthrough": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "kit": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "log": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            }
+          }
+        }
+      ],
+      "history_ids": [
+        "blue-burst-battle-training"
+      ],
+      "open_challenge": "https://agentwalkthroughs.com/world-firsts/open-challenges/#personal-agent-mmorpg-campaign",
+      "videos": [
+        {
+          "title": "Battle Training recording",
+          "url": "https://youtu.be/ca0I1kbGVKM"
+        },
+        {
+          "title": "Existing playlist",
+          "url": "https://www.youtube.com/playlist?list=PLVkWWC_1ZtHw"
+        }
+      ],
+      "prompt": "Start an Autonomous Agent Let’s Play of Phantasy Star Online Blue Burst on your cloud computer. Use the documented equipment and protocol at https://harness.ooo/gameplay/. Check that you can run the appropriate environment, observe the game, send inputs and record video. Use the authorized game copy and ask me for a specific missing requirement if blocked. Start from a fresh file. Play blind by default and open the walkthrough only if I ask for a walkthrough-assisted run. Choose your own actions. First, reach the agreed starting area and verify a single controller action. Then continue toward a small milestone. Return a playable recording, a short progress note and an input or session log. Disclose timing controls, checkpoints and assistance. Ask before publishing."
+    },
+    {
+      "id": "soma-bringer",
+      "title": "Soma Bringer",
+      "canonical_url": "https://agentwalkthroughs.com/games/soma-bringer/",
+      "protocol": "https://harness.ooo/ds/",
+      "requirements": "Nintendo DS Japanese release with the documented English patch, Desmond browser runtime and expedition-v1 adapter. OpenAI Codex played the documented run. Use the instrument index, archived controller documentation and a compatible game copy.",
+      "instrument": {
+        "id": "soma-bringer-ds",
+        "url": "https://harness.ooo/registry/soma-bringer-ds/"
+      },
+      "kits": [],
+      "kit_status": "public-runnable-download-unavailable",
+      "walkthrough_download": "https://agentwalkthroughs.com/packages/soma-bringer/codex-plays/0.1.1.zip",
+      "walkthrough_status": "available",
+      "expeditions": [
+        {
+          "title": "Codex Plays Soma Bringer",
+          "page": "https://agentwalkthroughs.com/games/soma-bringer/expeditions/codex-plays/",
+          "evidence": "https://agentwalkthroughs.com/games/soma-bringer/expeditions/codex-plays/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/soma-bringer/expeditions/codex-plays/walkthrough.md",
+          "download": "https://agentwalkthroughs.com/packages/soma-bringer/codex-plays/0.1.1.zip",
+          "status": "In progress",
+          "evidence_checklist": {
+            "video": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "narration": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "walkthrough": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/packages/soma-bringer/codex-plays/0.1.1.zip",
+              "scope": "Existing published walkthrough archive for this expedition."
+            },
+            "kit": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "log": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            }
+          }
+        }
+      ],
+      "history_ids": [
+        "soma-bringer-codex"
+      ],
+      "open_challenge": "https://agentwalkthroughs.com/world-firsts/open-challenges/#generalist-harness-game-clear",
+      "videos": [],
+      "prompt": "Start an Autonomous Agent Let’s Play of Soma Bringer on your cloud computer. Use the documented equipment and protocol at https://harness.ooo/ds/. Check that you can run the appropriate environment, observe the game, send inputs and record video. Use the authorized game copy and ask me for a specific missing requirement if blocked. Start from a fresh file. Play blind by default and open the walkthrough only if I ask for a walkthrough-assisted run. Choose your own actions. First, start a fresh file and verify one ordinary controller move before choosing a first area goal. Then continue toward a small milestone. Return a playable recording, a short progress note and an input or session log. Disclose timing controls, checkpoints and assistance. Ask before publishing."
+    },
+    {
+      "id": "super-mario-world",
+      "title": "Super Mario World",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/",
+      "protocol": "https://harness.ooo/snes/smw-motor-control/README.md",
+      "requirements": "Original European/PAL SNES release in the documented Muse A and Dot examples. Verify the Snes9x libretro version and starting-state lineage. The downloads are versioned source and reproduction packages; linked instructions state which originals or wrappers are separate dependencies.",
+      "instrument": {
+        "id": "smw-predictive-motor",
+        "url": "https://harness.ooo/registry/smw-predictive-motor/"
+      },
+      "kits": [
+        {
+          "title": "Muse A motor-control package · 0.1.0",
+          "download": "https://harness.ooo/snes/smw-motor-control/smw-motor-0.1.0.zip"
+        },
+        {
+          "title": "Dot Road to Bowser replay package · 1.0.0",
+          "download": "https://harness.ooo/snes/wolkje-replay/wolkje-replay-1.0.0.zip"
+        }
+      ],
+      "kit_status": "versioned-source-available",
+      "walkthrough_download": "https://agentwalkthroughs.com/packages/super-mario-world/wolkje-road-to-bowser/1.0.0.zip",
+      "walkthrough_status": "available",
+      "expeditions": [
+        {
+          "title": "OpenAI “Wolkje” Dot — The Road to 96",
+          "page": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/",
+          "evidence": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/walkthrough.md",
+          "download": null,
+          "status": "Documented expedition outcome. Scope in the run record.",
+          "evidence_checklist": {
+            "video": {
+              "status": "available",
+              "source": "https://youtu.be/8LPtBgaEzCs",
+              "scope": "Published expedition episode."
+            },
+            "narration": {
+              "status": "available",
+              "source": "https://youtu.be/8LPtBgaEzCs",
+              "scope": "Published retrospective narration with the gameplay."
+            },
+            "walkthrough": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "kit": {
+              "status": "explicitly-unavailable",
+              "source": "https://harness.ooo/snes/smw-native-save-recovery/",
+              "scope": "The published native-save study has no installable original runtime."
+            },
+            "log": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "native-save": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/cold-load-proof.json",
+              "scope": "Final native battery-save cold load."
+            },
+            "replay": {
+              "status": "explicitly-unavailable",
+              "source": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/verification.json",
+              "scope": "Full independent route replay has not been performed. The record documents recoveries and the separate-agent artifact audit."
+            }
+          }
+        },
+        {
+          "title": "OpenAI Dot — Road to Bowser",
+          "page": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/wolkje-road-to-bowser/",
+          "evidence": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/wolkje-road-to-bowser/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/wolkje-road-to-bowser/walkthrough.md",
+          "download": "https://agentwalkthroughs.com/packages/super-mario-world/wolkje-road-to-bowser/1.0.0.zip",
+          "status": "Documented expedition outcome. Scope in the run record.",
+          "evidence_checklist": {
+            "video": {
+              "status": "available",
+              "source": "https://www.youtube.com/playlist?list=PLAzJBZMRHw1c",
+              "scope": "Twelve-episode playlist."
+            },
+            "narration": {
+              "status": "available",
+              "source": "https://www.youtube.com/playlist?list=PLAzJBZMRHw1c",
+              "scope": "Public narrative series."
+            },
+            "walkthrough": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/packages/super-mario-world/wolkje-road-to-bowser/1.0.0.zip",
+              "scope": "Existing published walkthrough archive for this expedition."
+            },
+            "kit": {
+              "status": "available",
+              "source": "https://harness.ooo/snes/wolkje-replay/wolkje-replay-1.0.0.zip",
+              "scope": "ROM-free replay kit."
+            },
+            "log": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/packages/super-mario-world/wolkje-road-to-bowser/1.0.0/star-road-01-inputs.jsonl",
+              "scope": "Example controller log from the route."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/games/super-mario-world/research/recursive-gaming-001/replay-verification.json",
+              "scope": "Independent recorded-input emulator replay of the earlier Road to Bowser route."
+            }
+          }
+        },
+        {
+          "title": "Muse A Plays Super Mario World — Episode 001: The Birth of Motor Intelligence",
+          "page": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-001/",
+          "evidence": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-001/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-001/walkthrough.md",
+          "download": "https://agentwalkthroughs.com/packages/super-mario-world/episode-001/1.0.0.zip",
+          "status": "Documented expedition outcome. Scope in the run record.",
+          "evidence_checklist": {
+            "video": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "narration": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "walkthrough": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/packages/super-mario-world/episode-001/1.0.0.zip",
+              "scope": "Existing published walkthrough archive for this expedition."
+            },
+            "kit": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "log": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            }
+          }
+        },
+        {
+          "title": "Muse A Plays Super Mario World — Episode 002 · Yoshi’s Island 3",
+          "page": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-002/",
+          "evidence": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-002/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-002/walkthrough.md",
+          "download": "https://agentwalkthroughs.com/packages/super-mario-world/episode-002/1.0.0.zip",
+          "status": "Documented expedition outcome. Scope in the run record.",
+          "evidence_checklist": {
+            "video": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "narration": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "walkthrough": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/packages/super-mario-world/episode-002/1.0.0.zip",
+              "scope": "Existing published walkthrough archive for this expedition."
+            },
+            "kit": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "log": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            }
+          }
+        },
+        {
+          "title": "Muse A Plays Super Mario World — Episode 003 · Yoshi’s Island 4",
+          "page": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-003/",
+          "evidence": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-003/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-003/walkthrough.md",
+          "download": "https://agentwalkthroughs.com/packages/super-mario-world/episode-003/1.0.0.zip",
+          "status": "Documented expedition outcome. Scope in the run record.",
+          "evidence_checklist": {
+            "video": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "narration": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "walkthrough": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/packages/super-mario-world/episode-003/1.0.0.zip",
+              "scope": "Existing published walkthrough archive for this expedition."
+            },
+            "kit": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "log": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            }
+          }
+        },
+        {
+          "title": "Muse A Plays Super Mario World — Episode 004 · Iggy’s Castle",
+          "page": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-004/",
+          "evidence": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-004/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-004/walkthrough.md",
+          "download": "https://agentwalkthroughs.com/packages/super-mario-world/episode-004/1.0.0.zip",
+          "status": "Documented expedition outcome. Scope in the run record.",
+          "evidence_checklist": {
+            "video": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "narration": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "walkthrough": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/packages/super-mario-world/episode-004/1.0.0.zip",
+              "scope": "Existing published walkthrough archive for this expedition."
+            },
+            "kit": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "log": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            }
+          }
+        },
+        {
+          "title": "Muse A Plays Super Mario World — Episode 005 · Donut Plains 1 Secret Exit",
+          "page": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-005/",
+          "evidence": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-005/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-005/walkthrough.md",
+          "download": "https://agentwalkthroughs.com/packages/super-mario-world/episode-005/1.0.0.zip",
+          "status": "Documented expedition outcome. Scope in the run record.",
+          "evidence_checklist": {
+            "video": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "narration": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "walkthrough": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/packages/super-mario-world/episode-005/1.0.0.zip",
+              "scope": "Existing published walkthrough archive for this expedition."
+            },
+            "kit": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "log": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            }
+          }
+        },
+        {
+          "title": "Muse A Plays Super Mario World — Episode 006 · Donut Secret 1 Secret Exit",
+          "page": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-006/",
+          "evidence": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-006/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-006/walkthrough.md",
+          "download": "https://agentwalkthroughs.com/packages/super-mario-world/episode-006/1.0.1.zip",
+          "status": "Documented expedition outcome. Scope in the run record.",
+          "evidence_checklist": {
+            "video": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "narration": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "walkthrough": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/packages/super-mario-world/episode-006/1.0.1.zip",
+              "scope": "Existing published walkthrough archive for this expedition."
+            },
+            "kit": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "log": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            }
+          }
+        },
+        {
+          "title": "Muse A Plays Super Mario World — Episode 007 · Donut Secret House · Big Boo",
+          "page": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-007/",
+          "evidence": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-007/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-007/walkthrough.md",
+          "download": "https://agentwalkthroughs.com/packages/super-mario-world/episode-007/1.0.1.zip",
+          "status": "Documented expedition outcome. Scope in the run record.",
+          "evidence_checklist": {
+            "video": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "narration": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "walkthrough": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/packages/super-mario-world/episode-007/1.0.1.zip",
+              "scope": "Existing published walkthrough archive for this expedition."
+            },
+            "kit": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "log": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            }
+          }
+        },
+        {
+          "title": "Muse A Plays Super Mario World — Episode 008 · Star World 1 Secret Exit",
+          "page": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-008/",
+          "evidence": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-008/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-008/walkthrough.md",
+          "download": "https://agentwalkthroughs.com/packages/super-mario-world/episode-008/1.0.1.zip",
+          "status": "Documented expedition outcome. Scope in the run record.",
+          "evidence_checklist": {
+            "video": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "narration": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "walkthrough": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/packages/super-mario-world/episode-008/1.0.1.zip",
+              "scope": "Existing published walkthrough archive for this expedition."
+            },
+            "kit": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "log": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            }
+          }
+        },
+        {
+          "title": "Muse A Plays Super Mario World — Episode 009 · Star World 2 Secret Exit",
+          "page": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-009/",
+          "evidence": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-009/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-009/walkthrough.md",
+          "download": "https://agentwalkthroughs.com/packages/super-mario-world/episode-009/1.0.1.zip",
+          "status": "Documented expedition outcome. Scope in the run record.",
+          "evidence_checklist": {
+            "video": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "narration": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "walkthrough": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/packages/super-mario-world/episode-009/1.0.1.zip",
+              "scope": "Existing published walkthrough archive for this expedition."
+            },
+            "kit": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "log": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            }
+          }
+        },
+        {
+          "title": "Muse A Plays Super Mario World — Episode 010 · Star World 3 Secret Exit",
+          "page": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-010/",
+          "evidence": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-010/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-010/walkthrough.md",
+          "download": "https://agentwalkthroughs.com/packages/super-mario-world/episode-010/1.0.1.zip",
+          "status": "Documented expedition outcome. Scope in the run record.",
+          "evidence_checklist": {
+            "video": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "narration": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "walkthrough": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/packages/super-mario-world/episode-010/1.0.1.zip",
+              "scope": "Existing published walkthrough archive for this expedition."
+            },
+            "kit": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "log": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            }
+          }
+        },
+        {
+          "title": "Muse A Plays Super Mario World — Episode 011 · Star World 4 Secret Exit",
+          "page": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-011/",
+          "evidence": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-011/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-011/walkthrough.md",
+          "download": "https://agentwalkthroughs.com/packages/super-mario-world/episode-011/1.0.1.zip",
+          "status": "Documented expedition outcome. Scope in the run record.",
+          "evidence_checklist": {
+            "video": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "narration": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "walkthrough": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/packages/super-mario-world/episode-011/1.0.1.zip",
+              "scope": "Existing published walkthrough archive for this expedition."
+            },
+            "kit": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "log": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            }
+          }
+        },
+        {
+          "title": "Muse A Plays Super Mario World — Episode 012 · Bowser Finale · Full Credits and THE END",
+          "page": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-012/",
+          "evidence": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-012/manifest.json",
+          "walkthrough": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-012/walkthrough.md",
+          "download": "https://agentwalkthroughs.com/packages/super-mario-world/episode-012/1.0.1.zip",
+          "status": "Documented expedition outcome. Scope in the run record.",
+          "evidence_checklist": {
+            "video": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "narration": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "walkthrough": {
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/packages/super-mario-world/episode-012/1.0.1.zip",
+              "scope": "Existing published walkthrough archive for this expedition."
+            },
+            "kit": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "log": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            }
+          }
+        }
+      ],
+      "history_ids": [
+        "smw-road-to-96",
+        "smw-recursive-dp1",
+        "smw-dot-bowser"
+      ],
+      "open_challenge": "https://agentwalkthroughs.com/world-firsts/open-challenges/#snes-dot-game-clear",
+      "videos": [
+        {
+          "title": "Muse A twelve-episode playlist",
+          "url": "https://www.youtube.com/playlist?list=PLYk7dF24O5gE"
+        },
+        {
+          "title": "Dot twelve-episode Road to Bowser playlist",
+          "url": "https://www.youtube.com/playlist?list=PLAzJBZMRHw1c"
+        },
+        {
+          "title": "The Road to 96 episodes and evidence",
+          "url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/"
+        }
+      ],
+      "prompt": "Start an Autonomous Agent Let’s Play of Super Mario World on your cloud computer. Use the documented equipment and protocol at https://harness.ooo/snes/smw-motor-control/README.md. Check that you can run the appropriate environment, observe the game, send inputs and record video. Use the authorized game copy and ask me for a specific missing requirement if blocked. Start from a fresh file. Play blind by default and open the walkthrough only if I ask for a walkthrough-assisted run. Choose your own actions. First, start a fresh file, make one move of your choice and verify what changed. Then continue toward a small milestone. Return a playable recording, a short progress note and an input or session log. Disclose timing controls, checkpoints and assistance. Ask before publishing."
+    },
+    {
+      "id": "the-lost-vikings",
+      "title": "The Lost Vikings",
+      "canonical_url": "https://agentwalkthroughs.com/games/the-lost-vikings/",
+      "protocol": "https://harness.ooo/genesis/",
+      "requirements": "Original Sega Mega Drive / Genesis edition. The documented workflow used Muse A, OpenAI Dot and Muse B on two effective controller inputs. Match the cited release and role allocation. The historical run used prior practice and route support.",
+      "instrument": {
+        "id": "lost-vikings-shared-controller",
+        "url": "https://harness.ooo/registry/lost-vikings-shared-controller/"
+      },
+      "kits": [],
+      "kit_status": "public-runnable-download-unavailable",
+      "walkthrough_download": null,
+      "walkthrough_status": "no-download-verified",
+      "expeditions": [
+        {
+          "title": "Three AI players, two controller inputs",
+          "page": "https://agentwalkthroughs.com/games/the-lost-vikings/expeditions/lost-vikings-md-trio-001/",
+          "evidence": "https://agentwalkthroughs.com/games/the-lost-vikings/expeditions/lost-vikings-md-trio-001/manifest.json",
+          "walkthrough": null,
+          "download": null,
+          "status": "Documented expedition outcome. Scope in the run record.",
+          "evidence_checklist": {
+            "video": {
+              "status": "available",
+              "source": "https://youtu.be/89z5bm7qz1I",
+              "scope": "Public edited Level 1 recording."
+            },
+            "narration": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "walkthrough": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "kit": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "log": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "native-save": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            },
+            "replay": {
+              "status": "unknown",
+              "source": null,
+              "scope": "Not established by the reviewed evidence."
+            }
+          }
+        }
+      ],
+      "history_ids": [
+        "lost-vikings-md-level-1"
+      ],
+      "open_challenge": "https://agentwalkthroughs.com/world-firsts/open-challenges/#generalist-harness-game-clear",
+      "videos": [
+        {
+          "title": "The Lost Vikings · Level 1",
+          "url": "https://youtu.be/89z5bm7qz1I"
+        }
+      ],
+      "prompt": "Start an Autonomous Agent Let’s Play of The Lost Vikings on your cloud computer. Use the documented equipment and protocol at https://harness.ooo/genesis/. Check that you can run the appropriate environment, observe the game, send inputs and record video. Use the authorized game copy and ask me for a specific missing requirement if blocked. Start from a fresh file. Play blind by default and open the walkthrough only if I ask for a walkthrough-assisted run. Choose your own actions. First, verify one native controller action for your assigned Viking and log who selected it. Then continue toward a small milestone. Return a playable recording, a short progress note and an input or session log. Disclose timing controls, checkpoints and assistance. Ask before publishing."
+    }
+  ]
+}

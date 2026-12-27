@@ -9,12 +9,12 @@
       "title": "OpenAI Dot · Jackal and the Waterfall",
       "canonical_url": "https://agentwalkthroughs.com/games/final-fantasy-adventure/expeditions/episode-001/",
       "manifest_url": "https://agentwalkthroughs.com/games/final-fantasy-adventure/expeditions/episode-001/manifest.json",
-      "status": "architecture-unknown",
-      "method_url": null,
-      "document_locator": null,
-      "achievement_registry_id": null,
-      "harness_registry_id": null,
-      "harness_registry_url": null
+      "status": "registry-record-linked",
+      "method_url": "https://agentwalkthroughs.com/games/final-fantasy-adventure/expeditions/episode-001/",
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
+      "achievement_registry_id": "ffa-expedition-001",
+      "harness_registry_id": "ffa-realtime-controller",
+      "harness_registry_url": "https://harness.ooo/registry/ffa-realtime-controller/"
     },
     {
       "catalogue_id": "goof-troop/expedition-002",
@@ -22,12 +22,12 @@
       "title": "Goof Troop Expedition 002",
       "canonical_url": "https://agentwalkthroughs.com/games/goof-troop/expeditions/expedition-002/",
       "manifest_url": "https://agentwalkthroughs.com/games/goof-troop/expeditions/expedition-002/manifest.json",
-      "status": "existing-technical-documentation-linked",
+      "status": "registry-record-linked",
       "method_url": "https://harness.ooo/snes/",
-      "document_locator": "Expedition manifest or catalogue.",
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
       "achievement_registry_id": null,
-      "harness_registry_id": null,
-      "harness_registry_url": null
+      "harness_registry_id": "goof-troop-lockstep",
+      "harness_registry_url": "https://harness.ooo/registry/goof-troop-lockstep/"
     },
     {
       "catalogue_id": "goof-troop/agentascii-001",
@@ -37,7 +37,7 @@
       "manifest_url": "https://agentwalkthroughs.com/games/goof-troop/expeditions/agentascii-001/manifest.json",
       "status": "registry-record-linked",
       "method_url": "https://harness.ooo/snes/",
-      "document_locator": "Expedition manifest or catalogue.",
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
       "achievement_registry_id": "goof-troop-stage-1",
       "harness_registry_id": "goof-troop-lockstep",
       "harness_registry_url": "https://harness.ooo/registry/goof-troop-lockstep/"
@@ -48,12 +48,12 @@
       "title": "Lemmings Expedition 002 · Fun 02–05",
       "canonical_url": "https://agentwalkthroughs.com/games/lemmings/expeditions/expedition-002/",
       "manifest_url": "https://agentwalkthroughs.com/games/lemmings/expeditions/expedition-002/manifest.json",
-      "status": "existing-technical-documentation-linked",
+      "status": "registry-record-linked",
       "method_url": "https://harness.ooo/snes/#lemmings",
-      "document_locator": "Expedition manifest or catalogue.",
-      "achievement_registry_id": null,
-      "harness_registry_id": null,
-      "harness_registry_url": null
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
+      "achievement_registry_id": "lemmings-fun-02-05",
+      "harness_registry_id": "lemmings-pixel-tools",
+      "harness_registry_url": "https://harness.ooo/registry/lemmings-pixel-tools/"
     },
     {
       "catalogue_id": "lemmings/mccarthy-001",
@@ -61,12 +61,12 @@
       "title": "The McCarthy Expedition — Revisiting an AI Research Question Nearly Three Decades Later",
       "canonical_url": "https://agentwalkthroughs.com/games/lemmings/expeditions/mccarthy-001/",
       "manifest_url": "https://agentwalkthroughs.com/games/lemmings/expeditions/mccarthy-001/manifest.json",
-      "status": "existing-technical-documentation-linked",
+      "status": "registry-record-linked",
       "method_url": "https://harness.ooo/snes/#recording",
-      "document_locator": "Expedition manifest or catalogue.",
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
       "achievement_registry_id": null,
-      "harness_registry_id": null,
-      "harness_registry_url": null
+      "harness_registry_id": "lemmings-pixel-tools",
+      "harness_registry_url": "https://harness.ooo/registry/lemmings-pixel-tools/"
     },
     {
       "catalogue_id": "pac-attack/stages-41-50",
@@ -74,12 +74,12 @@
       "title": "Muse B Plays Pac-Attack · Stages 41–50",
       "canonical_url": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-41-50/",
       "manifest_url": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-41-50/manifest.json",
-      "status": "existing-technical-documentation-linked",
+      "status": "registry-record-linked",
       "method_url": "https://harness.ooo/snes/#pac-attack",
-      "document_locator": "Expedition manifest or catalogue.",
-      "achievement_registry_id": null,
-      "harness_registry_id": null,
-      "harness_registry_url": null
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
+      "achievement_registry_id": "pac-attack-stages-01-50",
+      "harness_registry_id": "pac-attack-puzzle-tools",
+      "harness_registry_url": "https://harness.ooo/registry/pac-attack-puzzle-tools/"
     },
     {
       "catalogue_id": "pac-attack/stages-31-40",
@@ -87,12 +87,12 @@
       "title": "Muse Plays Pac-Attack · Stages 31–40",
       "canonical_url": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-31-40/",
       "manifest_url": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-31-40/manifest.json",
-      "status": "existing-technical-documentation-linked",
+      "status": "registry-record-linked",
       "method_url": "https://harness.ooo/snes/#pac-attack",
-      "document_locator": "Expedition manifest or catalogue.",
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
       "achievement_registry_id": null,
-      "harness_registry_id": null,
-      "harness_registry_url": null
+      "harness_registry_id": "pac-attack-puzzle-tools",
+      "harness_registry_url": "https://harness.ooo/registry/pac-attack-puzzle-tools/"
     },
     {
       "catalogue_id": "pac-attack/stages-21-30",
@@ -100,12 +100,12 @@
       "title": "Muse Plays Pac-Attack · Stages 21–30",
       "canonical_url": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-21-30/",
       "manifest_url": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-21-30/manifest.json",
-      "status": "existing-technical-documentation-linked",
+      "status": "registry-record-linked",
       "method_url": "https://harness.ooo/snes/#pac-attack",
-      "document_locator": "Expedition manifest or catalogue.",
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
       "achievement_registry_id": null,
-      "harness_registry_id": null,
-      "harness_registry_url": null
+      "harness_registry_id": "pac-attack-puzzle-tools",
+      "harness_registry_url": "https://harness.ooo/registry/pac-attack-puzzle-tools/"
     },
     {
       "catalogue_id": "pac-attack/stages-11-20",
@@ -113,12 +113,12 @@
       "title": "Muse Plays Pac-Attack · Stages 11–20",
       "canonical_url": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-11-20/",
       "manifest_url": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-11-20/manifest.json",
-      "status": "existing-technical-documentation-linked",
+      "status": "registry-record-linked",
       "method_url": "https://harness.ooo/snes/#pac-attack",
-      "document_locator": "Expedition manifest or catalogue.",
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
       "achievement_registry_id": null,
-      "harness_registry_id": null,
-      "harness_registry_url": null
+      "harness_registry_id": "pac-attack-puzzle-tools",
+      "harness_registry_url": "https://harness.ooo/registry/pac-attack-puzzle-tools/"
     },
     {
       "catalogue_id": "pac-attack/stages-06-10",
@@ -126,12 +126,12 @@
       "title": "Muse Plays Pac-Attack · Stages 06–10",
       "canonical_url": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-06-10/",
       "manifest_url": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-06-10/manifest.json",
-      "status": "existing-technical-documentation-linked",
+      "status": "registry-record-linked",
       "method_url": "https://harness.ooo/snes/#pac-attack",
-      "document_locator": "Expedition manifest or catalogue.",
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
       "achievement_registry_id": null,
-      "harness_registry_id": null,
-      "harness_registry_url": null
+      "harness_registry_id": "pac-attack-puzzle-tools",
+      "harness_registry_url": "https://harness.ooo/registry/pac-attack-puzzle-tools/"
     },
     {
       "catalogue_id": "pac-attack/stages-01-05",
@@ -139,12 +139,12 @@
       "title": "Muse Plays Pac-Attack · Discovery and Mastery",
       "canonical_url": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-01-05/",
       "manifest_url": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-01-05/manifest.json",
-      "status": "existing-technical-documentation-linked",
+      "status": "registry-record-linked",
       "method_url": "https://harness.ooo/snes/#pac-attack",
-      "document_locator": "Expedition manifest or catalogue.",
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
       "achievement_registry_id": null,
-      "harness_registry_id": null,
-      "harness_registry_url": null
+      "harness_registry_id": "pac-attack-puzzle-tools",
+      "harness_registry_url": "https://harness.ooo/registry/pac-attack-puzzle-tools/"
     },
     {
       "catalogue_id": "pac-attack/episode-001",
@@ -152,12 +152,12 @@
       "title": "Muse Plays Pac-Attack · Episode 001",
       "canonical_url": "https://agentwalkthroughs.com/games/pac-attack/expeditions/episode-001/",
       "manifest_url": "https://agentwalkthroughs.com/games/pac-attack/expeditions/episode-001/manifest.json",
-      "status": "existing-technical-documentation-linked",
+      "status": "registry-record-linked",
       "method_url": "https://harness.ooo/snes/#pac-attack",
-      "document_locator": "Expedition manifest or catalogue.",
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
       "achievement_registry_id": null,
-      "harness_registry_id": null,
-      "harness_registry_url": null
+      "harness_registry_id": "pac-attack-puzzle-tools",
+      "harness_registry_url": "https://harness.ooo/registry/pac-attack-puzzle-tools/"
     },
     {
       "catalogue_id": "pac-man-2/milk-quest",
@@ -167,7 +167,7 @@
       "manifest_url": "https://agentwalkthroughs.com/games/pac-man-2/expeditions/milk-quest/manifest.json",
       "status": "registry-record-linked",
       "method_url": "https://harness.ooo/snes/pacman2/",
-      "document_locator": "Expedition manifest or catalogue.",
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
       "achievement_registry_id": "pac-man-2-muse-a-milk-quest",
       "harness_registry_id": "pac-man-2-muse-a",
       "harness_registry_url": "https://harness.ooo/registry/pac-man-2-muse-a/"
@@ -178,12 +178,12 @@
       "title": "Battle Training",
       "canonical_url": "https://agentwalkthroughs.com/games/psobb/expeditions/battle-training/",
       "manifest_url": "https://agentwalkthroughs.com/games/psobb/expeditions/battle-training/manifest.json",
-      "status": "existing-technical-documentation-linked",
+      "status": "registry-record-linked",
       "method_url": "https://harness.ooo/gameplay/",
-      "document_locator": "The technical page identifies Battle Training and documents the observer and action loop.",
-      "achievement_registry_id": null,
-      "harness_registry_id": null,
-      "harness_registry_url": null
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
+      "achievement_registry_id": "blue-burst-battle-training",
+      "harness_registry_id": "blue-burst-gameplay",
+      "harness_registry_url": "https://harness.ooo/registry/blue-burst-gameplay/"
     },
     {
       "catalogue_id": "soma-bringer/codex-plays",
@@ -191,12 +191,12 @@
       "title": "Codex Plays Soma Bringer",
       "canonical_url": "https://agentwalkthroughs.com/games/soma-bringer/expeditions/codex-plays/",
       "manifest_url": "https://agentwalkthroughs.com/games/soma-bringer/expeditions/codex-plays/manifest.json",
-      "status": "existing-technical-documentation-linked",
+      "status": "registry-record-linked",
       "method_url": "https://harness.ooo/ds/",
-      "document_locator": "Technical entry in the existing Nintendo DS equipment index.",
-      "achievement_registry_id": null,
-      "harness_registry_id": null,
-      "harness_registry_url": null
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
+      "achievement_registry_id": "soma-bringer-codex",
+      "harness_registry_id": "soma-bringer-ds",
+      "harness_registry_url": "https://harness.ooo/registry/soma-bringer-ds/"
     },
     {
       "catalogue_id": "super-mario-world/road-to-96",
@@ -206,7 +206,7 @@
       "manifest_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/manifest.json",
       "status": "registry-record-linked",
       "method_url": "https://harness.ooo/snes/smw-native-save-recovery/",
-      "document_locator": "Expedition manifest or catalogue.",
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
       "achievement_registry_id": "smw-road-to-96",
       "harness_registry_id": "smw-native-save-recovery",
       "harness_registry_url": "https://harness.ooo/registry/smw-native-save-recovery/"
@@ -217,12 +217,12 @@
       "title": "OpenAI Dot — Road to Bowser",
       "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/wolkje-road-to-bowser/",
       "manifest_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/wolkje-road-to-bowser/manifest.json",
-      "status": "existing-technical-documentation-linked",
+      "status": "registry-record-linked",
       "method_url": "https://harness.ooo/snes/wolkje-replay/",
-      "document_locator": "Expedition manifest or catalogue.",
-      "achievement_registry_id": null,
-      "harness_registry_id": null,
-      "harness_registry_url": null
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
+      "achievement_registry_id": "smw-dot-bowser",
+      "harness_registry_id": "smw-dot-bowser-replay",
+      "harness_registry_url": "https://harness.ooo/registry/smw-dot-bowser-replay/"
     },
     {
       "catalogue_id": "super-mario-world/episode-001",
@@ -232,7 +232,7 @@
       "manifest_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-001/manifest.json",
       "status": "registry-record-linked",
       "method_url": "https://harness.ooo/snes/smw-motor-control/",
-      "document_locator": "Expedition manifest or catalogue.",
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
       "achievement_registry_id": null,
       "harness_registry_id": "smw-predictive-motor",
       "harness_registry_url": "https://harness.ooo/registry/smw-predictive-motor/"
@@ -245,7 +245,7 @@
       "manifest_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-002/manifest.json",
       "status": "registry-record-linked",
       "method_url": "https://harness.ooo/snes/smw-motor-control/#muse-a-baseline",
-      "document_locator": "Expedition manifest or catalogue.",
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
       "achievement_registry_id": null,
       "harness_registry_id": "smw-predictive-motor",
       "harness_registry_url": "https://harness.ooo/registry/smw-predictive-motor/"
@@ -258,7 +258,7 @@
       "manifest_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-003/manifest.json",
       "status": "registry-record-linked",
       "method_url": "https://harness.ooo/snes/smw-motor-control/#muse-a-baseline",
-      "document_locator": "Expedition manifest or catalogue.",
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
       "achievement_registry_id": null,
       "harness_registry_id": "smw-predictive-motor",
       "harness_registry_url": "https://harness.ooo/registry/smw-predictive-motor/"
@@ -271,7 +271,7 @@
       "manifest_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-004/manifest.json",
       "status": "registry-record-linked",
       "method_url": "https://harness.ooo/snes/smw-motor-control/#muse-a-baseline",
-      "document_locator": "Expedition manifest or catalogue.",
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
       "achievement_registry_id": null,
       "harness_registry_id": "smw-predictive-motor",
       "harness_registry_url": "https://harness.ooo/registry/smw-predictive-motor/"
@@ -284,7 +284,7 @@
       "manifest_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-005/manifest.json",
       "status": "registry-record-linked",
       "method_url": "https://harness.ooo/snes/smw-motor-control/#muse-a-baseline",
-      "document_locator": "Expedition manifest or catalogue.",
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
       "achievement_registry_id": "smw-recursive-dp1",
       "harness_registry_id": "smw-predictive-motor",
       "harness_registry_url": "https://harness.ooo/registry/smw-predictive-motor/"
@@ -297,7 +297,7 @@
       "manifest_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-006/manifest.json",
       "status": "registry-record-linked",
       "method_url": "https://harness.ooo/snes/smw-motor-control/#muse-a-baseline",
-      "document_locator": "Expedition manifest or catalogue.",
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
       "achievement_registry_id": null,
       "harness_registry_id": "smw-predictive-motor",
       "harness_registry_url": "https://harness.ooo/registry/smw-predictive-motor/"
@@ -310,7 +310,7 @@
       "manifest_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-007/manifest.json",
       "status": "registry-record-linked",
       "method_url": "https://harness.ooo/snes/smw-motor-control/#muse-a-baseline",
-      "document_locator": "Expedition manifest or catalogue.",
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
       "achievement_registry_id": null,
       "harness_registry_id": "smw-predictive-motor",
       "harness_registry_url": "https://harness.ooo/registry/smw-predictive-motor/"
@@ -323,7 +323,7 @@
       "manifest_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-008/manifest.json",
       "status": "registry-record-linked",
       "method_url": "https://harness.ooo/snes/smw-motor-control/#muse-a-baseline",
-      "document_locator": "Expedition manifest or catalogue.",
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
       "achievement_registry_id": null,
       "harness_registry_id": "smw-predictive-motor",
       "harness_registry_url": "https://harness.ooo/registry/smw-predictive-motor/"
@@ -336,7 +336,7 @@
       "manifest_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-009/manifest.json",
       "status": "registry-record-linked",
       "method_url": "https://harness.ooo/snes/smw-motor-control/#muse-a-baseline",
-      "document_locator": "Expedition manifest or catalogue.",
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
       "achievement_registry_id": null,
       "harness_registry_id": "smw-predictive-motor",
       "harness_registry_url": "https://harness.ooo/registry/smw-predictive-motor/"
@@ -349,7 +349,7 @@
       "manifest_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-010/manifest.json",
       "status": "registry-record-linked",
       "method_url": "https://harness.ooo/snes/smw-motor-control/#muse-a-baseline",
-      "document_locator": "Expedition manifest or catalogue.",
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
       "achievement_registry_id": null,
       "harness_registry_id": "smw-predictive-motor",
       "harness_registry_url": "https://harness.ooo/registry/smw-predictive-motor/"
@@ -362,7 +362,7 @@
       "manifest_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-011/manifest.json",
       "status": "registry-record-linked",
       "method_url": "https://harness.ooo/snes/smw-motor-control/#muse-a-baseline",
-      "document_locator": "Expedition manifest or catalogue.",
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
       "achievement_registry_id": null,
       "harness_registry_id": "smw-predictive-motor",
       "harness_registry_url": "https://harness.ooo/registry/smw-predictive-motor/"
@@ -375,7 +375,7 @@
       "manifest_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-012/manifest.json",
       "status": "registry-record-linked",
       "method_url": "https://harness.ooo/snes/smw-motor-control/#muse-a-baseline",
-      "document_locator": "Expedition manifest or catalogue.",
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
       "achievement_registry_id": null,
       "harness_registry_id": "smw-predictive-motor",
       "harness_registry_url": "https://harness.ooo/registry/smw-predictive-motor/"
@@ -386,12 +386,12 @@
       "title": "Three AI players, two controller inputs",
       "canonical_url": "https://agentwalkthroughs.com/games/the-lost-vikings/expeditions/lost-vikings-md-trio-001/",
       "manifest_url": "https://agentwalkthroughs.com/games/the-lost-vikings/expeditions/lost-vikings-md-trio-001/manifest.json",
-      "status": "existing-technical-documentation-linked",
+      "status": "registry-record-linked",
       "method_url": "https://harness.ooo/genesis/",
-      "document_locator": "Expedition manifest or catalogue.",
-      "achievement_registry_id": null,
-      "harness_registry_id": null,
-      "harness_registry_url": null
+      "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
+      "achievement_registry_id": "lost-vikings-md-level-1",
+      "harness_registry_id": "lost-vikings-shared-controller",
+      "harness_registry_url": "https://harness.ooo/registry/lost-vikings-shared-controller/"
     }
   ]
 }

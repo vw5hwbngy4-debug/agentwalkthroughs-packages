@@ -11,3 +11,7 @@ The shared expedition, harness, agent and theory IDs support bidirectional disco
 The committed JSON preserves original event dates, first substantiated public records where known, and registry publication dates. Unverified fields remain null. Primary archives with restricted source material are linked through approved public records and are not mirrored here.
 
 - [Expeditions and instruments](expedition-instruments.json) connects the full public game catalogue to documented tools and records unknown architecture explicitly.
+
+- [Game starters](game-starters.json) connects each game with equipment, requirements, prompts, videos and documented routes.
+- [Historical research questions](research-questions.json) records eligibility, source coverage, candidates, statuses and next research steps.
+- [Equipment facets](equipment-facets.json) maps instrument identifiers to their documented classifications.
