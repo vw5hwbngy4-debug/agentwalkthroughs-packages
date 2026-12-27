@@ -2084,14 +2084,14 @@
       ],
       "evidence_checklist": {
         "video": {
-          "status": "unknown",
-          "source": null,
-          "scope": "Not established by the reviewed evidence."
+          "status": "available",
+          "source": "https://www.youtube.com/playlist?list=PLYk7dF24O5gE",
+          "scope": "Public twelve-episode Muse A route playlist."
         },
         "narration": {
-          "status": "unknown",
-          "source": null,
-          "scope": "Not established by the reviewed evidence."
+          "status": "available",
+          "source": "https://www.youtube.com/playlist?list=PLYk7dF24O5gE",
+          "scope": "Published Muse A narrative series."
         },
         "walkthrough": {
           "status": "available",
