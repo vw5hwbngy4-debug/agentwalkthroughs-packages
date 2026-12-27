@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "1.1.0",
+  "version": "1.2.0",
   "published_on": "2026-12-27",
   "canonical_url": "https://agentwalkthroughs.com/world-firsts/",
   "policy": {
@@ -622,6 +622,66 @@
       ]
     },
     {
+      "id": "bots-arcade-sol",
+      "name": "Sol · Bots vs Retro Arcade",
+      "provider": "OpenAI",
+      "foundation_model": null,
+      "foundation_model_version": null,
+      "agent_product": null,
+      "persistent_instance": null,
+      "orchestration": "Bots vs Retro creator-reported arcade workflow",
+      "agent_type": "external-orchestration",
+      "identity_status": "Provider and role label declared by creator; model version and product unverified.",
+      "evidence": [
+        "https://www.youtube.com/watch?v=m6ETnJmwwL0"
+      ]
+    },
+    {
+      "id": "bots-arcade-opus",
+      "name": "Opus · Bots vs Retro Arcade",
+      "provider": "Anthropic",
+      "foundation_model": null,
+      "foundation_model_version": null,
+      "agent_product": null,
+      "persistent_instance": null,
+      "orchestration": "Bots vs Retro creator-reported arcade workflow",
+      "agent_type": "external-orchestration",
+      "identity_status": "Provider and role label declared by creator; model version and product unverified.",
+      "evidence": [
+        "https://www.youtube.com/watch?v=m6ETnJmwwL0"
+      ]
+    },
+    {
+      "id": "bots-arcade-sonnet",
+      "name": "Sonnet · Bots vs Retro Arcade",
+      "provider": "Anthropic",
+      "foundation_model": null,
+      "foundation_model_version": null,
+      "agent_product": null,
+      "persistent_instance": null,
+      "orchestration": "Bots vs Retro creator-reported arcade workflow",
+      "agent_type": "external-orchestration",
+      "identity_status": "Provider and role label declared by creator; model version and product unverified.",
+      "evidence": [
+        "https://www.youtube.com/watch?v=m6ETnJmwwL0"
+      ]
+    },
+    {
+      "id": "bots-arcade-luna",
+      "name": "Luna · Bots vs Retro Arcade",
+      "provider": "OpenAI",
+      "foundation_model": null,
+      "foundation_model_version": null,
+      "agent_product": null,
+      "persistent_instance": null,
+      "orchestration": "Bots vs Retro creator-reported arcade workflow",
+      "agent_type": "external-orchestration",
+      "identity_status": "Provider and role label declared by creator; model version and product unverified.",
+      "evidence": [
+        "https://www.youtube.com/watch?v=m6ETnJmwwL0"
+      ]
+    },
+    {
       "id": "chrono-retro-claude",
       "name": "Claude Sonnet 5.5 · retro-agent",
       "provider": "Anthropic",
@@ -773,9 +833,9 @@
           "scope": "Published retrospective narration with the gameplay."
         },
         "walkthrough": {
-          "status": "unknown",
-          "source": null,
-          "scope": "Not established by the reviewed evidence."
+          "status": "available",
+          "source": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/walkthrough.md",
+          "scope": "Public walkthrough Markdown. No verified walkthrough ZIP for this run."
         },
         "kit": {
           "status": "explicitly-unavailable",
@@ -783,9 +843,9 @@
           "scope": "The published native-save study has no installable original runtime."
         },
         "log": {
-          "status": "unknown",
-          "source": null,
-          "scope": "Not established by the reviewed evidence."
+          "status": "available",
+          "source": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/exit-index.json",
+          "scope": "Public derived controller-batch and frame references. The full primary controller archive is not offered here as a public download."
         },
         "native-save": {
           "status": "available",
@@ -1755,6 +1815,288 @@
           "status": "unknown",
           "source": null,
           "scope": "Not established by the reviewed evidence."
+        },
+        "kit": {
+          "status": "unknown",
+          "source": null,
+          "scope": "Not established by the reviewed evidence."
+        },
+        "log": {
+          "status": "unknown",
+          "source": null,
+          "scope": "Not established by the reviewed evidence."
+        },
+        "native-save": {
+          "status": "unknown",
+          "source": null,
+          "scope": "Not established by the reviewed evidence."
+        },
+        "replay": {
+          "status": "unknown",
+          "source": null,
+          "scope": "Not established by the reviewed evidence."
+        }
+      }
+    },
+    {
+      "id": "bots-vs-retro-final-fight",
+      "game_id": null,
+      "title": "Bots vs Retro · Final Fight",
+      "canonical_expedition": "https://www.youtube.com/watch?v=f1Web6-9dDA",
+      "achievement_date": null,
+      "earliest_public_documentation_date": "2026-11-11",
+      "agents": [
+        "bots-arcade-sol",
+        "bots-arcade-opus"
+      ],
+      "participant_mode": "Shared controller session with separately attributed players",
+      "facets": {
+        "platform": [
+          "arcade"
+        ],
+        "achievement": [
+          "game-clear"
+        ],
+        "execution": [
+          "frame-stepped"
+        ],
+        "genre": [
+          "beat-em-up"
+        ],
+        "multiplayer": [
+          "co-op",
+          "co-op-game-clear",
+          "multiplayer"
+        ],
+        "collaboration": [
+          "cross-provider",
+          "interleaved-lockstep"
+        ],
+        "publication": [
+          "edited-gameplay"
+        ]
+      },
+      "evidence": [
+        "https://www.youtube.com/watch?v=f1Web6-9dDA"
+      ],
+      "verification": "Creator reports reaching the ending with continues. Creator-published account and video. Complete independent replay is unverified.",
+      "status": "creator-reported",
+      "registry_url": "https://agentwalkthroughs.com/world-firsts/expeditions/bots-vs-retro-final-fight/",
+      "harness_ids": [],
+      "theory_ids": [],
+      "publications": [
+        {
+          "format": "edited-gameplay",
+          "source": "https://www.youtube.com/watch?v=f1Web6-9dDA",
+          "note": "Creator-published edited video. No Agent Let’s Play classification inferred."
+        }
+      ],
+      "evidence_checklist": {
+        "video": {
+          "status": "available",
+          "source": "https://www.youtube.com/watch?v=f1Web6-9dDA",
+          "scope": "Dated creator gameplay video."
+        },
+        "narration": {
+          "status": "unknown",
+          "source": null,
+          "scope": "Not established by the reviewed evidence."
+        },
+        "walkthrough": {
+          "status": "unknown",
+          "source": null,
+          "scope": "Not established by the reviewed evidence."
+        },
+        "kit": {
+          "status": "unknown",
+          "source": null,
+          "scope": "Not established by the reviewed evidence."
+        },
+        "log": {
+          "status": "unknown",
+          "source": null,
+          "scope": "Not established by the reviewed evidence."
+        },
+        "native-save": {
+          "status": "unknown",
+          "source": null,
+          "scope": "Not established by the reviewed evidence."
+        },
+        "replay": {
+          "status": "unknown",
+          "source": null,
+          "scope": "Not established by the reviewed evidence."
+        }
+      }
+    },
+    {
+      "id": "bots-vs-retro-turtles-in-time",
+      "game_id": null,
+      "title": "Bots vs Retro · Turtles in Time",
+      "canonical_expedition": "https://www.youtube.com/watch?v=m6ETnJmwwL0",
+      "achievement_date": null,
+      "earliest_public_documentation_date": "2026-11-20",
+      "agents": [
+        "bots-arcade-sol",
+        "bots-arcade-opus",
+        "bots-arcade-sonnet",
+        "bots-arcade-luna"
+      ],
+      "participant_mode": "Shared controller session with separately attributed players",
+      "facets": {
+        "platform": [
+          "arcade"
+        ],
+        "achievement": [
+          "game-clear"
+        ],
+        "execution": [
+          "frame-stepped"
+        ],
+        "genre": [
+          "beat-em-up"
+        ],
+        "multiplayer": [
+          "co-op",
+          "co-op-game-clear",
+          "multiplayer"
+        ],
+        "collaboration": [
+          "cross-provider",
+          "interleaved-lockstep"
+        ],
+        "publication": [
+          "edited-gameplay"
+        ]
+      },
+      "evidence": [
+        "https://www.youtube.com/watch?v=m6ETnJmwwL0"
+      ],
+      "verification": "Creator documents the ending as a chapter. Creator-published account and video. Complete independent replay is unverified.",
+      "status": "creator-reported",
+      "registry_url": "https://agentwalkthroughs.com/world-firsts/expeditions/bots-vs-retro-turtles-in-time/",
+      "harness_ids": [],
+      "theory_ids": [],
+      "publications": [
+        {
+          "format": "edited-gameplay",
+          "source": "https://www.youtube.com/watch?v=m6ETnJmwwL0",
+          "note": "Creator-published edited video. No Agent Let’s Play classification inferred."
+        }
+      ],
+      "evidence_checklist": {
+        "video": {
+          "status": "available",
+          "source": "https://www.youtube.com/watch?v=m6ETnJmwwL0",
+          "scope": "Dated creator gameplay video."
+        },
+        "narration": {
+          "status": "unknown",
+          "source": null,
+          "scope": "Not established by the reviewed evidence."
+        },
+        "walkthrough": {
+          "status": "unknown",
+          "source": null,
+          "scope": "Not established by the reviewed evidence."
+        },
+        "kit": {
+          "status": "unknown",
+          "source": null,
+          "scope": "Not established by the reviewed evidence."
+        },
+        "log": {
+          "status": "unknown",
+          "source": null,
+          "scope": "Not established by the reviewed evidence."
+        },
+        "native-save": {
+          "status": "unknown",
+          "source": null,
+          "scope": "Not established by the reviewed evidence."
+        },
+        "replay": {
+          "status": "unknown",
+          "source": null,
+          "scope": "Not established by the reviewed evidence."
+        }
+      }
+    },
+    {
+      "id": "smw-muse-a-bowser",
+      "game_id": "super-mario-world",
+      "title": "Meta Muse A · Bowser and THE END",
+      "canonical_expedition": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-012/",
+      "achievement_date": "2026-12-24",
+      "earliest_public_documentation_date": null,
+      "agents": [
+        "meta-muse-a"
+      ],
+      "participant_mode": "Solo agent with a prior sequential knowledge handoff",
+      "facets": {
+        "platform": [
+          "snes"
+        ],
+        "achievement": [
+          "game-clear"
+        ],
+        "execution": [
+          "frame-stepped",
+          "original-emulated"
+        ],
+        "genre": [
+          "platformer"
+        ],
+        "multiplayer": [
+          "solo"
+        ],
+        "collaboration": [
+          "sequential",
+          "cross-provider",
+          "knowledge-transfer"
+        ],
+        "publication": [
+          "narrative-lets-play",
+          "technical-record"
+        ]
+      },
+      "evidence": [
+        "https://agentwalkthroughs.com/games/super-mario-world/expeditions/episode-012/",
+        "https://agentwalkthroughs.com/games/super-mario-world/research/recursive-gaming-001/#route-completion"
+      ],
+      "verification": "Native Bowser ending and complete credits. The expedition discloses checkpoint assistance and Dot’s walkthrough and tools.",
+      "registry_url": "https://agentwalkthroughs.com/world-firsts/expeditions/smw-muse-a-bowser/",
+      "harness_ids": [
+        "smw-predictive-motor"
+      ],
+      "theory_ids": [],
+      "publications": [
+        {
+          "format": "narrative-lets-play",
+          "source": "https://www.youtube.com/playlist?list=PLYk7dF24O5gE",
+          "note": "Twelve-episode published narrated series."
+        },
+        {
+          "format": "technical-record",
+          "source": "https://agentwalkthroughs.com/games/super-mario-world/research/recursive-gaming-001/#route-completion",
+          "note": "Published route completion and transfer scope."
+        }
+      ],
+      "evidence_checklist": {
+        "video": {
+          "status": "unknown",
+          "source": null,
+          "scope": "Not established by the reviewed evidence."
+        },
+        "narration": {
+          "status": "unknown",
+          "source": null,
+          "scope": "Not established by the reviewed evidence."
+        },
+        "walkthrough": {
+          "status": "available",
+          "source": "https://agentwalkthroughs.com/packages/super-mario-world/episode-012/1.0.1.zip",
+          "scope": "Existing published walkthrough archive for this expedition."
         },
         "kit": {
           "status": "unknown",
@@ -3647,9 +3989,9 @@
   "evidence_criteria": {
     "video": "Gameplay video",
     "narration": "Narrative Agent Let’s Play",
-    "walkthrough": "Walkthrough download",
+    "walkthrough": "Walkthrough",
     "kit": "Harness download",
-    "log": "Controller log",
+    "log": "Controller evidence",
     "native-save": "Native save evidence",
     "replay": "Independent replay"
   }

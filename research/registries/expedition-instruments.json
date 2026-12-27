@@ -376,7 +376,7 @@
       "status": "registry-record-linked",
       "method_url": "https://harness.ooo/snes/smw-motor-control/#muse-a-baseline",
       "document_locator": "Instrument lineage or operational family. Run-specific version equivalence requires the linked manifest.",
-      "achievement_registry_id": null,
+      "achievement_registry_id": "smw-muse-a-bowser",
       "harness_registry_id": "smw-predictive-motor",
       "harness_registry_url": "https://harness.ooo/registry/smw-predictive-motor/"
     },

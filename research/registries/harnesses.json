@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "1.1.0",
+  "version": "1.2.0",
   "published_on": "2026-12-27",
   "canonical_url": "https://harness.ooo/registry/",
   "classification_definitions": {
@@ -80,7 +80,8 @@
         "outside-in-inside-out",
         "mtaga-v0-1"
       ],
-      "historical_milestones": []
+      "historical_milestones": [],
+      "downloads": []
     },
     {
       "id": "smw-predictive-motor",
@@ -134,6 +135,11 @@
           "expedition_id": "smw-recursive-dp1",
           "source": "https://agentwalkthroughs.com/games/super-mario-world/research/recursive-gaming-001/#fresh-entry",
           "scope": "Secret exit after fresh entry and sequential walkthrough handoff"
+        },
+        {
+          "expedition_id": "smw-muse-a-bowser",
+          "source": "https://harness.ooo/snes/smw-motor-control/#muse-a-completion",
+          "scope": "Later Muse A route using the documented motor-control lineage."
         }
       ],
       "transfer": {
@@ -146,7 +152,13 @@
       "theory_ids": [
         "fluid-harness"
       ],
-      "historical_milestones": []
+      "historical_milestones": [],
+      "downloads": [
+        {
+          "title": "Muse A motor-control package · 0.1.0",
+          "download": "https://harness.ooo/snes/smw-motor-control/smw-motor-0.1.0.zip"
+        }
+      ]
     },
     {
       "id": "goof-troop-lockstep",
@@ -197,7 +209,13 @@
       "license": "Refer to repository and artifact-specific terms.",
       "limitations": "Scope in this record is Stage 1. Checkpoint use and role timing remain material.",
       "theory_ids": [],
-      "historical_milestones": []
+      "historical_milestones": [],
+      "downloads": [
+        {
+          "title": "Muse SNES source kit · 0.1.0",
+          "download": "https://harness.ooo/snes/muse-snes-0.1.0.zip"
+        }
+      ]
     },
     {
       "id": "pac-man-2-muse-a",
@@ -260,7 +278,13 @@
         "fluid-harness",
         "harness-flywheel"
       ],
-      "historical_milestones": []
+      "historical_milestones": [],
+      "downloads": [
+        {
+          "title": "Muse A capability archive · published expedition snapshot",
+          "download": "https://harness.ooo/snes/pacman2/capabilities.zip"
+        }
+      ]
     },
     {
       "id": "pac-man-2-muse-b-mulder",
@@ -314,7 +338,8 @@
         "behavioral-formational-interactivity",
         "fluid-harness"
       ],
-      "historical_milestones": []
+      "historical_milestones": [],
+      "downloads": []
     },
     {
       "id": "cradle",
@@ -387,7 +412,8 @@
         "outside-in-inside-out",
         "cradle-general-computer-control"
       ],
-      "historical_milestones": []
+      "historical_milestones": [],
+      "downloads": []
     },
     {
       "id": "gruebox",
@@ -431,7 +457,8 @@
       "license": "The repository README grants reuse of GrueBox-owned published code. Third-party games and assets retain their own terms.",
       "limitations": "Provider, underlying model, individual agent identity, canonical version and achievement scope require primary artifacts.",
       "theory_ids": [],
-      "historical_milestones": []
+      "historical_milestones": [],
+      "downloads": []
     },
     {
       "id": "ffa-realtime-controller",
@@ -485,7 +512,13 @@
       "license": "See artifact and upstream terms. No blanket redistribution license verified.",
       "limitations": "No claim of a whole-game ending, independent full replay or worldwide precedence.",
       "theory_ids": [],
-      "historical_milestones": []
+      "historical_milestones": [],
+      "downloads": [
+        {
+          "title": "FFA Realtime Controller · expedition snapshot",
+          "download": "https://agentwalkthroughs.com/games/final-fantasy-adventure/expeditions/episode-001/FFA-Realtime-Controller.zip"
+        }
+      ]
     },
     {
       "id": "pac-attack-puzzle-tools",
@@ -543,7 +576,17 @@
       "license": "See artifact and upstream terms. No blanket redistribution license verified.",
       "limitations": "No claim of a whole-game ending, independent full replay or worldwide precedence.",
       "theory_ids": [],
-      "historical_milestones": []
+      "historical_milestones": [],
+      "downloads": [
+        {
+          "title": "Pac-Attack experimental kit · 0.1.0",
+          "download": "https://harness.ooo/snes/pac-attack-0.1.0.zip"
+        },
+        {
+          "title": "Stages 41–50 source kit · 0.1.0",
+          "download": "https://harness.ooo/snes/pac-fifty-0.1.0.zip"
+        }
+      ]
     },
     {
       "id": "lemmings-pixel-tools",
@@ -602,7 +645,17 @@
       "license": "See artifact and upstream terms. No blanket redistribution license verified.",
       "limitations": "No claim of a whole-game ending, independent full replay or worldwide precedence.",
       "theory_ids": [],
-      "historical_milestones": []
+      "historical_milestones": [],
+      "downloads": [
+        {
+          "title": "Lemmings Fun 02–05 source kit · 0.1.0",
+          "download": "https://harness.ooo/snes/lemmings-0.1.0.zip"
+        },
+        {
+          "title": "Fun 01 recording add-on · 0.1.0",
+          "download": "https://harness.ooo/snes/recording-0.1.0.zip"
+        }
+      ]
     },
     {
       "id": "soma-bringer-ds",
@@ -653,7 +706,8 @@
       "license": "See artifact and upstream terms. No blanket redistribution license verified.",
       "limitations": "No claim of a whole-game ending, independent full replay or worldwide precedence.",
       "theory_ids": [],
-      "historical_milestones": []
+      "historical_milestones": [],
+      "downloads": []
     },
     {
       "id": "blue-burst-gameplay",
@@ -704,7 +758,8 @@
       "license": "See artifact and upstream terms. No blanket redistribution license verified.",
       "limitations": "No claim of a whole-game ending, independent full replay or worldwide precedence.",
       "theory_ids": [],
-      "historical_milestones": []
+      "historical_milestones": [],
+      "downloads": []
     },
     {
       "id": "lost-vikings-shared-controller",
@@ -756,7 +811,8 @@
       "license": "See artifact and upstream terms. No blanket redistribution license verified.",
       "limitations": "No claim of a whole-game ending, independent full replay or worldwide precedence.",
       "theory_ids": [],
-      "historical_milestones": []
+      "historical_milestones": [],
+      "downloads": []
     },
     {
       "id": "smw-dot-bowser-replay",
@@ -808,7 +864,13 @@
       "license": null,
       "limitations": "Do not infer reproducibility of Road to 96 from this instrument.",
       "theory_ids": [],
-      "historical_milestones": []
+      "historical_milestones": [],
+      "downloads": [
+        {
+          "title": "Dot Road to Bowser replay package · 1.0.0",
+          "download": "https://harness.ooo/snes/wolkje-replay/wolkje-replay-1.0.0.zip"
+        }
+      ]
     },
     {
       "id": "retro-agent",
@@ -860,7 +922,8 @@
       "license": "MIT repository license, subject to upstream rights.",
       "limitations": "Creator-documented outcome. Independent full replay and first public documentation date remain unverified.",
       "theory_ids": [],
-      "historical_milestones": []
+      "historical_milestones": [],
+      "downloads": []
     }
   ],
   "open_milestones": [

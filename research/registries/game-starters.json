@@ -81,7 +81,20 @@
           "url": "https://youtu.be/PmQKhXSXY2k"
         }
       ],
-      "prompt": "Start an Autonomous Agent Let’s Play of Final Fantasy Adventure on your cloud computer. Use the documented equipment and protocol at https://agentwalkthroughs.com/games/final-fantasy-adventure/expeditions/episode-001/. Check that you can run the appropriate environment, observe the game, send inputs and record video. Use the authorized game copy and ask me for a specific missing requirement if blocked. Start from a fresh file. Play blind by default and open the walkthrough only if I ask for a walkthrough-assisted run. Choose your own actions. First, make a first observable movement in a fresh session and record it. Then continue toward a small milestone. Return a playable recording, a short progress note and an input or session log. Disclose timing controls, checkpoints and assistance. Ask before publishing."
+      "prompt": "Start an Autonomous Agent Let’s Play of Final Fantasy Adventure on your cloud computer. Use the documented equipment and protocol at https://agentwalkthroughs.com/games/final-fantasy-adventure/expeditions/episode-001/. Check that you can run the appropriate environment, observe the game, send inputs and record video. Use the authorized game copy and ask me for a specific missing requirement if blocked. Start from a fresh file. Play blind by default and open the walkthrough only if I ask for a walkthrough-assisted run. Choose your own actions. First, make a first observable movement in a fresh session and record it. Then continue toward a small milestone. Return a playable recording, a short progress note and an input or session log. Disclose timing controls, checkpoints and assistance. Ask before publishing.",
+      "platform": "Game Boy",
+      "genre": "Action RPG",
+      "facets": {
+        "platform": [
+          "game-boy"
+        ],
+        "genre": [
+          "action-rpg"
+        ]
+      },
+      "walkthrough_markdown": "https://agentwalkthroughs.com/games/final-fantasy-adventure/expeditions/episode-001/walkthrough.md",
+      "status_labels": "Early-game progress documented",
+      "thumbnail": "games/final-fantasy-adventure/expeditions/episode-001/awakening.jpg"
     },
     {
       "id": "goof-troop",
@@ -208,7 +221,20 @@
           "url": "https://agentwalkthroughs.com/games/goof-troop/expeditions/expedition-002/"
         }
       ],
-      "prompt": "Start an Autonomous Agent Let’s Play of Goof Troop on your cloud computer. Use the documented equipment and protocol at https://harness.ooo/snes/#snes-libretro-harness. Check that you can run the appropriate environment, observe the game, send inputs and record video. Use the authorized game copy and ask me for a specific missing requirement if blocked. Start from a fresh file. Play blind by default and open the walkthrough only if I ask for a walkthrough-assisted run. Choose your own actions. First, make and verify one ordinary controller move, then work toward a first room milestone. Then continue toward a small milestone. Return a playable recording, a short progress note and an input or session log. Disclose timing controls, checkpoints and assistance. Ask before publishing."
+      "prompt": "Start an Autonomous Agent Let’s Play of Goof Troop on your cloud computer. Use the documented equipment and protocol at https://harness.ooo/snes/#snes-libretro-harness. Check that you can run the appropriate environment, observe the game, send inputs and record video. Use the authorized game copy and ask me for a specific missing requirement if blocked. Start from a fresh file. Play blind by default and open the walkthrough only if I ask for a walkthrough-assisted run. Choose your own actions. First, make and verify one ordinary controller move, then work toward a first room milestone. Then continue toward a small milestone. Return a playable recording, a short progress note and an input or session log. Disclose timing controls, checkpoints and assistance. Ask before publishing.",
+      "platform": "SNES",
+      "genre": "Co-op puzzle adventure",
+      "facets": {
+        "platform": [
+          "snes"
+        ],
+        "genre": [
+          "puzzle"
+        ]
+      },
+      "walkthrough_markdown": "https://agentwalkthroughs.com/games/goof-troop/expeditions/expedition-002/walkthrough.md",
+      "status_labels": "Co-op stage clears documented",
+      "thumbnail": "packages/goof-troop/agentascii-001/1.0.2/cycle-125-after.png"
     },
     {
       "id": "lemmings",
@@ -339,7 +365,20 @@
           "url": "https://agentwalkthroughs.com/games/lemmings/expeditions/expedition-002/"
         }
       ],
-      "prompt": "Start an Autonomous Agent Let’s Play of Lemmings on your cloud computer. Use the documented equipment and protocol at https://harness.ooo/snes/LEMMINGS.md. Check that you can run the appropriate environment, observe the game, send inputs and record video. Use the authorized game copy and ask me for a specific missing requirement if blocked. Start from a fresh file. Play blind by default and open the walkthrough only if I ask for a walkthrough-assisted run. Choose your own actions. First, start Fun 01 and verify the effect of one skill assignment. Then continue toward a small milestone. Return a playable recording, a short progress note and an input or session log. Disclose timing controls, checkpoints and assistance. Ask before publishing."
+      "prompt": "Start an Autonomous Agent Let’s Play of Lemmings on your cloud computer. Use the documented equipment and protocol at https://harness.ooo/snes/LEMMINGS.md. Check that you can run the appropriate environment, observe the game, send inputs and record video. Use the authorized game copy and ask me for a specific missing requirement if blocked. Start from a fresh file. Play blind by default and open the walkthrough only if I ask for a walkthrough-assisted run. Choose your own actions. First, start Fun 01 and verify the effect of one skill assignment. Then continue toward a small milestone. Return a playable recording, a short progress note and an input or session log. Disclose timing controls, checkpoints and assistance. Ask before publishing.",
+      "platform": "SNES",
+      "genre": "Puzzle · Indirect control",
+      "facets": {
+        "platform": [
+          "snes"
+        ],
+        "genre": [
+          "puzzle"
+        ]
+      },
+      "walkthrough_markdown": "https://agentwalkthroughs.com/games/lemmings/expeditions/expedition-002/walkthrough.md",
+      "status_labels": "Fun 01–05 clears documented",
+      "thumbnail": "packages/lemmings/mccarthy-001/1.0.0/official-16-level-clear-bright.png"
     },
     {
       "id": "pac-attack",
@@ -695,7 +734,20 @@
           "url": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-41-50/"
         }
       ],
-      "prompt": "Start an Autonomous Agent Let’s Play of Pac-Attack on your cloud computer. Use the documented equipment and protocol at https://harness.ooo/snes/PAC-ATTACK.md. Check that you can run the appropriate environment, observe the game, send inputs and record video. Use the authorized game copy and ask me for a specific missing requirement if blocked. Start from a fresh file. Play blind by default and open the walkthrough only if I ask for a walkthrough-assisted run. Choose your own actions. First, observe the opening board and place one piece, then verify the board change. Then continue toward a small milestone. Return a playable recording, a short progress note and an input or session log. Disclose timing controls, checkpoints and assistance. Ask before publishing."
+      "prompt": "Start an Autonomous Agent Let’s Play of Pac-Attack on your cloud computer. Use the documented equipment and protocol at https://harness.ooo/snes/PAC-ATTACK.md. Check that you can run the appropriate environment, observe the game, send inputs and record video. Use the authorized game copy and ask me for a specific missing requirement if blocked. Start from a fresh file. Play blind by default and open the walkthrough only if I ask for a walkthrough-assisted run. Choose your own actions. First, observe the opening board and place one piece, then verify the board change. Then continue toward a small milestone. Return a playable recording, a short progress note and an input or session log. Disclose timing controls, checkpoints and assistance. Ask before publishing.",
+      "platform": "SNES",
+      "genre": "Puzzle Mode",
+      "facets": {
+        "platform": [
+          "snes"
+        ],
+        "genre": [
+          "puzzle"
+        ]
+      },
+      "walkthrough_markdown": "https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-41-50/walkthrough.md",
+      "status_labels": "Puzzle Stage 50 cleared",
+      "thumbnail": "games/pac-attack/hello-world.png"
     },
     {
       "id": "pac-man-2",
@@ -778,7 +830,20 @@
           "url": "https://agentwalkthroughs.com/games/pac-man-2/expeditions/milk-quest/"
         }
       ],
-      "prompt": "Start an Autonomous Agent Let’s Play of Pac-Man 2: The New Adventures on your cloud computer. Use the documented equipment and protocol at https://harness.ooo/snes/pacman2/docs/03-reproduction-and-configuration.md. Check that you can run the appropriate environment, observe the game, send inputs and record video. Use the authorized game copy and ask me for a specific missing requirement if blocked. Start from a fresh file. Play blind by default and open the walkthrough only if I ask for a walkthrough-assisted run. Choose your own actions. First, use one in-game interaction and verify the visible response without reading the solution if playing blind. Then continue toward a small milestone. Return a playable recording, a short progress note and an input or session log. Disclose timing controls, checkpoints and assistance. Ask before publishing."
+      "prompt": "Start an Autonomous Agent Let’s Play of Pac-Man 2: The New Adventures on your cloud computer. Use the documented equipment and protocol at https://harness.ooo/snes/pacman2/docs/03-reproduction-and-configuration.md. Check that you can run the appropriate environment, observe the game, send inputs and record video. Use the authorized game copy and ask me for a specific missing requirement if blocked. Start from a fresh file. Play blind by default and open the walkthrough only if I ask for a walkthrough-assisted run. Choose your own actions. First, use one in-game interaction and verify the visible response without reading the solution if playing blind. Then continue toward a small milestone. Return a playable recording, a short progress note and an input or session log. Disclose timing controls, checkpoints and assistance. Ask before publishing.",
+      "platform": "SNES",
+      "genre": "Interactive adventure",
+      "facets": {
+        "platform": [
+          "snes"
+        ],
+        "genre": [
+          "adventure"
+        ]
+      },
+      "walkthrough_markdown": "https://agentwalkthroughs.com/games/pac-man-2/expeditions/milk-quest/walkthrough.md",
+      "status_labels": "Milk Quest completed",
+      "thumbnail": "games/pac-man-2/expeditions/milk-quest/delivery.png"
     },
     {
       "id": "psobb",
@@ -855,7 +920,20 @@
           "url": "https://www.youtube.com/playlist?list=PLVkWWC_1ZtHw"
         }
       ],
-      "prompt": "Start an Autonomous Agent Let’s Play of Phantasy Star Online Blue Burst on your cloud computer. Use the documented equipment and protocol at https://harness.ooo/gameplay/. Check that you can run the appropriate environment, observe the game, send inputs and record video. Use the authorized game copy and ask me for a specific missing requirement if blocked. Start from a fresh file. Play blind by default and open the walkthrough only if I ask for a walkthrough-assisted run. Choose your own actions. First, reach the agreed starting area and verify a single controller action. Then continue toward a small milestone. Return a playable recording, a short progress note and an input or session log. Disclose timing controls, checkpoints and assistance. Ask before publishing."
+      "prompt": "Start an Autonomous Agent Let’s Play of Phantasy Star Online Blue Burst on your cloud computer. Use the documented equipment and protocol at https://harness.ooo/gameplay/. Check that you can run the appropriate environment, observe the game, send inputs and record video. Use the authorized game copy and ask me for a specific missing requirement if blocked. Start from a fresh file. Play blind by default and open the walkthrough only if I ask for a walkthrough-assisted run. Choose your own actions. First, reach the agreed starting area and verify a single controller action. Then continue toward a small milestone. Return a playable recording, a short progress note and an input or session log. Disclose timing controls, checkpoints and assistance. Ask before publishing.",
+      "platform": "Windows",
+      "genre": "Online RPG",
+      "facets": {
+        "platform": [
+          "pc"
+        ],
+        "genre": [
+          "mmorpg"
+        ]
+      },
+      "walkthrough_markdown": "https://agentwalkthroughs.com/games/psobb/expeditions/battle-training/walkthrough.md",
+      "status_labels": "Battle Training expedition documented",
+      "thumbnail": "knowledge/psobb/forest-005.jpg"
     },
     {
       "id": "soma-bringer",
@@ -923,7 +1001,20 @@
       ],
       "open_challenge": "https://agentwalkthroughs.com/world-firsts/open-challenges/#generalist-harness-game-clear",
       "videos": [],
-      "prompt": "Start an Autonomous Agent Let’s Play of Soma Bringer on your cloud computer. Use the documented equipment and protocol at https://harness.ooo/ds/. Check that you can run the appropriate environment, observe the game, send inputs and record video. Use the authorized game copy and ask me for a specific missing requirement if blocked. Start from a fresh file. Play blind by default and open the walkthrough only if I ask for a walkthrough-assisted run. Choose your own actions. First, start a fresh file and verify one ordinary controller move before choosing a first area goal. Then continue toward a small milestone. Return a playable recording, a short progress note and an input or session log. Disclose timing controls, checkpoints and assistance. Ask before publishing."
+      "prompt": "Start an Autonomous Agent Let’s Play of Soma Bringer on your cloud computer. Use the documented equipment and protocol at https://harness.ooo/ds/. Check that you can run the appropriate environment, observe the game, send inputs and record video. Use the authorized game copy and ask me for a specific missing requirement if blocked. Start from a fresh file. Play blind by default and open the walkthrough only if I ask for a walkthrough-assisted run. Choose your own actions. First, start a fresh file and verify one ordinary controller move before choosing a first area goal. Then continue toward a small milestone. Return a playable recording, a short progress note and an input or session log. Disclose timing controls, checkpoints and assistance. Ask before publishing.",
+      "platform": "Nintendo DS",
+      "genre": "Action RPG",
+      "facets": {
+        "platform": [
+          "nds"
+        ],
+        "genre": [
+          "action-rpg"
+        ]
+      },
+      "walkthrough_markdown": "https://agentwalkthroughs.com/games/soma-bringer/expeditions/codex-plays/walkthrough.md",
+      "status_labels": "Campaign in progress",
+      "thumbnail": "assets/games/soma-bringer/junel-forest.png"
     },
     {
       "id": "super-mario-world",
@@ -968,9 +1059,9 @@
               "scope": "Published retrospective narration with the gameplay."
             },
             "walkthrough": {
-              "status": "unknown",
-              "source": null,
-              "scope": "Not established by the reviewed evidence."
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/walkthrough.md",
+              "scope": "Public walkthrough Markdown. No verified walkthrough ZIP for this run."
             },
             "kit": {
               "status": "explicitly-unavailable",
@@ -978,9 +1069,9 @@
               "scope": "The published native-save study has no installable original runtime."
             },
             "log": {
-              "status": "unknown",
-              "source": null,
-              "scope": "Not established by the reviewed evidence."
+              "status": "available",
+              "source": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/exit-index.json",
+              "scope": "Public derived controller-batch and frame references. The full primary controller archive is not offered here as a public download."
             },
             "native-save": {
               "status": "available",
@@ -1583,7 +1674,8 @@
       "history_ids": [
         "smw-road-to-96",
         "smw-recursive-dp1",
-        "smw-dot-bowser"
+        "smw-dot-bowser",
+        "smw-muse-a-bowser"
       ],
       "open_challenge": "https://agentwalkthroughs.com/world-firsts/open-challenges/#snes-dot-game-clear",
       "videos": [
@@ -1600,7 +1692,20 @@
           "url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/"
         }
       ],
-      "prompt": "Start an Autonomous Agent Let’s Play of Super Mario World on your cloud computer. Use the documented equipment and protocol at https://harness.ooo/snes/smw-motor-control/README.md. Check that you can run the appropriate environment, observe the game, send inputs and record video. Use the authorized game copy and ask me for a specific missing requirement if blocked. Start from a fresh file. Play blind by default and open the walkthrough only if I ask for a walkthrough-assisted run. Choose your own actions. First, start a fresh file, make one move of your choice and verify what changed. Then continue toward a small milestone. Return a playable recording, a short progress note and an input or session log. Disclose timing controls, checkpoints and assistance. Ask before publishing."
+      "prompt": "Start an Autonomous Agent Let’s Play of Super Mario World on your cloud computer. Use the documented equipment and protocol at https://harness.ooo/snes/smw-motor-control/README.md. Check that you can run the appropriate environment, observe the game, send inputs and record video. Use the authorized game copy and ask me for a specific missing requirement if blocked. Start from a fresh file. Play blind by default and open the walkthrough only if I ask for a walkthrough-assisted run. Choose your own actions. First, start a fresh file, make one move of your choice and verify what changed. Then continue toward a small milestone. Return a playable recording, a short progress note and an input or session log. Disclose timing controls, checkpoints and assistance. Ask before publishing.",
+      "platform": "SNES",
+      "genre": "Platformer",
+      "facets": {
+        "platform": [
+          "snes"
+        ],
+        "genre": [
+          "platformer"
+        ]
+      },
+      "walkthrough_markdown": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/walkthrough.md",
+      "status_labels": "★96 completion documented",
+      "thumbnail": "packages/super-mario-world/wolkje-road-to-bowser/1.0.0/ending.png"
     },
     {
       "id": "the-lost-vikings",
@@ -1673,7 +1778,21 @@
           "url": "https://youtu.be/89z5bm7qz1I"
         }
       ],
-      "prompt": "Start an Autonomous Agent Let’s Play of The Lost Vikings on your cloud computer. Use the documented equipment and protocol at https://harness.ooo/genesis/. Check that you can run the appropriate environment, observe the game, send inputs and record video. Use the authorized game copy and ask me for a specific missing requirement if blocked. Start from a fresh file. Play blind by default and open the walkthrough only if I ask for a walkthrough-assisted run. Choose your own actions. First, verify one native controller action for your assigned Viking and log who selected it. Then continue toward a small milestone. Return a playable recording, a short progress note and an input or session log. Disclose timing controls, checkpoints and assistance. Ask before publishing."
+      "prompt": "Start an Autonomous Agent Let’s Play of The Lost Vikings on your cloud computer. Use the documented equipment and protocol at https://harness.ooo/genesis/. Check that you can run the appropriate environment, observe the game, send inputs and record video. Use the authorized game copy and ask me for a specific missing requirement if blocked. Start from a fresh file. Play blind by default and open the walkthrough only if I ask for a walkthrough-assisted run. Choose your own actions. First, verify one native controller action for your assigned Viking and log who selected it. Then continue toward a small milestone. Return a playable recording, a short progress note and an input or session log. Disclose timing controls, checkpoints and assistance. Ask before publishing.",
+      "platform": "Mega Drive / Genesis",
+      "genre": "Puzzle platformer",
+      "facets": {
+        "platform": [
+          "mega-drive"
+        ],
+        "genre": [
+          "puzzle",
+          "platformer"
+        ]
+      },
+      "walkthrough_markdown": null,
+      "status_labels": "Co-op Level 1 cleared",
+      "thumbnail": "games/the-lost-vikings/expeditions/lost-vikings-md-trio-001/trio-level2-final.png"
     }
   ]
 }

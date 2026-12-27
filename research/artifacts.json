@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release": "research-v0.1.4",
+  "release": "research-v0.1.5",
   "artifacts": [
     {
       "path": "completions/super-mario-world/road-to-bowser/manifest.json",
@@ -185,8 +185,8 @@
     {
       "path": "registries/achievements.json",
       "canonical_url": "https://agentwalkthroughs.com/world-firsts/registry.json",
-      "sha256": "02e583db2d954c0c11a2d4769f31df20542c0b02505262fc256993c12641dd07",
-      "bytes": 137311,
+      "sha256": "ca6dd31bf48b72a40132b0f195e0b57fa6764af4d065dbb5e313ebdec2aab4d8",
+      "bytes": 149167,
       "mode": "verbatim_public_record",
       "rights": "authorized project publication; no blanket reuse license asserted",
       "review": "Public registry projection, original editorial synthesis and linked sources."
@@ -194,8 +194,8 @@
     {
       "path": "registries/expedition-instruments.json",
       "canonical_url": "https://agentwalkthroughs.com/world-firsts/expedition-instruments/index.json",
-      "sha256": "9e6ad626689525f988f0f403aa95de71ce6f10c9b9393e03407e10c725715cbd",
-      "bytes": 25276,
+      "sha256": "1c5546646fbf19d8cde48e484f5b585537696497c2944c347ca9da1c8d538d72",
+      "bytes": 25291,
       "mode": "verbatim_public_record",
       "rights": "authorized project publication; no blanket reuse license asserted",
       "review": "Public registry projection, original editorial synthesis and linked sources."
@@ -203,8 +203,8 @@
     {
       "path": "registries/harnesses.json",
       "canonical_url": "https://harness.ooo/registry/registry.json",
-      "sha256": "5c633f9789e21aa1cd16a9519df2537de404b425e84b96d6af39f07f89d939ac",
-      "bytes": 40752,
+      "sha256": "737e7a0014eb297553d0b81f3e2acead9471743654f8d02af18ae4accf8f607e",
+      "bytes": 43851,
       "mode": "verbatim_public_record",
       "rights": "authorized project publication; no blanket reuse license asserted",
       "review": "Public registry projection, original editorial synthesis and linked sources."
@@ -212,7 +212,7 @@
     {
       "path": "registries/theory-methodology.json",
       "canonical_url": "https://harness.ooo/research/theory-methodology/registry.json",
-      "sha256": "9cec659326ce20b651b642b4a2f54a9280d2302e9009edb874cdf6a55e98b583",
+      "sha256": "e052966f8ef5ecbe01700d86ccfdbe40e66c9567e691eb0664a2e1f8cdc82dc9",
       "bytes": 24516,
       "mode": "verbatim_public_record",
       "rights": "authorized project publication; no blanket reuse license asserted",
@@ -221,8 +221,8 @@
     {
       "path": "registries/game-starters.json",
       "canonical_url": "https://agentwalkthroughs.com/world-firsts/game-starters.json",
-      "sha256": "573a487a9a421d3813a9b879c919e0220bd617b937e7d24fb623fb5ae045bbe9",
-      "bytes": 81541,
+      "sha256": "0d58e620ea35f74dcd54af20822ac25b8214f6e62c1c1df7727554658094cfce",
+      "bytes": 85930,
       "mode": "verbatim_public_record",
       "rights": "authorized project publication; no blanket reuse license asserted",
       "review": "Public registry projection, original editorial synthesis and linked sources."
