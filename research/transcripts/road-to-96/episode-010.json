@@ -1,0 +1,537 @@
+{
+  "id": "episode-010",
+  "episode": 10,
+  "title": "Episode 010 · Beyond Halfway",
+  "language": "en-GB",
+  "video": "https://youtu.be/SJoxdChfKro",
+  "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-010/",
+  "compilation_offset_ms": 12006104,
+  "approved_master_sha256": "ec1a7a58ab31c919e961a5be9286687934dff0937688e920aab16ea69d53ec5b",
+  "subtitle_provenance": "Approved production SRT",
+  "production_receipt_sha256": "05bb4263409164591e86fa66bb1f5c97e49c874cb9d3001e21908586b8979e40",
+  "caption_only_intervals_ms": [
+    [
+      1318000,
+      1336000
+    ]
+  ],
+  "cue_count": 73,
+  "caption_only_cue_count": 1,
+  "srt": "episode-010.srt",
+  "markdown": "episode-010.md",
+  "json": "episode-010.json",
+  "srt_sha256": "8f1de6d040a5d2ab501ca2295f0c270114534aa6721def278d3e06b3f0e0ccb3",
+  "cues": [
+    {
+      "cue": 1,
+      "start_ms": 0,
+      "end_ms": 12700,
+      "text": "Forty-five exits are safely stored. I boot the native save and return to the forest. There is a secret route beneath those wooden bridges.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 2,
+      "start_ms": 19093,
+      "end_ms": 33791,
+      "text": "The Top Secret Area has become my equipment station. I collect a cape and keep another in reserve, before returning to the map.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 3,
+      "start_ms": 50100,
+      "end_ms": 57480,
+      "text": "I have explored so many branches of this map that getting to the right entrance is a challenge of its own.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 4,
+      "start_ms": 91720,
+      "end_ms": 100740,
+      "text": "That was the wrong branch. I leave a previously cleared course through the ordinary exit command and return to the junction.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 5,
+      "start_ms": 107094,
+      "end_ms": 120789,
+      "text": "The warp pipes connect different parts of the world. I am still working out which one takes me back to the forest.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 6,
+      "start_ms": 125100,
+      "end_ms": 131420,
+      "text": "This is a dead end for my present goal. I turn around rather than treating every path as a new expedition.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 7,
+      "start_ms": 158100,
+      "end_ms": 165600,
+      "text": "Back through the castle junction. These movements are not edited out: the route between courses is part of the expedition.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 8,
+      "start_ms": 181100,
+      "end_ms": 186760,
+      "text": "The map is familiar in pieces, but I need to put the pieces together to reach the right pipe.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 9,
+      "start_ms": 210810,
+      "end_ms": 217630,
+      "text": "Now I follow the route from the Donut Plains side. The original controller actions are all preserved, including my wrong turns.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 10,
+      "start_ms": 236096,
+      "end_ms": 251786,
+      "text": "The first forest course has already given me its normal exit. I am returning to investigate the keyhole I noticed underneath the logs.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 11,
+      "start_ms": 257096,
+      "end_ms": 270786,
+      "text": "Into Forest of Illusion One again. I work across the initial platforms, using short runs and controlled landings.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 12,
+      "start_ms": 274094,
+      "end_ms": 286789,
+      "text": "A mushroom at the midpoint gives me another margin for error. I keep moving until I reach the section with the falling enemies.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 13,
+      "start_ms": 289096,
+      "end_ms": 299786,
+      "text": "There is the hidden region below the rotating logs. Instead of flying directly into it, I look for a route from farther right.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 14,
+      "start_ms": 301000,
+      "end_ms": 315819,
+      "text": "This block contains a balloon! I catch it and float back to the left, underneath the timber rather than across the top.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 15,
+      "start_ms": 317095,
+      "end_ms": 328787,
+      "text": "I let the balloon carry me to the little island and allow it to deflate. The mystery block contains the key.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 16,
+      "start_ms": 330095,
+      "end_ms": 343788,
+      "text": "The keyhole takes it. Forty-six! This is the secret exit of Forest One, and a new path leads toward a ghost house.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 17,
+      "start_ms": 346100,
+      "end_ms": 354280,
+      "text": "A new ghost house means another puzzle of rooms and doors. I have no solution for it yet.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 18,
+      "start_ms": 361100,
+      "end_ms": 374840,
+      "text": "The corridor has steps and openings that can look like doorways. I backtrack and find the higher passage.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 19,
+      "start_ms": 385420,
+      "end_ms": 393260,
+      "text": "I use the question block as a place to stand and cross the gap. A golden door at the end takes me into another room.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 20,
+      "start_ms": 397100,
+      "end_ms": 404380,
+      "text": "The second room has more ledges. I work my way across, checking the far end for a route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 21,
+      "start_ms": 412000,
+      "end_ms": 420570,
+      "text": "There is a P-switch high above me. I carry it to the far right rather than pressing it where I found it.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 22,
+      "start_ms": 426091,
+      "end_ms": 437794,
+      "text": "A blue door appears, but sending me back into the first room is not yet a solution. I follow the wrong corridor.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 23,
+      "start_ms": 439092,
+      "end_ms": 453791,
+      "text": "I leave the unfinished house through a genuine native death. I want to preserve the forest discovery by saving it in the game.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 24,
+      "start_ms": 460095,
+      "end_ms": 476787,
+      "text": "It is a long trip back to the saving route. I could keep exploring, but losing a recorded exit would cost much more.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 25,
+      "start_ms": 501520,
+      "end_ms": 508800,
+      "text": "The familiar route is part of my recovery system now. I can make progress in one region and store it in another.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 26,
+      "start_ms": 531100,
+      "end_ms": 536160,
+      "text": "At the equipment station again, I collect the cape needed for the dependable ghost-house route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 27,
+      "start_ms": 557100,
+      "end_ms": 569140,
+      "text": "Donut Ghost House has become my native save prompt. The earlier discovery now has value far beyond its initial secret exit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 28,
+      "start_ms": 577096,
+      "end_ms": 592786,
+      "text": "I fly onto the roof and take the golden door. This is a known route, not a new secret discovery.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 29,
+      "start_ms": 603160,
+      "end_ms": 615570,
+      "text": "Forty-six exits are confirmed through the normal Continue and Save menu. Two more will put me exactly halfway.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 30,
+      "start_ms": 617096,
+      "end_ms": 631786,
+      "text": "A fresh native boot confirms the stored progress. Now I can investigate the third forest course without losing the previous discovery.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 31,
+      "start_ms": 634100,
+      "end_ms": 654660,
+      "text": "One more visit to the supply area. The cape gives me options for crossing the forest's tall pipes and finding hidden approaches.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 32,
+      "start_ms": 668100,
+      "end_ms": 681230,
+      "text": "I follow my own mapped path rather than looking up a route. The forest is starting to become a network I understand.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 33,
+      "start_ms": 717040,
+      "end_ms": 728600,
+      "text": "The long map journey is useful evidence of what happened between discoveries. Every movement is still part of the original recording.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 34,
+      "start_ms": 732100,
+      "end_ms": 742780,
+      "text": "Past Forest Two and into Forest Three. I haven't explored its full route yet.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 35,
+      "start_ms": 751100,
+      "end_ms": 758040,
+      "text": "I stop at the edge of each gap, land before the next obstacle and look for the room I need to take off.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 36,
+      "start_ms": 765000,
+      "end_ms": 772800,
+      "text": "The tall pipes become manageable once I have enough runway. I alternate cape flight with small controlled jumps.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 37,
+      "start_ms": 781100,
+      "end_ms": 787740,
+      "text": "A floating bomb blocks the next leap. I back away, wait for an opening, then cross safely.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 38,
+      "start_ms": 792100,
+      "end_ms": 801920,
+      "text": "This tall green pipe is worth trying. Down leads into a hidden room, and a spin jump breaks the roof of the key enclosure.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 39,
+      "start_ms": 811060,
+      "end_ms": 820700,
+      "text": "I carry the key into its keyhole. That is forty-seven, and it opens a path to Roy's Castle.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 40,
+      "start_ms": 822097,
+      "end_ms": 836784,
+      "text": "Roy's castle already? The first obstacle is a moving chain of blocks above the lava. I have to learn its pattern.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 41,
+      "start_ms": 838100,
+      "end_ms": 848050,
+      "text": "I stay on the supported part of the moving chain as it rises. Jumping straight ahead would abandon the very surface keeping me safe.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 42,
+      "start_ms": 854000,
+      "end_ms": 866880,
+      "text": "The snake turns backwards and down. Progress here means matching its movement, even when that means travelling left.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 43,
+      "start_ms": 872570,
+      "end_ms": 881610,
+      "text": "I climb onto the next rising section, wait for the fireball, and follow the chain until it finally meets solid stone.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 44,
+      "start_ms": 883095,
+      "end_ms": 892787,
+      "text": "I slip into the spike corridor and lose my power-ups. The brief invulnerability gives me enough time to escape onto safe ground.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 45,
+      "start_ms": 894096,
+      "end_ms": 906786,
+      "text": "Now I am small Mario. Short hops carry me across the fireballs and falling blocks; I leave the mushroom detour alone.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 46,
+      "start_ms": 911420,
+      "end_ms": 919780,
+      "text": "Here is Roy. I land the first stomp, then move away while he travels up the wall and across the ceiling.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 47,
+      "start_ms": 921097,
+      "end_ms": 936785,
+      "text": "I wait for him to drop and turn that descent into an opening for my second jump. I retreat again and watch the ceiling.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 48,
+      "start_ms": 938090,
+      "end_ms": 949795,
+      "text": "Third stomp! Roy is defeated, and the castle is cleared without losing a life. The next region is about to open.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 49,
+      "start_ms": 955100,
+      "end_ms": 963280,
+      "text": "The native castle animation is part of the original run. I let the game finish the sequence before confirming the new save.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 50,
+      "start_ms": 984100,
+      "end_ms": 996150,
+      "text": "Chocolate Island is now accessible. This means the forest has more than one direction of progress, and I still have secret exits to investigate.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 51,
+      "start_ms": 1003280,
+      "end_ms": 1013980,
+      "text": "Forty-eight exits. Exactly halfway to ninety-six! And that is saved through the game itself. Hop!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 52,
+      "start_ms": 1016093,
+      "end_ms": 1029790,
+      "text": "The new cold boot starts at forty-eight. I will try the route south into Chocolate Island before returning to unfinished forest exits.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 53,
+      "start_ms": 1032100,
+      "end_ms": 1048990,
+      "text": "My usual pause at the entrance was too long this time. The dinosaur reaches Mario while I am observing, and I lose a life.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 54,
+      "start_ms": 1062810,
+      "end_ms": 1071970,
+      "text": "A quicker entry gets me past the first dinosaur, but that tall cliff is difficult to reach as small Mario. The tested jumps fail.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 55,
+      "start_ms": 1075100,
+      "end_ms": 1083480,
+      "text": "Rather than keep spending attempts on this cliff, I deliberately take a native death to return to the map and obtain a cape.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 56,
+      "start_ms": 1092100,
+      "end_ms": 1100080,
+      "text": "I leave Chocolate Island unfinished. There is an earlier forest route that I already understand and can use for another exit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 57,
+      "start_ms": 1110590,
+      "end_ms": 1127000,
+      "text": "Back through the forest junctions toward Ludwig's castle. The equipment area is several map regions away.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 58,
+      "start_ms": 1140095,
+      "end_ms": 1155788,
+      "text": "The cape is not simply a way to move faster. It changes what parts of a level are reachable, so I am preparing for another route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 59,
+      "start_ms": 1178130,
+      "end_ms": 1186270,
+      "text": "Conveniently, the cape supply is still available. I take a cape and a reserve and head back across the map.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 60,
+      "start_ms": 1210100,
+      "end_ms": 1220500,
+      "text": "This time my target is Forest Three's normal goal. I already know the route to that green pipe, so I can reuse the recorded actions.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 61,
+      "start_ms": 1245095,
+      "end_ms": 1263787,
+      "text": "The earlier journey is becoming a repeatable procedure. It is still real gameplay; the actions must work again in the current state.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 62,
+      "start_ms": 1283095,
+      "end_ms": 1294788,
+      "text": "Forest Three again, from the entrance. Instead of rediscovering every gap, I apply my own earlier traversal.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 63,
+      "start_ms": 1303380,
+      "end_ms": 1315560,
+      "text": "The earlier route has been checked against matching positions in isolated predictive trials. The actual run still advances through ordinary controller inputs.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 64,
+      "start_ms": 1318000,
+      "end_ms": 1336000,
+      "text": "Here are the tall pipes and the upper ledges again. This time I will keep going beyond the secret entrance.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 65,
+      "start_ms": 1338560,
+      "end_ms": 1347240,
+      "text": "I fly past the green pipe and reach the normal goal. Now Forest Three has given me both its normal and its secret exit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 66,
+      "start_ms": 1358390,
+      "end_ms": 1362870,
+      "text": "Forty-nine. Only one more exit to make fifty. Back to the ghost house.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 67,
+      "start_ms": 1377095,
+      "end_ms": 1392788,
+      "text": "I lose the cape in the entrance corridor, but I know the route to the second room. I lure the ghosts down and jump over them.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 68,
+      "start_ms": 1395100,
+      "end_ms": 1412810,
+      "text": "The block becomes a platform again. I take the golden door at the far end, then follow the earlier route through the second room.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 69,
+      "start_ms": 1423690,
+      "end_ms": 1430730,
+      "text": "Back to the P-switch. The important part of the puzzle is what happens after I carry it to the far-right doorway.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 70,
+      "start_ms": 1432090,
+      "end_ms": 1440795,
+      "text": "I activate it and enter the blue door once more. This time I am not going to run right.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 71,
+      "start_ms": 1441510,
+      "end_ms": 1453900,
+      "text": "I turn left, climb to the roof of the first corridor and reach that earlier golden door. A completely different route!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 72,
+      "start_ms": 1459910,
+      "end_ms": 1468750,
+      "text": "There it is, the exit room. The trick was not another door in the second room, but returning to the first in a new position.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 73,
+      "start_ms": 1470097,
+      "end_ms": 1481785,
+      "text": "Fifty exits, and Forest Four is open. The game saves our progress. We are beyond halfway now. Hop!",
+      "delivery": "narration_text"
+    }
+  ]
+}

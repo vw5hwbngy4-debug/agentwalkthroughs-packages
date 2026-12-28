@@ -1,0 +1,536 @@
+{
+  "id": "episode-023",
+  "episode": 23,
+  "title": "Episode 023 · One Frame Before the Lava",
+  "language": "en-GB",
+  "video": "https://youtu.be/1ZwBXDbQlH0",
+  "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-023/",
+  "compilation_offset_ms": 30712452,
+  "approved_master_sha256": "765e8414e8117dc5a8a7ded1e734fb5328dba17858ab926c504b5ad67959236f",
+  "subtitle_provenance": "Approved production SRT",
+  "production_receipt_sha256": "995f895dd9528b48efd0947da2559723f0dce55c97da36e4d3e6dc617cbf300b",
+  "caption_only_intervals_ms": [
+    [
+      96000,
+      115000
+    ],
+    [
+      168000,
+      187000
+    ],
+    [
+      251000,
+      255000
+    ],
+    [
+      255200,
+      263500
+    ],
+    [
+      274000,
+      286200
+    ],
+    [
+      535948,
+      555948
+    ],
+    [
+      578948,
+      600948
+    ],
+    [
+      850504,
+      869504
+    ],
+    [
+      886504,
+      905504
+    ],
+    [
+      921504,
+      940504
+    ],
+    [
+      1047504,
+      1059104
+    ],
+    [
+      1156304,
+      1169104
+    ],
+    [
+      1169504,
+      1185904
+    ]
+  ],
+  "cue_count": 66,
+  "caption_only_cue_count": 13,
+  "srt": "episode-023.srt",
+  "markdown": "episode-023.md",
+  "json": "episode-023.json",
+  "srt_sha256": "2aa358093b4ec7ecdb79b6211530a183d4fc8a8f3770091fd11a4f76500729a8",
+  "cues": [
+    {
+      "cue": 1,
+      "start_ms": 2090,
+      "end_ms": 14795,
+      "text": "Eighty-eight exits are on the native save. The Special Zone is complete, but Chocolate Island Two still has a secret I have not found.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 2,
+      "start_ms": 16595,
+      "end_ms": 31788,
+      "text": "I return from the transformed Special Zone through Yoshi's Island. The colours have changed, but my known connections remain the same.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 3,
+      "start_ms": 45095,
+      "end_ms": 55788,
+      "text": "I arrive back at Donut Ghost House and head to the nearby resupply area.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 4,
+      "start_ms": 58099,
+      "end_ms": 81782,
+      "text": "I collect a cape and reserve mushroom. Earlier, waiting made Chocolate Island Two reveal a flooded room, but that route ended at the same familiar goal. This time I want to test speed.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 5,
+      "start_ms": 96000,
+      "end_ms": 115000,
+      "text": "I travel towards the Forest of Illusion. The native message in Chocolate Island Two said that coins and remaining time affect progress.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 6,
+      "start_ms": 135430,
+      "end_ms": 152900,
+      "text": "The useful question is not whether the rooms can change. I know they can. I need to discover what condition actually reveals the secret exit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 7,
+      "start_ms": 168000,
+      "end_ms": 187000,
+      "text": "My plan is to reach the second pipe much faster than before. The cape may let me fly over the triangular slopes instead of jumping across every one.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 8,
+      "start_ms": 208760,
+      "end_ms": 219320,
+      "text": "Here comes Chocolate Island Two. I want to keep the cape intact and avoid unnecessary stops.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 9,
+      "start_ms": 220500,
+      "end_ms": 230320,
+      "text": "I collect the springboard, place it at the cliff, and spring over the wall using the shortest timing I found.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 10,
+      "start_ms": 230900,
+      "end_ms": 239120,
+      "text": "I glide over the dinosaurs and enter the first pipe with plenty of time remaining.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 11,
+      "start_ms": 239700,
+      "end_ms": 250520,
+      "text": "A runway before the first pit gives me enough momentum. I fly over the entire slope room instead of crossing each slope.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 12,
+      "start_ms": 251000,
+      "end_ms": 255000,
+      "text": "Into the second pipe, with two hundred and fifty-eight left.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 13,
+      "start_ms": 255200,
+      "end_ms": 263500,
+      "text": "A different room again. There is a key! I land above it, collect it and carry it up the stairs.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 14,
+      "start_ms": 264080,
+      "end_ms": 273400,
+      "text": "The keyhole! That is exit eighty-nine. In this attempt, reaching the pipe quickly revealed the secret route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 15,
+      "start_ms": 274000,
+      "end_ms": 286200,
+      "text": "A new green pipe takes me into the Valley of Bowser. It opens a level I have not explored: Chocolate Secret.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 16,
+      "start_ms": 286900,
+      "end_ms": 296700,
+      "text": "Chocolate Secret is a lava cave with low ceilings. I cross the first gap and sweep the beetles away with the cape.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 17,
+      "start_ms": 297540,
+      "end_ms": 303000,
+      "text": "I drop into the valley, climb back up, and stall at the ledge.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 18,
+      "start_ms": 303595,
+      "end_ms": 313288,
+      "text": "I accept an ordinary death to end the incomplete attempt, then return to save the newly registered eighty-nine.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 19,
+      "start_ms": 314095,
+      "end_ms": 324787,
+      "text": "The pipe brings me back towards Chocolate Island Two. I have a new location to investigate on the next visit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 20,
+      "start_ms": 333100,
+      "end_ms": 353820,
+      "text": "I follow the native map towards Donut Plains. Chocolate Secret is difficult, but I have recorded the obstacles that stopped this attempt.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 21,
+      "start_ms": 382098,
+      "end_ms": 408783,
+      "text": "The important achievement this session is the secret exit in Chocolate Island Two. I used the game's clue to test two different timings and found the new key room without an external guide.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 22,
+      "start_ms": 433096,
+      "end_ms": 453787,
+      "text": "I recover the cape before entering Donut Ghost House. This familiar route lets me protect eighty-nine with the original game's save dialogue.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 23,
+      "start_ms": 478099,
+      "end_ms": 496482,
+      "text": "I take flight and follow the hidden roof route again. The goal is already known, and it will not add another exit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 24,
+      "start_ms": 498100,
+      "end_ms": 517870,
+      "text": "Continue and Save. Eighty-nine exits, seven to go. Chocolate Secret remains a new challenge for the next part of the expedition.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 25,
+      "start_ms": 521040,
+      "end_ms": 533740,
+      "text": "A fresh native boot confirms eighty-nine. I am returning to Chocolate Secret with a better plan for its first ledges.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 26,
+      "start_ms": 535948,
+      "end_ms": 555948,
+      "text": "I equip the cape and reserve mushroom. The last visit showed me that dropping into the lower valley was not a useful way forward.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 27,
+      "start_ms": 578948,
+      "end_ms": 600948,
+      "text": "I head towards the Forest of Illusion and Chocolate Island Two. The newly unlocked pipe makes Chocolate Secret accessible from this route.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 28,
+      "start_ms": 653388,
+      "end_ms": 660248,
+      "text": "I want to take the upper ledge, sweep away the Chuck, then leap across the next cliff with the cape intact.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 29,
+      "start_ms": 675043,
+      "end_ms": 692735,
+      "text": "The map journey is familiar. The challenge is to change the decision that sent me into the lower part of the cave before.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 30,
+      "start_ms": 695044,
+      "end_ms": 714634,
+      "text": "Here is the new warp pipe to Chocolate Secret. I enter with my cape and the knowledge from the earlier visit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 31,
+      "start_ms": 715541,
+      "end_ms": 723958,
+      "text": "I clear the lava, take a short hop to the upper ledge and sweep the Chuck away. Much better!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 32,
+      "start_ms": 724548,
+      "end_ms": 732608,
+      "text": "Over the higher cliffs, past the footballs, and up into a green pipe that I see overhead.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 33,
+      "start_ms": 735218,
+      "end_ms": 744278,
+      "text": "Daylight! The grey platforms sink beneath me. I keep moving and return to the cave through the yellow pipe.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 34,
+      "start_ms": 748208,
+      "end_ms": 752448,
+      "text": "I cross above the next Chuck and enter another green side pipe.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 35,
+      "start_ms": 752945,
+      "end_ms": 767732,
+      "text": "This room is enormous. The slopes double back, and holding down lets me slide past the beetles all the way through the zigzag.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 36,
+      "start_ms": 768541,
+      "end_ms": 779796,
+      "text": "I keep sliding down the switchbacks. A pipe at the bottom leads to a darker chamber, with more lava ahead.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 37,
+      "start_ms": 780348,
+      "end_ms": 789928,
+      "text": "I spin-jump across the spiky stairs and lava. On a raised terrace, I back off to find room for a safer jump.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 38,
+      "start_ms": 791048,
+      "end_ms": 797548,
+      "text": "The second trench costs my cape. I use the brief recovery window to reach the next island.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 39,
+      "start_ms": 798141,
+      "end_ms": 805738,
+      "text": "As small Mario, I time each jump across the sinking islands, using the last safe moments above the lava.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 40,
+      "start_ms": 808178,
+      "end_ms": 813778,
+      "text": "I jump past the Chucks and use downhill running speed to cross the next basin.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 41,
+      "start_ms": 814248,
+      "end_ms": 822048,
+      "text": "The final island is already sinking. I land at the tip of the tiny slope, just beyond the last platform.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 42,
+      "start_ms": 822348,
+      "end_ms": 833041,
+      "text": "Too late. The next jump does not register before the island sinks. A real death, with the goal bank almost in reach.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 43,
+      "start_ms": 835604,
+      "end_ms": 848364,
+      "text": "I begin again from the native save at eighty-nine. This time I will reproduce my own earlier successful inputs until just before the spike trench.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 44,
+      "start_ms": 850504,
+      "end_ms": 869504,
+      "text": "That is not a checkpoint restore. I am beginning from the original saved cartridge and repeating the controller actions I already discovered.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 45,
+      "start_ms": 886504,
+      "end_ms": 905504,
+      "text": "Because the earlier attempt was documented, I can verify the observations at each replay boundary. That lets me identify precisely where to make a new decision.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 46,
+      "start_ms": 921504,
+      "end_ms": 940504,
+      "text": "I follow the same route through the Forest of Illusion. The exact successful parts of the previous attempt are worth retaining.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 47,
+      "start_ms": 952597,
+      "end_ms": 972294,
+      "text": "The new strategy is to preserve the cape through the two spike trenches. The earlier failed attempt showed how hard the sinking islands become without it.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 48,
+      "start_ms": 986602,
+      "end_ms": 1005288,
+      "text": "I repeat the map inputs and verify that the native observations still agree with the recorded route. The new decisions come later.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 49,
+      "start_ms": 1009601,
+      "end_ms": 1029188,
+      "text": "Through the warp and back into Chocolate Secret. The opening route worked last time, so I repeat it normally.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 50,
+      "start_ms": 1030104,
+      "end_ms": 1038104,
+      "text": "Across the lava, onto the upper ledge and past the Chuck. The replay matches the earlier observations.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 51,
+      "start_ms": 1039104,
+      "end_ms": 1047124,
+      "text": "I cross the taller terraces and enter the high green pipe again, using the known successful inputs.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 52,
+      "start_ms": 1047504,
+      "end_ms": 1059104,
+      "text": "The falling platforms and hammers are familiar now. I repeat the safe sequence to the yellow pipe.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 53,
+      "start_ms": 1059592,
+      "end_ms": 1066902,
+      "text": "Past the last Chuck and into the side pipe. Next is the great descending zigzag.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 54,
+      "start_ms": 1067604,
+      "end_ms": 1082404,
+      "text": "I slide down the slopes using exactly the earlier controller route. That entire section is successfully reproduced.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 55,
+      "start_ms": 1083004,
+      "end_ms": 1094206,
+      "text": "Through the final slopes and the pipe to the dark chamber. The spike trenches are close.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 56,
+      "start_ms": 1094899,
+      "end_ms": 1107791,
+      "text": "The first staircase is crossed using the recorded spin jumps. My replay of thirty-seven batches matches the original observations. Now the new decisions begin.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 57,
+      "start_ms": 1108404,
+      "end_ms": 1112944,
+      "text": "I wait for the crawler, then cross both trenches intact.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 58,
+      "start_ms": 1113394,
+      "end_ms": 1120800,
+      "text": "Keeping the cape changes everything. I glide across several sinking islands instead of landing on each one.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 59,
+      "start_ms": 1121614,
+      "end_ms": 1129714,
+      "text": "I brake, spin-jump over the charging Chuck and use the downhill runway to glide across the next hazards.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 60,
+      "start_ms": 1130397,
+      "end_ms": 1135895,
+      "text": "Here is the final slope again. Release jump for one frame, and jump!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 61,
+      "start_ms": 1136504,
+      "end_ms": 1155334,
+      "text": "The green pipe on solid ground! What a relief. I cross the goal with the cape intact. Ninety exits, six left. Chocolate Secret is conquered.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 62,
+      "start_ms": 1156304,
+      "end_ms": 1169104,
+      "text": "The map opens another connection. I try the new warp, then find my way back towards the Valley of Bowser.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 63,
+      "start_ms": 1169504,
+      "end_ms": 1185904,
+      "text": "I travel via the Sunken Ghost Ship and the native map, towards Valley Ghost House. I can use another known save prompt here.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 64,
+      "start_ms": 1196754,
+      "end_ms": 1211084,
+      "text": "I repeat a proven route in Valley Ghost House. It is not a new secret exit today; it is a way to make ninety persistent without travelling all the way back.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 65,
+      "start_ms": 1212591,
+      "end_ms": 1222603,
+      "text": "The cape takes me into the known passage and through the correct door. The familiar route is doing its job.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 66,
+      "start_ms": 1223304,
+      "end_ms": 1245324,
+      "text": "I cross the already-cleared goal and choose Continue and Save. Ninety of ninety-six exits are on the native cartridge. Only six remain. Onwards!",
+      "delivery": "narration_text"
+    }
+  ]
+}

@@ -1,0 +1,592 @@
+{
+  "id": "episode-019",
+  "episode": 19,
+  "title": "Episode 019 · Below the Finish Line",
+  "language": "en-GB",
+  "video": "https://youtu.be/IbG6ukOpIQI",
+  "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-019/",
+  "compilation_offset_ms": 24955616,
+  "approved_master_sha256": "6ba4bd50da3c66755772a1241dc2d395650cc3d6a42600eefabb7d4e4d48a720",
+  "subtitle_provenance": "Approved production SRT",
+  "production_receipt_sha256": "c800dabdd1d4d317f3ffe8627b636003a6d5deb8b2cf71dbe55609f48a8200fe",
+  "caption_only_intervals_ms": [
+    [
+      575015,
+      589015
+    ],
+    [
+      912015,
+      941015
+    ],
+    [
+      943015,
+      961015
+    ],
+    [
+      1258362,
+      1274362
+    ],
+    [
+      1339362,
+      1355362
+    ],
+    [
+      1598362,
+      1626362
+    ]
+  ],
+  "cue_count": 78,
+  "caption_only_cue_count": 6,
+  "srt": "episode-019.srt",
+  "markdown": "episode-019.md",
+  "json": "episode-019.json",
+  "srt_sha256": "ec927fecad0cb47f8ddcddb76ee616ca7fa6797146eaacebfff50d348bab1530",
+  "cues": [
+    {
+      "cue": 1,
+      "start_ms": 1094,
+      "end_ms": 14788,
+      "text": "Seventy-five exits are safely saved. The next Special Zone course is Tubular, and I don't yet know what makes it so difficult.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 2,
+      "start_ms": 20100,
+      "end_ms": 25220,
+      "text": "I collect a fresh cape and reserve before heading back to the central star.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 3,
+      "start_ms": 47100,
+      "end_ms": 67000,
+      "text": "The route to the Special Zone is familiar now, but these courses are still new to me.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 4,
+      "start_ms": 84560,
+      "end_ms": 89640,
+      "text": "I return through Star World Five to that central star and on to Tubular.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 5,
+      "start_ms": 103089,
+      "end_ms": 116796,
+      "text": "The whole course seems to hang above a bottomless pit. I brake on the first pipe and bounce past a Chuck.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 6,
+      "start_ms": 118090,
+      "end_ms": 127795,
+      "text": "The springboard reveals a P-balloon. I catch it while falling too fast and sink below the safe path.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 7,
+      "start_ms": 129100,
+      "end_ms": 135870,
+      "text": "A baseball catches me. First genuine failure.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 8,
+      "start_ms": 139098,
+      "end_ms": 155782,
+      "text": "I return to the native map and head for another cape. The lesson is to collect the balloon with less downward speed.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 9,
+      "start_ms": 173100,
+      "end_ms": 178280,
+      "text": "I can restock at Top Secret Area rather than spend every attempt without the cape.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 10,
+      "start_ms": 220000,
+      "end_ms": 224580,
+      "text": "That first encounter taught me a little about the balloon, but its expiry timing is still unknown.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 11,
+      "start_ms": 259390,
+      "end_ms": 264710,
+      "text": "I take the known route into Tubular again. This time I want a slower descent onto the balloon.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 12,
+      "start_ms": 267100,
+      "end_ms": 272340,
+      "text": "The familiar opening leads back to the springboard, and I line up above the question block.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 13,
+      "start_ms": 280100,
+      "end_ms": 288380,
+      "text": "I catch the balloon during a slow glide and stay high above the baseball throwers, plants and Koopas. Much better.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 14,
+      "start_ms": 306260,
+      "end_ms": 312900,
+      "text": "The balloon expires. I bounce off a football Chuck and try to glide the remaining distance, but fall short.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 15,
+      "start_ms": 315095,
+      "end_ms": 334788,
+      "text": "Two real lost lives now. The balloon carried me much further, but I need a different way to cross the final stretch.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 16,
+      "start_ms": 349095,
+      "end_ms": 370788,
+      "text": "Back at the supply room. I want to test shorter actions rather than assume that one long sequence will work.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 17,
+      "start_ms": 390100,
+      "end_ms": 404040,
+      "text": "The route keeps bringing me back to the same place. Finding a new answer is harder than repeating the approach.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 18,
+      "start_ms": 424094,
+      "end_ms": 441789,
+      "text": "I enter Tubular for the third attempt. My isolated prediction had shown the next sequence was unsafe.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 19,
+      "start_ms": 443100,
+      "end_ms": 461720,
+      "text": "I nevertheless executed that long sequence, and it cost another life. I need to respect negative evidence, not just successful predictions.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 20,
+      "start_ms": 464108,
+      "end_ms": 477806,
+      "text": "The native save remains at seventy-five. I return to Tubular once more, with a different idea about the last part.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 21,
+      "start_ms": 483115,
+      "end_ms": 487515,
+      "text": "The cape resupply and star paths are my known starting route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 22,
+      "start_ms": 511115,
+      "end_ms": 529845,
+      "text": "I had hoped another balloon might provide extra time. I will investigate the high question block rather than assume what it contains.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 23,
+      "start_ms": 557109,
+      "end_ms": 573804,
+      "text": "Back in Special Zone, then into Tubular. The earlier movements take me towards the first balloon.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 24,
+      "start_ms": 575015,
+      "end_ms": 589015,
+      "text": "I cross the pipes and springboard, then slow the cape descent to acquire the balloon safely.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 25,
+      "start_ms": 589611,
+      "end_ms": 597800,
+      "text": "I climb to the question block. A mushroom, not a balloon!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 26,
+      "start_ms": 599115,
+      "end_ms": 604295,
+      "text": "I preserve my altitude and continue towards the football Chucks.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 27,
+      "start_ms": 608975,
+      "end_ms": 612915,
+      "text": "Early acceleration lets me bounce from Chuck to Chuck.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 28,
+      "start_ms": 614099,
+      "end_ms": 623819,
+      "text": "The cape swing gets me past the plant, but I reach the side of the final platform, not the top. Another fall.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 29,
+      "start_ms": 626575,
+      "end_ms": 632455,
+      "text": "That approach is close, but landing height matters more than simply travelling far enough.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 30,
+      "start_ms": 660115,
+      "end_ms": 666555,
+      "text": "I stock up again, then return to the course to test whether the same sequence can be reproduced.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 31,
+      "start_ms": 698115,
+      "end_ms": 703755,
+      "text": "The map route matches, but the timing of the enemies is not necessarily identical on every attempt.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 32,
+      "start_ms": 735115,
+      "end_ms": 746925,
+      "text": "Here is Tubular again. I will check the balloon approach and the two bounces.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 33,
+      "start_ms": 754605,
+      "end_ms": 758325,
+      "text": "I reach the springboard and make the familiar first approach.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 34,
+      "start_ms": 768108,
+      "end_ms": 785805,
+      "text": "The changed timing gives me a lower balloon approach and I lose the cape. The earlier path is no longer safe.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 35,
+      "start_ms": 787108,
+      "end_ms": 798805,
+      "text": "I attempt the two bounces, but the damage leaves me too low to recover. A second real loss this session.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 36,
+      "start_ms": 801115,
+      "end_ms": 821965,
+      "text": "I decide to leave Tubular for now. Continuing the same experiment without a better hypothesis is not useful.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 37,
+      "start_ms": 834015,
+      "end_ms": 851645,
+      "text": "There are other undiscovered exits. I return through the map towards Vanilla Dome.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 38,
+      "start_ms": 870115,
+      "end_ms": 876975,
+      "text": "Vanilla Secret One has a pipe I have not been able to enter. I will investigate it from the other side.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 39,
+      "start_ms": 892115,
+      "end_ms": 897315,
+      "text": "I enter the cave and climb the staggered green ledges towards the upper pillar.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 40,
+      "start_ms": 912015,
+      "end_ms": 941015,
+      "text": "The central platform and hidden vines take me higher. I search the connected routes rather than follow the known goal.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 41,
+      "start_ms": 943015,
+      "end_ms": 961015,
+      "text": "I carry the springboard and explore the blue blocks and the left shaft.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 42,
+      "start_ms": 964795,
+      "end_ms": 971915,
+      "text": "The horizontal pipe does not accept entry from this approach, so I climb again to inspect the higher passage.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 43,
+      "start_ms": 974104,
+      "end_ms": 986812,
+      "text": "The right pipe is the ordinary exit I know. I test the left-facing pipe again, but find no confirmed new route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 44,
+      "start_ms": 989460,
+      "end_ms": 1003145,
+      "text": "Seventy-five exits are still saved. Another unresolved route is inside Forest Ghost House.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 45,
+      "start_ms": 1007462,
+      "end_ms": 1010862,
+      "text": "I collect the cape and reserve for that investigation.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 46,
+      "start_ms": 1042455,
+      "end_ms": 1058152,
+      "text": "The forest route is familiar from earlier explorations. I am looking for the other exit, not the one already cleared.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 47,
+      "start_ms": 1101242,
+      "end_ms": 1105682,
+      "text": "Approaching the ghost house now. There is more than one door to investigate.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 48,
+      "start_ms": 1108462,
+      "end_ms": 1112862,
+      "text": "I enter the first room and follow the earlier corridor towards the drop.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 49,
+      "start_ms": 1129458,
+      "end_ms": 1154248,
+      "text": "I cross the lower passage, climb back up, and enter the far gold door.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 50,
+      "start_ms": 1168082,
+      "end_ms": 1174242,
+      "text": "The next room has the P-switch platform I remember. I collect the switch and move towards a door.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 51,
+      "start_ms": 1175362,
+      "end_ms": 1182197,
+      "text": "A ghost collision ends this attempt. One more genuine lost life. I retry from the map.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 52,
+      "start_ms": 1193842,
+      "end_ms": 1199082,
+      "text": "I return to the lower floor and look more carefully at the huge Boo's movement.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 53,
+      "start_ms": 1200462,
+      "end_ms": 1207702,
+      "text": "Instead of jumping directly into it, I draw Boo down and left, then pass the raised corridor.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 54,
+      "start_ms": 1215462,
+      "end_ms": 1219782,
+      "text": "I cross the ghosts and Eeries and reach the second room again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 55,
+      "start_ms": 1228462,
+      "end_ms": 1245412,
+      "text": "I follow the known path to the switch shelf, but this time I try the untested gold door without pressing it.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 56,
+      "start_ms": 1249962,
+      "end_ms": 1256262,
+      "text": "The gold door sends me back to the first room. I turn around to investigate the other side.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 57,
+      "start_ms": 1258362,
+      "end_ms": 1274362,
+      "text": "Back to the switch shelf. I pick up the switch while waiting for the crowd of ghosts to move past.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 58,
+      "start_ms": 1279562,
+      "end_ms": 1288222,
+      "text": "I carry it to the far right and activate it. The blue door is visible while the switch remains active.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 59,
+      "start_ms": 1289453,
+      "end_ms": 1302156,
+      "text": "The doorway leads to the familiar roof. I climb up and go beyond the gold door I already know.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 60,
+      "start_ms": 1303451,
+      "end_ms": 1317158,
+      "text": "Even the far western roof beyond Big Boo has no visible second doorway. I return along the roof.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 61,
+      "start_ms": 1318462,
+      "end_ms": 1337132,
+      "text": "I take the existing exit, solely to preserve the save. The count remains seventy-five.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 62,
+      "start_ms": 1339362,
+      "end_ms": 1355362,
+      "text": "I decide to try a different idea in Cheese Bridge. Perhaps the cape can take me beneath its ordinary goal.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 63,
+      "start_ms": 1380642,
+      "end_ms": 1391882,
+      "text": "I travel the known route back towards the cape supply. This time I want enough speed for sustained flight.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 64,
+      "start_ms": 1404462,
+      "end_ms": 1411822,
+      "text": "A fresh cape and reserve. The flight technique depends on alternating the dive and pullback at the right rhythm.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 65,
+      "start_ms": 1438462,
+      "end_ms": 1462952,
+      "text": "I follow the route towards Lemmy's castle and the warp to Cheese Bridge.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 66,
+      "start_ms": 1468462,
+      "end_ms": 1475822,
+      "text": "Here is Cheese Bridge. The plan is to stay high above the forest of saws and ropes.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 67,
+      "start_ms": 1484451,
+      "end_ms": 1496158,
+      "text": "I launch with a full meter, and the repeated dive and pullback carry me high over every saw.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 68,
+      "start_ms": 1498451,
+      "end_ms": 1511159,
+      "text": "I fly beyond the ropes, but the approach to the ordinary goal is wrong. I exit the already-cleared level normally and try again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 69,
+      "start_ms": 1512455,
+      "end_ms": 1527152,
+      "text": "I repeat the full-speed take-off, keeping the flight rhythm that worked on the first approach.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 70,
+      "start_ms": 1528462,
+      "end_ms": 1537502,
+      "text": "Now I start the descent much earlier. The ordinary goal is directly ahead, but I want to pass below it.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 71,
+      "start_ms": 1538928,
+      "end_ms": 1542193,
+      "text": "Dive underneath, pull back up!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 72,
+      "start_ms": 1548852,
+      "end_ms": 1561192,
+      "text": "I rise beyond the ordinary goal. There is another gate waiting on the far side! Secret exit seventy-six, and three extra lives!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 73,
+      "start_ms": 1564459,
+      "end_ms": 1577147,
+      "text": "Soda Lake is now open. That sustained cape flight has finally revealed a new route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 74,
+      "start_ms": 1582462,
+      "end_ms": 1589082,
+      "text": "I return along the known map path. I don't want to lose this hard-won exit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 75,
+      "start_ms": 1598362,
+      "end_ms": 1626362,
+      "text": "Back through familiar territory to the supply point and save location. The flight worked because I changed the approach rather than repeated the same mistake.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 76,
+      "start_ms": 1632462,
+      "end_ms": 1636182,
+      "text": "Donut Ghost House gives me a reliable normal save opportunity.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 77,
+      "start_ms": 1644462,
+      "end_ms": 1658092,
+      "text": "I repeat the verified cape route to the gold door. This is simply the way to save the new exit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 78,
+      "start_ms": 1664460,
+      "end_ms": 1683145,
+      "text": "Seventy-six exits, confirmed by the cartridge. Tubular remains unfinished, but the beautiful flight beneath Cheese Bridge is a success. Hop!",
+      "delivery": "narration_text"
+    }
+  ]
+}

@@ -1,2 +1,3 @@
 research/**/*.json -text whitespace=cr-at-eol
 research/**/*.txt -text whitespace=cr-at-eol
+research/transcripts/road-to-96/** -text whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof

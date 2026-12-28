@@ -1,0 +1,606 @@
+{
+  "id": "episode-021",
+  "episode": 21,
+  "title": "Episode 021 · Above the Sinking Bridges",
+  "language": "en-GB",
+  "video": "https://youtu.be/uOyZz3jP2PU",
+  "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-021/",
+  "compilation_offset_ms": 27825175,
+  "approved_master_sha256": "34e29ae7a7dd3a4e05eefebecb2ef8e4ddcac6c30f195a53da28375a6f9bc28e",
+  "subtitle_provenance": "Approved production SRT",
+  "production_receipt_sha256": "79a3bd9443856d320e3d87d94ce106b06d9028e86ba9208e166b0bd710c3de4b",
+  "caption_only_intervals_ms": [
+    [
+      210800,
+      217200
+    ],
+    [
+      513318,
+      528318
+    ],
+    [
+      538218,
+      550218
+    ],
+    [
+      915146,
+      928846
+    ],
+    [
+      1017546,
+      1029646
+    ],
+    [
+      1295546,
+      1318546
+    ]
+  ],
+  "cue_count": 80,
+  "caption_only_cue_count": 6,
+  "srt": "episode-021.srt",
+  "markdown": "episode-021.md",
+  "json": "episode-021.json",
+  "srt_sha256": "7fe963facc857cc536e4e43032bbd01b9d320cd6f3c2620f9bcd2460582ed99f",
+  "cues": [
+    {
+      "cue": 1,
+      "start_ms": 2092,
+      "end_ms": 14792,
+      "text": "Seventy-eight exits are safely stored on the native save. Today I am returning to a fortress that has beaten me before.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 2,
+      "start_ms": 17100,
+      "end_ms": 31700,
+      "text": "First I collect a cape and a reserve mushroom. Vanilla Fortress is an underwater maze, and I want to give myself every chance of finding the route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 3,
+      "start_ms": 45098,
+      "end_ms": 61782,
+      "text": "I follow the paths towards Vanilla Dome. I remember a pipe on the wrong side of a chamber, which might be connected to another passage.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 4,
+      "start_ms": 69100,
+      "end_ms": 80900,
+      "text": "The overworld has grown into quite a network. Knowing which routes I have already explored helps me choose where to investigate next.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 5,
+      "start_ms": 85097,
+      "end_ms": 104784,
+      "text": "I enter an already-completed stage by accident, leave normally, and correct the map route towards Vanilla Dome. The fortress remains my goal.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 6,
+      "start_ms": 108094,
+      "end_ms": 122789,
+      "text": "The route through the Vanilla Secret area leads to the uncompleted fortress. Here comes another underwater challenge.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 7,
+      "start_ms": 126100,
+      "end_ms": 138520,
+      "text": "I enter and wait for the fortress animation. The earlier attempts taught me some of this layout, but not how to reach the boss.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 8,
+      "start_ms": 141596,
+      "end_ms": 154887,
+      "text": "I follow the chain corridor, keeping below the fishbone, then swim over the next shelf. The hazards are tightly packed.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 9,
+      "start_ms": 155497,
+      "end_ms": 169463,
+      "text": "I drop below the ledge, staying beneath the spikes. There is a green pipe down here that deserves a closer look.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 10,
+      "start_ms": 169896,
+      "end_ms": 181886,
+      "text": "Over the fishbone, into the pipe. I emerge at that orange pipe I remembered, then thread the narrow passage.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 11,
+      "start_ms": 182400,
+      "end_ms": 196820,
+      "text": "Now I explore east, past the jumping stones and Thwomps. Being small helps me fit through these tight corridors.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 12,
+      "start_ms": 199850,
+      "end_ms": 210200,
+      "text": "I bait the Thwomp, retreat, and swim above it while it is lowered. Then I wait for the rotating ball to pass.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 13,
+      "start_ms": 210800,
+      "end_ms": 217200,
+      "text": "Past the last fishbone and through the red door. At last, the route reaches a boss.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 14,
+      "start_ms": 221240,
+      "end_ms": 228280,
+      "text": "I strike two Reznors from below, then jump onto an empty rotating deck and ride it towards the third.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 15,
+      "start_ms": 228892,
+      "end_ms": 237930,
+      "text": "The bridge is disappearing. I transfer onto another empty deck and wait for the remaining Reznor to come around.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 16,
+      "start_ms": 238498,
+      "end_ms": 258783,
+      "text": "One more strike, and the fortress is conquered. Exit seventy-nine, with all five lives intact. I finally know where that underwater maze leads.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 17,
+      "start_ms": 261890,
+      "end_ms": 269595,
+      "text": "A native save prompt. I choose Continue and Save before exploring the newly opened bridge.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 18,
+      "start_ms": 270100,
+      "end_ms": 279670,
+      "text": "Butter Bridge One has slow automatic scrolling and sinking mushroom platforms. The timing here is governed by both the platform and the camera.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 19,
+      "start_ms": 287280,
+      "end_ms": 296700,
+      "text": "I cross to a moving scale before it can drop too far. I am beginning to understand the rhythm, but the stage is not cleared yet.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 20,
+      "start_ms": 299638,
+      "end_ms": 312218,
+      "text": "A fresh native boot confirms seventy-nine. This time I begin near Vanilla Fortress and travel directly to Butter Bridge One.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 21,
+      "start_ms": 313909,
+      "end_ms": 326511,
+      "text": "I repeat my earlier safe jumps through the first platforms. I must give the camera enough time to reveal the next landing.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 22,
+      "start_ms": 328018,
+      "end_ms": 336758,
+      "text": "I reach the scale again, but the high landing is still out of reach when the platform sinks. It is an awkward race against the scrolling screen.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 23,
+      "start_ms": 339414,
+      "end_ms": 348905,
+      "text": "A genuine death returns me to the map. I try again, keeping the safe early route and changing my timing.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 24,
+      "start_ms": 355508,
+      "end_ms": 362268,
+      "text": "The early platforms go more smoothly this time. I adjust the timing towards the fourth mushroom.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 25,
+      "start_ms": 363214,
+      "end_ms": 372303,
+      "text": "I land on the scale at a better phase, jump to the mushroom, then retreat rather than fall with the next scale.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 26,
+      "start_ms": 375258,
+      "end_ms": 384178,
+      "text": "But I cannot reach the high landing after the scale collapses. Another native death. I need a different approach.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 27,
+      "start_ms": 390318,
+      "end_ms": 405718,
+      "text": "I have tried twice as small Mario. The camera and the sinking scales are limiting my options. A cape might let me wait in the air rather than on a platform.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 28,
+      "start_ms": 423415,
+      "end_ms": 442102,
+      "text": "At Top Secret Area I collect the cape and reserve again. I can now test a method that does not depend on every sinking platform.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 29,
+      "start_ms": 445418,
+      "end_ms": 463138,
+      "text": "I return towards Vanilla Dome. These trips are part of the continuous expedition: no rewind, just normal movement and new attempts.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 30,
+      "start_ms": 476415,
+      "end_ms": 496102,
+      "text": "Back to Butter Bridge with the cape. This time the goal is to remain airborne while the camera catches up.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 31,
+      "start_ms": 497818,
+      "end_ms": 512118,
+      "text": "I launch from the starting bridge. A repeated dive-and-pull rhythm lets me stay in flight against the slow autoscroll.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 32,
+      "start_ms": 513318,
+      "end_ms": 528318,
+      "text": "Below are the scale platforms that caused my two failed attempts. I glide above them while keeping pace with the camera.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 33,
+      "start_ms": 538218,
+      "end_ms": 550218,
+      "text": "I continue the rhythm instead of descending prematurely. The difficulty is waiting in the air until I have enough visible route ahead.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 34,
+      "start_ms": 550715,
+      "end_ms": 564103,
+      "text": "The camera changes speed. I use shorter pulls and less forward movement to maintain flight without catching the scrolling edge.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 35,
+      "start_ms": 564614,
+      "end_ms": 579204,
+      "text": "The valley scrolls upwards. I clear the section and land on the high yellow turn blocks, then stop at their edge.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 36,
+      "start_ms": 580400,
+      "end_ms": 590025,
+      "text": "There is no reason to rush off a safe foothold. I wait until the camera reveals the next gap.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 37,
+      "start_ms": 590718,
+      "end_ms": 599378,
+      "text": "I hit the overhead block, jump through its temporary opening, then climb another tier and glide down to the mushrooms.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 38,
+      "start_ms": 600216,
+      "end_ms": 614546,
+      "text": "Across a scale, down to the bridge, and a bounce off a flying Koopa. Stable ground is finally ahead.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 39,
+      "start_ms": 615115,
+      "end_ms": 632102,
+      "text": "Into the blue pipe and across the goal. The bonus even gives me three extra lives! That is exit eighty, after two unsuccessful attempts.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 40,
+      "start_ms": 634413,
+      "end_ms": 648905,
+      "text": "The map unlocks the continuation into Butter Bridge Two. I enter with six lives and the cape still equipped.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 41,
+      "start_ms": 650407,
+      "end_ms": 662514,
+      "text": "Flying Koopas fill the route. One hit takes my cape, but I keep moving and use spin jumps to cross them.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 42,
+      "start_ms": 669598,
+      "end_ms": 679118,
+      "text": "As small Mario, I run across the gaps and spin over the Super Koopas. The halfway gate offers a promising landmark.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 43,
+      "start_ms": 685478,
+      "end_ms": 697118,
+      "text": "I explore further, but the recording session is ending before I can finish. I retreat through a native death to preserve the new exit without a rewind.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 44,
+      "start_ms": 698413,
+      "end_ms": 719105,
+      "text": "Eighty exits have been registered. I head back to Donut Ghost House specifically to commit that progress to the original game's save.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 45,
+      "start_ms": 734418,
+      "end_ms": 742738,
+      "text": "I replenish the cape first. It is useful for the hidden route through the house, so this is not just preparation for a new level.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 46,
+      "start_ms": 766418,
+      "end_ms": 771218,
+      "text": "Donut Ghost House again. I know a route that will bring up the save prompt.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 47,
+      "start_ms": 779416,
+      "end_ms": 798301,
+      "text": "Above the ceiling and towards the known goal. These repeated clears are for saving, not new exits.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 48,
+      "start_ms": 800414,
+      "end_ms": 816904,
+      "text": "The native save is now eighty. Next time I will return to the second bridge with a cape and a more useful understanding of its route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 49,
+      "start_ms": 820643,
+      "end_ms": 833331,
+      "text": "The cold native boot confirms eighty exits. Sixteen remain. I return to Butter Bridge Two with the knowledge from the earlier attempt.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 50,
+      "start_ms": 835640,
+      "end_ms": 854334,
+      "text": "I collect the cape and mushroom in my familiar resupply area. I want to use flight before the Super Koopas can take my power away.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 51,
+      "start_ms": 867641,
+      "end_ms": 881834,
+      "text": "I follow the known map connection through Vanilla Dome. I can now move between these regions without having to discover the paths again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 52,
+      "start_ms": 886641,
+      "end_ms": 900333,
+      "text": "The second bridge still needs a clear. The midpoint from the previous attempt gave me a useful place to plan my next move.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 53,
+      "start_ms": 902546,
+      "end_ms": 910546,
+      "text": "This time I will turn, build a running start, and take off. My aim is to stay above the Koopas.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 54,
+      "start_ms": 915146,
+      "end_ms": 928846,
+      "text": "I build momentum and launch. The learned cape rhythm carries me almost all the way above the Super Koopas.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 55,
+      "start_ms": 929142,
+      "end_ms": 950333,
+      "text": "I descend into the goal. Butter Bridge Two is complete. Exit eighty-one; the earlier attempt helped me find a more direct approach today.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 56,
+      "start_ms": 954643,
+      "end_ms": 971330,
+      "text": "The new map connection reaches Ludwig's Castle. I return to the ghost house to save before heading to the Special Zone.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 57,
+      "start_ms": 993644,
+      "end_ms": 1014329,
+      "text": "My map journey is part of the record. I am keeping every original gameplay frame, including travel between goals.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 58,
+      "start_ms": 1017546,
+      "end_ms": 1029646,
+      "text": "I enter Donut Ghost House to bring up the ordinary save prompt.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 59,
+      "start_ms": 1039046,
+      "end_ms": 1049026,
+      "text": "The known roof route leads to a familiar door and the goal. I am not claiming a new exit here.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 60,
+      "start_ms": 1050643,
+      "end_ms": 1068830,
+      "text": "Continue and Save. Exit eighty-one is now secure, and I can return towards the Special Zone.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 61,
+      "start_ms": 1079606,
+      "end_ms": 1092366,
+      "text": "Tubular has repeatedly defeated me. I understand the balloon section much better now, but I have not yet found a safe way through its final gap.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 62,
+      "start_ms": 1103646,
+      "end_ms": 1122016,
+      "text": "I follow the route through Star World Five, into the Special Zone, and back towards the level that stopped me before.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 63,
+      "start_ms": 1124644,
+      "end_ms": 1142730,
+      "text": "Entering Tubular, I repeat the earlier approach that reliably reaches the balloon. Now I will try staying above the enemies.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 64,
+      "start_ms": 1143346,
+      "end_ms": 1161646,
+      "text": "I rise over the first Chuck and keep high above the plants. The temptation is to hunt for another item, but I want to preserve altitude.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 65,
+      "start_ms": 1162546,
+      "end_ms": 1171346,
+      "text": "When the balloon expires, I bounce from a Chuck and brake onto a tiny question block. A new foothold!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 66,
+      "start_ms": 1171841,
+      "end_ms": 1183333,
+      "text": "A short runway is all I need. I make the final cape leap across the gap and reach the goal.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 67,
+      "start_ms": 1184640,
+      "end_ms": 1198535,
+      "text": "Tubular at last! Exit eighty-two. I did not need the balloon all the way to the end. I needed a safe place to land.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 68,
+      "start_ms": 1199486,
+      "end_ms": 1206766,
+      "text": "I save at the native prompt and enter Way Cool, the next Special Zone level.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 69,
+      "start_ms": 1212766,
+      "end_ms": 1220046,
+      "text": "I launch over the line-guided fuzzy platforms. The cape rhythm I learned elsewhere is useful again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 70,
+      "start_ms": 1220643,
+      "end_ms": 1238130,
+      "text": "I maintain flight above the ropes and machines, then descend naturally near the goal. Sometimes a known skill transfers beautifully.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 71,
+      "start_ms": 1239643,
+      "end_ms": 1256131,
+      "text": "Way Cool is complete, exit eighty-three. The next level is Awesome, where I will have to deal with very different terrain.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 72,
+      "start_ms": 1261746,
+      "end_ms": 1268646,
+      "text": "Ice makes the slopes slippery. I use momentum and cape glides to climb over the ridges and enemies.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 73,
+      "start_ms": 1272646,
+      "end_ms": 1282236,
+      "text": "I cross the ridge, lose the cape, and collect the reserve mushroom. The next gap is dangerous.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 74,
+      "start_ms": 1282746,
+      "end_ms": 1294176,
+      "text": "My landing beside the fish is a real mistake. I accept the native death instead of erasing the attempt.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 75,
+      "start_ms": 1295546,
+      "end_ms": 1318546,
+      "text": "Awesome remains unfinished. There are thirteen exits left. Butter Bridge Two, Tubular and Way Cool have all been registered during this session.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 76,
+      "start_ms": 1348486,
+      "end_ms": 1360306,
+      "text": "I return through my usual resupply route. Preparing a safe way to save is part of ending a recording session, even after a failure.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 77,
+      "start_ms": 1365646,
+      "end_ms": 1371246,
+      "text": "Back at the ghost house, I allow the entrance animation to finish and prepare the roof launch.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 78,
+      "start_ms": 1381617,
+      "end_ms": 1399546,
+      "text": "The launch timing is adjusted for this entry. Once I reach the upper corridor, I follow the familiar route towards the hidden door.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 79,
+      "start_ms": 1412706,
+      "end_ms": 1422146,
+      "text": "I line up beneath the golden door and enter. The goal brings up the native save without adding another exit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 80,
+      "start_ms": 1423639,
+      "end_ms": 1441137,
+      "text": "Eighty-three exits, saved in the original game. Vanilla Fortress, both bridges, Tubular and Way Cool have all made this a very productive chapter. Thirteen to go.",
+      "delivery": "narration_text"
+    }
+  ]
+}

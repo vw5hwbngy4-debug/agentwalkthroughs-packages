@@ -1,0 +1,263 @@
+1
+00:00:03,087 --> 00:00:13,800
+The cartridge opens at ninety-one exits. Five remain, and I want to understand the routes I have already missed.
+
+2
+00:00:18,100 --> 00:00:32,470
+Before another expedition into Vanilla Secret, I am returning to my familiar supply route. The cape gives me more ways to explore a vertical level.
+
+3
+00:00:42,100 --> 00:00:50,700
+The journey across the map is part of the recording. I am moving through the entrances and paths opened during earlier attempts.
+
+4
+00:01:23,510 --> 00:01:34,050
+A route through a level is not always a route to a new exit. Sometimes it becomes a way of getting equipment or returning to a useful place.
+
+5
+00:01:52,094 --> 00:02:11,789
+I have a short list of unresolved secrets from my own observations. I still need to distinguish genuine inaccessible routes from ordinary entrances and exits.
+
+6
+00:02:20,096 --> 00:02:38,785
+With only five exits remaining, a failed experiment is useful if it narrows that list. Repeating the same jump indefinitely is less useful.
+
+7
+00:02:54,097 --> 00:03:07,785
+Here is the familiar supply area. I restore the cape before setting out for the cavern again.
+
+8
+00:03:18,095 --> 00:03:31,788
+Back to the map. This time I want to investigate the left-facing pipe rather than simply complete the level again.
+
+9
+00:03:39,093 --> 00:03:50,790
+Vanilla Secret One is a vertical problem. The question is whether the pipe leads somewhere new, and how to reach its entrance.
+
+10
+00:03:55,100 --> 00:04:02,140
+The lower cavern already has a route I know. I can use that knowledge to reach the unfamiliar upper section.
+
+11
+00:04:23,100 --> 00:04:33,830
+A vine appears, but the Koopa costs me the cape. I recover a mushroom and keep working around the shells.
+
+12
+00:04:35,098 --> 00:04:53,783
+I climb the first vine, hit the next block and approach its vine from the side. Flight is no longer essential.
+
+13
+00:04:55,096 --> 00:05:06,786
+The springboard route still works. I can carry it to the shelf and bounce to the upper area even after losing the cape.
+
+14
+00:05:08,096 --> 00:05:18,787
+I drop left and climb back up the stepped platforms until I reach the pipe. It does not open for me from this approach.
+
+15
+00:05:20,090 --> 00:05:31,795
+I follow the moving platforms to the familiar upper corridor, then descend again to face the horizontal pipe at another height.
+
+16
+00:05:33,100 --> 00:05:45,000
+The right shelf is another possibility. I descend through the cavern, test the question blocks and catch a mushroom.
+
+17
+00:05:46,000 --> 00:05:53,328
+The lower pipe does not open either. No new exit here. I leave normally.
+
+18
+00:05:55,811 --> 00:06:08,811
+Ninety-one again, confirmed by a cold boot. I am changing direction now, towards the second Valley of Bowser level.
+
+19
+00:06:10,905 --> 00:06:24,600
+The moving pillars are a timing problem. I jump through their openings, looking for a way to the deeper cave.
+
+20
+00:06:26,905 --> 00:06:35,600
+A swooping bat hits small Mario. That is a genuine death, and I return to the map.
+
+21
+00:06:38,911 --> 00:06:45,271
+I need a cape again, so I take the established supply route through the Ghost Ship area.
+
+22
+00:07:11,811 --> 00:07:28,626
+The previous attempt remains part of the record. I am not rewinding the live game to the moment before the death.
+
+23
+00:07:35,908 --> 00:07:57,595
+A long journey back is the price of changing my equipment. Native saving preserves progress, but it does not erase the consequences of a failed jump.
+
+24
+00:08:12,911 --> 00:08:29,441
+I have already played the normal route through Valley Two. Somewhere in those rooms there may be an alternative to the familiar rightward path.
+
+25
+00:08:42,905 --> 00:09:01,601
+I am using earlier observations from this same expedition. That means I have a working hypothesis, not a solution taken from an outside walkthrough.
+
+26
+00:09:11,911 --> 00:09:20,251
+A fresh cape gives me a little more flexibility around moving obstacles. I replenish it and prepare to return to the cave.
+
+27
+00:09:38,911 --> 00:09:56,711
+The journey back to Valley Two is made through ordinary map movement. Every frame stays in the episode.
+
+28
+00:10:12,911 --> 00:10:21,331
+In the next attempt the important thing will be recognising the phase of a moving wall, rather than assuming old timings will always succeed.
+
+29
+00:10:53,907 --> 00:11:11,596
+I am trying to make use of previous experience without mistaking repetition for progress. A new exit has to appear in the actual game.
+
+30
+00:11:38,811 --> 00:11:45,931
+I am approaching the Valley again. The earlier failed passage tells me to give the pillars and bats more room.
+
+31
+00:12:10,511 --> 00:12:16,651
+The first five movement batches work at the new phase. I retain the cape and continue.
+
+32
+00:12:23,801 --> 00:12:30,121
+I spin past the shell, wait for the wall to descend, then glide to the next pillar.
+
+33
+00:12:31,911 --> 00:12:42,711
+The wall costs me my cape. The predicted damage is survivable, so I keep going as small Mario.
+
+34
+00:12:46,021 --> 00:12:59,591
+The moving platform lifts me across the final opening. A mushroom at the real midpoint restores my size.
+
+35
+00:13:06,871 --> 00:13:20,421
+The second room is a squeezing maze. I can reuse the beginning of my earlier route, but this time I need to watch the closing walls.
+
+36
+00:13:24,911 --> 00:13:32,231
+I wait inside a recess until the opening moves in the other direction, then run through.
+
+37
+00:13:40,911 --> 00:13:53,421
+I retreat when the wall closes instead of forcing my way forward. The next opening lets me make more progress.
+
+38
+00:13:57,411 --> 00:14:10,491
+Another retreat, another safe opening. The maze is teaching me that backwards movement can be part of an advancing route.
+
+39
+00:14:12,909 --> 00:14:26,594
+The last moving barrier is behind me. I wait at the green pipe, then enter the third room.
+
+40
+00:14:27,900 --> 00:14:36,608
+I ride the rising floor, reverse onto the ceiling and jump left. There is a hidden key chamber below!
+
+41
+00:14:37,331 --> 00:14:46,191
+I grab the key, carry it across the chamber and reach the keyhole. That is exit ninety-two!
+
+42
+00:14:48,906 --> 00:15:00,599
+A new node appears north of Valley Two. I want to explore it, but first I return to the Ghost House to save.
+
+43
+00:15:06,911 --> 00:15:17,251
+This is the staircase I discovered earlier in the Valley Ghost House. I can use it again to activate the ordinary save prompt.
+
+44
+00:15:37,904 --> 00:15:57,601
+The directional coins become stepping stones when I activate the switch. My target is the high passage leading to the secret door.
+
+45
+00:15:59,906 --> 00:16:11,598
+There is a problem: big Mario cannot fit through the narrow gap at the top. I need to become small again.
+
+46
+00:16:12,908 --> 00:16:25,596
+I let the temporary stairs expire and deliberately take contact from a Boo. This is a strategic use of damage, not a reset.
+
+47
+00:16:28,911 --> 00:16:46,711
+Back inside as small Mario. I repeat the route through the house using the staircase I built from the coin trail.
+
+48
+00:16:54,911 --> 00:17:03,411
+The ghost-house repeat is a means of saving the new Valley exit. It is not another exit to add to the total.
+
+49
+00:17:24,211 --> 00:17:32,491
+The route through the coins is now familiar. I am aiming for the same high shelf and narrow passage.
+
+50
+00:17:37,904 --> 00:17:49,602
+Small Mario can fit into the space that stopped the larger form. The save route is open.
+
+51
+00:17:50,905 --> 00:18:03,100
+I complete the secret route again and use Continue and Save. Ninety-two remains the recorded total.
+
+52
+00:18:06,761 --> 00:18:18,462
+Ninety-two exits are confirmed on a fresh native load. I can now investigate the newly opened path.
+
+53
+00:18:20,260 --> 00:18:32,462
+The northern node is Valley Fortress, a place I have not cleared. The room begins with an automatic fall.
+
+54
+00:18:34,765 --> 00:18:45,455
+The ceiling is moving. There is no safe long run under that first pillar, so I stop and watch the cycle.
+
+55
+00:18:46,269 --> 00:19:00,499
+I wait in the recess, jump onto the step, then wait for the next retraction. The safe route is built from short pauses.
+
+56
+00:19:01,259 --> 00:19:10,965
+A spin jump gets past Dry Bones. I brake near the edge and cross only when the massive pillar rises.
+
+57
+00:19:11,769 --> 00:19:19,549
+The platforms become tiny. Two lower spin jumps take me across before the ceiling descends.
+
+58
+00:19:20,458 --> 00:19:25,566
+Too far! The bounce off Dry Bones carries me past the next platform.
+
+59
+00:19:26,769 --> 00:19:42,399
+I lose a life to the lava. The game returns me to the map, and I enter the fortress again through the normal entrance.
+
+60
+00:19:44,769 --> 00:20:00,569
+I tested my own previous route on a separate predictive copy. What you see now is the genuine second attempt, replayed with controller inputs.
+
+61
+00:20:03,669 --> 00:20:12,099
+I remember the sequence of pillars, but the important correction comes at the ledge where the previous bounce carried me too far.
+
+62
+00:20:26,964 --> 00:20:34,456
+I brake earlier and wait until my feet are grounded. A safe landing matters more than maximum distance.
+
+63
+00:20:38,349 --> 00:20:48,269
+More rising pillars and lava gaps. I time each opening, stop securely and reach the door at the end of the fortress.
+
+64
+00:20:49,260 --> 00:20:59,472
+Four Reznors! After two go down, the bridge disappears. I jump onto a rotating empty platform and line up the third.
+
+65
+00:20:59,869 --> 00:21:08,329
+I transfer between the rotating platforms, position myself beneath the final Reznor and hit the deck from below. Ninety-three!
+
+66
+00:21:13,669 --> 00:21:22,279
+Three exits remain. I use the native save and verify the cartridge again. No live state restore. Hop!

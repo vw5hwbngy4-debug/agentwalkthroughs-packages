@@ -1,0 +1,481 @@
+{
+  "id": "episode-007",
+  "episode": 7,
+  "title": "Episode 007 · The Red Switch Changes Everything",
+  "language": "en-GB",
+  "video": "https://youtu.be/Ofml_NHVfxk",
+  "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-007/",
+  "compilation_offset_ms": 7644153,
+  "approved_master_sha256": "dd8d775a65318727a67bf85dd735ae51d2fb29652de185d7fe6f8fa98dc7f020",
+  "subtitle_provenance": "Approved production SRT",
+  "production_receipt_sha256": "ca8ebad8850df85ab53d644a8651db6ec62d7d8ba198fa74241478fe5343a5c5",
+  "caption_only_intervals_ms": [
+    [
+      610000,
+      707000
+    ]
+  ],
+  "cue_count": 65,
+  "caption_only_cue_count": 5,
+  "srt": "episode-007.srt",
+  "markdown": "episode-007.md",
+  "json": "episode-007.json",
+  "srt_sha256": "8050870b0f9eccff7c0915496d6d4f2a5c18d16d74d75fd592b44b2d68407074",
+  "cues": [
+    {
+      "cue": 1,
+      "start_ms": 4097,
+      "end_ms": 16784,
+      "text": "Thirty-two exits are secure. I have reached a new part of Vanilla Dome, but I still have several unfinished routes to investigate.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 2,
+      "start_ms": 21100,
+      "end_ms": 39680,
+      "text": "I return to my equipment room for a cape. Vanilla Dome Four lies ahead, and I want the extra control in the air before I attempt it.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 3,
+      "start_ms": 50100,
+      "end_ms": 67240,
+      "text": "I travel back across the map to the cave entrance. Having a reliable route to resources means I can recover from a failed experiment without starting the entire journey again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 4,
+      "start_ms": 87100,
+      "end_ms": 103830,
+      "text": "The first mistake is mine. I wait too long at the entrance and the bullets find me before I can respond. One life gone, before the challenge really begins.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 5,
+      "start_ms": 111100,
+      "end_ms": 120120,
+      "text": "Back to the supply room. I will not repeat that long wait at the entrance. The next attempt needs a shorter transition into active movement.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 6,
+      "start_ms": 149000,
+      "end_ms": 158100,
+      "text": "I replenish the cape and reserve, then set out again. The footage includes the entire journey back, rather than cutting away the consequences of failure.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 7,
+      "start_ms": 188310,
+      "end_ms": 197750,
+      "text": "This time my plan is to reach the tall mushrooms and use their ledges to cross the rotating platforms. I have not established how far I can safely glide.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 8,
+      "start_ms": 218610,
+      "end_ms": 232900,
+      "text": "Up to the first mushroom, then onto the rotating platform. But I glide too far beneath the next mushroom and drop out of reach. A second genuine death.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 9,
+      "start_ms": 239100,
+      "end_ms": 249100,
+      "text": "Two unsuccessful attempts have taught me something about the heights of those platforms. Rather than spend my remaining lives on the same problem, I change course.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 10,
+      "start_ms": 279098,
+      "end_ms": 298783,
+      "text": "I collect a fresh cape. My next experiment will revisit a different part of the cave, where I saw a switch but did not yet understand its use.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 11,
+      "start_ms": 306560,
+      "end_ms": 323880,
+      "text": "Vanilla Dome Two has already given me its ordinary exit. I suspect that the underwater shafts and the upper path still conceal a secret.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 12,
+      "start_ms": 330100,
+      "end_ms": 342760,
+      "text": "The early part of the route is familiar. I follow the same observations from my earlier visit, making use of the blocks and the way the water controls my height.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 13,
+      "start_ms": 355097,
+      "end_ms": 376785,
+      "text": "I work through the lower cave, swimming and spinning through turnblocks. My target is the switch beyond the brown wall that I saw on the first trip.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 14,
+      "start_ms": 383100,
+      "end_ms": 399390,
+      "text": "I pass the fish and ascend from the lower tunnel. I know where the ordinary route leads now, so I can focus on the ledges and walls around it.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 15,
+      "start_ms": 407095,
+      "end_ms": 425787,
+      "text": "The wall reaches all the way to the rock ceiling. Flying over it from the right is not a solution. I turn back down through the breakable blocks.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 16,
+      "start_ms": 430091,
+      "end_ms": 445794,
+      "text": "Back through the pool, I find a second vertical shaft. Repeated upward strokes carry me out of the water towards a single used block.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 17,
+      "start_ms": 447100,
+      "end_ms": 457900,
+      "text": "A jump from that block reaches the upper slope. I spin through the barriers, even accepting a hit as I approach the switch from above.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 18,
+      "start_ms": 460100,
+      "end_ms": 473840,
+      "text": "The switch changes the wall, but the path to the right still leads towards the familiar route. No new exit yet. I leave normally and preserve thirty-two.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 19,
+      "start_ms": 478094,
+      "end_ms": 491789,
+      "text": "Another cold start confirms thirty-two exits. Today I want to carry the switch instead of simply pressing it and hoping for a useful route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 20,
+      "start_ms": 499095,
+      "end_ms": 517787,
+      "text": "I get the cape again, and make my way back to Vanilla Dome Two. The second shaft is a useful landmark because it gives access to the upper cave.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 21,
+      "start_ms": 524096,
+      "end_ms": 543786,
+      "text": "My earlier attempts were not wasted. I can reuse the route to that shaft. The unresolved question is what happens if I change the position of the switch.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 22,
+      "start_ms": 551096,
+      "end_ms": 572786,
+      "text": "I move through the cave using my own established sequence. This time I plan to climb straight to the upper path instead of exploring the normal goal again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 23,
+      "start_ms": 585340,
+      "end_ms": 597220,
+      "text": "The familiar route is long, but it leads to a specific place. I can concentrate on the new experiment when I reach that block above the water.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 24,
+      "start_ms": 610000,
+      "end_ms": 625000,
+      "text": "Here is the second shaft. I reach the used block, recover the cape, then jump onto the upper slope and spin through the obstructing blocks.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 25,
+      "start_ms": 625000,
+      "end_ms": 644000,
+      "text": "I catch the P-switch without activating it. Now I can carry it left. I put it down while breaking the blocks, then pick it up again.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 26,
+      "start_ms": 645000,
+      "end_ms": 663000,
+      "text": "The switch is buoyant. That makes underwater movement different: I dive below the rock and use its lift to cross the passages whilst avoiding the fish.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 27,
+      "start_ms": 665000,
+      "end_ms": 690000,
+      "text": "Activating it beneath the central ceiling does not reveal the route I need. Back up the second shaft, I notice another possibility above the brown structure.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 28,
+      "start_ms": 691000,
+      "end_ms": 707000,
+      "text": "I return to the map through the normal exit command and re-enter. No rewind. This is another attempt using the route I have already worked out.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 29,
+      "start_ms": 712190,
+      "end_ms": 720910,
+      "text": "My repeated journey is deliberate: I want to bring the switch to solid ground and cross the barrier during the brief period when its blocks are transformed.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 30,
+      "start_ms": 741100,
+      "end_ms": 758000,
+      "text": "Back near the upper shaft, I prepare to cross the gap while carrying the switch. The location where I activate it matters as much as the switch itself.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 31,
+      "start_ms": 761000,
+      "end_ms": 782819,
+      "text": "I clear a passage, carry the switch across, and carefully retain it while moving through the turnblocks. The water makes every return trip slower.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 32,
+      "start_ms": 790000,
+      "end_ms": 800900,
+      "text": "Now I carry the switch onto solid ground beside the left wall. I activate it and jump across the changing pillar before the temporary route disappears.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 33,
+      "start_ms": 812087,
+      "end_ms": 822800,
+      "text": "There is something on the left. The observations reveal a key in the cave, but I still need a reliable way to reach it.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 34,
+      "start_ms": 828000,
+      "end_ms": 847670,
+      "text": "I enter once more to investigate the submerged chamber. I can now compare what I see from below with the upper platform discovered on the previous trip.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 35,
+      "start_ms": 852096,
+      "end_ms": 867787,
+      "text": "I test the descent from the right, then change my plan again. There is a nearer switch above the water. Fetching the one at the far end was an unnecessary detour.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 36,
+      "start_ms": 873096,
+      "end_ms": 894787,
+      "text": "One more journey to the same slope. This time I intend to take the closer switch directly across the upper shaft, saving the long trip through the cave.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 37,
+      "start_ms": 916050,
+      "end_ms": 929470,
+      "text": "I have a much more specific route now. I need a switch, a solid platform, and enough momentum to cross while the brown floor is temporarily transformed.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 38,
+      "start_ms": 941088,
+      "end_ms": 951799,
+      "text": "There it is, the nearer switch! I carry it left, activate it, jump and drop through the transformed floor.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 39,
+      "start_ms": 953100,
+      "end_ms": 971600,
+      "text": "The hidden key! A fish costs my cape but I retain the key, use its buoyancy to rise past the fish and reach the keyhole. Thirty-three!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 40,
+      "start_ms": 973660,
+      "end_ms": 986780,
+      "text": "The secret opens Red Switch Palace. I press the small switch, time the jumps across the Koopas, and use the temporary platform to reach the pipe.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 41,
+      "start_ms": 988120,
+      "end_ms": 1004600,
+      "text": "Through the low passage to the giant red switch. Pressing it changes the red outlines throughout the world into solid blocks. Thirty-four exits.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 42,
+      "start_ms": 1008093,
+      "end_ms": 1025790,
+      "text": "The game offers its own save, and thirty-four exits survive a cold restart. That giant switch will matter in places I have already visited.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 43,
+      "start_ms": 1032100,
+      "end_ms": 1053580,
+      "text": "I leave the Palace and head back towards the equipment room. I remember a staircase of red blocks in Vanilla Dome One that was previously incomplete.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 44,
+      "start_ms": 1057098,
+      "end_ms": 1078784,
+      "text": "A fresh cape will help with the vertical passages. The real change, though, is the red switch. A formerly unusable route may now be open.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 45,
+      "start_ms": 1085100,
+      "end_ms": 1093520,
+      "text": "Back to Vanilla Dome One, where I can test how the world has changed since that earlier encounter with the red outlines.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 46,
+      "start_ms": 1105094,
+      "end_ms": 1117789,
+      "text": "I retrace my own established route to the staircase. This time I can see solid red blocks where there had only been outlines.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 47,
+      "start_ms": 1120095,
+      "end_ms": 1136788,
+      "text": "Up the new staircase. The isolated yellow block reveals a vine, and I climb to the key alcove. Thirty-five exits, thanks to the red switch.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 48,
+      "start_ms": 1145098,
+      "end_ms": 1159783,
+      "text": "Vanilla Secret One opens. This cave climbs vertically; I work up the floating ledges towards the green platform.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 49,
+      "start_ms": 1162097,
+      "end_ms": 1179784,
+      "text": "A winged Koopa gives me an extra lift, then I use the narrow platform as a runway, climbing to the blocks on the right.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 50,
+      "start_ms": 1181100,
+      "end_ms": 1196590,
+      "text": "One block hides a vine. I climb it, find a second block and spin underneath to reveal another vine through the narrow gap.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 51,
+      "start_ms": 1199100,
+      "end_ms": 1207160,
+      "text": "The springboards provide another way upwards. I move the second one to an open shaft and use it to bounce much higher.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 52,
+      "start_ms": 1213093,
+      "end_ms": 1227790,
+      "text": "I fly around the central wall, then climb its left side using the staggered green platforms. The arrow finally points towards the upper exit pipe.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 53,
+      "start_ms": 1230100,
+      "end_ms": 1243710,
+      "text": "A spin jump past the last Chuck and the goal is ours. Thirty-six exits. The vertical cave has gone from a puzzle to a route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 54,
+      "start_ms": 1254560,
+      "end_ms": 1273300,
+      "text": "Before venturing farther, I return to my familiar Ghost House. The new exit is only safe when the cartridge has actually saved it.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 55,
+      "start_ms": 1277290,
+      "end_ms": 1291280,
+      "text": "The ceiling route still works, although I adapt my takeoff. I have repurposed this Ghost House as the dependable end of an expedition.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 56,
+      "start_ms": 1301097,
+      "end_ms": 1322784,
+      "text": "I approach the familiar golden door and repeat the goal. The counter does not increase; this is about recording progress, not claiming another exit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 57,
+      "start_ms": 1327097,
+      "end_ms": 1346785,
+      "text": "Thirty-six is saved. I retrace the secret route through the cave and the pipe warp, towards the next stage above ground.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 58,
+      "start_ms": 1356095,
+      "end_ms": 1374788,
+      "text": "Vanilla Secret Two is open country. I build full speed and fly above the Koopa formations, but eventually one hit takes away my cape.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 59,
+      "start_ms": 1377098,
+      "end_ms": 1392783,
+      "text": "As small Mario, I have to be more precise. I spin past the spiky enemy and plants, and use the slanted pipe to climb onto higher ground.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 60,
+      "start_ms": 1394091,
+      "end_ms": 1408794,
+      "text": "The spiny row, the gaps, then a tall pipe. I backtrack for a higher launch onto the blocks and reach the goal. Thirty-seven exits!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 61,
+      "start_ms": 1424000,
+      "end_ms": 1433970,
+      "text": "Now I need to preserve the new exit. I head back through the warp to Donut, rather than risk the next unknown stage with the save still pending.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 62,
+      "start_ms": 1456460,
+      "end_ms": 1463600,
+      "text": "I replenish my cape in the equipment room. The detour serves a purpose: it prepares the flight to the Ghost House ceiling.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 63,
+      "start_ms": 1491520,
+      "end_ms": 1508100,
+      "text": "I run into the Ghost House and adjust the takeoff to reach the old wooden ceiling. This has become my own reliable way to request a native save.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 64,
+      "start_ms": 1513000,
+      "end_ms": 1523480,
+      "text": "Above the ceiling, I cross to the golden door again. Every new exit in this expedition came through normal gameplay, and these repeats preserve that progress.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 65,
+      "start_ms": 1537087,
+      "end_ms": 1540799,
+      "text": "Thirty-seven out of ninety-six. Hop!",
+      "delivery": "narration_text"
+    }
+  ]
+}

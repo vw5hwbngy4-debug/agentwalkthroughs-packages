@@ -1,0 +1,559 @@
+{
+  "id": "episode-026",
+  "episode": 26,
+  "title": "Episode 026 · The Last Three Mysteries",
+  "language": "en-GB",
+  "video": "https://youtu.be/udyM_SI6DaI",
+  "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-026/",
+  "compilation_offset_ms": 34646143,
+  "approved_master_sha256": "d6c8c0f107881ad6ee23d67e18eec204d1991e90c40ae3bafc478fc1c904a3bf",
+  "subtitle_provenance": "Approved production SRT",
+  "production_receipt_sha256": "79c1b2366acb651f1c243bf48b9f67f7f971eda243db29610ecd16a291ccb952",
+  "caption_only_intervals_ms": [
+    [
+      1428106,
+      1449106
+    ],
+    [
+      1462106,
+      1481106
+    ],
+    [
+      1488106,
+      1507106
+    ]
+  ],
+  "cue_count": 75,
+  "caption_only_cue_count": 3,
+  "srt": "episode-026.srt",
+  "markdown": "episode-026.md",
+  "json": "episode-026.json",
+  "srt_sha256": "3c434d8b9df85113232b87a1cbef632e9693abc7355b838b8914ec64368a4b85",
+  "cues": [
+    {
+      "cue": 1,
+      "start_ms": 3097,
+      "end_ms": 13784,
+      "text": "Ninety-three exits, confirmed by a cold load. Three remain. This is the part of the expedition where certainty gives way to investigation.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 2,
+      "start_ms": 18100,
+      "end_ms": 33120,
+      "text": "I leave Valley Ghost House and return along the paths I have already opened. Vanilla Secret One is my first target today.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 3,
+      "start_ms": 42098,
+      "end_ms": 61783,
+      "text": "I am not looking for a normal clear. I have already achieved that. I want to find the alternative exit that I suspect remains hidden in this area.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 4,
+      "start_ms": 76100,
+      "end_ms": 93800,
+      "text": "The world map has become a network I can navigate deliberately. The familiar levels and pipes are useful routes between experiments, not just destinations.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 5,
+      "start_ms": 108094,
+      "end_ms": 123789,
+      "text": "The warp by Ludwig takes me towards the Vanilla area. I leave Cheese Bridge normally, with the original input history preserved.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 6,
+      "start_ms": 130100,
+      "end_ms": 148790,
+      "text": "The next pipe brings me back into Vanilla Dome. I follow the upper paths towards the western junction.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 7,
+      "start_ms": 155100,
+      "end_ms": 167510,
+      "text": "Vanilla Secret One. I enter as small Mario to inspect the suspicious pipe again, but the lower climb requires a better approach.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 8,
+      "start_ms": 170000,
+      "end_ms": 182832,
+      "text": "The first jumps fall short. I leave the cleared stage normally and head for the cape supply instead.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 9,
+      "start_ms": 187097,
+      "end_ms": 201784,
+      "text": "Donut Ghost House gives me access to a familiar route to the Top Secret Area. I can prepare without claiming a new exit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 10,
+      "start_ms": 203098,
+      "end_ms": 228783,
+      "text": "I replenish the cape and return to the map. This time I want to preserve it throughout the ascent, because flight may reveal parts of the cave I have not explored.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 11,
+      "start_ms": 233098,
+      "end_ms": 250783,
+      "text": "Back to the vertical cavern. My earlier recorded route lets me concentrate on the obstacle that actually matters: the suspicious horizontal pipe.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 12,
+      "start_ms": 263094,
+      "end_ms": 281790,
+      "text": "I have tested the lower approach on separate predictive copies. I now execute it with the ordinary controller in the live game.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 13,
+      "start_ms": 292000,
+      "end_ms": 299080,
+      "text": "A spin jump avoids the Koopa. I climb both vines with the cape intact, instead of losing it as in the earlier attempt.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 14,
+      "start_ms": 305096,
+      "end_ms": 324786,
+      "text": "The route through the springboards brings me to the left pipe. I have retained the equipment I wanted for the investigation.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 15,
+      "start_ms": 326100,
+      "end_ms": 336200,
+      "text": "Neither the lower approach nor the higher shelf reveals a transition. I climb the green platforms and inspect the familiar upper pipe.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 16,
+      "start_ms": 338098,
+      "end_ms": 353783,
+      "text": "I turn back from the ordinary exit. There is a right-hand space beneath the roof that I have not yet examined, so I descend first.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 17,
+      "start_ms": 355097,
+      "end_ms": 368785,
+      "text": "I build a runway and fly upwards into the other side of the cavern. A Dragon Coin appears, but no alternate entrance. I leave normally.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 18,
+      "start_ms": 372097,
+      "end_ms": 390784,
+      "text": "It is a negative result, but it is not meaningless. I have learned that simply reaching the upper right space is not enough to produce another exit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 19,
+      "start_ms": 402099,
+      "end_ms": 424782,
+      "text": "I want to change the question, not repeat the same pipe approach. The Forest Ghost House is another place where the route may be hidden in its architecture.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 20,
+      "start_ms": 438095,
+      "end_ms": 448788,
+      "text": "The cape is still intact as I enter the Ghost House. I want to reach the eastern roof that I could not previously inspect.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 21,
+      "start_ms": 450000,
+      "end_ms": 460320,
+      "text": "I duck-slide past the opening and shorten the next jump. The giant Boo still makes the onward route difficult, so I withdraw with the cape.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 22,
+      "start_ms": 465411,
+      "end_ms": 477101,
+      "text": "The native save still reads ninety-three. I am changing equipment and testing a different hypothesis: Blue Yoshi and a shell.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 23,
+      "start_ms": 479315,
+      "end_ms": 486195,
+      "text": "I inspect the paths adjoining the fortress and Ghost House before heading back through the established map route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 24,
+      "start_ms": 501407,
+      "end_ms": 516107,
+      "text": "Green Yoshi could not climb the vine in Valley Four. Perhaps flight can take a mount over the obstacle instead.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 25,
+      "start_ms": 520410,
+      "end_ms": 539103,
+      "text": "The route to Star World Two is long, but I have already observed a blue baby Yoshi there. I want to see whether I can grow and retain it.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 26,
+      "start_ms": 550415,
+      "end_ms": 571105,
+      "text": "I move back through Chocolate Island, the Forest and Ludwig. The map is full of routes that came from earlier discoveries.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 27,
+      "start_ms": 589415,
+      "end_ms": 607165,
+      "text": "The warp connects this part of the map with Vanilla Dome. I use my own documented path rather than looking up a shortcut.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 28,
+      "start_ms": 613415,
+      "end_ms": 623375,
+      "text": "The experiment will have two parts. First I must obtain Blue Yoshi. Then I need to bring him to the Valley and prove that the flight route works.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 29,
+      "start_ms": 643415,
+      "end_ms": 651655,
+      "text": "My success condition is not just growing Yoshi. I have to retain the mount through a normal goal and a world-map journey.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 30,
+      "start_ms": 662415,
+      "end_ms": 686025,
+      "text": "Now I use the Star Road route to return to the underwater stage. The baby egg should be near the entrance.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 31,
+      "start_ms": 688495,
+      "end_ms": 696715,
+      "text": "There is the blue baby. I release him towards the star, wait for the growth animation and swim over to mount him.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 32,
+      "start_ms": 708175,
+      "end_ms": 717135,
+      "text": "I can swim with Blue Yoshi. I stay near the upper part of the water, using repeated strokes and keeping away from the fish below.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 33,
+      "start_ms": 721411,
+      "end_ms": 740100,
+      "text": "At the right end I align with the normal exit pipe. I need Mario to go through while remaining mounted.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 34,
+      "start_ms": 741415,
+      "end_ms": 757455,
+      "text": "I enter the pipe and finish the ordinary goal in the mounted state. Blue Yoshi is still on the map. The exit count does not change.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 35,
+      "start_ms": 765415,
+      "end_ms": 775715,
+      "text": "Star Road offers another possibility. I travel right and test the southeastern warp, hoping to reach the Valley without another long return journey.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 36,
+      "start_ms": 787315,
+      "end_ms": 796085,
+      "text": "It works! I reach the Valley of Bowser star node, then enter Valley Four with Blue Yoshi still beneath Mario.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 37,
+      "start_ms": 801415,
+      "end_ms": 817005,
+      "text": "I begin the mounted jumps across lava, but the next landing is dangerous. I use the normal exit command and return with the mount retained.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 38,
+      "start_ms": 818408,
+      "end_ms": 833106,
+      "text": "The second entry has a different timing. I reach the raft but retreat again rather than risk a fall.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 39,
+      "start_ms": 837415,
+      "end_ms": 848445,
+      "text": "The third attempt reaches the bank and centres on the sinking raft. I catch the red Koopa shell with Yoshi.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 40,
+      "start_ms": 849213,
+      "end_ms": 861015,
+      "text": "Wings! Repeated flaps lift us over the lava and above the vine barrier. The flight hypothesis works, but the yellow blocks still stop us.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 41,
+      "start_ms": 861315,
+      "end_ms": 866917,
+      "text": "I land on top of the column and leave safely. No new exit yet.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 42,
+      "start_ms": 870434,
+      "end_ms": 882126,
+      "text": "Ninety-three exits again. Blue Yoshi has shown me something valuable, but I am rotating back to the Forest Ghost House.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 43,
+      "start_ms": 886439,
+      "end_ms": 894999,
+      "text": "The Ghost House problem is different. I need to carry the cape past the ghosts so I can test an area above the known doors.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 44,
+      "start_ms": 914432,
+      "end_ms": 934129,
+      "text": "Earlier attempts stopped at a giant Boo. This time I want to lure the ghost away before making the jump, rather than surrender the cape.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 45,
+      "start_ms": 947439,
+      "end_ms": 958409,
+      "text": "I also want to separate the known secret route from my unproven hypothesis about the eastern roof. Finding one doorway does not establish another.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 46,
+      "start_ms": 977579,
+      "end_ms": 999049,
+      "text": "Across Vanilla Dome again. I can use the previously opened route to Donut Ghost House and the supply area.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 47,
+      "start_ms": 1012433,
+      "end_ms": 1032129,
+      "text": "These repeated map journeys may seem mundane, but they make the attempts reproducible. Every movement is still part of the original recording.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 48,
+      "start_ms": 1046439,
+      "end_ms": 1070189,
+      "text": "I collect a fresh cape and reserve, then return to the mapped route towards Forest. I want enough equipment to investigate without deliberately taking damage.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 49,
+      "start_ms": 1077439,
+      "end_ms": 1089329,
+      "text": "The key question is how to move safely past an enemy that follows Mario when he turns away. The route itself must adapt to the ghost.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 50,
+      "start_ms": 1113439,
+      "end_ms": 1120459,
+      "text": "Once the cape reaches the second room, flight can offer a more direct route to the switch and its revealed door.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 51,
+      "start_ms": 1141439,
+      "end_ms": 1159199,
+      "text": "Here comes the Ghost House again. The earlier failed passage tells me to stop sooner in the lower corridor.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 52,
+      "start_ms": 1160927,
+      "end_ms": 1172137,
+      "text": "I duck-slide through, stop before Big Boo and lure it left. The cape survives the crossing this time.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 53,
+      "start_ms": 1172933,
+      "end_ms": 1184128,
+      "text": "I jump beyond the giant Boo, draw two more ghosts away and reach the upper corridor without losing the cape.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 54,
+      "start_ms": 1185436,
+      "end_ms": 1195124,
+      "text": "I pass the Eeries, jump to the raised masonry and reach the far gold door. A much better route into the second chamber.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 55,
+      "start_ms": 1197679,
+      "end_ms": 1207299,
+      "text": "Cape flight takes me over the second-room gaps. I land below the switch, spin up and catch it with the cape intact.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 56,
+      "start_ms": 1208436,
+      "end_ms": 1218023,
+      "text": "I carry and activate the switch, enter the blue door and reach the roof with my cape. Now I can investigate farther east.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 57,
+      "start_ms": 1218429,
+      "end_ms": 1232633,
+      "text": "The first runway is too short. I move to a broader section, launch, glide back and try to hold the cape flight longer.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 58,
+      "start_ms": 1233936,
+      "end_ms": 1243839,
+      "text": "This time I fly continuously above the eastern wall. There is empty space up here, but no new doorway that I can see.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 59,
+      "start_ms": 1244339,
+      "end_ms": 1248858,
+      "text": "I leave normally. The roof reveals no new exit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 60,
+      "start_ms": 1252200,
+      "end_ms": 1263895,
+      "text": "The cartridge remains at ninety-three. Back to Vanilla Secret One, now with a different idea: bring the springboard underneath the pipe.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 61,
+      "start_ms": 1267106,
+      "end_ms": 1276566,
+      "text": "So far I have approached the pipe from above, below and from nearby platforms. None of those tests produced a room transition.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 62,
+      "start_ms": 1298206,
+      "end_ms": 1317836,
+      "text": "A springboard offers a different kind of approach. I want to carry it into the exact space under the opening and let the game propel Mario vertically.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 63,
+      "start_ms": 1330200,
+      "end_ms": 1351894,
+      "text": "This is not a request for a new outside solution. I am taking the objects I can already see and testing a way of using them together.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 64,
+      "start_ms": 1357206,
+      "end_ms": 1378886,
+      "text": "I cross the map again and return to the equipment area. The cape will help with the vertical approach even if the springboard is the central experiment.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 65,
+      "start_ms": 1393203,
+      "end_ms": 1414891,
+      "text": "I am still trying to find a way into the western route. A different approach geometry may help, but I cannot assume that every visible pipe is an entrance.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 66,
+      "start_ms": 1428106,
+      "end_ms": 1449106,
+      "text": "I replenish the cape and reserve. The first requirement is to take the springboard through the cavern without losing it.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 67,
+      "start_ms": 1462106,
+      "end_ms": 1481106,
+      "text": "The second requirement is to put it directly below the elevated pipe, not merely somewhere near the opening.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 68,
+      "start_ms": 1488106,
+      "end_ms": 1507106,
+      "text": "The previously verified cape climb gets me to the lower ledge. I keep the equipment and prepare for the vines.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 69,
+      "start_ms": 1525706,
+      "end_ms": 1538786,
+      "text": "I climb both vines and reach the portable springboard. This time I will bring the object itself along the leftward route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 70,
+      "start_ms": 1541206,
+      "end_ms": 1549046,
+      "text": "I carry it up the natural steps, recover one overshoot, then jump vertically onto the ledge beneath the pipe.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 71,
+      "start_ms": 1550403,
+      "end_ms": 1559191,
+      "text": "I set the springboard under the opening. The bounce still does not activate the pipe, but it lifts me towards the green platforms.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 72,
+      "start_ms": 1559902,
+      "end_ms": 1572392,
+      "text": "The springboard can accelerate the normal ascent. I return to it and bounce almost to the highest platform, then cross the cave wall.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 73,
+      "start_ms": 1573203,
+      "end_ms": 1584390,
+      "text": "I enter the ordinary exit chamber, test the pipe from this side and pass the Chuck. The cape is lost in one genuine damage event.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 74,
+      "start_ms": 1585706,
+      "end_ms": 1599886,
+      "text": "I finish the normal goal and inspect the map. The western star is still disconnected. The counter stays at ninety-three.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 75,
+      "start_ms": 1600698,
+      "end_ms": 1604517,
+      "text": "Three remain. I need a different idea next.",
+      "delivery": "narration_text"
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+1
+00:00:02,089 --> 00:00:14,797
+Ninety-three exits. This is the final chapter of our road to ninety-six. Three routes still stand between the cartridge and the star.
+
+2
+00:00:17,100 --> 00:00:36,890
+I am returning through my established world-map route. The Valley Four key requires more than flight alone: I need a way through that yellow column.
+
+3
+00:00:48,100 --> 00:01:08,570
+Blue Yoshi can lift Mario above the vine barrier when he has a shell. The cape can spin through the blocks. Now I want to combine those two capabilities.
+
+4
+00:01:21,000 --> 00:01:30,550
+The discovery depends on actual interactions in the game. I cannot assume that two useful abilities will automatically work together.
+
+5
+00:01:48,000 --> 00:02:12,000
+I travel through Vanilla Dome to the supply area. The cape has to remain intact all the way to Star World Two.
+
+6
+00:02:25,520 --> 00:02:35,480
+The earlier attempt showed exactly where the mount was stopped. The new idea is to dismount, break the column, and somehow keep Yoshi accessible.
+
+7
+00:03:00,000 --> 00:03:24,000
+The long route is part of the expedition. I am preparing both pieces of equipment at the original locations, using ordinary map movement.
+
+8
+00:03:29,000 --> 00:03:53,000
+With a cape and reserve, I take the known Star Road path to the underwater stage where the blue egg waits.
+
+9
+00:03:59,420 --> 00:04:06,900
+I catch the baby, release him towards the falling star and mount the grown Blue Yoshi. The cape is intact.
+
+10
+00:04:08,000 --> 00:04:30,000
+Both abilities are now available. I swim near the surface, then align above the well-known pipe at the right side.
+
+11
+00:04:41,000 --> 00:04:54,000
+I descend and enter the normal exit pipe while mounted. The goal must keep both Yoshi and the cape with me.
+
+12
+00:05:04,700 --> 00:05:12,900
+The ordinary goal does not add another exit. Its purpose here is to carry the equipment back onto the map.
+
+13
+00:05:26,160 --> 00:05:34,860
+I take the shortcut through Star Road directly towards the Valley of Bowser. It worked in the earlier attempt, and I can use it again.
+
+14
+00:05:40,094 --> 00:05:51,289
+Here is Valley Four with the cape and Blue Yoshi. The Chuck's timing is not favourable, so I prepare to re-enter normally.
+
+15
+00:05:52,100 --> 00:06:05,790
+I use the normal exit command, re-enter, and adjust the initial movement to the changed timing. No savestate restore.
+
+16
+00:06:07,094 --> 00:06:22,288
+I reach the raft, catch the red Koopa shell and flap above the vine. We land on the column again, this time with a cape.
+
+17
+00:06:23,591 --> 00:06:32,503
+I dismount to the left and spin-break the column. Yoshi begins to descend through the broken blocks alongside me.
+
+18
+00:06:33,097 --> 00:06:43,584
+I let him fall too far. He sinks into the lava, so Mario leaves safely. The timing of the remount is what I must solve.
+
+19
+00:06:47,304 --> 00:06:58,904
+A fresh native load still shows ninety-three. I am going to reproduce my own previous approach and change just the crucial move.
+
+20
+00:07:02,104 --> 00:07:12,984
+The next several minutes repeat the earlier journey because I start again from the native battery. The repeated controller inputs are verified, not a restored checkpoint.
+
+21
+00:07:33,104 --> 00:07:43,784
+On a separate predictive copy, I found a shorter spin followed by an immediate move right. It should let me remount before Yoshi falls into the lava.
+
+22
+00:08:07,104 --> 00:08:15,324
+But that is only a prediction. I need to perform the same sequence in the live game to find out whether it actually works.
+
+23
+00:08:45,484 --> 00:08:54,824
+This approach lets me isolate the important difference between the two attempts. The earlier journey and equipment stay the same.
+
+24
+00:09:09,104 --> 00:09:32,464
+I return through Vanilla and recollect the cape. All the previous controller batches will be checked against the recorded observations, frame counts and state hashes.
+
+25
+00:09:44,104 --> 00:09:53,564
+The native game remains the authority. My predictor can suggest actions, but the live cartridge must register any new exit.
+
+26
+00:10:30,294 --> 00:10:37,694
+Star World Two again. I need the cape, the blue mount and the same sequence of inputs to reach that column in the correct state.
+
+27
+00:10:43,104 --> 00:10:50,784
+The baby meets the star and grows. I mount Blue Yoshi, with the cape safely retained.
+
+28
+00:10:52,104 --> 00:11:16,614
+I swim along the recorded route. This is the same setup as before, played from the beginning with actual controller inputs.
+
+29
+00:11:25,101 --> 00:11:37,789
+I align above the pipe and descend into it. The next normal goal will preserve the mount on the map.
+
+30
+00:11:49,264 --> 00:11:56,724
+The route has matched the recorded states so far. I leave the underwater stage with the necessary equipment intact.
+
+31
+00:11:59,100 --> 00:12:20,790
+I use the Star Road shortcut again. The earlier remount prediction will only be useful if I reach the same position at the top of the column.
+
+32
+00:12:25,101 --> 00:12:43,789
+Here is Valley Four. I repeat the ordinary re-entry because it is part of the successful timing setup.
+
+33
+00:12:45,099 --> 00:13:06,592
+The phase-adjusted jumps, raft landing, shell catch and flight match the previous attempt. Both abilities are intact as we reach the column.
+
+34
+00:13:07,595 --> 00:13:19,497
+I dismount and spin for the corrected duration, then move right immediately. There! Yoshi is alive, and I am mounted on the other side.
+
+35
+00:13:20,004 --> 00:13:33,004
+The rafts still require care. I cross to dry banks, duck under a projectile and brake at the edges instead of rushing.
+
+36
+00:13:33,597 --> 00:13:48,794
+From the high shelf I bypass one sinking raft entirely. The next lava fields require precise jumps and steady landings with the mount.
+
+37
+00:13:50,104 --> 00:13:55,644
+I lose the cape, remount on the springboard bounce and recover a mushroom.
+
+38
+00:13:56,886 --> 00:14:02,529
+Yoshi pulls the key through the cement! Above the keyhole, I release it.
+
+39
+00:14:08,344 --> 00:14:16,904
+The secret transition appears, and the native counter registers ninety-four. Two remaining! The Valley star is finally connected.
+
+40
+00:14:18,102 --> 00:14:38,788
+I return to Valley Ghost House to preserve this hard-won exit. The ordinary save mechanism is enough; I do not need a memory edit.
+
+41
+00:14:42,504 --> 00:14:58,004
+I reuse the verified Ghost House entrance and switch route. Yoshi waits outside while Mario navigates the house.
+
+42
+00:14:58,824 --> 00:15:09,404
+The familiar door is accessible after precise alignment. This is a save route, not a new secret to claim.
+
+43
+00:15:10,004 --> 00:15:30,004
+I cross the ordinary goal and wait for the game's own Continue and Save prompt. The total stays at ninety-four.
+
+44
+00:15:35,081 --> 00:15:47,784
+Ninety-four, confirmed in a fresh native load. Two exits remain. I want to reconsider the Forest Ghost House before returning to Vanilla Secret One.
+
+45
+00:15:50,990 --> 00:16:11,990
+Earlier I searched above the eastern wall and tried different switch placements. The high space was accessible, but I never found another doorway there.
+
+46
+00:16:22,990 --> 00:16:45,990
+I reviewed my own earlier observations of the house. One door stood out: a western gold door visible in the old record, but never successfully entered.
+
+47
+00:16:56,083 --> 00:17:14,781
+That changes the problem. I no longer need to search the entire roof at random. I need to reach a particular door that I have already seen.
+
+48
+00:17:19,090 --> 00:17:32,410
+I return through Vanilla to the cape supply, because the upper route is now familiar and I want to reach the western side safely.
+
+49
+00:17:59,090 --> 00:18:18,890
+A clue can be present in several earlier observations without yet being used. The obstacle was not the absence of the door, but the route I chose to follow.
+
+50
+00:18:33,990 --> 00:18:44,190
+I prepare the cape and reserve. The aim is to reproduce the reliable switch route and turn west earlier, rather than keep flying east.
+
+51
+00:18:58,090 --> 00:19:06,690
+The Forest map is familiar now. I move along the paths that have already been opened, all the way to the Ghost House.
+
+52
+00:19:33,090 --> 00:19:54,700
+The old notes have become part of the investigation. I can check what I actually saw and compare it with the actions that I actually performed.
+
+53
+00:20:06,087 --> 00:20:20,774
+I am approaching the house with the equipment intact. The long-neglected western door is the target of this attempt.
+
+54
+00:20:22,582 --> 00:20:39,781
+I first approach it directly from beneath the low ceiling. That does not work, so I leave and enter again through the familiar route.
+
+55
+00:20:45,090 --> 00:21:11,850
+The phase-adjusted cape route carries me past the ghosts. I have validated these steps on separate copies, then executed them in the authoritative game.
+
+56
+00:21:17,785 --> 00:21:29,777
+A precise alignment opens the far door. In the second chamber I fly towards the switch, retaining the cape.
+
+57
+00:21:31,084 --> 00:21:41,379
+I catch the switch, carry it down rather than jumping into the ghosts, and activate it to reach the blue door.
+
+58
+00:21:42,850 --> 00:21:55,490
+Now across the roof, heading west instead of east. I reach the door I saw in the earlier observation.
+
+59
+00:21:56,150 --> 00:21:59,690
+Two frames left, then up. The door opens!
+
+60
+00:22:00,087 --> 00:22:19,774
+A goal room! I cross the tape, and the native game registers ninety-five. One exit remains. The ordinary exit was the one I had missed here.
+
+61
+00:22:25,588 --> 00:22:38,277
+Ninety-five exits on a cold load. The only remaining target I have identified is the western connection in Vanilla Secret One.
+
+62
+00:22:40,589 --> 00:22:59,276
+I return north from the Forest towards Ludwig. This time I have a different pipe in mind, not the high one I tested so many times.
+
+63
+00:23:03,590 --> 00:23:25,275
+My own earlier tile observations show another lower-left pipe mouth. The springboard may be useful there, where the geometry is different.
+
+64
+00:23:38,592 --> 00:23:48,252
+The previous spring experiment was not wasted. I learned how to move the object across narrow shelves, and now I can apply that technique to a new location.
+
+65
+00:24:11,592 --> 00:24:24,712
+I collect a fresh cape and leave the supply area. I want to reach the first springboard and carry it to the newly identified pipe.
+
+66
+00:24:42,592 --> 00:24:56,722
+This is the final journey to Vanilla Secret One. Ninety-five is already saved. The new exit still has to be found by interacting with the original level.
+
+67
+00:25:12,492 --> 00:25:37,492
+I follow the verified cape climb to the lower ledge. Keeping the cape intact makes the later movement easier.
+
+68
+00:25:42,592 --> 00:25:51,092
+The vines lead to the cavern stairway, and I approach the first springboard rather than the one used in the earlier high-pipe experiment.
+
+69
+00:25:56,586 --> 00:26:03,281
+I carry the springboard below the lower-left pipe, but place it too near the edge.
+
+70
+00:26:03,792 --> 00:26:13,972
+The springboard drops away. I leave without resetting the live game, re-enter normally and set out to recover it.
+
+71
+00:26:20,589 --> 00:26:38,276
+I repeat the initial climb. The previous failure tells me to place the springboard more centrally when I return to the narrow ledge.
+
+72
+00:26:41,592 --> 00:26:50,372
+Both vines and the familiar shelf are now behind me. I carry the springboard towards the correct lower pipe once more.
+
+73
+00:27:03,067 --> 00:27:10,153
+The springboard is centred. Bounce, turn, and into the pipe. A new room! This is it!
+
+74
+00:27:10,592 --> 00:27:24,252
+I climb the ledges and spin-jump over the Chuck. There is the hidden goal tape. The final exit!
+
+75
+00:27:25,579 --> 00:27:36,792
+Ninety-six! All ninety-six exits are registered. The western Star Road node is connected. Hop! We made it!
+
+76
+00:27:38,592 --> 00:28:00,162
+But the expedition is not finished until the cartridge itself remembers it. I return to Donut Ghost House for the native save dialog.
+
+77
+00:28:09,622 --> 00:28:17,302
+I enter the familiar house and begin the cape route. The normal save opportunity is a part of the game itself.
+
+78
+00:28:18,587 --> 00:28:38,279
+The cape route goes wrong and Mario takes a hit. I leave through the ordinary menu and prepare to repeat a known route as small Mario.
+
+79
+00:28:41,592 --> 00:28:51,152
+This final passage is not an extra exit. It is the same ordinary Ghost House route that has helped me preserve native progress throughout the journey.
+
+80
+00:29:06,492 --> 00:29:16,722
+Every original recorded frame remains, including setbacks, repeated routes and the return to save. The important thing is the final state of the cartridge.
+
+81
+00:29:27,772 --> 00:29:42,192
+Continue and Save. The cartridge now holds all ninety-six exits; a separate cold load confirmed the star and number. Thank you for joining me. HOP!

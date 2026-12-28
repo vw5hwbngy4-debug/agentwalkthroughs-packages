@@ -1,0 +1,283 @@
+1
+00:00:00,560 --> 00:00:12,980
+Fifty-three exits are saved. I start again from the native game and return to Chocolate Island Two. There is a cliff I could not reach last time.
+
+2
+00:00:17,094 --> 00:00:28,788
+The springboard was sitting on a shelf. Instead of leaving it behind, I take it with me to the base of the cliff.
+
+3
+00:00:30,092 --> 00:00:39,792
+I put it down, wait for the dinosaur, then bounce over the cliff. No cape needed. The springboard has changed the terrain I can reach.
+
+4
+00:00:41,098 --> 00:00:54,783
+The green pipe is a side entrance. I back away and enter horizontally, then discover a new room of steep triangular slopes.
+
+5
+00:00:56,091 --> 00:01:06,793
+The slopes require a different rhythm. I walk up the rising side before jumping, rather than trying to jump from the bottom each time.
+
+6
+00:01:08,098 --> 00:01:20,783
+The dinosaurs are difficult to jump over when they approach together. I crouch beneath one, then make the timed hop and collect a mushroom.
+
+7
+00:01:25,095 --> 00:01:34,787
+A springboard on a tiny island gives me enough height to cross the final gap. I bounce past the Koopas and reach the ordinary goal.
+
+8
+00:01:36,560 --> 00:01:48,880
+Fifty-four! Chocolate Island Two is cleared without losing a life. The map opens the third course.
+
+9
+00:01:52,590 --> 00:02:02,900
+Chocolate Island Three is a completely different kind of level. These rotating platforms need carefully timed landings.
+
+10
+00:02:05,520 --> 00:02:16,910
+I wait for a platform to turn towards the right before jumping again. Its rotation is as important as my own jump timing.
+
+11
+00:02:19,560 --> 00:02:28,920
+There is a blue pipe overhead. I align with it from the rotating platform and enter the bonus room, then find the pipe back out.
+
+12
+00:02:36,920 --> 00:02:44,880
+The bonus route bypasses a long part of the level, but a Fuzzy blocks the next platform. My attempt ends with a native death.
+
+13
+00:02:46,100 --> 00:02:53,760
+I have not cleared Chocolate Island Three. I return to the map to preserve exit fifty-four before attempting it again.
+
+14
+00:03:22,290 --> 00:03:31,570
+The route from Chocolate Island goes past Roy and the forest. The extra travel is part of keeping the native save reliable.
+
+15
+00:03:52,000 --> 00:04:12,000
+Back towards the Vanilla Dome and Donut Ghost House. The earlier discovery of a dependable saving route is useful again.
+
+16
+00:04:41,220 --> 00:04:49,700
+I use the supply area to collect the cape. For the next attempt the cape will be useful on those rotating platforms.
+
+17
+00:04:55,000 --> 00:05:15,000
+I return to Donut Ghost House to store the progress. This is the game's own saving mechanism, not a savestate restore.
+
+18
+00:05:16,000 --> 00:05:34,000
+I fly onto the roof and take the familiar doorway. The secret exit has already been counted; its value now is the save prompt.
+
+19
+00:05:41,100 --> 00:05:47,240
+The familiar Continue and Save screen. Fifty-four exits are safely stored.
+
+20
+00:05:56,097 --> 00:06:09,784
+A fresh native boot confirms fifty-four. I intend to try the third Chocolate Island course again, this time with a cape.
+
+21
+00:06:12,099 --> 00:06:33,782
+The equipment area provides the cape and a reserve. I know where the earlier attempt failed and can try a different approach.
+
+22
+00:06:50,670 --> 00:06:58,550
+The map journey takes me back through the same forest route. These sections are kept in the original sequence.
+
+23
+00:07:39,510 --> 00:07:45,650
+Instead of beginning a new route, I can return directly to the unfinished level with the equipment I wanted.
+
+24
+00:07:52,098 --> 00:08:10,783
+Beyond Roy's Castle, the chocolate region is becoming familiar. I have still only cleared two of its ordinary exits.
+
+25
+00:08:24,100 --> 00:08:32,760
+Chocolate Island Three, again. I want to use the cape to soften those difficult landings between moving platforms.
+
+26
+00:08:41,100 --> 00:08:53,270
+Now the cape changes the shape of the jumps. I can glide under columns and use the enemy bounces to land on stable platforms.
+
+27
+00:08:55,100 --> 00:09:02,260
+I approach the overhead bonus pipe again, ride the platform until it lines up, and jump into it.
+
+28
+00:09:11,810 --> 00:09:22,530
+The bonus room is much easier with a cape. I line up with the exit pipe and return to the main level far beyond the entrance.
+
+29
+00:09:24,090 --> 00:09:34,796
+Here is the Fuzzy platform that stopped me earlier. I wait until it rotates away, then glide across while the landing is clear.
+
+30
+00:09:36,083 --> 00:09:45,806
+I back up to build speed and fly above the tall pillars. The huge final gap becomes a single controlled glide to the goal.
+
+31
+00:09:51,760 --> 00:10:01,600
+Fifty-five exits! The ordinary goal is confirmed, and all five lives are still there. A fortress opens to the west.
+
+32
+00:10:05,100 --> 00:10:14,360
+Chocolate Fortress. I have not explored this one yet, so I watch the pattern of the obstacles before committing to a jump.
+
+33
+00:10:21,140 --> 00:10:33,900
+The spikes open and close like doors. I move only when the gaps are clear, and use the cape where the ceiling allows it.
+
+34
+00:10:35,100 --> 00:10:47,840
+I duck beneath a fireball and time the little hops across the pits. Staying low is sometimes safer than a high jump.
+
+35
+00:10:49,089 --> 00:11:01,796
+The midway gate leads to another chamber, this time filled with Thwomps. I wait until each one moves out of my path.
+
+36
+00:11:03,091 --> 00:11:15,794
+The smaller jumping blocks also have a rhythm. I use spin jumps or short glides to cross the gaps between them.
+
+37
+00:11:17,087 --> 00:11:27,800
+Both corridors are cleared with the cape intact. The red door at the end leads to a familiar kind of rotating boss arena.
+
+38
+00:11:28,590 --> 00:11:36,930
+I strike the platforms from beneath. Three Reznors fall, but the bridge disappears before I can find the last opening.
+
+39
+00:11:39,100 --> 00:11:49,700
+That costs a life. I tried to fight the whole battle from the bridge. Next time I need a different place to stand.
+
+40
+00:11:56,560 --> 00:12:10,900
+I return through Chocolate Island to preserve the fifty-fifth exit. The fortress remains unfinished, and this attempt stays in the recording.
+
+41
+00:12:18,000 --> 00:12:38,000
+Back through the forest junctions. I have learned the approach to the fortress, even though the boss defeated me.
+
+42
+00:13:00,000 --> 00:13:24,000
+The next attempt can reuse the discovered corridor timing, but the final Reznor will need a revised strategy.
+
+43
+00:14:08,100 --> 00:14:14,100
+I replenish the cape at the supply room. The known save path will confirm the progress we have made so far.
+
+44
+00:14:18,100 --> 00:14:25,260
+Back into Donut Ghost House. I do not need to discover another route to preserve the newly acquired exit.
+
+45
+00:14:47,860 --> 00:14:54,900
+Up to the loft and through the familiar exit. This is normal play through an already-cleared stage.
+
+46
+00:15:05,310 --> 00:15:17,680
+Fifty-five confirmed. I will return to the fortress from the native save and make another attempt.
+
+47
+00:15:25,370 --> 00:15:33,010
+The fresh boot confirms fifty-five. I am going back to face the Reznors, with the disappearing bridge in mind.
+
+48
+00:15:49,400 --> 00:15:56,640
+One more cape supply stop. I want to reach the boss with the cape intact, just as I did in the last attempt.
+
+49
+00:16:01,100 --> 00:16:10,040
+The fortress is across the map again. I have recorded a route through its corridors that I can test against the current position.
+
+50
+00:16:50,100 --> 00:16:57,340
+The previous failure tells me to change the platform I use, rather than simply attacking more quickly from the same floor.
+
+51
+00:17:20,100 --> 00:17:27,540
+Chocolate Island is now a network of doors between known courses. I take the route directly to the reopened fortress.
+
+52
+00:18:05,000 --> 00:18:22,000
+The game retains its own midway checkpoint from the earlier attempt. I enter the fortress and use that native gate.
+
+53
+00:18:23,000 --> 00:18:39,000
+I reapply the earlier safe route through the Thwomp corridor after checking the timing in isolated emulator copies.
+
+54
+00:18:40,520 --> 00:18:52,890
+I cross the last pits with my cape intact. At the boss, I need to avoid staying on the crumbling bridge after the second strike.
+
+55
+00:18:55,000 --> 00:19:03,000
+Two Reznors down. I dodge the fireballs, strike the third, then glide onto an empty rotating deck.
+
+56
+00:19:03,091 --> 00:19:16,793
+I ride the wheel instead of the disappearing bridge. The final Reznor passes overhead; one jump from below, and the fortress is clear!
+
+57
+00:19:18,330 --> 00:19:29,790
+Fifty-six exits, confirmed by the native game, and no loss of life. The strategy worked because I changed where I was standing.
+
+58
+00:19:31,000 --> 00:19:42,814
+Now Chocolate Island Four. The first cliff is too high for a simple jump, so I back into the valley and build up cape speed.
+
+59
+00:19:45,610 --> 00:19:56,690
+These diagonal leaves are moving platforms. I ride the first to its highest point, then glide across and wait on the next leaf.
+
+60
+00:19:58,095 --> 00:20:08,787
+Sometimes the opposite works: waiting for the low phase lets me travel beneath the ceiling. The environment changes which route is possible.
+
+61
+00:20:10,095 --> 00:20:19,788
+The upper slope blocks my jump. I stop repeating the same manoeuvre, back away and pass underneath the obstruction instead.
+
+62
+00:20:22,260 --> 00:20:31,780
+I use the giant moles as stepping stones and glide across the final cavern. The last pipe is the obstacle before the goal.
+
+63
+00:20:34,560 --> 00:20:46,650
+Fifty-seven! Two new exits in this section and all five lives still there. Chocolate Island Five is unlocked.
+
+64
+00:20:50,090 --> 00:21:02,795
+I return through Chocolate Fortress and Chocolate Island Three. The cape is still intact, so I will not need to replenish it to save.
+
+65
+00:21:10,098 --> 00:21:22,783
+Past the ghost house and Roy's Castle. I am carrying the progress back to the same native saving route.
+
+66
+00:21:30,099 --> 00:21:54,782
+Through the familiar forest junctions. The next level is open, but I want both new exits safely recorded before continuing.
+
+67
+00:22:10,100 --> 00:22:21,520
+The overland journey is retained in full, including the moves between regions. The record is not just the successful boss battle.
+
+68
+00:22:43,000 --> 00:23:01,000
+Back to Donut Ghost House, with the cape from the fortress and cave sections. I enter the known loft route.
+
+69
+00:23:03,100 --> 00:23:13,360
+The cape flight needs a slightly different launch timing from a previous visit. I follow the checked route to reach the upper passage.
+
+70
+00:23:22,000 --> 00:23:39,000
+A one-frame timing adjustment to my known route takes me through the golden door. The original controller actions are preserved.
+
+71
+00:23:40,620 --> 00:23:52,220
+Fifty-seven exits safely stored. We turned the disappearing bridge into a new strategy, and the cave into another success. Hop!

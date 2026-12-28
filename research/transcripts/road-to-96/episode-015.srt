@@ -1,0 +1,247 @@
+1
+00:00:01,090 --> 00:00:13,795
+Sixty-two exits are safely stored. I begin again from the native battery save, with Valley Ghost House as the next unexplored challenge.
+
+2
+00:00:17,098 --> 00:00:37,784
+First I replenish my cape at Top Secret Area. The old map route takes me back toward the valley.
+
+3
+00:00:42,100 --> 00:00:49,440
+The journey across the overworld is part of the original recording. No new exit is claimed while I travel.
+
+4
+00:01:35,095 --> 00:01:52,787
+I know these earlier routes well now. The game has become a connected world of landmarks, not a series of isolated levels.
+
+5
+00:01:56,100 --> 00:02:01,080
+I travel toward Chocolate Fortress and then the path leading back to the valley.
+
+6
+00:02:35,000 --> 00:02:56,000
+The cleared Chocolate Island nodes let me make this passage without replaying their levels.
+
+7
+00:02:57,000 --> 00:03:14,000
+I reach Valley Ghost House. The sixty-two exits are still intact, and I am about to investigate the doors inside.
+
+8
+00:03:15,089 --> 00:03:23,796
+The entrance opens into a ghost-filled room. I let the animation settle before planning the first move.
+
+9
+00:03:25,100 --> 00:03:31,280
+I climb the stairs, brake between the ghosts and use a spin jump to reach the yellow door.
+
+10
+00:03:37,100 --> 00:03:47,900
+I find a P-switch above a question block. I carry it to test the room, then activate it to create a bridge.
+
+11
+00:03:53,290 --> 00:04:00,830
+I run too far. My momentum carries me beyond the pillar and the first attempt ends in the pit.
+
+12
+00:04:04,100 --> 00:04:10,960
+I retry from the overworld, without the cape, and use my reserve mushroom on safe ground.
+
+13
+00:04:16,096 --> 00:04:29,786
+The next attempt fails too. I am moving farther, but I am not landing safely. Forward progress is the wrong measure here.
+
+14
+00:04:33,000 --> 00:04:40,490
+On the third native entry I begin to choose reliable ground contact instead of simply maximizing distance.
+
+15
+00:04:52,340 --> 00:04:59,800
+I still overshoot the narrow ledge. That is the third fall, recorded without rewinding the game.
+
+16
+00:05:07,480 --> 00:05:15,200
+This time I deliberately brake toward the centre of each landing. It is slower, but the platform stays beneath me.
+
+17
+00:05:17,094 --> 00:05:29,789
+The fourth attempt reaches the switch room. I activate it and explore the bridge to the left, beneath the ghosts.
+
+18
+00:05:31,097 --> 00:05:45,000
+The yellow door leads to a shelf blocked by a wall. It turns out to be a loop back toward the switch room.
+
+19
+00:05:46,000 --> 00:05:56,811
+I activate the switch again, now heading right. I stop in the middle of the pillars instead of rushing off their edges.
+
+20
+00:05:58,093 --> 00:06:03,490
+The switch expires. Next time, I need a faster approach.
+
+21
+00:06:05,100 --> 00:06:18,890
+I cold boot the verified native sixty-two exit save. The earlier losses have not added any new exit.
+
+22
+00:06:21,100 --> 00:06:35,130
+This time I bring a cape. My own earlier controller route takes me back to the house.
+
+23
+00:06:45,100 --> 00:06:52,980
+The switch has a timer, so my plan is no longer to leap across every narrow pillar. It is to fly over them.
+
+24
+00:07:46,100 --> 00:07:51,760
+I follow the familiar path through the forest before heading toward Chocolate Island.
+
+25
+00:08:00,000 --> 00:08:21,000
+The map sequence is reused from my own earlier attempt. I preserve the whole route and its timing in the footage.
+
+26
+00:08:50,000 --> 00:09:15,000
+The valley is close again. I want to test the cape route from the same native save.
+
+27
+00:09:16,094 --> 00:09:27,789
+I enter the house by my previously learned opening, then let the room settle.
+
+28
+00:09:29,096 --> 00:09:40,786
+The familiar stair and ghost jumps bring me back to the P-switch room. This is where the new strategy starts.
+
+29
+00:09:42,100 --> 00:09:49,300
+I stomp the switch, take the full runway and fly over the pillars in one long cape flight.
+
+30
+00:09:51,000 --> 00:10:04,000
+I pass one door, choose the farthest one and find a white room with another switch. I investigate the barrier beyond it.
+
+31
+00:10:05,092 --> 00:10:15,792
+The switch expires and the barrier changes. I can cross beneath the wall, so I look again at the wooden shelf.
+
+32
+00:10:17,091 --> 00:10:27,793
+A staircase and a wall appear to block the route. I fly up to inspect it, then jump through the shelf from below.
+
+33
+00:10:29,120 --> 00:10:39,700
+That route returns to the maze. I activate the switch once more to test a door I deliberately skipped.
+
+34
+00:10:41,091 --> 00:10:52,793
+I land running, stop beside that untested door and enter. This time the room is different.
+
+35
+00:10:54,100 --> 00:11:07,530
+The goal tape is right here. The tempting farther doors were detours. The native counter advances to sixty-three.
+
+36
+00:11:09,100 --> 00:11:16,560
+I use the Ghost House's own save prompt, then enter the newly unlocked Valley of Bowser Three.
+
+37
+00:11:20,100 --> 00:11:29,260
+The tiny numbered platforms move beneath Mario. I try to land in their centres and wait for the Koopas to pass.
+
+38
+00:11:32,097 --> 00:11:43,784
+I climb from one moving platform to the next, choosing a lower catch when a high platform is out of reach.
+
+39
+00:11:45,550 --> 00:11:52,830
+The solid pipe and spring finally give me a safe landing. I reach the midpoint.
+
+40
+00:12:00,140 --> 00:12:08,440
+The next cold boot confirms the native save at sixty-three exits. Valley Three is still incomplete.
+
+41
+00:12:23,700 --> 00:12:28,560
+I head back from the valley toward the earlier map and my known cape supply.
+
+42
+00:12:30,100 --> 00:12:46,180
+The cape makes controlled glides between tiny moving platforms possible. I retrace the earlier Chocolate Island route to get one.
+
+43
+00:13:08,100 --> 00:13:19,230
+I travel across the Forest and earlier castle nodes, following the route that has become familiar during this expedition.
+
+44
+00:13:43,000 --> 00:14:05,000
+There is no new clear here. The travel is retained because it is the real route taken between attempts.
+
+45
+00:14:24,000 --> 00:14:44,000
+I reach Donut Ghost House's region and prepare to replenish the cape.
+
+46
+00:14:47,000 --> 00:15:10,000
+Top Secret Area is my dependable supply point. I collect the cape before returning to the valley.
+
+47
+00:15:12,000 --> 00:15:37,000
+With the cape ready, I return toward the Forest of Illusion once more.
+
+48
+00:16:00,000 --> 00:16:21,000
+The challenge ahead is to cross the moving platforms beyond the midpoint safely.
+
+49
+00:16:26,560 --> 00:16:30,620
+I follow the earlier path from the forest toward Chocolate Fortress.
+
+50
+00:17:17,100 --> 00:17:23,780
+I approach Valley of Bowser Three, this time with my own learned controller sequence to the midpoint.
+
+51
+00:17:42,094 --> 00:17:56,789
+I enter the level and begin the earlier route. I have validated those candidate movements in an isolated clone, but these inputs run in the actual game.
+
+52
+00:18:02,095 --> 00:18:14,788
+The numbered platforms are familiar. I settle onto the centres rather than treating every jump as a race.
+
+53
+00:18:16,091 --> 00:18:29,793
+The previously learned route reaches the midpoint. I retain the cape for the new section beyond it.
+
+54
+00:18:31,560 --> 00:18:40,860
+The spring launches me onto a high path. I bounce past Koopas and glide onto the next moving platforms.
+
+55
+00:18:43,083 --> 00:18:52,806
+I ride a platform until the next landing lines up, and a giant Bullet Bill appears beside me.
+
+56
+00:18:55,980 --> 00:18:59,780
+I bounce on the giant bullet and reach the next platform!
+
+57
+00:19:01,083 --> 00:19:09,805
+Another bullet passes behind me. I ride the last platforms until solid green ground appears beyond the gap.
+
+58
+00:19:12,093 --> 00:19:27,791
+There is the goal tape. I have crossed Valley Three without losing a life in this attempt.
+
+59
+00:19:30,096 --> 00:19:44,787
+The native exit counter is now sixty-four. I return to the Ghost House because I can save here without the long journey back.
+
+60
+00:19:47,096 --> 00:20:02,786
+I repeat my own newly learned Ghost House route, using the same timed flight to the door that actually leads out.
+
+61
+00:20:17,400 --> 00:20:25,780
+The repeated course is not another exit. It is a normal in-game route to preserve the progress I have earned.
+
+62
+00:20:28,100 --> 00:20:35,340
+Sixty-four exits, two thirds of the adventure. The milestone is safely recorded.

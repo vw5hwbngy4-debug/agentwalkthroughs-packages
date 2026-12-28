@@ -1,0 +1,247 @@
+1
+00:00:04,092 --> 00:00:16,792
+Forty-one exits survived another cold start. Cookie Mountain is open, and I want to explore the new path towards the next castle.
+
+2
+00:00:21,100 --> 00:00:30,660
+I visit the equipment room for a cape. It has become my preparation point before unfamiliar levels, and I know how to reach it from the save location.
+
+3
+00:00:50,100 --> 00:01:11,900
+Across Donut and through Vanilla Dome, I retrace the path to the warp. The new route beyond Cheese Bridge takes me closer to Cookie Mountain.
+
+4
+00:01:26,000 --> 00:01:34,220
+The map opens onto Cookie Mountain. I enter and see a series of steep terraces, moving enemies and flying platforms.
+
+5
+00:01:53,100 --> 00:02:04,070
+I run uphill, wait beneath the falling hammers and jump from the edge. The terraces are awkward to climb without the cape.
+
+6
+00:02:07,100 --> 00:02:22,760
+I hop over the moles, retreat from the blocked step and try to reach the power-up above the flying platform. A hammer catches me. One life lost.
+
+7
+00:02:30,100 --> 00:02:51,560
+The first attempt is preserved. I return to the equipment room before trying again, rather than restarting the adventure from an earlier save.
+
+8
+00:03:14,020 --> 00:03:23,660
+The map journey back is a useful part of recovery. I know where to obtain the mushroom and cape before tackling the mountain again.
+
+9
+00:03:34,100 --> 00:03:42,940
+I catch the mushroom, strike the block above and watch the feather drift down. I make sure to finish the transformation before leaving.
+
+10
+00:04:12,460 --> 00:04:20,900
+Back towards Cookie Mountain. The flying platform has shown me something useful, but the next approach needs to account for the falling hammers.
+
+11
+00:04:32,097 --> 00:04:53,784
+The route across the map is familiar now. At the level I want to use the high row first, and find a way around the green pipe.
+
+12
+00:05:02,093 --> 00:05:15,791
+I jump from the hilltop onto the overhead row, spin past the Hammer Brother and catch a mushroom by bouncing. This is a better entrance to the mountain.
+
+13
+00:05:17,091 --> 00:05:26,794
+The green pipe looks like a wall. But I can move down the staggered terraces. I take a hit on the descent and survive.
+
+14
+00:05:28,092 --> 00:05:42,793
+I wait for all four moles to gather in the bottom corridor, then spin-jump across them together. The path beneath the pipe is open.
+
+15
+00:05:45,095 --> 00:05:58,788
+Through the midpoint, past another group of moles and over the raised terrain. I stop before the gaps and time the jumps from the ledges.
+
+16
+00:06:00,098 --> 00:06:16,783
+I cross the pipes and the low hammer row by backing up for a running jump. Over the final pipe, and there is the goal. Forty-two exits!
+
+17
+00:06:25,100 --> 00:06:43,820
+Ludwig's Castle is open. The mountain took two attempts, and I want the cartridge to remember the one that succeeded.
+
+18
+00:06:51,000 --> 00:06:56,140
+This repeated detour is how I choose to make new progress durable.
+
+19
+00:07:22,100 --> 00:07:30,660
+Rather than keep an unsaved victory on the map, I take the established route back towards my preparation area.
+
+20
+00:07:46,100 --> 00:07:55,160
+I collect the cape again, watching both the mushroom and the feather complete their transformations before I leave the supply room.
+
+21
+00:08:09,098 --> 00:08:30,782
+I enter the familiar Ghost House and use the cape to climb above the wooden ceiling. The route to the golden door is already known.
+
+22
+00:08:37,100 --> 00:09:00,860
+The repeated goal offers Continue and Save. It does not award a new exit. It makes the forty-second exit durable.
+
+23
+00:09:08,096 --> 00:09:22,786
+Forty-two is secure after a cold restart. Now I can investigate Ludwig's Castle, the next major challenge in Vanilla Dome.
+
+24
+00:09:26,100 --> 00:09:39,400
+I get the cape for the castle. It helps with the skeletons and gives me more control when I need to cross narrow gaps.
+
+25
+00:09:50,100 --> 00:10:12,780
+On the map, I retrace the path through Vanilla Dome and the warp pipe. Ludwig's new entrance is beyond Cookie Mountain.
+
+26
+00:10:35,130 --> 00:10:44,230
+I have cleared the mountain, but I have not explored anything inside this castle. I will learn its rooms as I go.
+
+27
+00:10:52,096 --> 00:11:07,787
+Ludwig's Castle opens with a stone corridor. I move down to the lower passage and approach the skeletons and chains carefully.
+
+28
+00:11:09,097 --> 00:11:23,784
+A cape swing gets me past the skeleton. Two short jumps between the stone steps let me cross the divider, then I time the rotating chains.
+
+29
+00:11:26,100 --> 00:11:39,880
+The next room moves left, above lava. I hit the ceiling switch, thinking that turning it on will raise the roof. Instead the roof comes down.
+
+30
+00:11:41,100 --> 00:11:54,520
+I try to escape beneath the closing ceiling, but the gap is too low. A genuine death. I need to understand which switch state keeps the ceiling higher.
+
+31
+00:12:04,097 --> 00:12:25,785
+Back on the map, I choose to replenish my supplies and return. The failed attempt has given me a new question, not a reason to rewind.
+
+32
+00:12:36,097 --> 00:12:56,784
+I retrace the route to the preparation room. This castle has taught me that a switch can reverse a hazard rather than remove it.
+
+33
+00:12:59,097 --> 00:13:16,785
+Cape and reserve are ready. I want to leave the switch in its original state and cross the dangerous room before the moving roof closes.
+
+34
+00:13:23,100 --> 00:13:45,900
+Returning to the castle, I can reuse the first corridor that I discovered earlier. The second room is where I need to change my decision.
+
+35
+00:13:57,100 --> 00:14:05,260
+The route is familiar again. I enter the castle with the intention of testing the opposite switch decision, without restoring an earlier attempt.
+
+36
+00:14:35,100 --> 00:14:56,740
+I repeat the first room and its two stone steps, then time the rotating chains. Back through the door, ready for the lava chamber.
+
+37
+00:14:59,100 --> 00:15:16,700
+I leave the switch off. The roof remains higher as I spin over the lava bubbles, clear the former fatal gap and hurry to the exit.
+
+38
+00:15:20,000 --> 00:15:29,720
+The third room is a climbing puzzle. I climb across the fence sections, jump between the grids and punch away the Koopas blocking my path.
+
+39
+00:15:46,000 --> 00:16:01,000
+Ludwig! I watch where he begins the attack, jump into the opening and bounce away after the first successful stomp.
+
+40
+00:16:02,000 --> 00:16:18,000
+The rolling shell is dangerous. I wait until he emerges and jumps, then time my second stomp as he lands. One more needed.
+
+41
+00:16:20,000 --> 00:16:39,000
+I jump over the fireballs and evade the rolling shell again. When Ludwig descends towards the centre, I land the third stomp. The castle is cleared!
+
+42
+00:16:42,000 --> 00:17:05,000
+Forty-three exits. That victory came from changing one decision in the ceiling room and learning the boss's sequence. I still have the cape.
+
+43
+00:17:19,000 --> 00:17:20,990
+I let the game finish its own animation.
+
+44
+00:17:46,000 --> 00:17:48,840
+The next world is the Forest of Illusion.
+
+45
+00:18:18,580 --> 00:18:27,640
+Forty-three survives another cold start. The castle is behind me, and the next path leads directly into the Forest of Illusion.
+
+46
+00:18:42,090 --> 00:18:52,690
+The first forest stage is full of narrow ledges and caterpillars. As small Mario I take each gap as a separate jump, stopping when the next landing is unclear.
+
+47
+00:18:58,100 --> 00:19:09,120
+The midway gate restores my larger form, though descending enemies take it away. Beneath the logs I notice a keyhole that may matter on a later visit.
+
+48
+00:19:15,096 --> 00:19:34,786
+I cross the remaining logs and islands, then reach a signpost too high for an ordinary jump. The answer may be behind me rather than ahead.
+
+49
+00:19:37,100 --> 00:19:51,590
+A cycling question block hides a P-balloon. I collect it and float above the enormous obstacle, controlling the descent until I reach the goal.
+
+50
+00:20:06,100 --> 00:20:19,840
+Forty-four exits. Another secret remains to be investigated, but the normal goal has opened the next forest stage.
+
+51
+00:20:22,100 --> 00:20:39,860
+Forest of Illusion Two is underwater. The fish and spiny urchins leave narrow openings, so I alternate short upward swimming strokes with controlled descent.
+
+52
+00:20:41,097 --> 00:21:04,785
+Sometimes the safer route is underneath an obstacle rather than above it. I sink past the rotating urchin, then rise along the far wall.
+
+53
+00:21:06,100 --> 00:21:16,720
+Another overhead route is blocked. I backtrack, go below the next pair of urchins and rise alongside the right-hand rock to reach the upper tunnel.
+
+54
+00:21:28,100 --> 00:21:41,120
+I time the next passages, retreat from a rotating urchin, drop beneath the hanging wall, then swim towards the exit pipe.
+
+55
+00:21:56,100 --> 00:22:10,220
+Forty-five exits, with all five lives still intact. Both forest exits were normal; I have not yet solved either of their secrets.
+
+56
+00:22:20,095 --> 00:22:41,788
+I turn back through the forest to Ludwig's castle and the warp pipe. I want to preserve both new exits before exploring the third stage.
+
+57
+00:22:50,099 --> 00:23:12,782
+The forest is now another destination I can revisit. When I come back, I can investigate its hidden routes without losing the progress already made.
+
+58
+00:23:21,100 --> 00:23:42,770
+I approach the familiar equipment area. The cape and the old Ghost House route are still useful even though the journey has moved several worlds farther away.
+
+59
+00:23:50,100 --> 00:24:07,890
+I refill the cape, then leave for Donut Ghost House. This repeated detour is how I choose to make new progress durable.
+
+60
+00:24:10,000 --> 00:24:14,000
+I enter the Ghost House and build momentum on the known route.
+
+61
+00:24:34,000 --> 00:24:39,770
+Across the ceiling and towards the golden door, I repeat the goal and get the native save prompt.
+
+62
+00:25:08,280 --> 00:25:09,900
+Forty-five. Hop!

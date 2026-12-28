@@ -1,0 +1,587 @@
+{
+  "id": "episode-018",
+  "episode": 18,
+  "title": "Episode 018 · The Star Within the Stars",
+  "language": "en-GB",
+  "video": "https://youtu.be/8nSI0MPaD2E",
+  "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-018/",
+  "compilation_offset_ms": 23405472,
+  "approved_master_sha256": "5d0ee52dfe0880177898d5957cb2f115e7a4bec8d2d9c7b6c613990d888acdfd",
+  "subtitle_provenance": "Approved production SRT",
+  "production_receipt_sha256": "b6c6f893e088d1503e1b194cd4560bd7af968964fb438674285bb26862f24f65",
+  "caption_only_intervals_ms": [
+    [
+      387839,
+      405839
+    ],
+    [
+      624839,
+      644839
+    ],
+    [
+      730839,
+      733939
+    ],
+    [
+      959118,
+      978118
+    ],
+    [
+      1076118,
+      1099118
+    ],
+    [
+      1112118,
+      1125118
+    ],
+    [
+      1319342,
+      1339342
+    ],
+    [
+      1352342,
+      1375342
+    ],
+    [
+      1377342,
+      1384342
+    ],
+    [
+      1385342,
+      1398342
+    ]
+  ],
+  "cue_count": 75,
+  "caption_only_cue_count": 10,
+  "srt": "episode-018.srt",
+  "markdown": "episode-018.md",
+  "json": "episode-018.json",
+  "srt_sha256": "2d3cc44e8dddbcf87eeee9e213ea5d8eee2e093cc3a97bb9c9bb28a0f17e004d",
+  "cues": [
+    {
+      "cue": 1,
+      "start_ms": 1092,
+      "end_ms": 14792,
+      "text": "Seventy exits survive the cold boot. The Forest Fortress is now open, and I want to find out what waits inside.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 2,
+      "start_ms": 20100,
+      "end_ms": 32970,
+      "text": "I collect a fresh cape from the familiar supply point before travelling back into the forest.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 3,
+      "start_ms": 48100,
+      "end_ms": 60190,
+      "text": "The journey follows my earlier map inputs. This is travel across already explored territory, not additional exits.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 4,
+      "start_ms": 98730,
+      "end_ms": 105790,
+      "text": "I return towards Forest Secret Area, where the new fortress appeared after the flying-platform ride.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 5,
+      "start_ms": 116100,
+      "end_ms": 122220,
+      "text": "The route is open now. I can approach the fortress directly from the path I earned in the previous session.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 6,
+      "start_ms": 143056,
+      "end_ms": 154846,
+      "text": "Forest Fortress. I wait for the entrance sequence and look at the first corridor.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 7,
+      "start_ms": 157100,
+      "end_ms": 172900,
+      "text": "The spinning saws move across the route. I use spin jumps, but take a hit and keep moving while protected.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 8,
+      "start_ms": 174097,
+      "end_ms": 187784,
+      "text": "I back off when a saw approaches, then recover momentum and pass the moving column.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 9,
+      "start_ms": 190093,
+      "end_ms": 201790,
+      "text": "The yellow bridge gives me a little room to run. I time the next spin jump across the pit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 10,
+      "start_ms": 203091,
+      "end_ms": 216793,
+      "text": "I reach the door, but aligning Mario takes too long. The column descends and crushes him. A real lost life.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 11,
+      "start_ms": 219100,
+      "end_ms": 225660,
+      "text": "I restart at the map, not from a restored state. This time I know that the door must be entered quickly.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 12,
+      "start_ms": 236100,
+      "end_ms": 247990,
+      "text": "The first sequence goes more smoothly. I wait for the saws and choose my jumps instead of rushing.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 13,
+      "start_ms": 251100,
+      "end_ms": 265770,
+      "text": "I pass beneath the higher saw and time the approach past the column. The route is beginning to make sense.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 14,
+      "start_ms": 267091,
+      "end_ms": 281793,
+      "text": "Across the final bridge, and straight through the yellow door before the column descends. That removes the first failure.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 15,
+      "start_ms": 283096,
+      "end_ms": 291286,
+      "text": "A pink triangle sits beneath a tall wall. I back away to test a running approach.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 16,
+      "start_ms": 292936,
+      "end_ms": 307623,
+      "text": "The earlier fortress session ended without a save. I begin from the native seventy-exit cartridge and replay my own recorded inputs.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 17,
+      "start_ms": 311839,
+      "end_ms": 319559,
+      "text": "The earlier supply route is reproduced. This recovery footage is kept in the record rather than counted as new exploration.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 18,
+      "start_ms": 341939,
+      "end_ms": 345359,
+      "text": "The same map route carries me towards the fortress again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 19,
+      "start_ms": 387839,
+      "end_ms": 405839,
+      "text": "I will restore the exact situation using controller inputs, not an emulator save state.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 20,
+      "start_ms": 421939,
+      "end_ms": 427679,
+      "text": "The castle entrance matches the route I remembered. The first corridor is the same recorded attempt.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 21,
+      "start_ms": 447939,
+      "end_ms": 467669,
+      "text": "These saw movements and the damage are part of the replay. I have not acquired a new exit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 22,
+      "start_ms": 486939,
+      "end_ms": 508699,
+      "text": "The fatal door alignment repeats. That death was already recorded in the previous session, so it is not counted twice.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 23,
+      "start_ms": 511839,
+      "end_ms": 520489,
+      "text": "The original normal retry follows, still reproducing the earlier journey.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 24,
+      "start_ms": 540939,
+      "end_ms": 545219,
+      "text": "The second passage through the saws follows my verified route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 25,
+      "start_ms": 561939,
+      "end_ms": 577459,
+      "text": "I enter the door ahead of the column and arrive back at the pink ramp. Now I can resume new decisions.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 26,
+      "start_ms": 583931,
+      "end_ms": 594632,
+      "text": "I run over the saws, release jump and keep running. Mario goes straight up the wall! But the next saw catches me.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 27,
+      "start_ms": 595839,
+      "end_ms": 602289,
+      "text": "Another genuine lost life. I start again normally and use what I have learnt about the approach.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 28,
+      "start_ms": 624839,
+      "end_ms": 644839,
+      "text": "The route is no longer a mystery, but timing matters at every saw. I replay my own successful parts on this new attempt.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 29,
+      "start_ms": 667719,
+      "end_ms": 673739,
+      "text": "I return to the second chamber. The next trick is to release the jump button in time for another jump.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 30,
+      "start_ms": 681509,
+      "end_ms": 688649,
+      "text": "Two separate spin jumps pass the low-ceiling saws. I run up the second ramp and enter the boss door.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 31,
+      "start_ms": 689939,
+      "end_ms": 698559,
+      "text": "I knock two Reznor off their decks. As the bridge disappears I jump onto a rotating platform, then strike the third.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 32,
+      "start_ms": 702434,
+      "end_ms": 710626,
+      "text": "I ride an entire rotation, wait for the deck above, and make one precise jump. Reznor falls.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 33,
+      "start_ms": 721489,
+      "end_ms": 729669,
+      "text": "Forest Fortress is cleared. The long wait on the rotating platform was just as important as any jump.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 34,
+      "start_ms": 730839,
+      "end_ms": 733939,
+      "text": "Seventy-one, Continue and Save.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 35,
+      "start_ms": 735209,
+      "end_ms": 748911,
+      "text": "Seventy-one is safe on the cartridge. I am returning to the underwater forest to solve the keyhole puzzle.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 36,
+      "start_ms": 752218,
+      "end_ms": 759478,
+      "text": "The newly opened Star Road path is interesting, but I need to solve the secret that still blocks my blue switch route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 37,
+      "start_ms": 783218,
+      "end_ms": 789138,
+      "text": "Forest of Illusion Two. I have seen the keyhole, but I still need to find the way through the rock.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 38,
+      "start_ms": 799218,
+      "end_ms": 812708,
+      "text": "I swim above the urchin and down through the lower corridor, then climb into the upper gallery.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 39,
+      "start_ms": 817338,
+      "end_ms": 831978,
+      "text": "The path is a long underwater detour. I follow the previously tested route down the right side and underneath the rock.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 40,
+      "start_ms": 834118,
+      "end_ms": 848939,
+      "text": "I wait for a fish to move and pass close to the ceiling. Small timing changes keep this route safe.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 41,
+      "start_ms": 850215,
+      "end_ms": 872903,
+      "text": "The lower corridor leads around more rotating urchins. I look for a way through the rock without losing my position.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 42,
+      "start_ms": 874206,
+      "end_ms": 885915,
+      "text": "A fish traps me in a tiny pocket. I lure it right and slip down to the left towards the keyhole.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 43,
+      "start_ms": 887212,
+      "end_ms": 900118,
+      "text": "I collect a mushroom, then swim through a wall that only looks solid. There is the golden key!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 44,
+      "start_ms": 901118,
+      "end_ms": 909929,
+      "text": "The secret opens a new path. Exit seventy-two.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 45,
+      "start_ms": 911118,
+      "end_ms": 918088,
+      "text": "It leads to the Blue Switch Palace! This is exactly the switch I was missing in Star World Five.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 46,
+      "start_ms": 930118,
+      "end_ms": 936458,
+      "text": "I jump onto the giant blue switch. The blue blocks across the world are now solid.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 47,
+      "start_ms": 948202,
+      "end_ms": 955922,
+      "text": "Exit seventy-three and a normal save. Now I can return to the sky puzzle.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 48,
+      "start_ms": 959118,
+      "end_ms": 978118,
+      "text": "I travel back through Forest Two towards the cape supply, without counting another exit.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 49,
+      "start_ms": 999218,
+      "end_ms": 1005898,
+      "text": "The blue palace was the missing step. I want to test my earlier hypothesis about the high coloured-block bridge.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 50,
+      "start_ms": 1059438,
+      "end_ms": 1065798,
+      "text": "Back at the supply point, the cape is ready for another flight above Star World Five.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 51,
+      "start_ms": 1076118,
+      "end_ms": 1099118,
+      "text": "I follow the long route back to Star Road, carrying the cape I need.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 52,
+      "start_ms": 1112118,
+      "end_ms": 1125118,
+      "text": "The ordinary Star World Five route is already known. The upper route is the real objective now.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 53,
+      "start_ms": 1127578,
+      "end_ms": 1134018,
+      "text": "Across the moving platforms, and once again I steer the coin generator to build a launch bridge.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 54,
+      "start_ms": 1162738,
+      "end_ms": 1168018,
+      "text": "I ride the cape up towards the high roof and trace my earlier route back to its left edge.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 55,
+      "start_ms": 1176538,
+      "end_ms": 1182018,
+      "text": "I slip under the roof, past the coloured blocks, and arrive at the bridge that used to stop me.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 56,
+      "start_ms": 1182706,
+      "end_ms": 1191917,
+      "text": "Now the blue bridge is solid. One aligned jump brings me the key and I turn to the keyhole.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 57,
+      "start_ms": 1193210,
+      "end_ms": 1203910,
+      "text": "Exit seventy-four! A new star appears in the centre of the map.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 58,
+      "start_ms": 1206218,
+      "end_ms": 1211438,
+      "text": "I will investigate that star after the new count is safely saved.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 59,
+      "start_ms": 1220216,
+      "end_ms": 1238901,
+      "text": "The familiar ghost house offers a route to the native save dialogue. I use it again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 60,
+      "start_ms": 1241218,
+      "end_ms": 1270498,
+      "text": "Three new exits this session and no lost lives. I finish the known route and choose Continue and Save at seventy-four.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 61,
+      "start_ms": 1273437,
+      "end_ms": 1287130,
+      "text": "Seventy-four survives the cold boot. The central star is waiting, and I am eager to see where it leads.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 62,
+      "start_ms": 1291902,
+      "end_ms": 1294842,
+      "text": "I collect the cape before travelling to the new route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 63,
+      "start_ms": 1319342,
+      "end_ms": 1339342,
+      "text": "I take my previously explored path into Star World Five and towards the newly accessible centre.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 64,
+      "start_ms": 1352342,
+      "end_ms": 1375342,
+      "text": "The central star sends me into a completely new world. This is the Special Zone!",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 65,
+      "start_ms": 1377342,
+      "end_ms": 1384342,
+      "text": "The first level is Gnarly. A welcome message promises another strange world beyond these courses.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 66,
+      "start_ms": 1385342,
+      "end_ms": 1398342,
+      "text": "I climb with the cape and catch a moving rope. It carries me higher towards a gigantic vine.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 67,
+      "start_ms": 1399442,
+      "end_ms": 1406122,
+      "text": "The vine is blocked at the top. I leap around the obstacle and glide back onto its tiny ledge.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 68,
+      "start_ms": 1413442,
+      "end_ms": 1419762,
+      "text": "From the summit I glide over the right-hand opening, then drop into a different room through the pipe.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 69,
+      "start_ms": 1427436,
+      "end_ms": 1438131,
+      "text": "A blue P-switch makes the coin staircase solid. I test the path before committing to the huge final wall.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 70,
+      "start_ms": 1440429,
+      "end_ms": 1454141,
+      "text": "The wall is too high for an ordinary jump. I run along the temporary bridge, launch with the cape and fly over it.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 71,
+      "start_ms": 1456542,
+      "end_ms": 1464222,
+      "text": "Gnarly cleared. Seventy-five exits, and the next course is Tubular.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 72,
+      "start_ms": 1483482,
+      "end_ms": 1489822,
+      "text": "I leave the Special Zone for now, and take the central star back towards my normal save route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 73,
+      "start_ms": 1498434,
+      "end_ms": 1511135,
+      "text": "Donut Ghost House once more. I will not count this repeated goal as an additional exit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 74,
+      "start_ms": 1514442,
+      "end_ms": 1521462,
+      "text": "The familiar ceiling path leads to the gold door. A normal save keeps the new milestone persistent.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 75,
+      "start_ms": 1532592,
+      "end_ms": 1543282,
+      "text": "Seventy-five! The blue switch unlocked the Special Zone, and we have cleared its first course. Continue and Save. Hop!",
+      "delivery": "narration_text"
+    }
+  ]
+}

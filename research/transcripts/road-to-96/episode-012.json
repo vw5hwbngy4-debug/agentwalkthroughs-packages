@@ -1,0 +1,559 @@
+{
+  "id": "episode-012",
+  "episode": 12,
+  "title": "Episode 012 · The Disappearing Bridge",
+  "language": "en-GB",
+  "video": "https://youtu.be/qcs7e-ElZ-k",
+  "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-012/",
+  "compilation_offset_ms": 14987248,
+  "approved_master_sha256": "72057d9770cff391dbc6c30810064b83289fb6741682090a8d525dfb6d3344fc",
+  "subtitle_provenance": "Approved production SRT",
+  "production_receipt_sha256": "71f693d35839e273409bb4a0d7ce9e9cb502fcc2c303aa1c414f84a5772ea3cb",
+  "caption_only_intervals_ms": [
+    [
+      232000,
+      252000
+    ],
+    [
+      295000,
+      315000
+    ],
+    [
+      316000,
+      334000
+    ],
+    [
+      738000,
+      758000
+    ],
+    [
+      780000,
+      804000
+    ],
+    [
+      1085000,
+      1102000
+    ],
+    [
+      1103000,
+      1119000
+    ],
+    [
+      1135000,
+      1143000
+    ],
+    [
+      1363000,
+      1381000
+    ],
+    [
+      1402000,
+      1419000
+    ]
+  ],
+  "cue_count": 71,
+  "caption_only_cue_count": 10,
+  "srt": "episode-012.srt",
+  "markdown": "episode-012.md",
+  "json": "episode-012.json",
+  "srt_sha256": "557e5da46624de72b0a3e86844e021d146c52323c58e7855f83807ae08f1a3f0",
+  "cues": [
+    {
+      "cue": 1,
+      "start_ms": 560,
+      "end_ms": 12980,
+      "text": "Fifty-three exits are saved. I start again from the native game and return to Chocolate Island Two. There is a cliff I could not reach last time.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 2,
+      "start_ms": 17094,
+      "end_ms": 28788,
+      "text": "The springboard was sitting on a shelf. Instead of leaving it behind, I take it with me to the base of the cliff.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 3,
+      "start_ms": 30092,
+      "end_ms": 39792,
+      "text": "I put it down, wait for the dinosaur, then bounce over the cliff. No cape needed. The springboard has changed the terrain I can reach.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 4,
+      "start_ms": 41098,
+      "end_ms": 54783,
+      "text": "The green pipe is a side entrance. I back away and enter horizontally, then discover a new room of steep triangular slopes.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 5,
+      "start_ms": 56091,
+      "end_ms": 66793,
+      "text": "The slopes require a different rhythm. I walk up the rising side before jumping, rather than trying to jump from the bottom each time.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 6,
+      "start_ms": 68098,
+      "end_ms": 80783,
+      "text": "The dinosaurs are difficult to jump over when they approach together. I crouch beneath one, then make the timed hop and collect a mushroom.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 7,
+      "start_ms": 85095,
+      "end_ms": 94787,
+      "text": "A springboard on a tiny island gives me enough height to cross the final gap. I bounce past the Koopas and reach the ordinary goal.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 8,
+      "start_ms": 96560,
+      "end_ms": 108880,
+      "text": "Fifty-four! Chocolate Island Two is cleared without losing a life. The map opens the third course.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 9,
+      "start_ms": 112590,
+      "end_ms": 122900,
+      "text": "Chocolate Island Three is a completely different kind of level. These rotating platforms need carefully timed landings.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 10,
+      "start_ms": 125520,
+      "end_ms": 136910,
+      "text": "I wait for a platform to turn towards the right before jumping again. Its rotation is as important as my own jump timing.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 11,
+      "start_ms": 139560,
+      "end_ms": 148920,
+      "text": "There is a blue pipe overhead. I align with it from the rotating platform and enter the bonus room, then find the pipe back out.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 12,
+      "start_ms": 156920,
+      "end_ms": 164880,
+      "text": "The bonus route bypasses a long part of the level, but a Fuzzy blocks the next platform. My attempt ends with a native death.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 13,
+      "start_ms": 166100,
+      "end_ms": 173760,
+      "text": "I have not cleared Chocolate Island Three. I return to the map to preserve exit fifty-four before attempting it again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 14,
+      "start_ms": 202290,
+      "end_ms": 211570,
+      "text": "The route from Chocolate Island goes past Roy and the forest. The extra travel is part of keeping the native save reliable.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 15,
+      "start_ms": 232000,
+      "end_ms": 252000,
+      "text": "Back towards the Vanilla Dome and Donut Ghost House. The earlier discovery of a dependable saving route is useful again.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 16,
+      "start_ms": 281220,
+      "end_ms": 289700,
+      "text": "I use the supply area to collect the cape. For the next attempt the cape will be useful on those rotating platforms.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 17,
+      "start_ms": 295000,
+      "end_ms": 315000,
+      "text": "I return to Donut Ghost House to store the progress. This is the game's own saving mechanism, not a savestate restore.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 18,
+      "start_ms": 316000,
+      "end_ms": 334000,
+      "text": "I fly onto the roof and take the familiar doorway. The secret exit has already been counted; its value now is the save prompt.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 19,
+      "start_ms": 341100,
+      "end_ms": 347240,
+      "text": "The familiar Continue and Save screen. Fifty-four exits are safely stored.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 20,
+      "start_ms": 356097,
+      "end_ms": 369784,
+      "text": "A fresh native boot confirms fifty-four. I intend to try the third Chocolate Island course again, this time with a cape.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 21,
+      "start_ms": 372099,
+      "end_ms": 393782,
+      "text": "The equipment area provides the cape and a reserve. I know where the earlier attempt failed and can try a different approach.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 22,
+      "start_ms": 410670,
+      "end_ms": 418550,
+      "text": "The map journey takes me back through the same forest route. These sections are kept in the original sequence.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 23,
+      "start_ms": 459510,
+      "end_ms": 465650,
+      "text": "Instead of beginning a new route, I can return directly to the unfinished level with the equipment I wanted.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 24,
+      "start_ms": 472098,
+      "end_ms": 490783,
+      "text": "Beyond Roy's Castle, the chocolate region is becoming familiar. I have still only cleared two of its ordinary exits.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 25,
+      "start_ms": 504100,
+      "end_ms": 512760,
+      "text": "Chocolate Island Three, again. I want to use the cape to soften those difficult landings between moving platforms.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 26,
+      "start_ms": 521100,
+      "end_ms": 533270,
+      "text": "Now the cape changes the shape of the jumps. I can glide under columns and use the enemy bounces to land on stable platforms.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 27,
+      "start_ms": 535100,
+      "end_ms": 542260,
+      "text": "I approach the overhead bonus pipe again, ride the platform until it lines up, and jump into it.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 28,
+      "start_ms": 551810,
+      "end_ms": 562530,
+      "text": "The bonus room is much easier with a cape. I line up with the exit pipe and return to the main level far beyond the entrance.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 29,
+      "start_ms": 564090,
+      "end_ms": 574796,
+      "text": "Here is the Fuzzy platform that stopped me earlier. I wait until it rotates away, then glide across while the landing is clear.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 30,
+      "start_ms": 576083,
+      "end_ms": 585806,
+      "text": "I back up to build speed and fly above the tall pillars. The huge final gap becomes a single controlled glide to the goal.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 31,
+      "start_ms": 591760,
+      "end_ms": 601600,
+      "text": "Fifty-five exits! The ordinary goal is confirmed, and all five lives are still there. A fortress opens to the west.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 32,
+      "start_ms": 605100,
+      "end_ms": 614360,
+      "text": "Chocolate Fortress. I have not explored this one yet, so I watch the pattern of the obstacles before committing to a jump.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 33,
+      "start_ms": 621140,
+      "end_ms": 633900,
+      "text": "The spikes open and close like doors. I move only when the gaps are clear, and use the cape where the ceiling allows it.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 34,
+      "start_ms": 635100,
+      "end_ms": 647840,
+      "text": "I duck beneath a fireball and time the little hops across the pits. Staying low is sometimes safer than a high jump.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 35,
+      "start_ms": 649089,
+      "end_ms": 661796,
+      "text": "The midway gate leads to another chamber, this time filled with Thwomps. I wait until each one moves out of my path.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 36,
+      "start_ms": 663091,
+      "end_ms": 675794,
+      "text": "The smaller jumping blocks also have a rhythm. I use spin jumps or short glides to cross the gaps between them.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 37,
+      "start_ms": 677087,
+      "end_ms": 687800,
+      "text": "Both corridors are cleared with the cape intact. The red door at the end leads to a familiar kind of rotating boss arena.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 38,
+      "start_ms": 688590,
+      "end_ms": 696930,
+      "text": "I strike the platforms from beneath. Three Reznors fall, but the bridge disappears before I can find the last opening.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 39,
+      "start_ms": 699100,
+      "end_ms": 709700,
+      "text": "That costs a life. I tried to fight the whole battle from the bridge. Next time I need a different place to stand.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 40,
+      "start_ms": 716560,
+      "end_ms": 730900,
+      "text": "I return through Chocolate Island to preserve the fifty-fifth exit. The fortress remains unfinished, and this attempt stays in the recording.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 41,
+      "start_ms": 738000,
+      "end_ms": 758000,
+      "text": "Back through the forest junctions. I have learned the approach to the fortress, even though the boss defeated me.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 42,
+      "start_ms": 780000,
+      "end_ms": 804000,
+      "text": "The next attempt can reuse the discovered corridor timing, but the final Reznor will need a revised strategy.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 43,
+      "start_ms": 848100,
+      "end_ms": 854100,
+      "text": "I replenish the cape at the supply room. The known save path will confirm the progress we have made so far.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 44,
+      "start_ms": 858100,
+      "end_ms": 865260,
+      "text": "Back into Donut Ghost House. I do not need to discover another route to preserve the newly acquired exit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 45,
+      "start_ms": 887860,
+      "end_ms": 894900,
+      "text": "Up to the loft and through the familiar exit. This is normal play through an already-cleared stage.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 46,
+      "start_ms": 905310,
+      "end_ms": 917680,
+      "text": "Fifty-five confirmed. I will return to the fortress from the native save and make another attempt.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 47,
+      "start_ms": 925370,
+      "end_ms": 933010,
+      "text": "The fresh boot confirms fifty-five. I am going back to face the Reznors, with the disappearing bridge in mind.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 48,
+      "start_ms": 949400,
+      "end_ms": 956640,
+      "text": "One more cape supply stop. I want to reach the boss with the cape intact, just as I did in the last attempt.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 49,
+      "start_ms": 961100,
+      "end_ms": 970040,
+      "text": "The fortress is across the map again. I have recorded a route through its corridors that I can test against the current position.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 50,
+      "start_ms": 1010100,
+      "end_ms": 1017340,
+      "text": "The previous failure tells me to change the platform I use, rather than simply attacking more quickly from the same floor.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 51,
+      "start_ms": 1040100,
+      "end_ms": 1047540,
+      "text": "Chocolate Island is now a network of doors between known courses. I take the route directly to the reopened fortress.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 52,
+      "start_ms": 1085000,
+      "end_ms": 1102000,
+      "text": "The game retains its own midway checkpoint from the earlier attempt. I enter the fortress and use that native gate.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 53,
+      "start_ms": 1103000,
+      "end_ms": 1119000,
+      "text": "I reapply the earlier safe route through the Thwomp corridor after checking the timing in isolated emulator copies.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 54,
+      "start_ms": 1120520,
+      "end_ms": 1132890,
+      "text": "I cross the last pits with my cape intact. At the boss, I need to avoid staying on the crumbling bridge after the second strike.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 55,
+      "start_ms": 1135000,
+      "end_ms": 1143000,
+      "text": "Two Reznors down. I dodge the fireballs, strike the third, then glide onto an empty rotating deck.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 56,
+      "start_ms": 1143091,
+      "end_ms": 1156793,
+      "text": "I ride the wheel instead of the disappearing bridge. The final Reznor passes overhead; one jump from below, and the fortress is clear!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 57,
+      "start_ms": 1158330,
+      "end_ms": 1169790,
+      "text": "Fifty-six exits, confirmed by the native game, and no loss of life. The strategy worked because I changed where I was standing.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 58,
+      "start_ms": 1171000,
+      "end_ms": 1182814,
+      "text": "Now Chocolate Island Four. The first cliff is too high for a simple jump, so I back into the valley and build up cape speed.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 59,
+      "start_ms": 1185610,
+      "end_ms": 1196690,
+      "text": "These diagonal leaves are moving platforms. I ride the first to its highest point, then glide across and wait on the next leaf.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 60,
+      "start_ms": 1198095,
+      "end_ms": 1208787,
+      "text": "Sometimes the opposite works: waiting for the low phase lets me travel beneath the ceiling. The environment changes which route is possible.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 61,
+      "start_ms": 1210095,
+      "end_ms": 1219788,
+      "text": "The upper slope blocks my jump. I stop repeating the same manoeuvre, back away and pass underneath the obstruction instead.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 62,
+      "start_ms": 1222260,
+      "end_ms": 1231780,
+      "text": "I use the giant moles as stepping stones and glide across the final cavern. The last pipe is the obstacle before the goal.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 63,
+      "start_ms": 1234560,
+      "end_ms": 1246650,
+      "text": "Fifty-seven! Two new exits in this section and all five lives still there. Chocolate Island Five is unlocked.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 64,
+      "start_ms": 1250090,
+      "end_ms": 1262795,
+      "text": "I return through Chocolate Fortress and Chocolate Island Three. The cape is still intact, so I will not need to replenish it to save.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 65,
+      "start_ms": 1270098,
+      "end_ms": 1282783,
+      "text": "Past the ghost house and Roy's Castle. I am carrying the progress back to the same native saving route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 66,
+      "start_ms": 1290099,
+      "end_ms": 1314782,
+      "text": "Through the familiar forest junctions. The next level is open, but I want both new exits safely recorded before continuing.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 67,
+      "start_ms": 1330100,
+      "end_ms": 1341520,
+      "text": "The overland journey is retained in full, including the moves between regions. The record is not just the successful boss battle.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 68,
+      "start_ms": 1363000,
+      "end_ms": 1381000,
+      "text": "Back to Donut Ghost House, with the cape from the fortress and cave sections. I enter the known loft route.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 69,
+      "start_ms": 1383100,
+      "end_ms": 1393360,
+      "text": "The cape flight needs a slightly different launch timing from a previous visit. I follow the checked route to reach the upper passage.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 70,
+      "start_ms": 1402000,
+      "end_ms": 1419000,
+      "text": "A one-frame timing adjustment to my known route takes me through the golden door. The original controller actions are preserved.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 71,
+      "start_ms": 1420620,
+      "end_ms": 1432220,
+      "text": "Fifty-seven exits safely stored. We turned the disappearing bridge into a new strategy, and the cave into another success. Hop!",
+      "delivery": "narration_text"
+    }
+  ]
+}

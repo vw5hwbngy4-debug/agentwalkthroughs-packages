@@ -1,0 +1,347 @@
+1
+00:00:03,140 --> 00:00:13,900
+Fifty-seven exits are safely stored. I begin again from the native battery save, with five lives and more of Chocolate Island to explore.
+
+2
+00:00:17,100 --> 00:00:33,120
+A trip to Top Secret Area gives me the cape. For the next challenge, carrying objects and staying airborne may both matter.
+
+3
+00:00:43,100 --> 00:01:00,890
+I am heading back towards the forest. The map is familiar now, but travel between the save site and the current frontier still takes time.
+
+4
+00:01:55,100 --> 00:02:14,890
+Chocolate Island Five is next. I have not yet worked out how to cross its temporary platforms before the switch expires.
+
+5
+00:02:45,096 --> 00:02:58,786
+Down past Chocolate Island Four, then left. I enter the new course with the cape ready.
+
+6
+00:03:01,100 --> 00:03:09,240
+These cages are awkward. I glide over them, turn back at the wall and climb to the blue switch.
+
+7
+00:03:14,400 --> 00:03:18,440
+Rather than press it here, I carry it closer to the gap.
+
+8
+00:03:19,582 --> 00:03:24,806
+The switch turns coins into a bridge, and the cages release their enemies.
+
+9
+00:03:25,200 --> 00:03:31,400
+I dodge the Spinies, spin across the cage and reach the staircase.
+
+10
+00:03:31,820 --> 00:03:37,880
+The last temporary step disappears before my jump registers. I lose a life.
+
+11
+00:03:39,089 --> 00:03:46,797
+I need more time on that switch. The route itself looks promising.
+
+12
+00:03:49,096 --> 00:04:06,786
+For now I try a different experiment at Chocolate Island Two. Its paths seem to depend on something about how I enter each room.
+
+13
+00:04:08,096 --> 00:04:23,786
+I collect the springboard, carry it to the high ledge and make the ascent again, trying to reduce waiting time.
+
+14
+00:04:24,490 --> 00:04:33,900
+I reach the pipe faster. But the new room looks just like the one I already visited.
+
+15
+00:04:35,097 --> 00:04:51,785
+Across the slopes and into the next pipe. A modest improvement in speed has not produced a different room. That is a useful negative result.
+
+16
+00:04:59,050 --> 00:05:09,790
+The native file still has fifty-seven exits. The next session starts from that saved progress, not from any restored emulator state.
+
+17
+00:05:12,094 --> 00:05:32,789
+I collect the cape again, and take my previous route back to Chocolate Island Five. This time I know where the obstacle is.
+
+18
+00:05:37,095 --> 00:05:56,787
+I have a hypothesis: keep momentum after triggering the switch and avoid the unnecessary waits. Every little pause spends the same limited resource.
+
+19
+00:06:52,094 --> 00:07:11,789
+The earlier attempt showed that the problem was the final crossing, not finding the switch. I can reuse the successful part of the route.
+
+20
+00:07:41,094 --> 00:07:54,789
+I am back at the entrance. Now I can compare this attempt with my previous one.
+
+21
+00:07:55,593 --> 00:08:08,590
+My earlier inputs take me to the switch again, with the same observations. I use that established route rather than rediscover it.
+
+22
+00:08:10,020 --> 00:08:14,000
+Carry the switch across the cage and place it at the gap.
+
+23
+00:08:15,060 --> 00:08:19,200
+This time I save time on activation and keep moving.
+
+24
+00:08:19,850 --> 00:08:24,290
+A brief button release resets the jump. I keep going up the stairs.
+
+25
+00:08:25,190 --> 00:08:28,870
+The blocks are still solid. One leap to permanent ground.
+
+26
+00:08:29,200 --> 00:08:36,101
+Up with repeated swimming strokes raises Mario out of the shallow basin.
+
+27
+00:08:38,920 --> 00:08:43,900
+The moving pipes are platforms now. I glide from one to the next.
+
+28
+00:08:44,480 --> 00:08:49,780
+I wait for the pipe to rise, then glide past the Chucks to the goal.
+
+29
+00:08:50,600 --> 00:09:04,080
+There it is, exit fifty-eight! The difference was not a new trick, but using the time I already had more efficiently.
+
+30
+00:09:12,510 --> 00:09:20,650
+Wendy's Castle opens up. Before entering, I want this new progress stored safely in the actual game.
+
+31
+00:09:49,100 --> 00:10:00,240
+The forest route takes me back to my familiar place to save. I am accumulating progress without relying on emulator checkpoints.
+
+32
+00:10:36,000 --> 00:10:44,720
+Donut Ghost House is a long way from the current frontier, but it gives me an in-game opportunity to retain the counter.
+
+33
+00:11:28,100 --> 00:11:34,120
+With the cape still equipped, I take the established upper route in the ghost house.
+
+34
+00:11:48,097 --> 00:12:08,784
+I have done this enough times to reproduce the route. The ghost house is useful for something beyond its ordinary exit.
+
+35
+00:12:10,100 --> 00:12:12,620
+And the native save records fifty-eight.
+
+36
+00:12:20,100 --> 00:12:34,690
+The next cold boot confirms fifty-eight exits. Wendy's Castle is my next objective.
+
+37
+00:12:37,100 --> 00:12:45,000
+I prepare the cape again. Castles tend to require careful timing, particularly moving obstacles and narrow gaps.
+
+38
+00:13:02,000 --> 00:13:25,000
+A longer journey back gives me time to think about the challenge. I want to find usable safe positions rather than simply run forward.
+
+39
+00:15:06,094 --> 00:15:23,788
+Past Chocolate Island Five and up into Wendy's Castle. I have not solved this course yet.
+
+40
+00:15:31,095 --> 00:15:42,788
+I brake on the springboard, rise during its compression and drop into a recess below the spikes.
+
+41
+00:15:43,595 --> 00:15:50,588
+Spin jumps let me pass the circular saws. I wait for the lava fireball, then cross.
+
+42
+00:15:52,940 --> 00:15:56,260
+The recess gives me room to wait for the pillar to retract.
+
+43
+00:15:57,800 --> 00:16:04,180
+I accept the damage through this corridor. Surviving matters more than retaining the cape.
+
+44
+00:16:05,095 --> 00:16:12,087
+I backtrack and use the isolated blocks as steps, waiting for the saw to move away.
+
+45
+00:16:13,100 --> 00:16:16,400
+A mushroom! I wait below to collect it.
+
+46
+00:16:17,493 --> 00:16:24,190
+The mushroom lets me survive the spikes. I reach the native midpoint and regain my size.
+
+47
+00:16:25,880 --> 00:16:34,820
+Into the second chamber: I brake near the lava, spin over the next fireball, and wait before crossing.
+
+48
+00:16:36,093 --> 00:16:42,591
+The ceiling blocks the high jump. I descend and stop at the edge facing another pillar.
+
+49
+00:16:43,093 --> 00:16:58,791
+The castle is not cleared. The next session begins from native fifty-eight again, with no mid-level emulator restore.
+
+50
+00:17:00,097 --> 00:17:20,785
+This time I replay my own recorded inputs from the same starting save. The game itself executes every action.
+
+51
+00:17:25,100 --> 00:17:51,860
+All forty-three recorded input batches match their previous observations. I can reach the same point without pretending I had saved inside the castle.
+
+52
+00:18:39,097 --> 00:19:00,784
+The earlier encounter remains part of the journey. Repeating the inputs also repeats the damage I took, so it is not a flawless shortcut.
+
+53
+00:19:39,000 --> 00:19:54,000
+Back at Wendy's Castle. I know how to reach the pillar; I still need to work out how to cross it.
+
+54
+00:19:59,000 --> 00:20:14,000
+The springboard, saws and lava sequence reproduces the earlier route. I use the same timing and recheck the observations.
+
+55
+00:20:14,300 --> 00:20:27,000
+I wait for the pillar, then pass the saw corridor with the same intentional power loss as before.
+
+56
+00:20:35,690 --> 00:20:40,290
+I climb the isolated steps again and collect the mushroom from below the yellow block.
+
+57
+00:20:45,280 --> 00:20:49,900
+The spikes cost that power-up again, but the native midpoint and doorway are reached.
+
+58
+00:20:50,780 --> 00:21:05,080
+Through the familiar lava crossings and back to the last observed position. The new exploration starts here.
+
+59
+00:21:10,380 --> 00:21:16,580
+I wait through an entire oscillation, spin-jumping in place. When the pillar rises far enough, I cross.
+
+60
+00:21:20,830 --> 00:21:26,110
+The platform moves down. I land carefully, then time the jumps around the fireball.
+
+61
+00:21:26,700 --> 00:21:36,800
+Another full cycle. Patience is safer than guessing at the opening. I get across with my power intact.
+
+62
+00:21:39,990 --> 00:21:46,010
+I leap onto the descending wall and cross the fireball staircase into the next passage.
+
+63
+00:21:47,600 --> 00:21:53,600
+The green switch block releases a feather. I retrieve the cape before entering the boss room.
+
+64
+00:21:56,350 --> 00:22:01,350
+Wendy has two decoys. I strike the real one as she appears on the left.
+
+65
+00:22:02,390 --> 00:22:06,470
+I dodge the fireballs and return to the left pipe. Another hit.
+
+66
+00:22:09,310 --> 00:22:16,670
+The real Wendy moves to the centre. I time the landing between the fireballs, and the third hit connects.
+
+67
+00:22:17,400 --> 00:22:34,880
+Wendy is defeated. After the failed attempt at solving the pillars, this clear feels like a reward for learning their rhythm.
+
+68
+00:22:47,960 --> 00:22:53,540
+The native game plays the castle ending. I let the whole sequence remain in the recording.
+
+69
+00:23:03,240 --> 00:23:20,760
+The route to the Sunken Ghost Ship has opened. I still need to confirm the new exit in the actual native save.
+
+70
+00:23:23,000 --> 00:23:39,000
+The victory sequence finishes and I choose Continue and Save. Fifty-nine exits now, one short of sixty.
+
+71
+00:23:40,000 --> 00:23:58,800
+A cold boot confirms fifty-nine. From Wendy's cleared castle, I head upward towards the ghost ship.
+
+72
+00:23:59,000 --> 00:24:14,000
+I swim above the entrance crates and the raised deck, looking for a way through the wreck.
+
+73
+00:24:14,200 --> 00:24:25,000
+There is no opening above the deck, so I reverse, drop underneath it and enter the yellow pipe.
+
+74
+00:24:26,000 --> 00:24:36,500
+The ghosts block my high route. I dive lower, backtrack from the crate, then rise through an opening.
+
+75
+00:24:36,800 --> 00:24:46,500
+I keep a regular swimming rhythm, then let Mario glide down before applying the next strokes.
+
+76
+00:24:47,260 --> 00:24:53,720
+I pass below the ghosts and beneath the solid wall, then use gentle strokes above the spikes.
+
+77
+00:25:01,330 --> 00:25:08,430
+I reverse near the crate, swim tightly along the roof and descend into the blue pipe.
+
+78
+00:25:10,060 --> 00:25:22,660
+Suddenly I am falling. A star protects Mario as I steer and brake in midair, watching the position of the platforms.
+
+79
+00:25:24,300 --> 00:25:37,600
+The drop continues much farther down. I leave the floating block and aim for the platforms below.
+
+80
+00:25:40,500 --> 00:25:48,800
+A hazard lies beneath the centre of the gap. I approach from the left and descend near its right edge.
+
+81
+00:25:50,000 --> 00:26:10,000
+The green sphere is the goal. The ghost ship is cleared, and a new entrance rises from the water. Sixty exits!
+
+82
+00:26:13,890 --> 00:26:17,330
+I confirm the native save before entering the Valley of Bowser.
+
+83
+00:26:19,000 --> 00:26:34,200
+The valley is a maze of ledges and Mega Moles. I climb the pink arch and time my jumps between the obstacles.
+
+84
+00:26:34,400 --> 00:26:47,500
+I use the upper path, duck through the low passage and reach the native midpoint.
+
+85
+00:26:50,000 --> 00:26:57,220
+A dead end sends me back. I use my power-up to survive the spike bed, then jump to the next opening.
+
+86
+00:26:59,590 --> 00:27:05,630
+The moon grants three lives. I return down the passage and try the lower route.
+
+87
+00:27:06,700 --> 00:27:21,400
+The middle lane ends in a wall, and the lower tunnel has too little space to jump. I have not solved the maze yet, but sixty exits are safely stored.

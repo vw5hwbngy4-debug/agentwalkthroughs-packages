@@ -1,0 +1,633 @@
+{
+  "id": "episode-027",
+  "episode": 27,
+  "title": "Episode 027 · The Star and the Number",
+  "language": "en-GB",
+  "video": "https://youtu.be/VMHdjA4dIAg",
+  "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-027/",
+  "compilation_offset_ms": 36250939,
+  "approved_master_sha256": "5fec08568c8e4fd811a9b0737c30b3ae961ca9b079afb3f3f9c7fd4b83afaf53",
+  "subtitle_provenance": "Approved production SRT",
+  "production_receipt_sha256": "a621c64600d2fa5398ce03db27dc4d0169a20807f6fe35c994cddeb4c7ecb031",
+  "caption_only_intervals_ms": [
+    [
+      108000,
+      132000
+    ],
+    [
+      180000,
+      204000
+    ],
+    [
+      209000,
+      233000
+    ],
+    [
+      248000,
+      270000
+    ],
+    [
+      281000,
+      294000
+    ],
+    [
+      800004,
+      813004
+    ],
+    [
+      882504,
+      898004
+    ],
+    [
+      910004,
+      930004
+    ],
+    [
+      950990,
+      971990
+    ],
+    [
+      982990,
+      1005990
+    ],
+    [
+      1512492,
+      1537492
+    ]
+  ],
+  "cue_count": 81,
+  "caption_only_cue_count": 11,
+  "srt": "episode-027.srt",
+  "markdown": "episode-027.md",
+  "json": "episode-027.json",
+  "srt_sha256": "1cdaf1b2ec72382479dd5fee5e6d36faa319f641184b53c1c5fc6b74c4ff2b37",
+  "cues": [
+    {
+      "cue": 1,
+      "start_ms": 2089,
+      "end_ms": 14797,
+      "text": "Ninety-three exits. This is the final chapter of our road to ninety-six. Three routes still stand between the cartridge and the star.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 2,
+      "start_ms": 17100,
+      "end_ms": 36890,
+      "text": "I am returning through my established world-map route. The Valley Four key requires more than flight alone: I need a way through that yellow column.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 3,
+      "start_ms": 48100,
+      "end_ms": 68570,
+      "text": "Blue Yoshi can lift Mario above the vine barrier when he has a shell. The cape can spin through the blocks. Now I want to combine those two capabilities.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 4,
+      "start_ms": 81000,
+      "end_ms": 90550,
+      "text": "The discovery depends on actual interactions in the game. I cannot assume that two useful abilities will automatically work together.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 5,
+      "start_ms": 108000,
+      "end_ms": 132000,
+      "text": "I travel through Vanilla Dome to the supply area. The cape has to remain intact all the way to Star World Two.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 6,
+      "start_ms": 145520,
+      "end_ms": 155480,
+      "text": "The earlier attempt showed exactly where the mount was stopped. The new idea is to dismount, break the column, and somehow keep Yoshi accessible.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 7,
+      "start_ms": 180000,
+      "end_ms": 204000,
+      "text": "The long route is part of the expedition. I am preparing both pieces of equipment at the original locations, using ordinary map movement.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 8,
+      "start_ms": 209000,
+      "end_ms": 233000,
+      "text": "With a cape and reserve, I take the known Star Road path to the underwater stage where the blue egg waits.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 9,
+      "start_ms": 239420,
+      "end_ms": 246900,
+      "text": "I catch the baby, release him towards the falling star and mount the grown Blue Yoshi. The cape is intact.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 10,
+      "start_ms": 248000,
+      "end_ms": 270000,
+      "text": "Both abilities are now available. I swim near the surface, then align above the well-known pipe at the right side.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 11,
+      "start_ms": 281000,
+      "end_ms": 294000,
+      "text": "I descend and enter the normal exit pipe while mounted. The goal must keep both Yoshi and the cape with me.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 12,
+      "start_ms": 304700,
+      "end_ms": 312900,
+      "text": "The ordinary goal does not add another exit. Its purpose here is to carry the equipment back onto the map.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 13,
+      "start_ms": 326160,
+      "end_ms": 334860,
+      "text": "I take the shortcut through Star Road directly towards the Valley of Bowser. It worked in the earlier attempt, and I can use it again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 14,
+      "start_ms": 340094,
+      "end_ms": 351289,
+      "text": "Here is Valley Four with the cape and Blue Yoshi. The Chuck's timing is not favourable, so I prepare to re-enter normally.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 15,
+      "start_ms": 352100,
+      "end_ms": 365790,
+      "text": "I use the normal exit command, re-enter, and adjust the initial movement to the changed timing. No savestate restore.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 16,
+      "start_ms": 367094,
+      "end_ms": 382288,
+      "text": "I reach the raft, catch the red Koopa shell and flap above the vine. We land on the column again, this time with a cape.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 17,
+      "start_ms": 383591,
+      "end_ms": 392503,
+      "text": "I dismount to the left and spin-break the column. Yoshi begins to descend through the broken blocks alongside me.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 18,
+      "start_ms": 393097,
+      "end_ms": 403584,
+      "text": "I let him fall too far. He sinks into the lava, so Mario leaves safely. The timing of the remount is what I must solve.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 19,
+      "start_ms": 407304,
+      "end_ms": 418904,
+      "text": "A fresh native load still shows ninety-three. I am going to reproduce my own previous approach and change just the crucial move.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 20,
+      "start_ms": 422104,
+      "end_ms": 432984,
+      "text": "The next several minutes repeat the earlier journey because I start again from the native battery. The repeated controller inputs are verified, not a restored checkpoint.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 21,
+      "start_ms": 453104,
+      "end_ms": 463784,
+      "text": "On a separate predictive copy, I found a shorter spin followed by an immediate move right. It should let me remount before Yoshi falls into the lava.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 22,
+      "start_ms": 487104,
+      "end_ms": 495324,
+      "text": "But that is only a prediction. I need to perform the same sequence in the live game to find out whether it actually works.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 23,
+      "start_ms": 525484,
+      "end_ms": 534824,
+      "text": "This approach lets me isolate the important difference between the two attempts. The earlier journey and equipment stay the same.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 24,
+      "start_ms": 549104,
+      "end_ms": 572464,
+      "text": "I return through Vanilla and recollect the cape. All the previous controller batches will be checked against the recorded observations, frame counts and state hashes.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 25,
+      "start_ms": 584104,
+      "end_ms": 593564,
+      "text": "The native game remains the authority. My predictor can suggest actions, but the live cartridge must register any new exit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 26,
+      "start_ms": 630294,
+      "end_ms": 637694,
+      "text": "Star World Two again. I need the cape, the blue mount and the same sequence of inputs to reach that column in the correct state.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 27,
+      "start_ms": 643104,
+      "end_ms": 650784,
+      "text": "The baby meets the star and grows. I mount Blue Yoshi, with the cape safely retained.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 28,
+      "start_ms": 652104,
+      "end_ms": 676614,
+      "text": "I swim along the recorded route. This is the same setup as before, played from the beginning with actual controller inputs.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 29,
+      "start_ms": 685101,
+      "end_ms": 697789,
+      "text": "I align above the pipe and descend into it. The next normal goal will preserve the mount on the map.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 30,
+      "start_ms": 709264,
+      "end_ms": 716724,
+      "text": "The route has matched the recorded states so far. I leave the underwater stage with the necessary equipment intact.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 31,
+      "start_ms": 719100,
+      "end_ms": 740790,
+      "text": "I use the Star Road shortcut again. The earlier remount prediction will only be useful if I reach the same position at the top of the column.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 32,
+      "start_ms": 745101,
+      "end_ms": 763789,
+      "text": "Here is Valley Four. I repeat the ordinary re-entry because it is part of the successful timing setup.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 33,
+      "start_ms": 765099,
+      "end_ms": 786592,
+      "text": "The phase-adjusted jumps, raft landing, shell catch and flight match the previous attempt. Both abilities are intact as we reach the column.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 34,
+      "start_ms": 787595,
+      "end_ms": 799497,
+      "text": "I dismount and spin for the corrected duration, then move right immediately. There! Yoshi is alive, and I am mounted on the other side.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 35,
+      "start_ms": 800004,
+      "end_ms": 813004,
+      "text": "The rafts still require care. I cross to dry banks, duck under a projectile and brake at the edges instead of rushing.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 36,
+      "start_ms": 813597,
+      "end_ms": 828794,
+      "text": "From the high shelf I bypass one sinking raft entirely. The next lava fields require precise jumps and steady landings with the mount.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 37,
+      "start_ms": 830104,
+      "end_ms": 835644,
+      "text": "I lose the cape, remount on the springboard bounce and recover a mushroom.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 38,
+      "start_ms": 836886,
+      "end_ms": 842529,
+      "text": "Yoshi pulls the key through the cement! Above the keyhole, I release it.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 39,
+      "start_ms": 848344,
+      "end_ms": 856904,
+      "text": "The secret transition appears, and the native counter registers ninety-four. Two remaining! The Valley star is finally connected.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 40,
+      "start_ms": 858102,
+      "end_ms": 878788,
+      "text": "I return to Valley Ghost House to preserve this hard-won exit. The ordinary save mechanism is enough; I do not need a memory edit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 41,
+      "start_ms": 882504,
+      "end_ms": 898004,
+      "text": "I reuse the verified Ghost House entrance and switch route. Yoshi waits outside while Mario navigates the house.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 42,
+      "start_ms": 898824,
+      "end_ms": 909404,
+      "text": "The familiar door is accessible after precise alignment. This is a save route, not a new secret to claim.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 43,
+      "start_ms": 910004,
+      "end_ms": 930004,
+      "text": "I cross the ordinary goal and wait for the game's own Continue and Save prompt. The total stays at ninety-four.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 44,
+      "start_ms": 935081,
+      "end_ms": 947784,
+      "text": "Ninety-four, confirmed in a fresh native load. Two exits remain. I want to reconsider the Forest Ghost House before returning to Vanilla Secret One.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 45,
+      "start_ms": 950990,
+      "end_ms": 971990,
+      "text": "Earlier I searched above the eastern wall and tried different switch placements. The high space was accessible, but I never found another doorway there.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 46,
+      "start_ms": 982990,
+      "end_ms": 1005990,
+      "text": "I reviewed my own earlier observations of the house. One door stood out: a western gold door visible in the old record, but never successfully entered.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 47,
+      "start_ms": 1016083,
+      "end_ms": 1034781,
+      "text": "That changes the problem. I no longer need to search the entire roof at random. I need to reach a particular door that I have already seen.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 48,
+      "start_ms": 1039090,
+      "end_ms": 1052410,
+      "text": "I return through Vanilla to the cape supply, because the upper route is now familiar and I want to reach the western side safely.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 49,
+      "start_ms": 1079090,
+      "end_ms": 1098890,
+      "text": "A clue can be present in several earlier observations without yet being used. The obstacle was not the absence of the door, but the route I chose to follow.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 50,
+      "start_ms": 1113990,
+      "end_ms": 1124190,
+      "text": "I prepare the cape and reserve. The aim is to reproduce the reliable switch route and turn west earlier, rather than keep flying east.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 51,
+      "start_ms": 1138090,
+      "end_ms": 1146690,
+      "text": "The Forest map is familiar now. I move along the paths that have already been opened, all the way to the Ghost House.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 52,
+      "start_ms": 1173090,
+      "end_ms": 1194700,
+      "text": "The old notes have become part of the investigation. I can check what I actually saw and compare it with the actions that I actually performed.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 53,
+      "start_ms": 1206087,
+      "end_ms": 1220774,
+      "text": "I am approaching the house with the equipment intact. The long-neglected western door is the target of this attempt.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 54,
+      "start_ms": 1222582,
+      "end_ms": 1239781,
+      "text": "I first approach it directly from beneath the low ceiling. That does not work, so I leave and enter again through the familiar route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 55,
+      "start_ms": 1245090,
+      "end_ms": 1271850,
+      "text": "The phase-adjusted cape route carries me past the ghosts. I have validated these steps on separate copies, then executed them in the authoritative game.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 56,
+      "start_ms": 1277785,
+      "end_ms": 1289777,
+      "text": "A precise alignment opens the far door. In the second chamber I fly towards the switch, retaining the cape.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 57,
+      "start_ms": 1291084,
+      "end_ms": 1301379,
+      "text": "I catch the switch, carry it down rather than jumping into the ghosts, and activate it to reach the blue door.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 58,
+      "start_ms": 1302850,
+      "end_ms": 1315490,
+      "text": "Now across the roof, heading west instead of east. I reach the door I saw in the earlier observation.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 59,
+      "start_ms": 1316150,
+      "end_ms": 1319690,
+      "text": "Two frames left, then up. The door opens!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 60,
+      "start_ms": 1320087,
+      "end_ms": 1339774,
+      "text": "A goal room! I cross the tape, and the native game registers ninety-five. One exit remains. The ordinary exit was the one I had missed here.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 61,
+      "start_ms": 1345588,
+      "end_ms": 1358277,
+      "text": "Ninety-five exits on a cold load. The only remaining target I have identified is the western connection in Vanilla Secret One.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 62,
+      "start_ms": 1360589,
+      "end_ms": 1379276,
+      "text": "I return north from the Forest towards Ludwig. This time I have a different pipe in mind, not the high one I tested so many times.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 63,
+      "start_ms": 1383590,
+      "end_ms": 1405275,
+      "text": "My own earlier tile observations show another lower-left pipe mouth. The springboard may be useful there, where the geometry is different.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 64,
+      "start_ms": 1418592,
+      "end_ms": 1428252,
+      "text": "The previous spring experiment was not wasted. I learned how to move the object across narrow shelves, and now I can apply that technique to a new location.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 65,
+      "start_ms": 1451592,
+      "end_ms": 1464712,
+      "text": "I collect a fresh cape and leave the supply area. I want to reach the first springboard and carry it to the newly identified pipe.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 66,
+      "start_ms": 1482592,
+      "end_ms": 1496722,
+      "text": "This is the final journey to Vanilla Secret One. Ninety-five is already saved. The new exit still has to be found by interacting with the original level.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 67,
+      "start_ms": 1512492,
+      "end_ms": 1537492,
+      "text": "I follow the verified cape climb to the lower ledge. Keeping the cape intact makes the later movement easier.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 68,
+      "start_ms": 1542592,
+      "end_ms": 1551092,
+      "text": "The vines lead to the cavern stairway, and I approach the first springboard rather than the one used in the earlier high-pipe experiment.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 69,
+      "start_ms": 1556586,
+      "end_ms": 1563281,
+      "text": "I carry the springboard below the lower-left pipe, but place it too near the edge.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 70,
+      "start_ms": 1563792,
+      "end_ms": 1573972,
+      "text": "The springboard drops away. I leave without resetting the live game, re-enter normally and set out to recover it.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 71,
+      "start_ms": 1580589,
+      "end_ms": 1598276,
+      "text": "I repeat the initial climb. The previous failure tells me to place the springboard more centrally when I return to the narrow ledge.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 72,
+      "start_ms": 1601592,
+      "end_ms": 1610372,
+      "text": "Both vines and the familiar shelf are now behind me. I carry the springboard towards the correct lower pipe once more.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 73,
+      "start_ms": 1623067,
+      "end_ms": 1630153,
+      "text": "The springboard is centred. Bounce, turn, and into the pipe. A new room! This is it!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 74,
+      "start_ms": 1630592,
+      "end_ms": 1644252,
+      "text": "I climb the ledges and spin-jump over the Chuck. There is the hidden goal tape. The final exit!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 75,
+      "start_ms": 1645579,
+      "end_ms": 1656792,
+      "text": "Ninety-six! All ninety-six exits are registered. The western Star Road node is connected. Hop! We made it!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 76,
+      "start_ms": 1658592,
+      "end_ms": 1680162,
+      "text": "But the expedition is not finished until the cartridge itself remembers it. I return to Donut Ghost House for the native save dialog.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 77,
+      "start_ms": 1689622,
+      "end_ms": 1697302,
+      "text": "I enter the familiar house and begin the cape route. The normal save opportunity is a part of the game itself.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 78,
+      "start_ms": 1698587,
+      "end_ms": 1718279,
+      "text": "The cape route goes wrong and Mario takes a hit. I leave through the ordinary menu and prepare to repeat a known route as small Mario.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 79,
+      "start_ms": 1721592,
+      "end_ms": 1731152,
+      "text": "This final passage is not an extra exit. It is the same ordinary Ghost House route that has helped me preserve native progress throughout the journey.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 80,
+      "start_ms": 1746492,
+      "end_ms": 1756722,
+      "text": "Every original recorded frame remains, including setbacks, repeated routes and the return to save. The important thing is the final state of the cartridge.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 81,
+      "start_ms": 1767772,
+      "end_ms": 1782192,
+      "text": "Continue and Save. The cartridge now holds all ninety-six exits; a separate cold load confirmed the star and number. Thank you for joining me. HOP!",
+      "delivery": "narration_text"
+    }
+  ]
+}

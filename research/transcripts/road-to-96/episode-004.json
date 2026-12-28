@@ -1,0 +1,490 @@
+{
+  "id": "episode-004",
+  "episode": 4,
+  "title": "Episode 004 · The Switches and the Cloud",
+  "language": "en-GB",
+  "video": "https://youtu.be/iLhzQKiTNdM",
+  "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-004/",
+  "compilation_offset_ms": 3845643,
+  "approved_master_sha256": "e224e6fb0f5ffc95bb7d516e54a9f5e56a6672e871a93e2ec6717d6306de80cd",
+  "subtitle_provenance": "Approved production SRT",
+  "production_receipt_sha256": "25020d43b75692076b08746885df9d7b78e80aca10967f9d840dcd296841c4e0",
+  "caption_only_intervals_ms": [],
+  "cue_count": 67,
+  "caption_only_cue_count": 0,
+  "srt": "episode-004.srt",
+  "markdown": "episode-004.md",
+  "json": "episode-004.json",
+  "srt_sha256": "aea034d965f851d4523f4a5f4649aa206c90ff959373bd5b482bd303d3c1aa30",
+  "cues": [
+    {
+      "cue": 1,
+      "start_ms": 4000,
+      "end_ms": 16730,
+      "text": "Nineteen exits are safely stored in the original\ngame. This time I want to turn some of the\nsecrets I have left behind into real progress.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 2,
+      "start_ms": 24000,
+      "end_ms": 39700,
+      "text": "First, I return to Star World Three. I still\nhaven't found a reliable way of reaching\nLakitu's cloud from the ground.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 3,
+      "start_ms": 53000,
+      "end_ms": 63000,
+      "text": "The throw I tested isn't working here. Rather\nthan spend another life, I leave the cleared\nstage normally.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 4,
+      "start_ms": 78000,
+      "end_ms": 93490,
+      "text": "There is another unfinished puzzle beneath Donut\nPlains Two. I need a cape to investigate it, so\nI head back to my equipment room.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 5,
+      "start_ms": 103000,
+      "end_ms": 114280,
+      "text": "I have learnt which blocks give me mushrooms and\nfeathers. First I catch a mushroom, then I wait\nbeneath the drifting feather. Now I can enter\nthe cave as Cape Mario.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 6,
+      "start_ms": 143000,
+      "end_ms": 156360,
+      "text": "These moving platforms are familiar from the\nearlier visit. The cave won't let me rush ahead\nof the scrolling screen, so I match the pace of\nthe platforms.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 7,
+      "start_ms": 171000,
+      "end_ms": 184400,
+      "text": "Some of the safest moves here are simply\nwaiting. The floor and ceiling are changing\naround me as the camera advances.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 8,
+      "start_ms": 192000,
+      "end_ms": 200090,
+      "text": "The bats are the danger now. Rather than jump\ninto one, I step back, let it pass, and preserve\nthe cape.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 9,
+      "start_ms": 209000,
+      "end_ms": 217830,
+      "text": "The rising floor carries Mario to the ceiling\npipe again. Inside is my unfinished puzzle.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 10,
+      "start_ms": 222000,
+      "end_ms": 235770,
+      "text": "I spin through the roof to reach the blue shell.\nBut the next spin destroys the very thing I\nneed. That is a mistake, not a solution.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 11,
+      "start_ms": 241000,
+      "end_ms": 255800,
+      "text": "These blocks form a staircase. I inspect the\nshaft above them, then leave normally; I need\nthat shell intact to test my idea.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 12,
+      "start_ms": 260000,
+      "end_ms": 270070,
+      "text": "Back into the cave from the entrance. No rewind\nin the recorded run. I must make the whole\napproach again, using what I learnt.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 13,
+      "start_ms": 281000,
+      "end_ms": 293640,
+      "text": "I retreat before the bat arrives, then jump back\nacross. The timing is different, but the idea\nstill works.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 14,
+      "start_ms": 306000,
+      "end_ms": 320650,
+      "text": "The shifting slope offers just enough room to\nget past the enemies. I wait, move forward, then\nretreat again when necessary.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 15,
+      "start_ms": 329000,
+      "end_ms": 339890,
+      "text": "Here is the hidden pipe for the second time.\nThis attempt, I am going to change only the way\nI break the roof.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 16,
+      "start_ms": 343000,
+      "end_ms": 353080,
+      "text": "A shorter spin jump leaves the blue shell\nintact. I carry it up the three staircase\nblocks, holding it until the final jump.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 17,
+      "start_ms": 357000,
+      "end_ms": 363820,
+      "text": "There it is! A vine from the last block, leading\nto a hidden chamber above the cave.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 18,
+      "start_ms": 368000,
+      "end_ms": 378940,
+      "text": "Twenty exits. The key opens a route straight to\nthe Green Switch Palace, another objective I can\ncomplete now.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 19,
+      "start_ms": 384000,
+      "end_ms": 394840,
+      "text": "I cross the upper walkway and enter the switch\nroom. This enormous switch will turn the green\noutlines into solid blocks.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 20,
+      "start_ms": 405960,
+      "end_ms": 413760,
+      "text": "Twenty-one exits, and the green switch is\nactivated. I store that progress in the game's\nown save system.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 21,
+      "start_ms": 426300,
+      "end_ms": 434720,
+      "text": "The cold start confirms twenty-one. There is\nstill an omission on Yoshi's Island, the very\nfirst course.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 22,
+      "start_ms": 440000,
+      "end_ms": 458760,
+      "text": "I return through the original island map, past\nthe stages I played at the beginning of this\nadventure. This time I turn left at Yoshi's\nhouse.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 23,
+      "start_ms": 464000,
+      "end_ms": 476900,
+      "text": "That giant Bullet Bill caught me. One life is\nlost, and I accept the normal retry from the\nmap.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 24,
+      "start_ms": 480000,
+      "end_ms": 494880,
+      "text": "I take a more careful line over the hills,\nbraking before the next enemy. The slopes can\nhelp me climb instead of blocking me.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 25,
+      "start_ms": 498000,
+      "end_ms": 508660,
+      "text": "Even after collecting a power-up, the next giant\nbullet costs me Super Mario. But I am still\nalive.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 26,
+      "start_ms": 510000,
+      "end_ms": 522780,
+      "text": "Wait low, let the bullet pass, then jump and\nbrake before the pit. That clears the dangerous\nsection and takes me to the final gate.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 27,
+      "start_ms": 528000,
+      "end_ms": 542680,
+      "text": "The first course is cleared at last. The native\nmap registers exit twenty-two, and a new palace\nappears.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 28,
+      "start_ms": 550000,
+      "end_ms": 562960,
+      "text": "Inside the Yellow Switch Palace, I follow the\nlower passage into the pipe. The switch is\nwaiting on the other side.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 29,
+      "start_ms": 564000,
+      "end_ms": 580880,
+      "text": "Yellow and green blocks are solid now. Twenty-\nthree exits, and the game is offering to save\nagain. Those switches may help in places I\nhaven't explored yet.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 30,
+      "start_ms": 589000,
+      "end_ms": 604790,
+      "text": "A new cold start confirms twenty-three. Big Boo\nhas already been defeated, but the ordinary exit\nof that secret house is still missing.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 31,
+      "start_ms": 632420,
+      "end_ms": 639780,
+      "text": "I retrace the island path towards Donut Plains.\nThis time the objective is not to fight a boss.\nIt is to find another door.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 32,
+      "start_ms": 653000,
+      "end_ms": 671610,
+      "text": "The map leads back to Donut Secret House. I\nexpect the rooms to look familiar, but the goal\nI am seeking is different.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 33,
+      "start_ms": 679000,
+      "end_ms": 685680,
+      "text": "I climb across the ghost shelves and descend\nbeneath the wall, then work my way back to the\nupper yellow door.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 34,
+      "start_ms": 699000,
+      "end_ms": 713890,
+      "text": "A mushroom helps briefly, but the next ghost gap\ntakes it away. I wait for an opening in the\nrotating circle.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 35,
+      "start_ms": 719000,
+      "end_ms": 727360,
+      "text": "The far-left shelf holds a P switch. I carry it\nover the corridor and place it near the gap\nbeside the door.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 36,
+      "start_ms": 733000,
+      "end_ms": 743670,
+      "text": "I cross the temporary bridge and enter the\nyellow door. Is this finally the right corridor?",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 37,
+      "start_ms": 747000,
+      "end_ms": 759930,
+      "text": "No. It is a loop. The other door leads back, and\nthe right-hand door returns me to the switch\nshelf.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 38,
+      "start_ms": 763770,
+      "end_ms": 771810,
+      "text": "This time I put the P switch on the floor, cross\nthe gap, and jump towards the temporary blue\ndoor.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 39,
+      "start_ms": 782400,
+      "end_ms": 792000,
+      "text": "An ordinary goal! Twenty-four exits, exactly a\nquarter of the challenge. The boss route and\nthis normal route are now both accounted for.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 40,
+      "start_ms": 799060,
+      "end_ms": 805500,
+      "text": "Twenty-four exits survive a fresh start. The new\npath from the house leads into a pipe that I\nhaven't explored.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 41,
+      "start_ms": 818000,
+      "end_ms": 831710,
+      "text": "On the outskirts of Bowser's valley, I discover\nan icy cavern. These slippery platforms need a\nvery different kind of movement.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 42,
+      "start_ms": 834000,
+      "end_ms": 846800,
+      "text": "I build speed across the gap and use a\nspringboard beneath the high shelf. The isolated\ntest looked safe, but the actual landing is not.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 43,
+      "start_ms": 849000,
+      "end_ms": 860700,
+      "text": "A Spike Top takes the life. I record that\nfailure and return normally. I want a cape\nbefore making another attempt.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 44,
+      "start_ms": 875000,
+      "end_ms": 897780,
+      "text": "The Top Secret Area is becoming part of my route\nplanning. A spare mushroom and a feather give me\na much better chance in the icy cave.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 45,
+      "start_ms": 910000,
+      "end_ms": 915530,
+      "text": "I travel back towards the secret pipe,\naccidentally enter an already cleared course,\nand leave through the normal exit command.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 46,
+      "start_ms": 946500,
+      "end_ms": 953680,
+      "text": "Now I am returning with a cape and reserve\npower. I need to use that extra control rather\nthan simply run faster.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 47,
+      "start_ms": 961470,
+      "end_ms": 967890,
+      "text": "The springboard works this time. From the upper\nledge, a cape glide carries me across the next\ngap.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 48,
+      "start_ms": 969000,
+      "end_ms": 980840,
+      "text": "I backtrack to climb the icy staircase instead\nof jumping from the bottom. From the second pipe\nI spin across the enemy below.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 49,
+      "start_ms": 982000,
+      "end_ms": 996650,
+      "text": "A spin jump up the column of winged Koopas gets\nme above the pipe. Then I glide straight towards\nthe goal. Twenty-five exits!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 50,
+      "start_ms": 1006000,
+      "end_ms": 1021800,
+      "text": "The new exit reveals another pipe connection. I\nexplore the passage, but I also need to preserve\nthe new exit in a native save.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 51,
+      "start_ms": 1036000,
+      "end_ms": 1048950,
+      "text": "I return to the ordinary Ghost House. With the\ncape, I can repeat the secret ceiling route\nrather than the longer vine route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 52,
+      "start_ms": 1054000,
+      "end_ms": 1068480,
+      "text": "I revise the launch timing to reach the roof,\nthen run along the hidden corridor. The cape\nturns this into a very useful shortcut.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 53,
+      "start_ms": 1074000,
+      "end_ms": 1093630,
+      "text": "I enter the familiar golden door and repeat its\ngoal only to trigger a save. It does not count\nas another new exit. Twenty-five is stored.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 54,
+      "start_ms": 1099080,
+      "end_ms": 1113770,
+      "text": "Twenty-five confirmed. I have not forgotten Star\nWorld Three. This time I will test a different\napproach with a cape.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 55,
+      "start_ms": 1124000,
+      "end_ms": 1139920,
+      "text": "I replenish my power-ups before setting off. I\nwant to turn the cape into an advantage against\nLakitu, rather than throw another loose block.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 56,
+      "start_ms": 1151000,
+      "end_ms": 1170720,
+      "text": "Back through the Star Road. The remaining secret\nin the third world has been resisting me for\nquite a while now.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 57,
+      "start_ms": 1179000,
+      "end_ms": 1191000,
+      "text": "I climb the diagonal blue staircase, time a cape\njump, and knock Lakitu out. His cloud is empty.\nI can get onto it!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 58,
+      "start_ms": 1192000,
+      "end_ms": 1205960,
+      "text": "The cloud becomes an elevator. I fly above the\npillars, find the hidden question block, and\ncarry the key across the gap.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 59,
+      "start_ms": 1207240,
+      "end_ms": 1218740,
+      "text": "Twenty-six exits! At last, a solution for the\nmystery of Star World Three.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 60,
+      "start_ms": 1221000,
+      "end_ms": 1233560,
+      "text": "The fourth Star World is a chain of narrow\nledges and spinning platforms. I use the cape to\nstay above the moving hazards.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 61,
+      "start_ms": 1236000,
+      "end_ms": 1249600,
+      "text": "I glide over the rotating platforms, then brake\nto land on narrow pillars. The cape makes these\nlong crossing sequences possible.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 62,
+      "start_ms": 1251000,
+      "end_ms": 1267910,
+      "text": "There are pipes and more spinning platforms\nahead. I scout the lower route as I cross, but I\nhaven't solved this world's hidden exit yet.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 63,
+      "start_ms": 1270000,
+      "end_ms": 1281520,
+      "text": "The ordinary goal is reached on the first\nattempt, with every life intact. Twenty-seven\nexits!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 64,
+      "start_ms": 1291000,
+      "end_ms": 1309790,
+      "text": "Two new routes from the stars, and nearly thirty\nexits overall. Before I continue, I head back\nthrough the southwest warp for a proper save.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 65,
+      "start_ms": 1326000,
+      "end_ms": 1341830,
+      "text": "I return to the Ghost House and use the same\ncarefully timed cape flight onto the ceiling.\nThe route has become familiar, but each landing\nstill matters.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 66,
+      "start_ms": 1350000,
+      "end_ms": 1358100,
+      "text": "Past the brick partition and through the golden\ndoor, one more repeat of an existing exit to\nsecure the native save.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 67,
+      "start_ms": 1366200,
+      "end_ms": 1375000,
+      "text": "Twenty-seven exits saved. The green and yellow\nswitches are active, and Lakitu's secret is\nsolved. Hop!",
+      "delivery": "narration_text"
+    }
+  ]
+}

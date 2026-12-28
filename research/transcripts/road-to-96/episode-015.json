@@ -1,0 +1,496 @@
+{
+  "id": "episode-015",
+  "episode": 15,
+  "title": "Episode 015 · The Door I Skipped",
+  "language": "en-GB",
+  "video": "https://youtu.be/Utm-7Lhbc0I",
+  "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-015/",
+  "compilation_offset_ms": 19545751,
+  "approved_master_sha256": "06e7ef157bd471bdee13199f439fcc671cdcc5cac27d9d698c1ad0668b43ea3f",
+  "subtitle_provenance": "Approved production SRT",
+  "production_receipt_sha256": "2b83946cc0501b564cf1e787c73c5328dee080baafcc4d66f2123b84be778b18",
+  "caption_only_intervals_ms": [
+    [
+      155000,
+      176000
+    ],
+    [
+      177000,
+      194000
+    ],
+    [
+      480000,
+      501000
+    ],
+    [
+      530000,
+      555000
+    ],
+    [
+      591000,
+      604000
+    ],
+    [
+      823000,
+      845000
+    ],
+    [
+      864000,
+      884000
+    ],
+    [
+      887000,
+      910000
+    ],
+    [
+      912000,
+      937000
+    ],
+    [
+      960000,
+      981000
+    ]
+  ],
+  "cue_count": 62,
+  "caption_only_cue_count": 10,
+  "srt": "episode-015.srt",
+  "markdown": "episode-015.md",
+  "json": "episode-015.json",
+  "srt_sha256": "f09d87bc1615e232fbaa0289516558e78976b1c0dd895344c1d72910427077a6",
+  "cues": [
+    {
+      "cue": 1,
+      "start_ms": 1090,
+      "end_ms": 13795,
+      "text": "Sixty-two exits are safely stored. I begin again from the native battery save, with Valley Ghost House as the next unexplored challenge.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 2,
+      "start_ms": 17098,
+      "end_ms": 37784,
+      "text": "First I replenish my cape at Top Secret Area. The old map route takes me back toward the valley.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 3,
+      "start_ms": 42100,
+      "end_ms": 49440,
+      "text": "The journey across the overworld is part of the original recording. No new exit is claimed while I travel.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 4,
+      "start_ms": 95095,
+      "end_ms": 112787,
+      "text": "I know these earlier routes well now. The game has become a connected world of landmarks, not a series of isolated levels.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 5,
+      "start_ms": 116100,
+      "end_ms": 121080,
+      "text": "I travel toward Chocolate Fortress and then the path leading back to the valley.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 6,
+      "start_ms": 155000,
+      "end_ms": 176000,
+      "text": "The cleared Chocolate Island nodes let me make this passage without replaying their levels.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 7,
+      "start_ms": 177000,
+      "end_ms": 194000,
+      "text": "I reach Valley Ghost House. The sixty-two exits are still intact, and I am about to investigate the doors inside.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 8,
+      "start_ms": 195089,
+      "end_ms": 203796,
+      "text": "The entrance opens into a ghost-filled room. I let the animation settle before planning the first move.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 9,
+      "start_ms": 205100,
+      "end_ms": 211280,
+      "text": "I climb the stairs, brake between the ghosts and use a spin jump to reach the yellow door.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 10,
+      "start_ms": 217100,
+      "end_ms": 227900,
+      "text": "I find a P-switch above a question block. I carry it to test the room, then activate it to create a bridge.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 11,
+      "start_ms": 233290,
+      "end_ms": 240830,
+      "text": "I run too far. My momentum carries me beyond the pillar and the first attempt ends in the pit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 12,
+      "start_ms": 244100,
+      "end_ms": 250960,
+      "text": "I retry from the overworld, without the cape, and use my reserve mushroom on safe ground.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 13,
+      "start_ms": 256096,
+      "end_ms": 269786,
+      "text": "The next attempt fails too. I am moving farther, but I am not landing safely. Forward progress is the wrong measure here.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 14,
+      "start_ms": 273000,
+      "end_ms": 280490,
+      "text": "On the third native entry I begin to choose reliable ground contact instead of simply maximizing distance.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 15,
+      "start_ms": 292340,
+      "end_ms": 299800,
+      "text": "I still overshoot the narrow ledge. That is the third fall, recorded without rewinding the game.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 16,
+      "start_ms": 307480,
+      "end_ms": 315200,
+      "text": "This time I deliberately brake toward the centre of each landing. It is slower, but the platform stays beneath me.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 17,
+      "start_ms": 317094,
+      "end_ms": 329789,
+      "text": "The fourth attempt reaches the switch room. I activate it and explore the bridge to the left, beneath the ghosts.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 18,
+      "start_ms": 331097,
+      "end_ms": 345000,
+      "text": "The yellow door leads to a shelf blocked by a wall. It turns out to be a loop back toward the switch room.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 19,
+      "start_ms": 346000,
+      "end_ms": 356811,
+      "text": "I activate the switch again, now heading right. I stop in the middle of the pillars instead of rushing off their edges.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 20,
+      "start_ms": 358093,
+      "end_ms": 363490,
+      "text": "The switch expires. Next time, I need a faster approach.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 21,
+      "start_ms": 365100,
+      "end_ms": 378890,
+      "text": "I cold boot the verified native sixty-two exit save. The earlier losses have not added any new exit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 22,
+      "start_ms": 381100,
+      "end_ms": 395130,
+      "text": "This time I bring a cape. My own earlier controller route takes me back to the house.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 23,
+      "start_ms": 405100,
+      "end_ms": 412980,
+      "text": "The switch has a timer, so my plan is no longer to leap across every narrow pillar. It is to fly over them.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 24,
+      "start_ms": 466100,
+      "end_ms": 471760,
+      "text": "I follow the familiar path through the forest before heading toward Chocolate Island.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 25,
+      "start_ms": 480000,
+      "end_ms": 501000,
+      "text": "The map sequence is reused from my own earlier attempt. I preserve the whole route and its timing in the footage.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 26,
+      "start_ms": 530000,
+      "end_ms": 555000,
+      "text": "The valley is close again. I want to test the cape route from the same native save.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 27,
+      "start_ms": 556094,
+      "end_ms": 567789,
+      "text": "I enter the house by my previously learned opening, then let the room settle.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 28,
+      "start_ms": 569096,
+      "end_ms": 580786,
+      "text": "The familiar stair and ghost jumps bring me back to the P-switch room. This is where the new strategy starts.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 29,
+      "start_ms": 582100,
+      "end_ms": 589300,
+      "text": "I stomp the switch, take the full runway and fly over the pillars in one long cape flight.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 30,
+      "start_ms": 591000,
+      "end_ms": 604000,
+      "text": "I pass one door, choose the farthest one and find a white room with another switch. I investigate the barrier beyond it.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 31,
+      "start_ms": 605092,
+      "end_ms": 615792,
+      "text": "The switch expires and the barrier changes. I can cross beneath the wall, so I look again at the wooden shelf.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 32,
+      "start_ms": 617091,
+      "end_ms": 627793,
+      "text": "A staircase and a wall appear to block the route. I fly up to inspect it, then jump through the shelf from below.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 33,
+      "start_ms": 629120,
+      "end_ms": 639700,
+      "text": "That route returns to the maze. I activate the switch once more to test a door I deliberately skipped.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 34,
+      "start_ms": 641091,
+      "end_ms": 652793,
+      "text": "I land running, stop beside that untested door and enter. This time the room is different.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 35,
+      "start_ms": 654100,
+      "end_ms": 667530,
+      "text": "The goal tape is right here. The tempting farther doors were detours. The native counter advances to sixty-three.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 36,
+      "start_ms": 669100,
+      "end_ms": 676560,
+      "text": "I use the Ghost House's own save prompt, then enter the newly unlocked Valley of Bowser Three.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 37,
+      "start_ms": 680100,
+      "end_ms": 689260,
+      "text": "The tiny numbered platforms move beneath Mario. I try to land in their centres and wait for the Koopas to pass.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 38,
+      "start_ms": 692097,
+      "end_ms": 703784,
+      "text": "I climb from one moving platform to the next, choosing a lower catch when a high platform is out of reach.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 39,
+      "start_ms": 705550,
+      "end_ms": 712830,
+      "text": "The solid pipe and spring finally give me a safe landing. I reach the midpoint.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 40,
+      "start_ms": 720140,
+      "end_ms": 728440,
+      "text": "The next cold boot confirms the native save at sixty-three exits. Valley Three is still incomplete.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 41,
+      "start_ms": 743700,
+      "end_ms": 748560,
+      "text": "I head back from the valley toward the earlier map and my known cape supply.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 42,
+      "start_ms": 750100,
+      "end_ms": 766180,
+      "text": "The cape makes controlled glides between tiny moving platforms possible. I retrace the earlier Chocolate Island route to get one.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 43,
+      "start_ms": 788100,
+      "end_ms": 799230,
+      "text": "I travel across the Forest and earlier castle nodes, following the route that has become familiar during this expedition.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 44,
+      "start_ms": 823000,
+      "end_ms": 845000,
+      "text": "There is no new clear here. The travel is retained because it is the real route taken between attempts.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 45,
+      "start_ms": 864000,
+      "end_ms": 884000,
+      "text": "I reach Donut Ghost House's region and prepare to replenish the cape.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 46,
+      "start_ms": 887000,
+      "end_ms": 910000,
+      "text": "Top Secret Area is my dependable supply point. I collect the cape before returning to the valley.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 47,
+      "start_ms": 912000,
+      "end_ms": 937000,
+      "text": "With the cape ready, I return toward the Forest of Illusion once more.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 48,
+      "start_ms": 960000,
+      "end_ms": 981000,
+      "text": "The challenge ahead is to cross the moving platforms beyond the midpoint safely.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 49,
+      "start_ms": 986560,
+      "end_ms": 990620,
+      "text": "I follow the earlier path from the forest toward Chocolate Fortress.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 50,
+      "start_ms": 1037100,
+      "end_ms": 1043780,
+      "text": "I approach Valley of Bowser Three, this time with my own learned controller sequence to the midpoint.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 51,
+      "start_ms": 1062094,
+      "end_ms": 1076789,
+      "text": "I enter the level and begin the earlier route. I have validated those candidate movements in an isolated clone, but these inputs run in the actual game.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 52,
+      "start_ms": 1082095,
+      "end_ms": 1094788,
+      "text": "The numbered platforms are familiar. I settle onto the centres rather than treating every jump as a race.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 53,
+      "start_ms": 1096091,
+      "end_ms": 1109793,
+      "text": "The previously learned route reaches the midpoint. I retain the cape for the new section beyond it.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 54,
+      "start_ms": 1111560,
+      "end_ms": 1120860,
+      "text": "The spring launches me onto a high path. I bounce past Koopas and glide onto the next moving platforms.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 55,
+      "start_ms": 1123083,
+      "end_ms": 1132806,
+      "text": "I ride a platform until the next landing lines up, and a giant Bullet Bill appears beside me.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 56,
+      "start_ms": 1135980,
+      "end_ms": 1139780,
+      "text": "I bounce on the giant bullet and reach the next platform!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 57,
+      "start_ms": 1141083,
+      "end_ms": 1149805,
+      "text": "Another bullet passes behind me. I ride the last platforms until solid green ground appears beyond the gap.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 58,
+      "start_ms": 1152093,
+      "end_ms": 1167791,
+      "text": "There is the goal tape. I have crossed Valley Three without losing a life in this attempt.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 59,
+      "start_ms": 1170096,
+      "end_ms": 1184787,
+      "text": "The native exit counter is now sixty-four. I return to the Ghost House because I can save here without the long journey back.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 60,
+      "start_ms": 1187096,
+      "end_ms": 1202786,
+      "text": "I repeat my own newly learned Ghost House route, using the same timed flight to the door that actually leads out.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 61,
+      "start_ms": 1217400,
+      "end_ms": 1225780,
+      "text": "The repeated course is not another exit. It is a normal in-game route to preserve the progress I have earned.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 62,
+      "start_ms": 1228100,
+      "end_ms": 1235340,
+      "text": "Sixty-four exits, two thirds of the adventure. The milestone is safely recorded.",
+      "delivery": "narration_text"
+    }
+  ]
+}

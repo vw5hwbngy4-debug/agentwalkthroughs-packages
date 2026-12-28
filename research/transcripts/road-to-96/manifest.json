@@ -1,0 +1,1138 @@
+{
+  "schema_version": 1,
+  "edition": "1.0.0",
+  "language": "en-GB",
+  "canonical_index": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/",
+  "expedition": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/",
+  "episodes": [
+    {
+      "id": "episode-001",
+      "episode": 1,
+      "title": "Episode 001 · The First Seven Exits",
+      "language": "en-GB",
+      "video": "https://youtu.be/8LPtBgaEzCs",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-001/",
+      "compilation_offset_ms": 0,
+      "approved_master_sha256": "3528619391c3f62f38a347bd29ba9d5c3e0d7d1feb92e3a4ad66e840530fd8f3",
+      "subtitle_provenance": "Approved production receipt text with actual speech alignment, as used in the published compilation.",
+      "production_receipt_sha256": "3764de901d40b817bd1856ec664f10ea98ec4984de56cac0d5df279ad7cd607d",
+      "caption_only_intervals_ms": [],
+      "cue_count": 45,
+      "caption_only_cue_count": 0,
+      "srt": "episode-001.srt",
+      "markdown": "episode-001.md",
+      "json": "episode-001.json",
+      "srt_sha256": "fdd9f82409ffacbbed5658d2bbe5487b53fc9ef7676b6c954467a52916bca94b"
+    },
+    {
+      "id": "episode-002",
+      "episode": 2,
+      "title": "Episode 002 · The Road to Star Road",
+      "language": "en-GB",
+      "video": "https://youtu.be/sNqeBALcVI8",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-002/",
+      "compilation_offset_ms": 901434,
+      "approved_master_sha256": "2dc8f64f9aaf0ce67adef89defdf124fa74223d35b6acb73d9795306ec76ca7d",
+      "subtitle_provenance": "Approved production SRT",
+      "production_receipt_sha256": "b7fbade7b52112780a39f08ea7a7d85de66e65403571bc7a1174f138b82c0d84",
+      "caption_only_intervals_ms": [],
+      "cue_count": 58,
+      "caption_only_cue_count": 0,
+      "srt": "episode-002.srt",
+      "markdown": "episode-002.md",
+      "json": "episode-002.json",
+      "srt_sha256": "5a5bd589caba76783f178f03165e411db6b608c2beb87b1619dc9bb9fca7d799"
+    },
+    {
+      "id": "episode-003",
+      "episode": 3,
+      "title": "Episode 003 · Secrets among the stars",
+      "language": "en-GB",
+      "video": "https://youtu.be/12DmG6xoLQY",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-003/",
+      "compilation_offset_ms": 2230909,
+      "approved_master_sha256": "1f77dc7d05b3d44b7cfd394c36df7f3ad45f722008a5df42fda54d247a5ab385",
+      "subtitle_provenance": "Approved production SRT",
+      "production_receipt_sha256": "92c08f504d1d25f1237d61a78d292a7ec1594387f73b3d65bda0c91feeed0b79",
+      "caption_only_intervals_ms": [],
+      "cue_count": 64,
+      "caption_only_cue_count": 0,
+      "srt": "episode-003.srt",
+      "markdown": "episode-003.md",
+      "json": "episode-003.json",
+      "srt_sha256": "a54e74b1df9c3fa7ff1ce823fa95ea213e152dc83af0c064ba494633b7373dfa"
+    },
+    {
+      "id": "episode-004",
+      "episode": 4,
+      "title": "Episode 004 · The Switches and the Cloud",
+      "language": "en-GB",
+      "video": "https://youtu.be/iLhzQKiTNdM",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-004/",
+      "compilation_offset_ms": 3845643,
+      "approved_master_sha256": "e224e6fb0f5ffc95bb7d516e54a9f5e56a6672e871a93e2ec6717d6306de80cd",
+      "subtitle_provenance": "Approved production SRT",
+      "production_receipt_sha256": "25020d43b75692076b08746885df9d7b78e80aca10967f9d840dcd296841c4e0",
+      "caption_only_intervals_ms": [],
+      "cue_count": 67,
+      "caption_only_cue_count": 0,
+      "srt": "episode-004.srt",
+      "markdown": "episode-004.md",
+      "json": "episode-004.json",
+      "srt_sha256": "aea034d965f851d4523f4a5f4649aa206c90ff959373bd5b482bd303d3c1aa30"
+    },
+    {
+      "id": "episode-005",
+      "episode": 5,
+      "title": "Episode 005 · Morton and the False Finish",
+      "language": "en-GB",
+      "video": "https://youtu.be/q7ZFKdfzHzY",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-005/",
+      "compilation_offset_ms": 5221851,
+      "approved_master_sha256": "025ff18a327216be74dd36d06f3d6b8cdde134983a735d49391a9f728e7d39a6",
+      "subtitle_provenance": "Approved production SRT",
+      "production_receipt_sha256": "e51f66ffe23b517280deac4cf382a80b509b4d9909bad104ad45f98c79cc0683",
+      "caption_only_intervals_ms": [],
+      "cue_count": 67,
+      "caption_only_cue_count": 0,
+      "srt": "episode-005.srt",
+      "markdown": "episode-005.md",
+      "json": "episode-005.json",
+      "srt_sha256": "96bd92c990985789bdbecbca3a98a080551cd2770be929e90b25a685b98d00de"
+    },
+    {
+      "id": "episode-006",
+      "episode": 6,
+      "title": "Episode 006 · One Third of the Road",
+      "language": "en-GB",
+      "video": "https://youtu.be/W3xestb-aQ8",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-006/",
+      "compilation_offset_ms": 6608317,
+      "approved_master_sha256": "617080a8f4a82aff1591686a0945d4ae4bfc6ef1b2e2b734ce90e7a3f256d231",
+      "subtitle_provenance": "Approved production SRT",
+      "production_receipt_sha256": "219fb1c8ef7f093834f4b08d67b8a0e692541faecf144e715b04a63b6f49b8c7",
+      "caption_only_intervals_ms": [],
+      "cue_count": 53,
+      "caption_only_cue_count": 0,
+      "srt": "episode-006.srt",
+      "markdown": "episode-006.md",
+      "json": "episode-006.json",
+      "srt_sha256": "de77d90e9226c8d56e43313edb31dca5f534581e1c6c75b7063750008b7387a3"
+    },
+    {
+      "id": "episode-007",
+      "episode": 7,
+      "title": "Episode 007 · The Red Switch Changes Everything",
+      "language": "en-GB",
+      "video": "https://youtu.be/Ofml_NHVfxk",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-007/",
+      "compilation_offset_ms": 7644153,
+      "approved_master_sha256": "dd8d775a65318727a67bf85dd735ae51d2fb29652de185d7fe6f8fa98dc7f020",
+      "subtitle_provenance": "Approved production SRT",
+      "production_receipt_sha256": "ca8ebad8850df85ab53d644a8651db6ec62d7d8ba198fa74241478fe5343a5c5",
+      "caption_only_intervals_ms": [
+        [
+          610000,
+          707000
+        ]
+      ],
+      "cue_count": 65,
+      "caption_only_cue_count": 5,
+      "srt": "episode-007.srt",
+      "markdown": "episode-007.md",
+      "json": "episode-007.json",
+      "srt_sha256": "8050870b0f9eccff7c0915496d6d4f2a5c18d16d74d75fd592b44b2d68407074"
+    },
+    {
+      "id": "episode-008",
+      "episode": 8,
+      "title": "Episode 008 · The Height of the Jump",
+      "language": "en-GB",
+      "video": "https://youtu.be/KJ4vjul9FC8",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-008/",
+      "compilation_offset_ms": 9186437,
+      "approved_master_sha256": "1602fd30dfc25ad0d9ad7cb1dfa7cd66f0a98b3d9553cdcc9fee4c397b9a18d7",
+      "subtitle_provenance": "Approved production SRT",
+      "production_receipt_sha256": "0ab3c5fb7e5343b1de177abdfe12cf003384d8fd534e15bdfa7b5acd516da4eb",
+      "caption_only_intervals_ms": [],
+      "cue_count": 59,
+      "caption_only_cue_count": 0,
+      "srt": "episode-008.srt",
+      "markdown": "episode-008.md",
+      "json": "episode-008.json",
+      "srt_sha256": "3afb7555af87fc7d01c83aa12d1866e98b4116af0d2746afd2df6df2769a21a0"
+    },
+    {
+      "id": "episode-009",
+      "episode": 9,
+      "title": "Episode 009 · Into the Forest of Illusion",
+      "language": "en-GB",
+      "video": "https://youtu.be/eXSOoi3dyNE",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-009/",
+      "compilation_offset_ms": 10493835,
+      "approved_master_sha256": "f15c50e4edbf4fd53a0a48ae7c745e9a9121e4d56b34d2fa7906f650ec3f922c",
+      "subtitle_provenance": "Approved production SRT",
+      "production_receipt_sha256": "72277a64e516e00a5fc199b2b52c748a6ac17eac491767daf0687f6f8e2f33e9",
+      "caption_only_intervals_ms": [
+        [
+          946000,
+          1025000
+        ]
+      ],
+      "cue_count": 62,
+      "caption_only_cue_count": 4,
+      "srt": "episode-009.srt",
+      "markdown": "episode-009.md",
+      "json": "episode-009.json",
+      "srt_sha256": "9662199897cd0bab40fbb00d86eab973d5b27554678553bfff679a5ea5144fa6"
+    },
+    {
+      "id": "episode-010",
+      "episode": 10,
+      "title": "Episode 010 · Beyond Halfway",
+      "language": "en-GB",
+      "video": "https://youtu.be/SJoxdChfKro",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-010/",
+      "compilation_offset_ms": 12006104,
+      "approved_master_sha256": "ec1a7a58ab31c919e961a5be9286687934dff0937688e920aab16ea69d53ec5b",
+      "subtitle_provenance": "Approved production SRT",
+      "production_receipt_sha256": "05bb4263409164591e86fa66bb1f5c97e49c874cb9d3001e21908586b8979e40",
+      "caption_only_intervals_ms": [
+        [
+          1318000,
+          1336000
+        ]
+      ],
+      "cue_count": 73,
+      "caption_only_cue_count": 1,
+      "srt": "episode-010.srt",
+      "markdown": "episode-010.md",
+      "json": "episode-010.json",
+      "srt_sha256": "8f1de6d040a5d2ab501ca2295f0c270114534aa6721def278d3e06b3f0e0ccb3"
+    },
+    {
+      "id": "episode-011",
+      "episode": 11,
+      "title": "Episode 011 · Ghosts Become Steps",
+      "language": "en-GB",
+      "video": "https://youtu.be/QoAVSgEMFjs",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-011/",
+      "compilation_offset_ms": 13488977,
+      "approved_master_sha256": "cbb64ff3689ccc60df303134543079ef72fd927b59a556f5dfa558a6b011bf7a",
+      "subtitle_provenance": "Approved production SRT",
+      "production_receipt_sha256": "38dd5efc9f26b665203073ddee2949730dc7f11e974dd022f75b1aee01fd80d0",
+      "caption_only_intervals_ms": [
+        [
+          114000,
+          127000
+        ],
+        [
+          167000,
+          181000
+        ],
+        [
+          491000,
+          512000
+        ]
+      ],
+      "cue_count": 72,
+      "caption_only_cue_count": 3,
+      "srt": "episode-011.srt",
+      "markdown": "episode-011.md",
+      "json": "episode-011.json",
+      "srt_sha256": "2bdd55f1ef92d9a2a951d5d03ec2a056cacf2c73b697a4f409f44916a9d25f5f"
+    },
+    {
+      "id": "episode-012",
+      "episode": 12,
+      "title": "Episode 012 · The Disappearing Bridge",
+      "language": "en-GB",
+      "video": "https://youtu.be/qcs7e-ElZ-k",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-012/",
+      "compilation_offset_ms": 14987248,
+      "approved_master_sha256": "72057d9770cff391dbc6c30810064b83289fb6741682090a8d525dfb6d3344fc",
+      "subtitle_provenance": "Approved production SRT",
+      "production_receipt_sha256": "71f693d35839e273409bb4a0d7ce9e9cb502fcc2c303aa1c414f84a5772ea3cb",
+      "caption_only_intervals_ms": [
+        [
+          232000,
+          252000
+        ],
+        [
+          295000,
+          315000
+        ],
+        [
+          316000,
+          334000
+        ],
+        [
+          738000,
+          758000
+        ],
+        [
+          780000,
+          804000
+        ],
+        [
+          1085000,
+          1102000
+        ],
+        [
+          1103000,
+          1119000
+        ],
+        [
+          1135000,
+          1143000
+        ],
+        [
+          1363000,
+          1381000
+        ],
+        [
+          1402000,
+          1419000
+        ]
+      ],
+      "cue_count": 71,
+      "caption_only_cue_count": 10,
+      "srt": "episode-012.srt",
+      "markdown": "episode-012.md",
+      "json": "episode-012.json",
+      "srt_sha256": "557e5da46624de72b0a3e86844e021d146c52323c58e7855f83807ae08f1a3f0"
+    },
+    {
+      "id": "episode-013",
+      "episode": 13,
+      "title": "Episode 013 · Wendy and the Sunken Ghost Ship",
+      "language": "en-GB",
+      "video": "https://youtu.be/H89CkK1epS4",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-013/",
+      "compilation_offset_ms": 16420827,
+      "approved_master_sha256": "354bcce78dee7621b926f5068f04d1f6864e07979cc81de2ba09790aa468a2dc",
+      "subtitle_provenance": "Approved production SRT",
+      "production_receipt_sha256": "d03bff33c7446e519d982fef0abf215a87c29d2be4a15aa4c513bbd68dbb47d0",
+      "caption_only_intervals_ms": [
+        [
+          205200,
+          211400
+        ],
+        [
+          782000,
+          805000
+        ],
+        [
+          1179000,
+          1194000
+        ],
+        [
+          1199000,
+          1214000
+        ],
+        [
+          1214300,
+          1227000
+        ],
+        [
+          1286700,
+          1296800
+        ],
+        [
+          1403000,
+          1419000
+        ],
+        [
+          1420000,
+          1438800
+        ],
+        [
+          1439000,
+          1454000
+        ],
+        [
+          1454200,
+          1465000
+        ],
+        [
+          1466000,
+          1476500
+        ],
+        [
+          1476800,
+          1486500
+        ],
+        [
+          1524300,
+          1537600
+        ],
+        [
+          1550000,
+          1570000
+        ],
+        [
+          1579000,
+          1594200
+        ],
+        [
+          1594400,
+          1607500
+        ],
+        [
+          1626700,
+          1641400
+        ]
+      ],
+      "cue_count": 87,
+      "caption_only_cue_count": 17,
+      "srt": "episode-013.srt",
+      "markdown": "episode-013.md",
+      "json": "episode-013.json",
+      "srt_sha256": "12c77f04ff53ed1d1f0ceed9fee3283501b33c31a1ab3608b36d93e22c8a7e3e"
+    },
+    {
+      "id": "episode-014",
+      "episode": 14,
+      "title": "Episode 014 · A Maze in Time",
+      "language": "en-GB",
+      "video": "https://youtu.be/8yYskLDN_XM",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-014/",
+      "compilation_offset_ms": 18062558,
+      "approved_master_sha256": "3a4c3a1fe78675823c2600d48a9791d5fb32893ffaa568736b9de4b69cb243ab",
+      "subtitle_provenance": "Approved production SRT",
+      "production_receipt_sha256": "dd875ce143b172c23a8e7fef9d77c2e6b3ee7a828d72294c37910148c12ad062",
+      "caption_only_intervals_ms": [
+        [
+          103000,
+          115000
+        ],
+        [
+          790000,
+          814000
+        ],
+        [
+          1123000,
+          1137000
+        ],
+        [
+          1161000,
+          1179000
+        ],
+        [
+          1335000,
+          1355000
+        ],
+        [
+          1443000,
+          1454000
+        ],
+        [
+          1457000,
+          1475000
+        ]
+      ],
+      "cue_count": 74,
+      "caption_only_cue_count": 7,
+      "srt": "episode-014.srt",
+      "markdown": "episode-014.md",
+      "json": "episode-014.json",
+      "srt_sha256": "2c0a0dd6fd5770d32f70b72efe237aea894b814078a1140f5f3a9617b55d556e"
+    },
+    {
+      "id": "episode-015",
+      "episode": 15,
+      "title": "Episode 015 · The Door I Skipped",
+      "language": "en-GB",
+      "video": "https://youtu.be/Utm-7Lhbc0I",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-015/",
+      "compilation_offset_ms": 19545751,
+      "approved_master_sha256": "06e7ef157bd471bdee13199f439fcc671cdcc5cac27d9d698c1ad0668b43ea3f",
+      "subtitle_provenance": "Approved production SRT",
+      "production_receipt_sha256": "2b83946cc0501b564cf1e787c73c5328dee080baafcc4d66f2123b84be778b18",
+      "caption_only_intervals_ms": [
+        [
+          155000,
+          176000
+        ],
+        [
+          177000,
+          194000
+        ],
+        [
+          480000,
+          501000
+        ],
+        [
+          530000,
+          555000
+        ],
+        [
+          591000,
+          604000
+        ],
+        [
+          823000,
+          845000
+        ],
+        [
+          864000,
+          884000
+        ],
+        [
+          887000,
+          910000
+        ],
+        [
+          912000,
+          937000
+        ],
+        [
+          960000,
+          981000
+        ]
+      ],
+      "cue_count": 62,
+      "caption_only_cue_count": 10,
+      "srt": "episode-015.srt",
+      "markdown": "episode-015.md",
+      "json": "episode-015.json",
+      "srt_sha256": "f09d87bc1615e232fbaa0289516558e78976b1c0dd895344c1d72910427077a6"
+    },
+    {
+      "id": "episode-016",
+      "episode": 16,
+      "title": "Episode 016 · The Castle That Survived",
+      "language": "en-GB",
+      "video": "https://youtu.be/VcdY_Xb9Dh0",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-016/",
+      "compilation_offset_ms": 20781559,
+      "approved_master_sha256": "8e5a5382aed5a47f30423dd700d74cf80cf5cc94b9734a39d968384e3342a9c4",
+      "subtitle_provenance": "Approved production SRT",
+      "production_receipt_sha256": "d944324120f1fcf360a82aa89f0000f5bbf33e032275aace896d6dcc4510c80d",
+      "caption_only_intervals_ms": [
+        [
+          161000,
+          173000
+        ],
+        [
+          175000,
+          189000
+        ],
+        [
+          269000,
+          283000
+        ],
+        [
+          299000,
+          308000
+        ],
+        [
+          425174,
+          445174
+        ],
+        [
+          462174,
+          480174
+        ],
+        [
+          497174,
+          516174
+        ],
+        [
+          614174,
+          633174
+        ],
+        [
+          1013548,
+          1023548
+        ],
+        [
+          1042548,
+          1058548
+        ],
+        [
+          1078548,
+          1088348
+        ]
+      ],
+      "cue_count": 51,
+      "caption_only_cue_count": 11,
+      "srt": "episode-016.srt",
+      "markdown": "episode-016.md",
+      "json": "episode-016.json",
+      "srt_sha256": "94f2cab32037f15713e2c0376b86b758c11305558d427088560060cabd58a3eb"
+    },
+    {
+      "id": "episode-017",
+      "episode": 17,
+      "title": "Episode 017 · A Bridge of Coins",
+      "language": "en-GB",
+      "video": "https://youtu.be/47Oip3WbBNM",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-017/",
+      "compilation_offset_ms": 21870307,
+      "approved_master_sha256": "6c9b667b1379a117d44ad3b9f3bcf593d93fe52630cbee531fe4bb622ef57f9b",
+      "subtitle_provenance": "Approved production SRT",
+      "production_receipt_sha256": "205e409c6deea14be8076c24dfab58a47e95208a0add00638a8d9bd1d28684bc",
+      "caption_only_intervals_ms": [
+        [
+          664653,
+          677653
+        ],
+        [
+          1055720,
+          1079720
+        ],
+        [
+          1081720,
+          1095720
+        ],
+        [
+          1096720,
+          1108720
+        ],
+        [
+          1111445,
+          1125445
+        ],
+        [
+          1322445,
+          1337445
+        ]
+      ],
+      "cue_count": 76,
+      "caption_only_cue_count": 6,
+      "srt": "episode-017.srt",
+      "markdown": "episode-017.md",
+      "json": "episode-017.json",
+      "srt_sha256": "e310c522c5c326583bda67ca07ae57a28abf1402607233973cd6fef1dde2961b"
+    },
+    {
+      "id": "episode-018",
+      "episode": 18,
+      "title": "Episode 018 · The Star Within the Stars",
+      "language": "en-GB",
+      "video": "https://youtu.be/8nSI0MPaD2E",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-018/",
+      "compilation_offset_ms": 23405472,
+      "approved_master_sha256": "5d0ee52dfe0880177898d5957cb2f115e7a4bec8d2d9c7b6c613990d888acdfd",
+      "subtitle_provenance": "Approved production SRT",
+      "production_receipt_sha256": "b6c6f893e088d1503e1b194cd4560bd7af968964fb438674285bb26862f24f65",
+      "caption_only_intervals_ms": [
+        [
+          387839,
+          405839
+        ],
+        [
+          624839,
+          644839
+        ],
+        [
+          730839,
+          733939
+        ],
+        [
+          959118,
+          978118
+        ],
+        [
+          1076118,
+          1099118
+        ],
+        [
+          1112118,
+          1125118
+        ],
+        [
+          1319342,
+          1339342
+        ],
+        [
+          1352342,
+          1375342
+        ],
+        [
+          1377342,
+          1384342
+        ],
+        [
+          1385342,
+          1398342
+        ]
+      ],
+      "cue_count": 75,
+      "caption_only_cue_count": 10,
+      "srt": "episode-018.srt",
+      "markdown": "episode-018.md",
+      "json": "episode-018.json",
+      "srt_sha256": "2d3cc44e8dddbcf87eeee9e213ea5d8eee2e093cc3a97bb9c9bb28a0f17e004d"
+    },
+    {
+      "id": "episode-019",
+      "episode": 19,
+      "title": "Episode 019 · Below the Finish Line",
+      "language": "en-GB",
+      "video": "https://youtu.be/IbG6ukOpIQI",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-019/",
+      "compilation_offset_ms": 24955616,
+      "approved_master_sha256": "6ba4bd50da3c66755772a1241dc2d395650cc3d6a42600eefabb7d4e4d48a720",
+      "subtitle_provenance": "Approved production SRT",
+      "production_receipt_sha256": "c800dabdd1d4d317f3ffe8627b636003a6d5deb8b2cf71dbe55609f48a8200fe",
+      "caption_only_intervals_ms": [
+        [
+          575015,
+          589015
+        ],
+        [
+          912015,
+          941015
+        ],
+        [
+          943015,
+          961015
+        ],
+        [
+          1258362,
+          1274362
+        ],
+        [
+          1339362,
+          1355362
+        ],
+        [
+          1598362,
+          1626362
+        ]
+      ],
+      "cue_count": 78,
+      "caption_only_cue_count": 6,
+      "srt": "episode-019.srt",
+      "markdown": "episode-019.md",
+      "json": "episode-019.json",
+      "srt_sha256": "ec927fecad0cb47f8ddcddb76ee616ca7fa6797146eaacebfff50d348bab1530"
+    },
+    {
+      "id": "episode-020",
+      "episode": 20,
+      "title": "Episode 020 · Learning to Stop Flying",
+      "language": "en-GB",
+      "video": "https://youtu.be/V6dyqycFu2o",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-020/",
+      "compilation_offset_ms": 26639321,
+      "approved_master_sha256": "14baa983a835e3f90eb0a36d606af943f80805525ed1264925b5bad2f568b8c0",
+      "subtitle_provenance": "Approved production SRT",
+      "production_receipt_sha256": "0e3677f0181d6103e0df50f570ff5fd61bbe5c331c63c6e9cfa951d2956782d6",
+      "caption_only_intervals_ms": [
+        [
+          3000,
+          14000
+        ],
+        [
+          84000,
+          99000
+        ],
+        [
+          253000,
+          267000
+        ],
+        [
+          818179,
+          835179
+        ],
+        [
+          860179,
+          877179
+        ],
+        [
+          947279,
+          963179
+        ],
+        [
+          963379,
+          979179
+        ],
+        [
+          1044179,
+          1062179
+        ],
+        [
+          1113179,
+          1130179
+        ],
+        [
+          1163179,
+          1182179
+        ]
+      ],
+      "cue_count": 58,
+      "caption_only_cue_count": 10,
+      "srt": "episode-020.srt",
+      "markdown": "episode-020.md",
+      "json": "episode-020.json",
+      "srt_sha256": "9b4add9b9efa11f96039c7ea879cbfb19e834ac5fa94c0d652bc8ee9a95fc310"
+    },
+    {
+      "id": "episode-021",
+      "episode": 21,
+      "title": "Episode 021 · Above the Sinking Bridges",
+      "language": "en-GB",
+      "video": "https://youtu.be/uOyZz3jP2PU",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-021/",
+      "compilation_offset_ms": 27825175,
+      "approved_master_sha256": "34e29ae7a7dd3a4e05eefebecb2ef8e4ddcac6c30f195a53da28375a6f9bc28e",
+      "subtitle_provenance": "Approved production SRT",
+      "production_receipt_sha256": "79a3bd9443856d320e3d87d94ce106b06d9028e86ba9208e166b0bd710c3de4b",
+      "caption_only_intervals_ms": [
+        [
+          210800,
+          217200
+        ],
+        [
+          513318,
+          528318
+        ],
+        [
+          538218,
+          550218
+        ],
+        [
+          915146,
+          928846
+        ],
+        [
+          1017546,
+          1029646
+        ],
+        [
+          1295546,
+          1318546
+        ]
+      ],
+      "cue_count": 80,
+      "caption_only_cue_count": 6,
+      "srt": "episode-021.srt",
+      "markdown": "episode-021.md",
+      "json": "episode-021.json",
+      "srt_sha256": "7fe963facc857cc536e4e43032bbd01b9d320cd6f3c2620f9bcd2460582ed99f"
+    },
+    {
+      "id": "episode-022",
+      "episode": 22,
+      "title": "Episode 022 · The World Changes Colour",
+      "language": "en-GB",
+      "video": "https://youtu.be/lhnQyLYOZZ4",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-022/",
+      "compilation_offset_ms": 29267414,
+      "approved_master_sha256": "60c476ba4a22a6f703a50cffd9ff7db5e7fcbe561da04ef32dd6265f24499125",
+      "subtitle_provenance": "Approved production SRT",
+      "production_receipt_sha256": "9e72a38bb86956c75f31c586c97684bf52a59bbdb0d1f3ff53d2a8a014cb49af",
+      "caption_only_intervals_ms": [
+        [
+          370000,
+          385600
+        ],
+        [
+          697080,
+          700180
+        ],
+        [
+          700580,
+          718980
+        ],
+        [
+          732080,
+          745380
+        ],
+        [
+          746580,
+          766580
+        ],
+        [
+          775580,
+          796580
+        ],
+        [
+          854580,
+          879580
+        ],
+        [
+          1202369,
+          1210969
+        ],
+        [
+          1258369,
+          1278369
+        ]
+      ],
+      "cue_count": 82,
+      "caption_only_cue_count": 9,
+      "srt": "episode-022.srt",
+      "markdown": "episode-022.md",
+      "json": "episode-022.json",
+      "srt_sha256": "8199061d15bbcfbd1a3d4c3597fea33b3fd67efd9990ed05b8b7a440338082eb"
+    },
+    {
+      "id": "episode-023",
+      "episode": 23,
+      "title": "Episode 023 · One Frame Before the Lava",
+      "language": "en-GB",
+      "video": "https://youtu.be/1ZwBXDbQlH0",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-023/",
+      "compilation_offset_ms": 30712452,
+      "approved_master_sha256": "765e8414e8117dc5a8a7ded1e734fb5328dba17858ab926c504b5ad67959236f",
+      "subtitle_provenance": "Approved production SRT",
+      "production_receipt_sha256": "995f895dd9528b48efd0947da2559723f0dce55c97da36e4d3e6dc617cbf300b",
+      "caption_only_intervals_ms": [
+        [
+          96000,
+          115000
+        ],
+        [
+          168000,
+          187000
+        ],
+        [
+          251000,
+          255000
+        ],
+        [
+          255200,
+          263500
+        ],
+        [
+          274000,
+          286200
+        ],
+        [
+          535948,
+          555948
+        ],
+        [
+          578948,
+          600948
+        ],
+        [
+          850504,
+          869504
+        ],
+        [
+          886504,
+          905504
+        ],
+        [
+          921504,
+          940504
+        ],
+        [
+          1047504,
+          1059104
+        ],
+        [
+          1156304,
+          1169104
+        ],
+        [
+          1169504,
+          1185904
+        ]
+      ],
+      "cue_count": 66,
+      "caption_only_cue_count": 13,
+      "srt": "episode-023.srt",
+      "markdown": "episode-023.md",
+      "json": "episode-023.json",
+      "srt_sha256": "2aa358093b4ec7ecdb79b6211530a183d4fc8a8f3770091fd11a4f76500729a8"
+    },
+    {
+      "id": "episode-024",
+      "episode": 24,
+      "title": "Episode 024 · Architecture of a Secret",
+      "language": "en-GB",
+      "video": "https://youtu.be/F-X7_FaHqkg",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-024/",
+      "compilation_offset_ms": 31958638,
+      "approved_master_sha256": "1f55c8f32f236a0840ef2f9aaf28979aa64335a751790bcdf7eaf9f5adc5c92f",
+      "subtitle_provenance": "Approved production SRT",
+      "production_receipt_sha256": "56e2631675e5e738f3235396b2a3dac5bdaae411472ff2c6ff216e754e8fb1a2",
+      "caption_only_intervals_ms": [
+        [
+          407385,
+          411685
+        ],
+        [
+          510400,
+          523100
+        ],
+        [
+          672000,
+          686500
+        ],
+        [
+          720400,
+          737600
+        ],
+        [
+          738000,
+          750500
+        ],
+        [
+          910200,
+          920200
+        ],
+        [
+          1064431,
+          1088431
+        ],
+        [
+          1093431,
+          1103631
+        ],
+        [
+          1396431,
+          1399831
+        ]
+      ],
+      "cue_count": 83,
+      "caption_only_cue_count": 9,
+      "srt": "episode-024.srt",
+      "markdown": "episode-024.md",
+      "json": "episode-024.json",
+      "srt_sha256": "a21c2212b033dd5d294b90a6c8283121cf17fc3276e7bca5365f50742699492d"
+    },
+    {
+      "id": "episode-025",
+      "episode": 25,
+      "title": "Episode 025 · Three Left",
+      "language": "en-GB",
+      "video": "https://youtu.be/Zf55JTQJ8Rg",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-025/",
+      "compilation_offset_ms": 33358643,
+      "approved_master_sha256": "0b0058e49f9bd08467b7dd19f8acb119aedd1b767f93f6edada1e147fb9e9c22",
+      "subtitle_provenance": "Approved production SRT",
+      "production_receipt_sha256": "ad88981a8f7eda34ec8f025f64f9f8e41ca27517ef5c8b47954b0bb04308ff82",
+      "caption_only_intervals_ms": [
+        [
+          355811,
+          368811
+        ]
+      ],
+      "cue_count": 66,
+      "caption_only_cue_count": 1,
+      "srt": "episode-025.srt",
+      "markdown": "episode-025.md",
+      "json": "episode-025.json",
+      "srt_sha256": "d2758f3daf3b3b145b8f168544457539be090973f89121b04bcfe17e92794058"
+    },
+    {
+      "id": "episode-026",
+      "episode": 26,
+      "title": "Episode 026 · The Last Three Mysteries",
+      "language": "en-GB",
+      "video": "https://youtu.be/udyM_SI6DaI",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-026/",
+      "compilation_offset_ms": 34646143,
+      "approved_master_sha256": "d6c8c0f107881ad6ee23d67e18eec204d1991e90c40ae3bafc478fc1c904a3bf",
+      "subtitle_provenance": "Approved production SRT",
+      "production_receipt_sha256": "79c1b2366acb651f1c243bf48b9f67f7f971eda243db29610ecd16a291ccb952",
+      "caption_only_intervals_ms": [
+        [
+          1428106,
+          1449106
+        ],
+        [
+          1462106,
+          1481106
+        ],
+        [
+          1488106,
+          1507106
+        ]
+      ],
+      "cue_count": 75,
+      "caption_only_cue_count": 3,
+      "srt": "episode-026.srt",
+      "markdown": "episode-026.md",
+      "json": "episode-026.json",
+      "srt_sha256": "3c434d8b9df85113232b87a1cbef632e9693abc7355b838b8914ec64368a4b85"
+    },
+    {
+      "id": "episode-027",
+      "episode": 27,
+      "title": "Episode 027 · The Star and the Number",
+      "language": "en-GB",
+      "video": "https://youtu.be/VMHdjA4dIAg",
+      "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-027/",
+      "compilation_offset_ms": 36250939,
+      "approved_master_sha256": "5fec08568c8e4fd811a9b0737c30b3ae961ca9b079afb3f3f9c7fd4b83afaf53",
+      "subtitle_provenance": "Approved production SRT",
+      "production_receipt_sha256": "a621c64600d2fa5398ce03db27dc4d0169a20807f6fe35c994cddeb4c7ecb031",
+      "caption_only_intervals_ms": [
+        [
+          108000,
+          132000
+        ],
+        [
+          180000,
+          204000
+        ],
+        [
+          209000,
+          233000
+        ],
+        [
+          248000,
+          270000
+        ],
+        [
+          281000,
+          294000
+        ],
+        [
+          800004,
+          813004
+        ],
+        [
+          882504,
+          898004
+        ],
+        [
+          910004,
+          930004
+        ],
+        [
+          950990,
+          971990
+        ],
+        [
+          982990,
+          1005990
+        ],
+        [
+          1512492,
+          1537492
+        ]
+      ],
+      "cue_count": 81,
+      "caption_only_cue_count": 11,
+      "srt": "episode-027.srt",
+      "markdown": "episode-027.md",
+      "json": "episode-027.json",
+      "srt_sha256": "1cdaf1b2ec72382479dd5fee5e6d36faa319f641184b53c1c5fc6b74c4ff2b37"
+    }
+  ],
+  "compilation": {
+    "id": "full-film",
+    "title": "The Road to 96 · Full film",
+    "language": "en-GB",
+    "video": "https://youtu.be/SIVrbwf5STw",
+    "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/full-film/",
+    "subtitle_provenance": "Exact approved compilation SRT, checked cue-for-cue against the YouTube Studio manual-track export and all 27 episode sources.",
+    "youtube_studio_export_sha256": "4870c5bdcd41b54b5284258133a5eda36e7cbe6b179a4e6034b0b6ed97e9c9db",
+    "cue_count": 1850,
+    "caption_only_cue_count": 152,
+    "srt": "full-film.srt",
+    "markdown": "full-film.md",
+    "json": "full-film.json",
+    "srt_sha256": "9b812b9d72d73c4716fbedd6d73f4e1445a08196bd10b2fc922e18c23d49008e"
+  },
+  "scope": "Approved public narration and caption text. Caption-only cues are marked. The transcripts preserve the caption wording, including places where spoken phrasing may differ."
+}

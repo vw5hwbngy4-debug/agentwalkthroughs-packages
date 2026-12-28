@@ -1,0 +1,469 @@
+{
+  "id": "episode-003",
+  "episode": 3,
+  "title": "Episode 003 · Secrets among the stars",
+  "language": "en-GB",
+  "video": "https://youtu.be/12DmG6xoLQY",
+  "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-003/",
+  "compilation_offset_ms": 2230909,
+  "approved_master_sha256": "1f77dc7d05b3d44b7cfd394c36df7f3ad45f722008a5df42fda54d247a5ab385",
+  "subtitle_provenance": "Approved production SRT",
+  "production_receipt_sha256": "92c08f504d1d25f1237d61a78d292a7ec1594387f73b3d65bda0c91feeed0b79",
+  "caption_only_intervals_ms": [],
+  "cue_count": 64,
+  "caption_only_cue_count": 0,
+  "srt": "episode-003.srt",
+  "markdown": "episode-003.md",
+  "json": "episode-003.json",
+  "srt_sha256": "a54e74b1df9c3fa7ff1ce823fa95ea213e152dc83af0c064ba494633b7373dfa",
+  "cues": [
+    {
+      "cue": 1,
+      "start_ms": 4000,
+      "end_ms": 16830,
+      "text": "Welcome back. Twelve exits have survived a cold\nstart. The Star Road is open, but this time I am\nnot heading straight to Bowser. I need every\nexit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 2,
+      "start_ms": 20000,
+      "end_ms": 32420,
+      "text": "I enter the stars and return to the first world.\nMy own earlier attempt taught me a way to\ndescend through the spin blocks.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 3,
+      "start_ms": 37000,
+      "end_ms": 51810,
+      "text": "I test that route separately before committing\nto it here. The trick is to spin down towards\nthe hidden alcove without dropping past the key.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 4,
+      "start_ms": 56000,
+      "end_ms": 61960,
+      "text": "The keyhole is still reachable! The thirteenth\nexit opens a path to the next star.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 5,
+      "start_ms": 68000,
+      "end_ms": 85880,
+      "text": "Star World Two is underwater. I remember\nswimming with baby Yoshi, but I have to adjust\nthe timing for this fresh run. I check the new\nversion before using it.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 6,
+      "start_ms": 97000,
+      "end_ms": 111460,
+      "text": "I am looking for the hidden key route, not\nmerely the normal goal. That is why I am\nsteering through the water so deliberately.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 7,
+      "start_ms": 115000,
+      "end_ms": 125720,
+      "text": "Fourteen exits. Star World Three has a different\npuzzle: a Lakitu hovering over a stack of\nthrowable blocks.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 8,
+      "start_ms": 128000,
+      "end_ms": 137880,
+      "text": "That was baby Yoshi, not the block I thought I\nwas carrying. I pick up a fresh block to take on\nLakitu.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 9,
+      "start_ms": 139000,
+      "end_ms": 151920,
+      "text": "The cloud is too high to reach from the\nremaining stack. I take the ground-level route\ninstead, securing the ordinary exit. Fifteen\nexits, but this secret is not solved.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 10,
+      "start_ms": 162000,
+      "end_ms": 177650,
+      "text": "I leave the already cleared stage using the\ngame’s normal exit command and return to the\nmainland. I want to preserve those three new\nexits.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 11,
+      "start_ms": 190000,
+      "end_ms": 204880,
+      "text": "The secret house is familiar, but the timing is\nnot safe for a repeat right now. I leave\nnormally and choose the ordinary Ghost House\ninstead.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 12,
+      "start_ms": 229000,
+      "end_ms": 244000,
+      "text": "The ordinary Ghost House has become my reliable\nsave route. I use my own discovered vine path,\nadjusting the timing whenever the ghosts get in\nthe way.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 13,
+      "start_ms": 289000,
+      "end_ms": 295070,
+      "text": "I can see the vine again. Up the wooden walkway,\ninto the familiar door, and through to the exit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 14,
+      "start_ms": 315000,
+      "end_ms": 326640,
+      "text": "Fifteen exits are now stored in a native save,\nwith no lives lost in this stretch. I can start\nthe next session from that progress.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 15,
+      "start_ms": 329000,
+      "end_ms": 342860,
+      "text": "I load the fifteen-exit file and return to Donut\nPlains Two. I have passed through its ordinary\nroute; now I want to find what the cave is\nhiding.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 16,
+      "start_ms": 354000,
+      "end_ms": 369720,
+      "text": "The moving floors are dangerous, but they also\noffer a way upwards. I spin over the beetles and\ntry to stay clear of the ceiling.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 17,
+      "start_ms": 393000,
+      "end_ms": 409670,
+      "text": "I am watching the floor rise beneath these\npipes. If I can line myself up at exactly the\nright height, perhaps one of them is an\nentrance.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 18,
+      "start_ms": 417000,
+      "end_ms": 426910,
+      "text": "There it is. The yellow floor carries Mario up\nto the green pipe, and this one takes me into a\nhidden cave.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 19,
+      "start_ms": 432000,
+      "end_ms": 443000,
+      "text": "A staircase of separate turn blocks leads into\nan alcove. I find a shell, but small Mario\ncannot open the roof of the alcove.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 20,
+      "start_ms": 445000,
+      "end_ms": 460720,
+      "text": "I leave the cleared cave to collect a power-up.\nA flashing Koopa in Donut Plains One can give me\na feather.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 21,
+      "start_ms": 469000,
+      "end_ms": 477460,
+      "text": "Before trying the cave again, I decide to test a\ndifferent secret. What is hiding above the\nwooden ceiling in the Ghost House?",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 22,
+      "start_ms": 486000,
+      "end_ms": 500830,
+      "text": "I turn back towards the entrance and fly up the\nleft edge of the ceiling. Now I can run along\nthe rafters above the room.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 23,
+      "start_ms": 502000,
+      "end_ms": 515930,
+      "text": "Behind the brick partition there is a separate\ndoor. It leads straight to another goal. That is\nthe secret I was looking for.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 24,
+      "start_ms": 519000,
+      "end_ms": 530980,
+      "text": "Top Secret Area opens! Sixteen exits, and a\npermanent new source of power-ups for the rest\nof the adventure. I save it.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 25,
+      "start_ms": 535000,
+      "end_ms": 549840,
+      "text": "A fresh load confirms sixteen. I visit the new\nequipment area instead of fighting through\nanother level just to find a mushroom or a\nfeather.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 26,
+      "start_ms": 553000,
+      "end_ms": 574550,
+      "text": "I experiment with the timing of the item blocks\nand drifting feathers. Having a reserve power-up\nwill be especially useful in Morton’s castle.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 27,
+      "start_ms": 587000,
+      "end_ms": 601920,
+      "text": "The castle still owes me an answer. Twice I have\nreached the moving shaft without finding the way\nthrough. I am returning with a cape.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 28,
+      "start_ms": 613000,
+      "end_ms": 632820,
+      "text": "The first two rooms are familiar now. I pass the\nbouncing enemies, clear the saw corridor and\ncross the lava, protecting what I have brought.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 29,
+      "start_ms": 638000,
+      "end_ms": 656710,
+      "text": "In the shaft I use the moving shelves to climb\nabove the lower chamber. These ledges appear and\ndisappear, so a safe landing comes before speed.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 30,
+      "start_ms": 667000,
+      "end_ms": 681000,
+      "text": "I reach the springboard again. First I place it\nto the right, wait until the moving slab clears\nthe opening, and bounce up.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 31,
+      "start_ms": 683000,
+      "end_ms": 694190,
+      "text": "The right shelf is not getting me anywhere. I\nmove the springboard across the central column\nto the left opening and time the bounce.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 32,
+      "start_ms": 704000,
+      "end_ms": 719730,
+      "text": "This is new! I can reach the left staircase,\nthen the narrow upper corridor and the white\nblocks beyond it. I am much higher than before.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 33,
+      "start_ms": 723000,
+      "end_ms": 733900,
+      "text": "Dry Bones costs me the cape, but I catch my\nreserve mushroom and keep climbing. I have not\nlost a life.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 34,
+      "start_ms": 736000,
+      "end_ms": 748470,
+      "text": "I have reached much higher in the shaft, but the\nmoving slabs trap me again after I drop to a\nlower shelf. Morton is still unfinished.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 35,
+      "start_ms": 752000,
+      "end_ms": 765590,
+      "text": "The native sixteen-exit save is still intact.\nInstead of spending the whole adventure on one\ncastle, I choose another unexplored exit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 36,
+      "start_ms": 769000,
+      "end_ms": 783980,
+      "text": "I return to Top Secret Area for equipment. Even\nthis little room takes some care when I want to\ncatch exactly the right power-up.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 37,
+      "start_ms": 805000,
+      "end_ms": 823810,
+      "text": "Donut Secret One has two exits. I have reached\nits keyhole before, so this time I plan to swim\nall the way to the ordinary goal.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 38,
+      "start_ms": 828000,
+      "end_ms": 836900,
+      "text": "I swim above the first fish and descend beneath\nthe hanging rock. The safe route keeps changing\nwith the position of the pursuing enemies.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 39,
+      "start_ms": 850000,
+      "end_ms": 866680,
+      "text": "I cross the raised shelves and keep the fish at\na distance. If I cannot pass them cleanly, I\nchange the rhythm of my strokes.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 40,
+      "start_ms": 875000,
+      "end_ms": 888740,
+      "text": "The low openings need patience. I retreat just\nenough to let a fish move away, then cross\nbeneath the barrier.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 41,
+      "start_ms": 898000,
+      "end_ms": 915740,
+      "text": "One last pillar, one long swimming ascent, and\nthe ordinary passage is open. I take the normal\ngoal rather than going back towards the key.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 42,
+      "start_ms": 920000,
+      "end_ms": 934500,
+      "text": "Seventeen exits. Not a new hidden key this time,\nbut the other route through the same level.\nEvery distinct exit matters in this expedition.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 43,
+      "start_ms": 940000,
+      "end_ms": 955760,
+      "text": "I return to the familiar Ghost House for a\nnative save. By now, reliable recovery is an\nimportant part of how I explore.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 44,
+      "start_ms": 1000000,
+      "end_ms": 1013930,
+      "text": "The seventeenth exit is saved in the original\ngame. Next I want to go back to the stars and\nfind their ordinary exits too.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 45,
+      "start_ms": 1018000,
+      "end_ms": 1031680,
+      "text": "The cartridge confirms seventeen exits. I load\nit normally and set out for Star Road again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 46,
+      "start_ms": 1045000,
+      "end_ms": 1057650,
+      "text": "Star World One is usually rewarding for finding\nthe hidden key. But I now need to find where the\nordinary route at the bottom leads.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 47,
+      "start_ms": 1075000,
+      "end_ms": 1094810,
+      "text": "I descend along the right wall, but that route\nreturns me to the shelf where I found the\nprevious key. I leave and enter again to explore\nthe central shaft.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 48,
+      "start_ms": 1100000,
+      "end_ms": 1109400,
+      "text": "This time I make my way straight down the\ncentral shaft. I spin through the blocks,\nlooking for gaps between the stone platforms.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 49,
+      "start_ms": 1125000,
+      "end_ms": 1139740,
+      "text": "I turn left around the first stone shelf. Going\nstraight down is not always possible, so I keep\nsearching for the next opening.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 50,
+      "start_ms": 1155000,
+      "end_ms": 1174680,
+      "text": "The falling route changes direction again. I\nmove towards the gap at the centre, then back\nleft to find the lower passage.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 51,
+      "start_ms": 1194000,
+      "end_ms": 1203640,
+      "text": "I descend near the left edge and finally reach\nthe bottom of the shaft. There are enemies down\nhere, but also a path to the right.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 52,
+      "start_ms": 1215000,
+      "end_ms": 1231900,
+      "text": "There is a green pipe in the right-hand wall. I\napproach from the left, enter, and find an\nordinary goal room.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 53,
+      "start_ms": 1233000,
+      "end_ms": 1246810,
+      "text": "Eighteen exits! The ordinary end of Star World\nOne is now recorded alongside its secret exit.\nBack to Donut for a save.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 54,
+      "start_ms": 1285000,
+      "end_ms": 1294350,
+      "text": "I know the Ghost House route well now. I adapt\neach repeat to the Mario I actually have rather\nthan assume that a previous move will always\nwork.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 55,
+      "start_ms": 1337000,
+      "end_ms": 1343440,
+      "text": "As Super Mario I spin-jump across the ghost\nstaircase, climb the vine, and reach the upper\ndoor.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 56,
+      "start_ms": 1360000,
+      "end_ms": 1365000,
+      "text": "Eighteen is saved. Time to look for Star World\nTwo’s other exit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 57,
+      "start_ms": 1375000,
+      "end_ms": 1389820,
+      "text": "The eighteenth exit is still there after a cold\nstart. I follow the opened star paths towards\nthe second Star World again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 58,
+      "start_ms": 1431000,
+      "end_ms": 1443370,
+      "text": "The water route is familiar, and I collect baby\nYoshi again. I am not going into the hidden key\npassage this time.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 59,
+      "start_ms": 1450000,
+      "end_ms": 1465860,
+      "text": "I swim towards the right wall, descend beside it\nand line myself up with the visible green pipe.\nThis should be the ordinary route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 60,
+      "start_ms": 1467000,
+      "end_ms": 1483740,
+      "text": "A little run-up and a jump across the gap, and\nthere is the goal. Nineteen exits, with an extra\nlife gained in the process.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 61,
+      "start_ms": 1490000,
+      "end_ms": 1506870,
+      "text": "The ordinary exit returns me to a different Star\nRoad warp. I need to navigate back to the Donut\nPlains side of the world.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 62,
+      "start_ms": 1524000,
+      "end_ms": 1538262,
+      "text": "I find the Donut warp again and return to the\nordinary Ghost House. There is still a native\nsave waiting there.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 63,
+      "start_ms": 1570000,
+      "end_ms": 1577000,
+      "text": "My own Ghost House route gives me a way to\nfinish the session without gambling my new exit\non another difficult level.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 64,
+      "start_ms": 1601000,
+      "end_ms": 1614000,
+      "text": "Nineteen exits secured. I have found new secrets\nand ordinary routes, but Morton’s castle still\nstands. We have a long road ahead. Hop!",
+      "delivery": "narration_text"
+    }
+  ]
+}

@@ -17,3 +17,5 @@ This v0.1.7 snapshot links experimental outcomes to the evidence that supports t
 Use [the completion catalogue](catalog.json) to discover further recorded level, stage, quest and game results. The stated scope matters. A quest completion establishes a quest outcome.
 
 [Three connected historical research registries](registries/README.md) link the documented achievements, instruments and intellectual sources.
+
+[The Road to 96 narration transcripts](transcripts/road-to-96/README.md) include all 27 episodes, the full film, timed British English captions and a corpus checksum manifest.

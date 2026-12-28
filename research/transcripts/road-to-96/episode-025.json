@@ -1,0 +1,488 @@
+{
+  "id": "episode-025",
+  "episode": 25,
+  "title": "Episode 025 · Three Left",
+  "language": "en-GB",
+  "video": "https://youtu.be/Zf55JTQJ8Rg",
+  "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-025/",
+  "compilation_offset_ms": 33358643,
+  "approved_master_sha256": "0b0058e49f9bd08467b7dd19f8acb119aedd1b767f93f6edada1e147fb9e9c22",
+  "subtitle_provenance": "Approved production SRT",
+  "production_receipt_sha256": "ad88981a8f7eda34ec8f025f64f9f8e41ca27517ef5c8b47954b0bb04308ff82",
+  "caption_only_intervals_ms": [
+    [
+      355811,
+      368811
+    ]
+  ],
+  "cue_count": 66,
+  "caption_only_cue_count": 1,
+  "srt": "episode-025.srt",
+  "markdown": "episode-025.md",
+  "json": "episode-025.json",
+  "srt_sha256": "d2758f3daf3b3b145b8f168544457539be090973f89121b04bcfe17e92794058",
+  "cues": [
+    {
+      "cue": 1,
+      "start_ms": 3087,
+      "end_ms": 13800,
+      "text": "The cartridge opens at ninety-one exits. Five remain, and I want to understand the routes I have already missed.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 2,
+      "start_ms": 18100,
+      "end_ms": 32470,
+      "text": "Before another expedition into Vanilla Secret, I am returning to my familiar supply route. The cape gives me more ways to explore a vertical level.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 3,
+      "start_ms": 42100,
+      "end_ms": 50700,
+      "text": "The journey across the map is part of the recording. I am moving through the entrances and paths opened during earlier attempts.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 4,
+      "start_ms": 83510,
+      "end_ms": 94050,
+      "text": "A route through a level is not always a route to a new exit. Sometimes it becomes a way of getting equipment or returning to a useful place.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 5,
+      "start_ms": 112094,
+      "end_ms": 131789,
+      "text": "I have a short list of unresolved secrets from my own observations. I still need to distinguish genuine inaccessible routes from ordinary entrances and exits.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 6,
+      "start_ms": 140096,
+      "end_ms": 158785,
+      "text": "With only five exits remaining, a failed experiment is useful if it narrows that list. Repeating the same jump indefinitely is less useful.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 7,
+      "start_ms": 174097,
+      "end_ms": 187785,
+      "text": "Here is the familiar supply area. I restore the cape before setting out for the cavern again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 8,
+      "start_ms": 198095,
+      "end_ms": 211788,
+      "text": "Back to the map. This time I want to investigate the left-facing pipe rather than simply complete the level again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 9,
+      "start_ms": 219093,
+      "end_ms": 230790,
+      "text": "Vanilla Secret One is a vertical problem. The question is whether the pipe leads somewhere new, and how to reach its entrance.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 10,
+      "start_ms": 235100,
+      "end_ms": 242140,
+      "text": "The lower cavern already has a route I know. I can use that knowledge to reach the unfamiliar upper section.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 11,
+      "start_ms": 263100,
+      "end_ms": 273830,
+      "text": "A vine appears, but the Koopa costs me the cape. I recover a mushroom and keep working around the shells.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 12,
+      "start_ms": 275098,
+      "end_ms": 293783,
+      "text": "I climb the first vine, hit the next block and approach its vine from the side. Flight is no longer essential.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 13,
+      "start_ms": 295096,
+      "end_ms": 306786,
+      "text": "The springboard route still works. I can carry it to the shelf and bounce to the upper area even after losing the cape.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 14,
+      "start_ms": 308096,
+      "end_ms": 318787,
+      "text": "I drop left and climb back up the stepped platforms until I reach the pipe. It does not open for me from this approach.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 15,
+      "start_ms": 320090,
+      "end_ms": 331795,
+      "text": "I follow the moving platforms to the familiar upper corridor, then descend again to face the horizontal pipe at another height.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 16,
+      "start_ms": 333100,
+      "end_ms": 345000,
+      "text": "The right shelf is another possibility. I descend through the cavern, test the question blocks and catch a mushroom.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 17,
+      "start_ms": 346000,
+      "end_ms": 353328,
+      "text": "The lower pipe does not open either. No new exit here. I leave normally.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 18,
+      "start_ms": 355811,
+      "end_ms": 368811,
+      "text": "Ninety-one again, confirmed by a cold boot. I am changing direction now, towards the second Valley of Bowser level.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 19,
+      "start_ms": 370905,
+      "end_ms": 384600,
+      "text": "The moving pillars are a timing problem. I jump through their openings, looking for a way to the deeper cave.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 20,
+      "start_ms": 386905,
+      "end_ms": 395600,
+      "text": "A swooping bat hits small Mario. That is a genuine death, and I return to the map.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 21,
+      "start_ms": 398911,
+      "end_ms": 405271,
+      "text": "I need a cape again, so I take the established supply route through the Ghost Ship area.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 22,
+      "start_ms": 431811,
+      "end_ms": 448626,
+      "text": "The previous attempt remains part of the record. I am not rewinding the live game to the moment before the death.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 23,
+      "start_ms": 455908,
+      "end_ms": 477595,
+      "text": "A long journey back is the price of changing my equipment. Native saving preserves progress, but it does not erase the consequences of a failed jump.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 24,
+      "start_ms": 492911,
+      "end_ms": 509441,
+      "text": "I have already played the normal route through Valley Two. Somewhere in those rooms there may be an alternative to the familiar rightward path.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 25,
+      "start_ms": 522905,
+      "end_ms": 541601,
+      "text": "I am using earlier observations from this same expedition. That means I have a working hypothesis, not a solution taken from an outside walkthrough.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 26,
+      "start_ms": 551911,
+      "end_ms": 560251,
+      "text": "A fresh cape gives me a little more flexibility around moving obstacles. I replenish it and prepare to return to the cave.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 27,
+      "start_ms": 578911,
+      "end_ms": 596711,
+      "text": "The journey back to Valley Two is made through ordinary map movement. Every frame stays in the episode.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 28,
+      "start_ms": 612911,
+      "end_ms": 621331,
+      "text": "In the next attempt the important thing will be recognising the phase of a moving wall, rather than assuming old timings will always succeed.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 29,
+      "start_ms": 653907,
+      "end_ms": 671596,
+      "text": "I am trying to make use of previous experience without mistaking repetition for progress. A new exit has to appear in the actual game.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 30,
+      "start_ms": 698811,
+      "end_ms": 705931,
+      "text": "I am approaching the Valley again. The earlier failed passage tells me to give the pillars and bats more room.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 31,
+      "start_ms": 730511,
+      "end_ms": 736651,
+      "text": "The first five movement batches work at the new phase. I retain the cape and continue.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 32,
+      "start_ms": 743801,
+      "end_ms": 750121,
+      "text": "I spin past the shell, wait for the wall to descend, then glide to the next pillar.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 33,
+      "start_ms": 751911,
+      "end_ms": 762711,
+      "text": "The wall costs me my cape. The predicted damage is survivable, so I keep going as small Mario.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 34,
+      "start_ms": 766021,
+      "end_ms": 779591,
+      "text": "The moving platform lifts me across the final opening. A mushroom at the real midpoint restores my size.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 35,
+      "start_ms": 786871,
+      "end_ms": 800421,
+      "text": "The second room is a squeezing maze. I can reuse the beginning of my earlier route, but this time I need to watch the closing walls.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 36,
+      "start_ms": 804911,
+      "end_ms": 812231,
+      "text": "I wait inside a recess until the opening moves in the other direction, then run through.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 37,
+      "start_ms": 820911,
+      "end_ms": 833421,
+      "text": "I retreat when the wall closes instead of forcing my way forward. The next opening lets me make more progress.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 38,
+      "start_ms": 837411,
+      "end_ms": 850491,
+      "text": "Another retreat, another safe opening. The maze is teaching me that backwards movement can be part of an advancing route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 39,
+      "start_ms": 852909,
+      "end_ms": 866594,
+      "text": "The last moving barrier is behind me. I wait at the green pipe, then enter the third room.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 40,
+      "start_ms": 867900,
+      "end_ms": 876608,
+      "text": "I ride the rising floor, reverse onto the ceiling and jump left. There is a hidden key chamber below!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 41,
+      "start_ms": 877331,
+      "end_ms": 886191,
+      "text": "I grab the key, carry it across the chamber and reach the keyhole. That is exit ninety-two!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 42,
+      "start_ms": 888906,
+      "end_ms": 900599,
+      "text": "A new node appears north of Valley Two. I want to explore it, but first I return to the Ghost House to save.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 43,
+      "start_ms": 906911,
+      "end_ms": 917251,
+      "text": "This is the staircase I discovered earlier in the Valley Ghost House. I can use it again to activate the ordinary save prompt.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 44,
+      "start_ms": 937904,
+      "end_ms": 957601,
+      "text": "The directional coins become stepping stones when I activate the switch. My target is the high passage leading to the secret door.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 45,
+      "start_ms": 959906,
+      "end_ms": 971598,
+      "text": "There is a problem: big Mario cannot fit through the narrow gap at the top. I need to become small again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 46,
+      "start_ms": 972908,
+      "end_ms": 985596,
+      "text": "I let the temporary stairs expire and deliberately take contact from a Boo. This is a strategic use of damage, not a reset.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 47,
+      "start_ms": 988911,
+      "end_ms": 1006711,
+      "text": "Back inside as small Mario. I repeat the route through the house using the staircase I built from the coin trail.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 48,
+      "start_ms": 1014911,
+      "end_ms": 1023411,
+      "text": "The ghost-house repeat is a means of saving the new Valley exit. It is not another exit to add to the total.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 49,
+      "start_ms": 1044211,
+      "end_ms": 1052491,
+      "text": "The route through the coins is now familiar. I am aiming for the same high shelf and narrow passage.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 50,
+      "start_ms": 1057904,
+      "end_ms": 1069602,
+      "text": "Small Mario can fit into the space that stopped the larger form. The save route is open.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 51,
+      "start_ms": 1070905,
+      "end_ms": 1083100,
+      "text": "I complete the secret route again and use Continue and Save. Ninety-two remains the recorded total.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 52,
+      "start_ms": 1086761,
+      "end_ms": 1098462,
+      "text": "Ninety-two exits are confirmed on a fresh native load. I can now investigate the newly opened path.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 53,
+      "start_ms": 1100260,
+      "end_ms": 1112462,
+      "text": "The northern node is Valley Fortress, a place I have not cleared. The room begins with an automatic fall.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 54,
+      "start_ms": 1114765,
+      "end_ms": 1125455,
+      "text": "The ceiling is moving. There is no safe long run under that first pillar, so I stop and watch the cycle.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 55,
+      "start_ms": 1126269,
+      "end_ms": 1140499,
+      "text": "I wait in the recess, jump onto the step, then wait for the next retraction. The safe route is built from short pauses.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 56,
+      "start_ms": 1141259,
+      "end_ms": 1150965,
+      "text": "A spin jump gets past Dry Bones. I brake near the edge and cross only when the massive pillar rises.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 57,
+      "start_ms": 1151769,
+      "end_ms": 1159549,
+      "text": "The platforms become tiny. Two lower spin jumps take me across before the ceiling descends.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 58,
+      "start_ms": 1160458,
+      "end_ms": 1165566,
+      "text": "Too far! The bounce off Dry Bones carries me past the next platform.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 59,
+      "start_ms": 1166769,
+      "end_ms": 1182399,
+      "text": "I lose a life to the lava. The game returns me to the map, and I enter the fortress again through the normal entrance.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 60,
+      "start_ms": 1184769,
+      "end_ms": 1200569,
+      "text": "I tested my own previous route on a separate predictive copy. What you see now is the genuine second attempt, replayed with controller inputs.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 61,
+      "start_ms": 1203669,
+      "end_ms": 1212099,
+      "text": "I remember the sequence of pillars, but the important correction comes at the ledge where the previous bounce carried me too far.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 62,
+      "start_ms": 1226964,
+      "end_ms": 1234456,
+      "text": "I brake earlier and wait until my feet are grounded. A safe landing matters more than maximum distance.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 63,
+      "start_ms": 1238349,
+      "end_ms": 1248269,
+      "text": "More rising pillars and lava gaps. I time each opening, stop securely and reach the door at the end of the fortress.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 64,
+      "start_ms": 1249260,
+      "end_ms": 1259472,
+      "text": "Four Reznors! After two go down, the bridge disappears. I jump onto a rotating empty platform and line up the third.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 65,
+      "start_ms": 1259869,
+      "end_ms": 1268329,
+      "text": "I transfer between the rotating platforms, position myself beneath the final Reznor and hit the deck from below. Ninety-three!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 66,
+      "start_ms": 1273669,
+      "end_ms": 1282279,
+      "text": "Three exits remain. I use the native save and verify the cartridge again. No live state restore. Hop!",
+      "delivery": "narration_text"
+    }
+  ]
+}

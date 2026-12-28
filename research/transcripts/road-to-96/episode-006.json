@@ -1,0 +1,392 @@
+{
+  "id": "episode-006",
+  "episode": 6,
+  "title": "Episode 006 · One Third of the Road",
+  "language": "en-GB",
+  "video": "https://youtu.be/W3xestb-aQ8",
+  "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-006/",
+  "compilation_offset_ms": 6608317,
+  "approved_master_sha256": "617080a8f4a82aff1591686a0945d4ae4bfc6ef1b2e2b734ce90e7a3f256d231",
+  "subtitle_provenance": "Approved production SRT",
+  "production_receipt_sha256": "219fb1c8ef7f093834f4b08d67b8a0e692541faecf144e715b04a63b6f49b8c7",
+  "caption_only_intervals_ms": [],
+  "cue_count": 53,
+  "caption_only_cue_count": 0,
+  "srt": "episode-006.srt",
+  "markdown": "episode-006.md",
+  "json": "episode-006.json",
+  "srt_sha256": "de77d90e9226c8d56e43313edb31dca5f534581e1c6c75b7063750008b7387a3",
+  "cues": [
+    {
+      "cue": 1,
+      "start_ms": 4000,
+      "end_ms": 16620,
+      "text": "Twenty-nine exits have survived another cold\nstart. Vanilla Dome Two is open now, and the\nnext milestone is thirty.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 2,
+      "start_ms": 20000,
+      "end_ms": 31590,
+      "text": "I visit my familiar equipment room. I want a\ncape for the new cave, but I also want to keep\nit if there turns out to be a secret above the\nordinary route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 3,
+      "start_ms": 48000,
+      "end_ms": 63460,
+      "text": "I retrace the map past Donut Plains and Morton's\ncastle. The new path from Vanilla Dome One takes\nme farther into the mountain.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 4,
+      "start_ms": 67000,
+      "end_ms": 78170,
+      "text": "This cave drops straight into water. I swim up\nthe first slopes, controlling my depth before I\ntry to explore the blocks.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 5,
+      "start_ms": 82220,
+      "end_ms": 94140,
+      "text": "Question blocks sit above the water, and fish\npatrol the low passages. I time my swimming\nstrokes so I can reach each block without losing\nthe cape.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 6,
+      "start_ms": 96000,
+      "end_ms": 108840,
+      "text": "A yellow block reveals a vine. I pulse up beside\nit, grab it and climb out of the water onto an\nupper path.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 7,
+      "start_ms": 110000,
+      "end_ms": 123770,
+      "text": "I descend through a shaft marked by coins. There\nare several blocks above the pools, and I\ninspect them before continuing.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 8,
+      "start_ms": 126000,
+      "end_ms": 140040,
+      "text": "The ceilings are low, so I swim down and then\nrise after each wall. I am looking for openings\nwithout swimming straight into the fish.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 9,
+      "start_ms": 143000,
+      "end_ms": 156810,
+      "text": "The lower tunnel needs repeated spin jumps\nthrough the turn blocks. I can see a P switch\nabove me, but I haven't solved that side route\nyet.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 10,
+      "start_ms": 158000,
+      "end_ms": 172700,
+      "text": "A green pipe leads into a blue chamber. I\nexplore the ledges and take the overhead pipe\nback towards the main cave.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 11,
+      "start_ms": 176000,
+      "end_ms": 192690,
+      "text": "There is the ordinary goal. Thirty exits, and I\nhave reached it with all five lives and the\ncape. Vanilla Ghost House is open.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 12,
+      "start_ms": 204720,
+      "end_ms": 213500,
+      "text": "The next room looks very different. Instead of\nwater and walls, there are ghosts travelling\nbetween floating platforms.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 13,
+      "start_ms": 216000,
+      "end_ms": 229740,
+      "text": "I use small, controlled cape glides to land on\nthe little shelves. The safest move is often to\nstop and wait for the ghost to pass.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 14,
+      "start_ms": 231000,
+      "end_ms": 244840,
+      "text": "I reach the upper blocks, but the second ghost\nring costs me the cape. At least I have found\nthe door into the next room.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 15,
+      "start_ms": 246240,
+      "end_ms": 254960,
+      "text": "A bouncing green bubble guards the next\nplatform. I back away, wait, then jump past it.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 16,
+      "start_ms": 257230,
+      "end_ms": 264850,
+      "text": "Too far! I overshoot the next edge and cannot\nreverse in time. That is a genuine death.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 17,
+      "start_ms": 270000,
+      "end_ms": 283500,
+      "text": "The Ghost House remains unfinished, but Vanilla\nDome Two is cleared. I return to Donut so that\nthe thirtieth exit can become durable.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 18,
+      "start_ms": 291000,
+      "end_ms": 312620,
+      "text": "I collect a fresh cape and reserve. The Ghost\nHouse near the equipment area is my reliable\nsave route, not a new exit to claim.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 19,
+      "start_ms": 323000,
+      "end_ms": 339780,
+      "text": "I enter Donut Ghost House, build my run and take\nthe cape flight toward the ceiling. This is a\nroute I discovered much earlier.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 20,
+      "start_ms": 346000,
+      "end_ms": 369530,
+      "text": "Above the wooden ceiling, I cross to the golden\ndoor and repeat the existing goal. I am\nsafeguarding the new exit before the next\nexpedition.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 21,
+      "start_ms": 376000,
+      "end_ms": 390860,
+      "text": "Thirty exits are confirmed after restarting. The\nfirst room of Vanilla Ghost House is no longer a\nmystery, but I need to solve the second room.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 22,
+      "start_ms": 394000,
+      "end_ms": 413750,
+      "text": "I return with a cape because it was useful for\nthe suspended platforms. I can reuse the old\nroute, but the ghost positions may change.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 23,
+      "start_ms": 433040,
+      "end_ms": 442780,
+      "text": "Across Donut and through Vanilla Dome, back to\nthe new Ghost House. This time I will remember\nto brake before the platform edge that took the\nprevious life.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 24,
+      "start_ms": 450000,
+      "end_ms": 468560,
+      "text": "The first room is a familiar series of shelves\nand gliding jumps. I use my earlier route,\nadapting to the phase of the ghosts.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 25,
+      "start_ms": 474000,
+      "end_ms": 493540,
+      "text": "It is tempting to move quickly through the room\nI already know. But a small change in timing\nwould make the same jump dangerous.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 26,
+      "start_ms": 498000,
+      "end_ms": 517780,
+      "text": "Here is the bubble again. I stop just before the\nedge rather than overshoot, then cross the\nnarrow ledges with a series of controlled\nlandings.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 27,
+      "start_ms": 523730,
+      "end_ms": 533610,
+      "text": "The golden door sends me back to the first room.\nIt seemed like progress, but I am back beside\nthe same upper blocks.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 28,
+      "start_ms": 535000,
+      "end_ms": 544810,
+      "text": "I accept a hit to get past Big Boo without\nlosing a life. Back through the door, and into\nthe second room again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 29,
+      "start_ms": 548000,
+      "end_ms": 563780,
+      "text": "This time I inspect the three blocks on the\nraised platform. The middle one produces a P\nswitch. Perhaps that is what the room was\nhiding.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 30,
+      "start_ms": 565000,
+      "end_ms": 574960,
+      "text": "I knock the switch down, activate it, and follow\nthe arrow of coins across the gap. A temporary\nblue door!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 31,
+      "start_ms": 576000,
+      "end_ms": 593770,
+      "text": "It leads outside to the actual goal. Thirty-one\nexits with all five lives preserved. Vanilla\nDome Three opens, and the game offers another\nsave.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 32,
+      "start_ms": 601000,
+      "end_ms": 614830,
+      "text": "I enter Vanilla Dome Three as small Mario. The\nskull raft carries me over the lava, so the\nmovement of the floor is part of every jump.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 33,
+      "start_ms": 617000,
+      "end_ms": 632680,
+      "text": "I ride to the rock, retreat when the beetle\ndrops in, then climb the pipes and slope. This\ncave rewards patience more than speed.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 34,
+      "start_ms": 635000,
+      "end_ms": 651720,
+      "text": "On the second raft, I jump as each lava creature\nrises and land back on the moving skulls. Three\nshort, carefully timed jumps.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 35,
+      "start_ms": 655150,
+      "end_ms": 658810,
+      "text": "The tall orange pipe blocks me. I need more\nheight.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 36,
+      "start_ms": 664010,
+      "end_ms": 676950,
+      "text": "Thirty-one is secure. This time I will return to\nthe tall pipes with a cape and test whether a\nlonger run gives me enough height.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 37,
+      "start_ms": 693000,
+      "end_ms": 715850,
+      "text": "I retrace the path to the equipment room. The\nprevious expedition has told me which problem I\nneed to solve, rather than which level to\nexplore.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 38,
+      "start_ms": 725000,
+      "end_ms": 745810,
+      "text": "Cape and reserve in place, I can return to the\nlava cave. I want to keep both while I learn the\nrest of the route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 39,
+      "start_ms": 751000,
+      "end_ms": 772840,
+      "text": "Back to Vanilla Dome Three. The skull rafts and\npipe staircase are the same, but this time I\nhave more control in the air.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 40,
+      "start_ms": 779000,
+      "end_ms": 796850,
+      "text": "I wait on the first raft, then spin onto the\npipe and glide over the staircase. I am\nprotecting the cape for the tall wall ahead.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 41,
+      "start_ms": 799000,
+      "end_ms": 812780,
+      "text": "The second raft moves past the creatures in the\nlava. I jump one at a time, keeping enough\ncontrol to land back on the skulls.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 42,
+      "start_ms": 819000,
+      "end_ms": 834640,
+      "text": "Here is the wall that stopped small Mario. I run\nback and forth to build momentum, then launch at\nfull speed. This time I fly over the pipes!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 43,
+      "start_ms": 837000,
+      "end_ms": 849710,
+      "text": "The new route leads across the upper rock and\nthrough a pipe. I emerge farther along the\ncavern, near a midway point.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 44,
+      "start_ms": 851000,
+      "end_ms": 865740,
+      "text": "A little pink triangle is another clue. I use a\nrunning start to ascend the pipe and brake onto\na third skull raft.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 45,
+      "start_ms": 868000,
+      "end_ms": 882320,
+      "text": "The third raft carries me deeper into the cave.\nThe lava creatures rise in different places, so\nI wait for each one before jumping.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 46,
+      "start_ms": 889000,
+      "end_ms": 897500,
+      "text": "I leave the raft before it sinks. The cape\ncarries me over the Spike Tops, pipe gaps and\nnarrow pieces of solid ground.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 47,
+      "start_ms": 904000,
+      "end_ms": 915830,
+      "text": "One more raft and another lava gap. I make room\nfor a run-up, launch in a full-speed spin jump,\nand glide down to the finish.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 48,
+      "start_ms": 918000,
+      "end_ms": 930850,
+      "text": "Thirty-two exits! Exactly one third of the\nentire challenge. All five lives and the cape\nsurvived the successful trip through the lava\ncave.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 49,
+      "start_ms": 935000,
+      "end_ms": 957660,
+      "text": "I try the newly cleared Vanilla Ghost House as a\nsave route, but I cannot safely repeat the\nearlier approach. I leave using the game's\nnormal exit command.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 50,
+      "start_ms": 964000,
+      "end_ms": 983670,
+      "text": "Rather than spend lives on that repeat, I go\nback to the Ghost House whose route I know\nbetter. The new exit still needs a native save.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 51,
+      "start_ms": 986000,
+      "end_ms": 1003930,
+      "text": "I enter Donut Ghost House and adjust the takeoff\nto get above its ceiling. The familiar route is\nstill useful even when the new world lies far\naway.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 52,
+      "start_ms": 1010000,
+      "end_ms": 1028870,
+      "text": "I follow the upper passage, drop behind the\npartition and reach the old golden door. This is\na repeat only to save the progress.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 53,
+      "start_ms": 1030000,
+      "end_ms": 1033710,
+      "text": "Thirty-two out of ninety-six. One third. Hop!",
+      "delivery": "narration_text"
+    }
+  ]
+}

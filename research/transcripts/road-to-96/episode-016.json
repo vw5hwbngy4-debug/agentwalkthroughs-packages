@@ -1,0 +1,423 @@
+{
+  "id": "episode-016",
+  "episode": 16,
+  "title": "Episode 016 · The Castle That Survived",
+  "language": "en-GB",
+  "video": "https://youtu.be/VcdY_Xb9Dh0",
+  "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-016/",
+  "compilation_offset_ms": 20781559,
+  "approved_master_sha256": "8e5a5382aed5a47f30423dd700d74cf80cf5cc94b9734a39d968384e3342a9c4",
+  "subtitle_provenance": "Approved production SRT",
+  "production_receipt_sha256": "d944324120f1fcf360a82aa89f0000f5bbf33e032275aace896d6dcc4510c80d",
+  "caption_only_intervals_ms": [
+    [
+      161000,
+      173000
+    ],
+    [
+      175000,
+      189000
+    ],
+    [
+      269000,
+      283000
+    ],
+    [
+      299000,
+      308000
+    ],
+    [
+      425174,
+      445174
+    ],
+    [
+      462174,
+      480174
+    ],
+    [
+      497174,
+      516174
+    ],
+    [
+      614174,
+      633174
+    ],
+    [
+      1013548,
+      1023548
+    ],
+    [
+      1042548,
+      1058548
+    ],
+    [
+      1078548,
+      1088348
+    ]
+  ],
+  "cue_count": 51,
+  "caption_only_cue_count": 11,
+  "srt": "episode-016.srt",
+  "markdown": "episode-016.md",
+  "json": "episode-016.json",
+  "srt_sha256": "94f2cab32037f15713e2c0376b86b758c11305558d427088560060cabd58a3eb",
+  "cues": [
+    {
+      "cue": 1,
+      "start_ms": 1091,
+      "end_ms": 14793,
+      "text": "Sixty-four exits survived the last cold boot. I am returning to the Valley of Bowser, with two more exits in mind.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 2,
+      "start_ms": 18100,
+      "end_ms": 25820,
+      "text": "I choose Valley of Bowser Four. It is an unfamiliar cavern with lava and moving platforms.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 3,
+      "start_ms": 29100,
+      "end_ms": 38000,
+      "text": "Chucks and Koopas crowd the rafts. A bounce gives me enough height to reach the pipe above.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 4,
+      "start_ms": 40000,
+      "end_ms": 50836,
+      "text": "The pipe leads to a flooded pocket. I collect a mushroom, but the fish are already closing in.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 5,
+      "start_ms": 53100,
+      "end_ms": 62680,
+      "text": "I lose that power-up, use the brief protection to move left, and climb back through the ceiling pipe.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 6,
+      "start_ms": 65100,
+      "end_ms": 74990,
+      "text": "The yellow switch block replaces my mushroom. Now I can cross the rafts and keep moving.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 7,
+      "start_ms": 77000,
+      "end_ms": 88828,
+      "text": "A vine appears above the block. Jumping straight underneath does not work, so I approach it from the side.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 8,
+      "start_ms": 95410,
+      "end_ms": 101690,
+      "text": "From the upper slope I spin through the yellow blocks and return to the lower tunnel.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 9,
+      "start_ms": 107870,
+      "end_ms": 114890,
+      "text": "I wait for a Koopa, then use a spin jump to reach the next raft. There is the halfway tape.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 10,
+      "start_ms": 123530,
+      "end_ms": 128830,
+      "text": "The slope gives me momentum, but the lava still dictates when I must stop and jump.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 11,
+      "start_ms": 132740,
+      "end_ms": 139900,
+      "text": "A spring near the end lifts me onto a shelf. I have seen a key, but I have not solved its route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 12,
+      "start_ms": 142095,
+      "end_ms": 157788,
+      "text": "That is the ordinary exit. Sixty-five is visible on the map, but the new count is not yet in my native save.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 13,
+      "start_ms": 161000,
+      "end_ms": 173000,
+      "text": "Larry's Castle is next. A castle save would make that extra exit persistent.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 14,
+      "start_ms": 175000,
+      "end_ms": 189000,
+      "text": "The brown blocks form a moving bridge. I stay with its leading edge and duck or hop under rotating chains.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 15,
+      "start_ms": 195280,
+      "end_ms": 201900,
+      "text": "When the bridge descends towards the lava, I wait for a horizontal section before jumping aboard again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 16,
+      "start_ms": 203093,
+      "end_ms": 215791,
+      "text": "Now the bridge turns west. Forward progress in this room does not always mean travelling east.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 17,
+      "start_ms": 218100,
+      "end_ms": 226480,
+      "text": "I let the moving head reveal the upper route. It carries me towards a door high above the first path.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 18,
+      "start_ms": 235100,
+      "end_ms": 249900,
+      "text": "The bridge curls down again. I have to follow its bends while avoiding the chain and the disappearing blocks.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 19,
+      "start_ms": 252000,
+      "end_ms": 265828,
+      "text": "A final staircase brings me towards the door across the spikes. One more leap, and I am through.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 20,
+      "start_ms": 269000,
+      "end_ms": 283000,
+      "text": "The second room is different. Magikoopa can remove the blocks that stand between Mario and the next platform.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 21,
+      "start_ms": 285460,
+      "end_ms": 292340,
+      "text": "I wait for another spell, lose my mushroom, and make a tiny jump through a single-block opening.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 22,
+      "start_ms": 299000,
+      "end_ms": 308000,
+      "text": "I cross the lava and watch the moving spikes. Another wall needs the caster to open it.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 23,
+      "start_ms": 311096,
+      "end_ms": 325786,
+      "text": "The spell eventually makes a wider gap, and I pass the Koopa. This is still the original interrupted attempt.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 24,
+      "start_ms": 326600,
+      "end_ms": 328394,
+      "text": "The session disconnects.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 25,
+      "start_ms": 330271,
+      "end_ms": 346174,
+      "text": "This is not a new exit. The execution computer disconnected before the save. I am rebuilding the interrupted run from the verified sixty-four exit cartridge.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 26,
+      "start_ms": 349174,
+      "end_ms": 367003,
+      "text": "I replay my own controller inputs, not a loaded save state. The original footage and the recovery footage are kept separately.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 27,
+      "start_ms": 371274,
+      "end_ms": 387994,
+      "text": "Even the trip through the flooded room follows the same sequence. Recovery is a way to check the record, not add another exit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 28,
+      "start_ms": 410900,
+      "end_ms": 416940,
+      "text": "The same raft jumps and the same sideways approach to the vine reproduce the route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 29,
+      "start_ms": 425174,
+      "end_ms": 445174,
+      "text": "The input batches are checked against the original observations, framebuffer and working memory hashes.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 30,
+      "start_ms": 462174,
+      "end_ms": 480174,
+      "text": "The ordinary goal appears again. The counter shows sixty-five, because the cartridge still began at sixty-four.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 31,
+      "start_ms": 497174,
+      "end_ms": 516174,
+      "text": "Back in Larry's castle, the moving bridge again follows the exact path I recorded.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 32,
+      "start_ms": 533274,
+      "end_ms": 541034,
+      "text": "Even the westward turns match. There is no reason to invent new progress when the evidence is simply a repetition.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 33,
+      "start_ms": 574274,
+      "end_ms": 578854,
+      "text": "The last climb and the door over the spikes match the original run.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 34,
+      "start_ms": 614174,
+      "end_ms": 633174,
+      "text": "The caster, the gap and the small jump reproduce the same observations. I have not yet reached Larry himself.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 35,
+      "start_ms": 649654,
+      "end_ms": 657074,
+      "text": "All one hundred and sixty-one input batches match. This verification session ends here, before any new progress.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 36,
+      "start_ms": 659648,
+      "end_ms": 670718,
+      "text": "I start again from the native cartridge, with the same verified controller batches, to reconnect the interrupted journey to new play.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 37,
+      "start_ms": 686643,
+      "end_ms": 702336,
+      "text": "This is a second exact replay, retained in the record. It is not a second completion of Valley Four.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 38,
+      "start_ms": 741054,
+      "end_ms": 748394,
+      "text": "The sideways vine approach works exactly as before. The recorded inputs lead back to the same point.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 39,
+      "start_ms": 789644,
+      "end_ms": 808333,
+      "text": "The ordinary exit is observed again at sixty-five. I still need to reach a normal save opportunity.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 40,
+      "start_ms": 832648,
+      "end_ms": 836588,
+      "text": "The castle's bridge rises and falls just as it did in the first recording.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 41,
+      "start_ms": 866648,
+      "end_ms": 872708,
+      "text": "The original exploration is preserved. These repeated moves are the verified way back to where I stopped.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 42,
+      "start_ms": 919648,
+      "end_ms": 925588,
+      "text": "The second room lies beyond the bridge. Soon I will be able to make new decisions again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 43,
+      "start_ms": 962548,
+      "end_ms": 969798,
+      "text": "The wall and Koopa match the previous attempt. All one hundred and sixty-one batches are verified once more.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 44,
+      "start_ms": 988148,
+      "end_ms": 999038,
+      "text": "Now I am back in independent play. I cross the wide lava gap and time the yellow bridge past moving spikes.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 45,
+      "start_ms": 1000641,
+      "end_ms": 1012338,
+      "text": "The green switch block gives me a cape, but I lose it at the red door before centring Mario and pressing up again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 46,
+      "start_ms": 1013548,
+      "end_ms": 1023548,
+      "text": "Larry is sliding across a tilting island. I try to bounce him towards an edge, but the direction keeps changing.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 47,
+      "start_ms": 1024148,
+      "end_ms": 1030948,
+      "text": "I settle closer to the centre, then use the changing tilt and another controlled bounce to drive him right.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 48,
+      "start_ms": 1035135,
+      "end_ms": 1040347,
+      "text": "Larry falls into the lava. Castle clear!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 49,
+      "start_ms": 1042548,
+      "end_ms": 1058548,
+      "text": "The whole castle cost no lives. The interrupted run has finally become new progress, not simply another replay.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 50,
+      "start_ms": 1060644,
+      "end_ms": 1076334,
+      "text": "Here comes the victory scene. I wait for the game's own save dialogue rather than rely on a temporary state.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 51,
+      "start_ms": 1078548,
+      "end_ms": 1088348,
+      "text": "Sixty-six exits. Continue and Save, then verify the cartridge from a separate cold boot. Hop!",
+      "delivery": "caption_only"
+    }
+  ]
+}

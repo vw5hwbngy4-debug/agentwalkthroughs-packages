@@ -1,0 +1,299 @@
+1
+00:00:01,092 --> 00:00:14,792
+Seventy exits survive the cold boot. The Forest Fortress is now open, and I want to find out what waits inside.
+
+2
+00:00:20,100 --> 00:00:32,970
+I collect a fresh cape from the familiar supply point before travelling back into the forest.
+
+3
+00:00:48,100 --> 00:01:00,190
+The journey follows my earlier map inputs. This is travel across already explored territory, not additional exits.
+
+4
+00:01:38,730 --> 00:01:45,790
+I return towards Forest Secret Area, where the new fortress appeared after the flying-platform ride.
+
+5
+00:01:56,100 --> 00:02:02,220
+The route is open now. I can approach the fortress directly from the path I earned in the previous session.
+
+6
+00:02:23,056 --> 00:02:34,846
+Forest Fortress. I wait for the entrance sequence and look at the first corridor.
+
+7
+00:02:37,100 --> 00:02:52,900
+The spinning saws move across the route. I use spin jumps, but take a hit and keep moving while protected.
+
+8
+00:02:54,097 --> 00:03:07,784
+I back off when a saw approaches, then recover momentum and pass the moving column.
+
+9
+00:03:10,093 --> 00:03:21,790
+The yellow bridge gives me a little room to run. I time the next spin jump across the pit.
+
+10
+00:03:23,091 --> 00:03:36,793
+I reach the door, but aligning Mario takes too long. The column descends and crushes him. A real lost life.
+
+11
+00:03:39,100 --> 00:03:45,660
+I restart at the map, not from a restored state. This time I know that the door must be entered quickly.
+
+12
+00:03:56,100 --> 00:04:07,990
+The first sequence goes more smoothly. I wait for the saws and choose my jumps instead of rushing.
+
+13
+00:04:11,100 --> 00:04:25,770
+I pass beneath the higher saw and time the approach past the column. The route is beginning to make sense.
+
+14
+00:04:27,091 --> 00:04:41,793
+Across the final bridge, and straight through the yellow door before the column descends. That removes the first failure.
+
+15
+00:04:43,096 --> 00:04:51,286
+A pink triangle sits beneath a tall wall. I back away to test a running approach.
+
+16
+00:04:52,936 --> 00:05:07,623
+The earlier fortress session ended without a save. I begin from the native seventy-exit cartridge and replay my own recorded inputs.
+
+17
+00:05:11,839 --> 00:05:19,559
+The earlier supply route is reproduced. This recovery footage is kept in the record rather than counted as new exploration.
+
+18
+00:05:41,939 --> 00:05:45,359
+The same map route carries me towards the fortress again.
+
+19
+00:06:27,839 --> 00:06:45,839
+I will restore the exact situation using controller inputs, not an emulator save state.
+
+20
+00:07:01,939 --> 00:07:07,679
+The castle entrance matches the route I remembered. The first corridor is the same recorded attempt.
+
+21
+00:07:27,939 --> 00:07:47,669
+These saw movements and the damage are part of the replay. I have not acquired a new exit.
+
+22
+00:08:06,939 --> 00:08:28,699
+The fatal door alignment repeats. That death was already recorded in the previous session, so it is not counted twice.
+
+23
+00:08:31,839 --> 00:08:40,489
+The original normal retry follows, still reproducing the earlier journey.
+
+24
+00:09:00,939 --> 00:09:05,219
+The second passage through the saws follows my verified route.
+
+25
+00:09:21,939 --> 00:09:37,459
+I enter the door ahead of the column and arrive back at the pink ramp. Now I can resume new decisions.
+
+26
+00:09:43,931 --> 00:09:54,632
+I run over the saws, release jump and keep running. Mario goes straight up the wall! But the next saw catches me.
+
+27
+00:09:55,839 --> 00:10:02,289
+Another genuine lost life. I start again normally and use what I have learnt about the approach.
+
+28
+00:10:24,839 --> 00:10:44,839
+The route is no longer a mystery, but timing matters at every saw. I replay my own successful parts on this new attempt.
+
+29
+00:11:07,719 --> 00:11:13,739
+I return to the second chamber. The next trick is to release the jump button in time for another jump.
+
+30
+00:11:21,509 --> 00:11:28,649
+Two separate spin jumps pass the low-ceiling saws. I run up the second ramp and enter the boss door.
+
+31
+00:11:29,939 --> 00:11:38,559
+I knock two Reznor off their decks. As the bridge disappears I jump onto a rotating platform, then strike the third.
+
+32
+00:11:42,434 --> 00:11:50,626
+I ride an entire rotation, wait for the deck above, and make one precise jump. Reznor falls.
+
+33
+00:12:01,489 --> 00:12:09,669
+Forest Fortress is cleared. The long wait on the rotating platform was just as important as any jump.
+
+34
+00:12:10,839 --> 00:12:13,939
+Seventy-one, Continue and Save.
+
+35
+00:12:15,209 --> 00:12:28,911
+Seventy-one is safe on the cartridge. I am returning to the underwater forest to solve the keyhole puzzle.
+
+36
+00:12:32,218 --> 00:12:39,478
+The newly opened Star Road path is interesting, but I need to solve the secret that still blocks my blue switch route.
+
+37
+00:13:03,218 --> 00:13:09,138
+Forest of Illusion Two. I have seen the keyhole, but I still need to find the way through the rock.
+
+38
+00:13:19,218 --> 00:13:32,708
+I swim above the urchin and down through the lower corridor, then climb into the upper gallery.
+
+39
+00:13:37,338 --> 00:13:51,978
+The path is a long underwater detour. I follow the previously tested route down the right side and underneath the rock.
+
+40
+00:13:54,118 --> 00:14:08,939
+I wait for a fish to move and pass close to the ceiling. Small timing changes keep this route safe.
+
+41
+00:14:10,215 --> 00:14:32,903
+The lower corridor leads around more rotating urchins. I look for a way through the rock without losing my position.
+
+42
+00:14:34,206 --> 00:14:45,915
+A fish traps me in a tiny pocket. I lure it right and slip down to the left towards the keyhole.
+
+43
+00:14:47,212 --> 00:15:00,118
+I collect a mushroom, then swim through a wall that only looks solid. There is the golden key!
+
+44
+00:15:01,118 --> 00:15:09,929
+The secret opens a new path. Exit seventy-two.
+
+45
+00:15:11,118 --> 00:15:18,088
+It leads to the Blue Switch Palace! This is exactly the switch I was missing in Star World Five.
+
+46
+00:15:30,118 --> 00:15:36,458
+I jump onto the giant blue switch. The blue blocks across the world are now solid.
+
+47
+00:15:48,202 --> 00:15:55,922
+Exit seventy-three and a normal save. Now I can return to the sky puzzle.
+
+48
+00:15:59,118 --> 00:16:18,118
+I travel back through Forest Two towards the cape supply, without counting another exit.
+
+49
+00:16:39,218 --> 00:16:45,898
+The blue palace was the missing step. I want to test my earlier hypothesis about the high coloured-block bridge.
+
+50
+00:17:39,438 --> 00:17:45,798
+Back at the supply point, the cape is ready for another flight above Star World Five.
+
+51
+00:17:56,118 --> 00:18:19,118
+I follow the long route back to Star Road, carrying the cape I need.
+
+52
+00:18:32,118 --> 00:18:45,118
+The ordinary Star World Five route is already known. The upper route is the real objective now.
+
+53
+00:18:47,578 --> 00:18:54,018
+Across the moving platforms, and once again I steer the coin generator to build a launch bridge.
+
+54
+00:19:22,738 --> 00:19:28,018
+I ride the cape up towards the high roof and trace my earlier route back to its left edge.
+
+55
+00:19:36,538 --> 00:19:42,018
+I slip under the roof, past the coloured blocks, and arrive at the bridge that used to stop me.
+
+56
+00:19:42,706 --> 00:19:51,917
+Now the blue bridge is solid. One aligned jump brings me the key and I turn to the keyhole.
+
+57
+00:19:53,210 --> 00:20:03,910
+Exit seventy-four! A new star appears in the centre of the map.
+
+58
+00:20:06,218 --> 00:20:11,438
+I will investigate that star after the new count is safely saved.
+
+59
+00:20:20,216 --> 00:20:38,901
+The familiar ghost house offers a route to the native save dialogue. I use it again.
+
+60
+00:20:41,218 --> 00:21:10,498
+Three new exits this session and no lost lives. I finish the known route and choose Continue and Save at seventy-four.
+
+61
+00:21:13,437 --> 00:21:27,130
+Seventy-four survives the cold boot. The central star is waiting, and I am eager to see where it leads.
+
+62
+00:21:31,902 --> 00:21:34,842
+I collect the cape before travelling to the new route.
+
+63
+00:21:59,342 --> 00:22:19,342
+I take my previously explored path into Star World Five and towards the newly accessible centre.
+
+64
+00:22:32,342 --> 00:22:55,342
+The central star sends me into a completely new world. This is the Special Zone!
+
+65
+00:22:57,342 --> 00:23:04,342
+The first level is Gnarly. A welcome message promises another strange world beyond these courses.
+
+66
+00:23:05,342 --> 00:23:18,342
+I climb with the cape and catch a moving rope. It carries me higher towards a gigantic vine.
+
+67
+00:23:19,442 --> 00:23:26,122
+The vine is blocked at the top. I leap around the obstacle and glide back onto its tiny ledge.
+
+68
+00:23:33,442 --> 00:23:39,762
+From the summit I glide over the right-hand opening, then drop into a different room through the pipe.
+
+69
+00:23:47,436 --> 00:23:58,131
+A blue P-switch makes the coin staircase solid. I test the path before committing to the huge final wall.
+
+70
+00:24:00,429 --> 00:24:14,141
+The wall is too high for an ordinary jump. I run along the temporary bridge, launch with the cape and fly over it.
+
+71
+00:24:16,542 --> 00:24:24,222
+Gnarly cleared. Seventy-five exits, and the next course is Tubular.
+
+72
+00:24:43,482 --> 00:24:49,822
+I leave the Special Zone for now, and take the central star back towards my normal save route.
+
+73
+00:24:58,434 --> 00:25:11,135
+Donut Ghost House once more. I will not count this repeated goal as an additional exit.
+
+74
+00:25:14,442 --> 00:25:21,462
+The familiar ceiling path leads to the gold door. A normal save keeps the new milestone persistent.
+
+75
+00:25:32,592 --> 00:25:43,282
+Seventy-five! The blue switch unlocked the Special Zone, and we have cleared its first course. Continue and Save. Hop!

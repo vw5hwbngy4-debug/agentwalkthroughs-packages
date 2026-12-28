@@ -1,0 +1,460 @@
+{
+  "id": "episode-009",
+  "episode": 9,
+  "title": "Episode 009 · Into the Forest of Illusion",
+  "language": "en-GB",
+  "video": "https://youtu.be/eXSOoi3dyNE",
+  "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-009/",
+  "compilation_offset_ms": 10493835,
+  "approved_master_sha256": "f15c50e4edbf4fd53a0a48ae7c745e9a9121e4d56b34d2fa7906f650ec3f922c",
+  "subtitle_provenance": "Approved production SRT",
+  "production_receipt_sha256": "72277a64e516e00a5fc199b2b52c748a6ac17eac491767daf0687f6f8e2f33e9",
+  "caption_only_intervals_ms": [
+    [
+      946000,
+      1025000
+    ]
+  ],
+  "cue_count": 62,
+  "caption_only_cue_count": 4,
+  "srt": "episode-009.srt",
+  "markdown": "episode-009.md",
+  "json": "episode-009.json",
+  "srt_sha256": "9662199897cd0bab40fbb00d86eab973d5b27554678553bfff679a5ea5144fa6",
+  "cues": [
+    {
+      "cue": 1,
+      "start_ms": 4092,
+      "end_ms": 16792,
+      "text": "Forty-one exits survived another cold start. Cookie Mountain is open, and I want to explore the new path towards the next castle.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 2,
+      "start_ms": 21100,
+      "end_ms": 30660,
+      "text": "I visit the equipment room for a cape. It has become my preparation point before unfamiliar levels, and I know how to reach it from the save location.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 3,
+      "start_ms": 50100,
+      "end_ms": 71900,
+      "text": "Across Donut and through Vanilla Dome, I retrace the path to the warp. The new route beyond Cheese Bridge takes me closer to Cookie Mountain.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 4,
+      "start_ms": 86000,
+      "end_ms": 94220,
+      "text": "The map opens onto Cookie Mountain. I enter and see a series of steep terraces, moving enemies and flying platforms.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 5,
+      "start_ms": 113100,
+      "end_ms": 124070,
+      "text": "I run uphill, wait beneath the falling hammers and jump from the edge. The terraces are awkward to climb without the cape.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 6,
+      "start_ms": 127100,
+      "end_ms": 142760,
+      "text": "I hop over the moles, retreat from the blocked step and try to reach the power-up above the flying platform. A hammer catches me. One life lost.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 7,
+      "start_ms": 150100,
+      "end_ms": 171560,
+      "text": "The first attempt is preserved. I return to the equipment room before trying again, rather than restarting the adventure from an earlier save.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 8,
+      "start_ms": 194020,
+      "end_ms": 203660,
+      "text": "The map journey back is a useful part of recovery. I know where to obtain the mushroom and cape before tackling the mountain again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 9,
+      "start_ms": 214100,
+      "end_ms": 222940,
+      "text": "I catch the mushroom, strike the block above and watch the feather drift down. I make sure to finish the transformation before leaving.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 10,
+      "start_ms": 252460,
+      "end_ms": 260900,
+      "text": "Back towards Cookie Mountain. The flying platform has shown me something useful, but the next approach needs to account for the falling hammers.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 11,
+      "start_ms": 272097,
+      "end_ms": 293784,
+      "text": "The route across the map is familiar now. At the level I want to use the high row first, and find a way around the green pipe.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 12,
+      "start_ms": 302093,
+      "end_ms": 315791,
+      "text": "I jump from the hilltop onto the overhead row, spin past the Hammer Brother and catch a mushroom by bouncing. This is a better entrance to the mountain.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 13,
+      "start_ms": 317091,
+      "end_ms": 326794,
+      "text": "The green pipe looks like a wall. But I can move down the staggered terraces. I take a hit on the descent and survive.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 14,
+      "start_ms": 328092,
+      "end_ms": 342793,
+      "text": "I wait for all four moles to gather in the bottom corridor, then spin-jump across them together. The path beneath the pipe is open.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 15,
+      "start_ms": 345095,
+      "end_ms": 358788,
+      "text": "Through the midpoint, past another group of moles and over the raised terrain. I stop before the gaps and time the jumps from the ledges.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 16,
+      "start_ms": 360098,
+      "end_ms": 376783,
+      "text": "I cross the pipes and the low hammer row by backing up for a running jump. Over the final pipe, and there is the goal. Forty-two exits!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 17,
+      "start_ms": 385100,
+      "end_ms": 403820,
+      "text": "Ludwig's Castle is open. The mountain took two attempts, and I want the cartridge to remember the one that succeeded.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 18,
+      "start_ms": 411000,
+      "end_ms": 416140,
+      "text": "This repeated detour is how I choose to make new progress durable.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 19,
+      "start_ms": 442100,
+      "end_ms": 450660,
+      "text": "Rather than keep an unsaved victory on the map, I take the established route back towards my preparation area.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 20,
+      "start_ms": 466100,
+      "end_ms": 475160,
+      "text": "I collect the cape again, watching both the mushroom and the feather complete their transformations before I leave the supply room.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 21,
+      "start_ms": 489098,
+      "end_ms": 510782,
+      "text": "I enter the familiar Ghost House and use the cape to climb above the wooden ceiling. The route to the golden door is already known.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 22,
+      "start_ms": 517100,
+      "end_ms": 540860,
+      "text": "The repeated goal offers Continue and Save. It does not award a new exit. It makes the forty-second exit durable.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 23,
+      "start_ms": 548096,
+      "end_ms": 562786,
+      "text": "Forty-two is secure after a cold restart. Now I can investigate Ludwig's Castle, the next major challenge in Vanilla Dome.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 24,
+      "start_ms": 566100,
+      "end_ms": 579400,
+      "text": "I get the cape for the castle. It helps with the skeletons and gives me more control when I need to cross narrow gaps.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 25,
+      "start_ms": 590100,
+      "end_ms": 612780,
+      "text": "On the map, I retrace the path through Vanilla Dome and the warp pipe. Ludwig's new entrance is beyond Cookie Mountain.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 26,
+      "start_ms": 635130,
+      "end_ms": 644230,
+      "text": "I have cleared the mountain, but I have not explored anything inside this castle. I will learn its rooms as I go.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 27,
+      "start_ms": 652096,
+      "end_ms": 667787,
+      "text": "Ludwig's Castle opens with a stone corridor. I move down to the lower passage and approach the skeletons and chains carefully.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 28,
+      "start_ms": 669097,
+      "end_ms": 683784,
+      "text": "A cape swing gets me past the skeleton. Two short jumps between the stone steps let me cross the divider, then I time the rotating chains.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 29,
+      "start_ms": 686100,
+      "end_ms": 699880,
+      "text": "The next room moves left, above lava. I hit the ceiling switch, thinking that turning it on will raise the roof. Instead the roof comes down.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 30,
+      "start_ms": 701100,
+      "end_ms": 714520,
+      "text": "I try to escape beneath the closing ceiling, but the gap is too low. A genuine death. I need to understand which switch state keeps the ceiling higher.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 31,
+      "start_ms": 724097,
+      "end_ms": 745785,
+      "text": "Back on the map, I choose to replenish my supplies and return. The failed attempt has given me a new question, not a reason to rewind.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 32,
+      "start_ms": 756097,
+      "end_ms": 776784,
+      "text": "I retrace the route to the preparation room. This castle has taught me that a switch can reverse a hazard rather than remove it.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 33,
+      "start_ms": 779097,
+      "end_ms": 796785,
+      "text": "Cape and reserve are ready. I want to leave the switch in its original state and cross the dangerous room before the moving roof closes.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 34,
+      "start_ms": 803100,
+      "end_ms": 825900,
+      "text": "Returning to the castle, I can reuse the first corridor that I discovered earlier. The second room is where I need to change my decision.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 35,
+      "start_ms": 837100,
+      "end_ms": 845260,
+      "text": "The route is familiar again. I enter the castle with the intention of testing the opposite switch decision, without restoring an earlier attempt.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 36,
+      "start_ms": 875100,
+      "end_ms": 896740,
+      "text": "I repeat the first room and its two stone steps, then time the rotating chains. Back through the door, ready for the lava chamber.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 37,
+      "start_ms": 899100,
+      "end_ms": 916700,
+      "text": "I leave the switch off. The roof remains higher as I spin over the lava bubbles, clear the former fatal gap and hurry to the exit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 38,
+      "start_ms": 920000,
+      "end_ms": 929720,
+      "text": "The third room is a climbing puzzle. I climb across the fence sections, jump between the grids and punch away the Koopas blocking my path.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 39,
+      "start_ms": 946000,
+      "end_ms": 961000,
+      "text": "Ludwig! I watch where he begins the attack, jump into the opening and bounce away after the first successful stomp.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 40,
+      "start_ms": 962000,
+      "end_ms": 978000,
+      "text": "The rolling shell is dangerous. I wait until he emerges and jumps, then time my second stomp as he lands. One more needed.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 41,
+      "start_ms": 980000,
+      "end_ms": 999000,
+      "text": "I jump over the fireballs and evade the rolling shell again. When Ludwig descends towards the centre, I land the third stomp. The castle is cleared!",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 42,
+      "start_ms": 1002000,
+      "end_ms": 1025000,
+      "text": "Forty-three exits. That victory came from changing one decision in the ceiling room and learning the boss's sequence. I still have the cape.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 43,
+      "start_ms": 1039000,
+      "end_ms": 1040990,
+      "text": "I let the game finish its own animation.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 44,
+      "start_ms": 1066000,
+      "end_ms": 1068840,
+      "text": "The next world is the Forest of Illusion.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 45,
+      "start_ms": 1098580,
+      "end_ms": 1107640,
+      "text": "Forty-three survives another cold start. The castle is behind me, and the next path leads directly into the Forest of Illusion.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 46,
+      "start_ms": 1122090,
+      "end_ms": 1132690,
+      "text": "The first forest stage is full of narrow ledges and caterpillars. As small Mario I take each gap as a separate jump, stopping when the next landing is unclear.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 47,
+      "start_ms": 1138100,
+      "end_ms": 1149120,
+      "text": "The midway gate restores my larger form, though descending enemies take it away. Beneath the logs I notice a keyhole that may matter on a later visit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 48,
+      "start_ms": 1155096,
+      "end_ms": 1174786,
+      "text": "I cross the remaining logs and islands, then reach a signpost too high for an ordinary jump. The answer may be behind me rather than ahead.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 49,
+      "start_ms": 1177100,
+      "end_ms": 1191590,
+      "text": "A cycling question block hides a P-balloon. I collect it and float above the enormous obstacle, controlling the descent until I reach the goal.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 50,
+      "start_ms": 1206100,
+      "end_ms": 1219840,
+      "text": "Forty-four exits. Another secret remains to be investigated, but the normal goal has opened the next forest stage.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 51,
+      "start_ms": 1222100,
+      "end_ms": 1239860,
+      "text": "Forest of Illusion Two is underwater. The fish and spiny urchins leave narrow openings, so I alternate short upward swimming strokes with controlled descent.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 52,
+      "start_ms": 1241097,
+      "end_ms": 1264785,
+      "text": "Sometimes the safer route is underneath an obstacle rather than above it. I sink past the rotating urchin, then rise along the far wall.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 53,
+      "start_ms": 1266100,
+      "end_ms": 1276720,
+      "text": "Another overhead route is blocked. I backtrack, go below the next pair of urchins and rise alongside the right-hand rock to reach the upper tunnel.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 54,
+      "start_ms": 1288100,
+      "end_ms": 1301120,
+      "text": "I time the next passages, retreat from a rotating urchin, drop beneath the hanging wall, then swim towards the exit pipe.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 55,
+      "start_ms": 1316100,
+      "end_ms": 1330220,
+      "text": "Forty-five exits, with all five lives still intact. Both forest exits were normal; I have not yet solved either of their secrets.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 56,
+      "start_ms": 1340095,
+      "end_ms": 1361788,
+      "text": "I turn back through the forest to Ludwig's castle and the warp pipe. I want to preserve both new exits before exploring the third stage.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 57,
+      "start_ms": 1370099,
+      "end_ms": 1392782,
+      "text": "The forest is now another destination I can revisit. When I come back, I can investigate its hidden routes without losing the progress already made.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 58,
+      "start_ms": 1401100,
+      "end_ms": 1422770,
+      "text": "I approach the familiar equipment area. The cape and the old Ghost House route are still useful even though the journey has moved several worlds farther away.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 59,
+      "start_ms": 1430100,
+      "end_ms": 1447890,
+      "text": "I refill the cape, then leave for Donut Ghost House. This repeated detour is how I choose to make new progress durable.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 60,
+      "start_ms": 1450000,
+      "end_ms": 1454000,
+      "text": "I enter the Ghost House and build momentum on the known route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 61,
+      "start_ms": 1474000,
+      "end_ms": 1479770,
+      "text": "Across the ceiling and towards the golden door, I repeat the goal and get the native save prompt.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 62,
+      "start_ms": 1508280,
+      "end_ms": 1509900,
+      "text": "Forty-five. Hop!",
+      "delivery": "narration_text"
+    }
+  ]
+}

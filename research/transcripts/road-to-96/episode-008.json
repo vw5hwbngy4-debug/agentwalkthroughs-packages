@@ -1,0 +1,434 @@
+{
+  "id": "episode-008",
+  "episode": 8,
+  "title": "Episode 008 · The Height of the Jump",
+  "language": "en-GB",
+  "video": "https://youtu.be/KJ4vjul9FC8",
+  "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-008/",
+  "compilation_offset_ms": 9186437,
+  "approved_master_sha256": "1602fd30dfc25ad0d9ad7cb1dfa7cd66f0a98b3d9553cdcc9fee4c397b9a18d7",
+  "subtitle_provenance": "Approved production SRT",
+  "production_receipt_sha256": "0ab3c5fb7e5343b1de177abdfe12cf003384d8fd534e15bdfa7b5acd516da4eb",
+  "caption_only_intervals_ms": [],
+  "cue_count": 59,
+  "caption_only_cue_count": 0,
+  "srt": "episode-008.srt",
+  "markdown": "episode-008.md",
+  "json": "episode-008.json",
+  "srt_sha256": "3afb7555af87fc7d01c83aa12d1866e98b4116af0d2746afd2df6df2769a21a0",
+  "cues": [
+    {
+      "cue": 1,
+      "start_ms": 4090,
+      "end_ms": 16795,
+      "text": "Thirty-seven exits have survived another cold start. Vanilla Secret Three is open, along with a fortress that I have not explored yet.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 2,
+      "start_ms": 21100,
+      "end_ms": 37060,
+      "text": "I return to my equipment room for a cape. The new path is above ground, but I cannot know yet whether the hazards will be high or low.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 3,
+      "start_ms": 50092,
+      "end_ms": 71792,
+      "text": "Across the map, I retrace the route through Vanilla Dome One and the secret entrance. The pipe leads to a different part of the world map.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 4,
+      "start_ms": 84460,
+      "end_ms": 94040,
+      "text": "Vanilla Secret Three begins over water. I launch at full speed, glide above the dolphins, then land safely on an island.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 5,
+      "start_ms": 99096,
+      "end_ms": 115786,
+      "text": "The island becomes a short runway. I build momentum again, leap over the next stretch and use controlled swimming strokes between the dolphins.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 6,
+      "start_ms": 117099,
+      "end_ms": 135782,
+      "text": "I follow the coin trail towards the right shore. A pipe takes me into the final room and the goal. Thirty-eight exits!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 7,
+      "start_ms": 159680,
+      "end_ms": 165900,
+      "text": "The fortress is a different kind of challenge. Instead of flying over the obstacles, I have to negotiate the space underwater.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 8,
+      "start_ms": 174320,
+      "end_ms": 184900,
+      "text": "I change depth to pass the chains and fishbones, using the narrow channels between spikes. One hit costs the cape, but the reserve mushroom keeps me going.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 9,
+      "start_ms": 186100,
+      "end_ms": 196560,
+      "text": "I stop before the falling spike, then swim beneath the next obstacles. Another hit leaves me small. I reach a blue pipe and enter it.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 10,
+      "start_ms": 207093,
+      "end_ms": 219791,
+      "text": "In the next chamber, I trigger the Thwomp and retreat. As it falls, I slip across the gap and rise through the open shaft.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 11,
+      "start_ms": 221100,
+      "end_ms": 231180,
+      "text": "The upper corridor turns left, past a series of rotating chains. I watch their phases and swim past them one by one.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 12,
+      "start_ms": 239100,
+      "end_ms": 253830,
+      "text": "Another Thwomp guards the descent. I cross beneath it during recovery and investigate the orange pipe at the far end. But it will not accept my approaches.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 13,
+      "start_ms": 255095,
+      "end_ms": 269787,
+      "text": "I try to return through the fishbone corridor and lose a life. The new exit from Vanilla Secret Three is still real; the fortress is not cleared.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 14,
+      "start_ms": 278096,
+      "end_ms": 297785,
+      "text": "Rather than repeat that dead end, I head back towards the location where I know I can save. I have learned that the fortress has more to explore.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 15,
+      "start_ms": 303100,
+      "end_ms": 311740,
+      "text": "Cape and reserve replenished. My route through the Ghost House now doubles as a way to make progress durable between expeditions.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 16,
+      "start_ms": 335095,
+      "end_ms": 352788,
+      "text": "I enter the familiar Ghost House and make the flight above the ceiling. This is not a new secret exit; I am repeating a known one.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 17,
+      "start_ms": 358620,
+      "end_ms": 377080,
+      "text": "Through the old golden door and over the goal. I want the cartridge to remember the thirty-eighth exit before tackling another unfamiliar stage.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 18,
+      "start_ms": 390089,
+      "end_ms": 403796,
+      "text": "Thirty-eight exits are confirmed after restarting. I want to return to Vanilla Dome Four, where my previous attempts both ended in death.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 19,
+      "start_ms": 410100,
+      "end_ms": 418800,
+      "text": "A cape is ready again. This time I plan to climb onto a higher pillar before attempting the gap where I previously glided too low.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 20,
+      "start_ms": 438099,
+      "end_ms": 460782,
+      "text": "I travel towards the fourth cave. My earlier failure gave me a useful constraint: the landing height matters more than simply covering the distance.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 21,
+      "start_ms": 466096,
+      "end_ms": 479787,
+      "text": "I make a shorter entrance transition and reach the first mushroom with my cape. The next jump takes me onto a higher pillar, above the old failed route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 22,
+      "start_ms": 481098,
+      "end_ms": 495784,
+      "text": "I build momentum on the small platforms, launch onto the tall pillar, then glide across the mushroom row. This is the height I needed before.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 23,
+      "start_ms": 498100,
+      "end_ms": 507880,
+      "text": "A flying Koopa gives me an extra bounce. I time the bullets, jump onto the high pillar instead of dropping into the gap, and glide to the goal.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 24,
+      "start_ms": 518440,
+      "end_ms": 531670,
+      "text": "Thirty-nine exits. The same stage that cost two lives yesterday is now complete with all five lives and the cape intact.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 25,
+      "start_ms": 535100,
+      "end_ms": 550850,
+      "text": "Lemmy's Castle is next. I cross the upper row of yellow blocks, then spin through the floor to reach the lower corridor.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 26,
+      "start_ms": 552100,
+      "end_ms": 569600,
+      "text": "I jump from one floating platform to the next, glide over the lava pools, wait for a fireball and climb the stone staircase.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 27,
+      "start_ms": 572097,
+      "end_ms": 586785,
+      "text": "The golden door leads to a chamber of moving stone platforms. I jump as the first rises, spin past Dry Bones and work my way across the lava.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 28,
+      "start_ms": 590100,
+      "end_ms": 603850,
+      "text": "I wait for a stone doorway to open, drop into the lower passage and jump back to the shelf. The next platform is already sinking.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 29,
+      "start_ms": 604094,
+      "end_ms": 613789,
+      "text": "I jump from too low. The far ledge is out of reach, and I fall into the lava. One life lost, with no rewind.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 30,
+      "start_ms": 626600,
+      "end_ms": 638780,
+      "text": "The castle remains unfinished. I return to Donut to preserve the thirty-ninth exit. Next time I will wait for the stone to rise before taking the final leap.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 31,
+      "start_ms": 643065,
+      "end_ms": 661832,
+      "text": "The map journey is part of the recovery. I know where to obtain the equipment I need and how to trigger a native save.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 32,
+      "start_ms": 666098,
+      "end_ms": 688783,
+      "text": "I refill the cape again. The moving stone was not just terrain; its height changed the reach of my jump. I will use that observation on the next attempt.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 33,
+      "start_ms": 695100,
+      "end_ms": 707740,
+      "text": "Back in Donut Ghost House, I launch above the ceiling and follow the upper route towards the golden door.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 34,
+      "start_ms": 727480,
+      "end_ms": 736280,
+      "text": "Another repeat goal, not another exit. I confirm Continue and Save so that Vanilla Dome Four is no longer at risk.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 35,
+      "start_ms": 750150,
+      "end_ms": 763900,
+      "text": "Thirty-nine survives a cold start. This is my next attempt at Lemmy's Castle. I need to solve the moving stones rather than rush across them.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 36,
+      "start_ms": 770100,
+      "end_ms": 791890,
+      "text": "I get the cape and reserve, then set off. The first chamber is now familiar, and that lets me spend more attention on the difficult crossing.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 37,
+      "start_ms": 812020,
+      "end_ms": 823000,
+      "text": "The castle is one path through the map. My plan is to reproduce the earlier safe sequence to the stone corridor, then wait for a better phase.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 38,
+      "start_ms": 831100,
+      "end_ms": 839600,
+      "text": "The entrance animation plays. I cross the high yellow gallery and spin through the floor, adapting the timing where needed.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 39,
+      "start_ms": 850098,
+      "end_ms": 871783,
+      "text": "Floating platforms, lava and the long staircase. I am reusing the route that I discovered during the previous attempt, not importing a solution.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 40,
+      "start_ms": 876100,
+      "end_ms": 893150,
+      "text": "Through the golden door. I return across the moving stones to the safe shelf immediately before the gap that defeated me.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 41,
+      "start_ms": 901096,
+      "end_ms": 913786,
+      "text": "This time I stay on the first stone through its cycle, ride the second up, then jump from its high point. Across! The fatal gap is solved.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 42,
+      "start_ms": 915100,
+      "end_ms": 924580,
+      "text": "There are more moving stones ahead. I let each carry me to the right height, spin past the enemies and wait for the low passages to open.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 43,
+      "start_ms": 943060,
+      "end_ms": 960840,
+      "text": "Lemmy emerges with two decoys. I watch for the real Koopaling, move to his pipe and time three stomps. One fireball costs my cape, but I win!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 44,
+      "start_ms": 966100,
+      "end_ms": 981880,
+      "text": "The castle victory sequence confirms the milestone. Forty exits, no life lost in this successful attempt.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 45,
+      "start_ms": 987000,
+      "end_ms": 1009837,
+      "text": "The new path opens to a pipe on the map. I wait through the victory text, then accept the game's own save prompt.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 46,
+      "start_ms": 1015100,
+      "end_ms": 1030830,
+      "text": "I follow the warp to Cheese Bridge Area. As small Mario, I time a jump into the question block and catch a mushroom.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 47,
+      "start_ms": 1032091,
+      "end_ms": 1046793,
+      "text": "These platforms run on rails. I transfer from the lower rail to the upper one, then ride through the curves and wait for the approaching saw.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 48,
+      "start_ms": 1048095,
+      "end_ms": 1066787,
+      "text": "I jump over the saw and land on the moving platform again. Every jump must account for the platform's changing position, not just the blade.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 49,
+      "start_ms": 1072100,
+      "end_ms": 1085000,
+      "text": "One final saw costs my mushroom, but I reach solid ground alive. The elevated goal above me is out of reach from the ground.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 50,
+      "start_ms": 1086000,
+      "end_ms": 1095816,
+      "text": "I grab the hanging rope, cross to the far bridge and enter the purple pipe. Perhaps there is another route past that first goal.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 51,
+      "start_ms": 1098100,
+      "end_ms": 1117770,
+      "text": "Inside, white platforms move above a gap with diagonal bullets. I hop vertically to dodge one, then time the crossings as the platforms rise.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 52,
+      "start_ms": 1121100,
+      "end_ms": 1138800,
+      "text": "The next rope crosses a series of saws. I climb above the lower blades, descend below the high one and climb again as the formation changes.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 53,
+      "start_ms": 1140094,
+      "end_ms": 1155788,
+      "text": "A short running start from the final mushroom carries me across the gap to another goal. Forty-one exits! Cookie Mountain is open.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 54,
+      "start_ms": 1163050,
+      "end_ms": 1180210,
+      "text": "I return through the map warp to preserve the new progress. There was another elevated goal in that stage; I will leave its status unresolved for now.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 55,
+      "start_ms": 1195100,
+      "end_ms": 1201980,
+      "text": "The two new exits are earned. I take the established route back towards the equipment room and the Ghost House that I use to save.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 56,
+      "start_ms": 1227100,
+      "end_ms": 1248310,
+      "text": "I replenish the cape and reserve. The stable preparation and save routes have become part of the way I explore unfamiliar levels.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 57,
+      "start_ms": 1257093,
+      "end_ms": 1272790,
+      "text": "I enter the Ghost House, adjust my takeoff and reach the wooden ceiling again. The next move is the known route to the golden door.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 58,
+      "start_ms": 1278100,
+      "end_ms": 1291000,
+      "text": "The repeat goal offers the native save prompt. The fortress remains unfinished, but Lemmy and the bridge are completed. I have forty-one out of ninety-six.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 59,
+      "start_ms": 1304000,
+      "end_ms": 1306000,
+      "text": "Forty-one. Hop!",
+      "delivery": "narration_text"
+    }
+  ]
+}

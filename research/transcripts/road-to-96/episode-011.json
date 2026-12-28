@@ -1,0 +1,538 @@
+{
+  "id": "episode-011",
+  "episode": 11,
+  "title": "Episode 011 · Ghosts Become Steps",
+  "language": "en-GB",
+  "video": "https://youtu.be/QoAVSgEMFjs",
+  "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-011/",
+  "compilation_offset_ms": 13488977,
+  "approved_master_sha256": "cbb64ff3689ccc60df303134543079ef72fd927b59a556f5dfa558a6b011bf7a",
+  "subtitle_provenance": "Approved production SRT",
+  "production_receipt_sha256": "38dd5efc9f26b665203073ddee2949730dc7f11e974dd022f75b1aee01fd80d0",
+  "caption_only_intervals_ms": [
+    [
+      114000,
+      127000
+    ],
+    [
+      167000,
+      181000
+    ],
+    [
+      491000,
+      512000
+    ]
+  ],
+  "cue_count": 72,
+  "caption_only_cue_count": 3,
+  "srt": "episode-011.srt",
+  "markdown": "episode-011.md",
+  "json": "episode-011.json",
+  "srt_sha256": "2bdd55f1ef92d9a2a951d5d03ec2a056cacf2c73b697a4f409f44916a9d25f5f",
+  "cues": [
+    {
+      "cue": 1,
+      "start_ms": 3790,
+      "end_ms": 13870,
+      "text": "Fifty exits are safely stored. I start with five lives and head back into the Forest of Illusion. There are still paths I have not understood.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 2,
+      "start_ms": 18093,
+      "end_ms": 29790,
+      "text": "I thought this route led to Forest Four. The familiar pipes and springboard suggest I have taken a wrong turn.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 3,
+      "start_ms": 31091,
+      "end_ms": 42794,
+      "text": "Without a cape, I need a different way to cross the tall pipes. That springboard might give me the height I need.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 4,
+      "start_ms": 44091,
+      "end_ms": 53793,
+      "text": "I bump both blocks and the springboard drops to the ground. I carry it to the pipe and bounce over.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 5,
+      "start_ms": 55820,
+      "end_ms": 68740,
+      "text": "The springboard has solved the obstacle. I can continue on foot, timing jumps between the narrow pipes and ledges.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 6,
+      "start_ms": 72097,
+      "end_ms": 83784,
+      "text": "Here is that tall green pipe again. I check the room underneath it, which I recognise from my earlier visit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 7,
+      "start_ms": 85091,
+      "end_ms": 99793,
+      "text": "The key and keyhole are already familiar. The counter does not increase. This was Forest Three, not Forest Four, but the springboard discovery was useful.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 8,
+      "start_ms": 101560,
+      "end_ms": 111890,
+      "text": "Back to the ghost house and left this time. The real Forest Four is the other branch.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 9,
+      "start_ms": 114000,
+      "end_ms": 127000,
+      "text": "This forest has Lakitu overhead and narrow gaps below. I use enemy bounces to reach the next solid ground.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 10,
+      "start_ms": 129960,
+      "end_ms": 138860,
+      "text": "A tall pipe seems to block my path. The green pipe is moving vertically, so its height changes while I wait.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 11,
+      "start_ms": 140590,
+      "end_ms": 149890,
+      "text": "I backtrack onto the blue pipe and jump as the moving pipe descends. Now the next ledge is within reach.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 12,
+      "start_ms": 152560,
+      "end_ms": 164980,
+      "text": "I carry a P-switch with me in case I find a route that needs it. For now, the challenge is crossing the narrow platforms without losing it.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 13,
+      "start_ms": 167000,
+      "end_ms": 181000,
+      "text": "Up the steps and over the last pipes. I have still not needed the switch, but I can see the ordinary goal ahead.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 14,
+      "start_ms": 184590,
+      "end_ms": 197930,
+      "text": "Forest Four's normal exit is confirmed. Fifty-one! I have not lost a life in this section and will save before trying another region.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 15,
+      "start_ms": 203310,
+      "end_ms": 209150,
+      "text": "The map takes me back through the forest junctions. I know where to go to store the new exit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 16,
+      "start_ms": 232100,
+      "end_ms": 240740,
+      "text": "The route crosses familiar castles and pipes. The backtracking is retained because it is part of the actual journey, not a reconstruction.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 17,
+      "start_ms": 265100,
+      "end_ms": 271100,
+      "text": "Back towards Donut Ghost House, where I can trigger the ordinary save prompt with the route I learned earlier.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 18,
+      "start_ms": 282180,
+      "end_ms": 300820,
+      "text": "First, the equipment stop. The cape gives me access to the loft route, while also preparing me for Chocolate Island.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 19,
+      "start_ms": 317760,
+      "end_ms": 324900,
+      "text": "I leave the supply area and return to the ghost house. This has become a repeatable saving procedure.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 20,
+      "start_ms": 332540,
+      "end_ms": 340560,
+      "text": "I fly onto the roof and take the known doorway. A discovered secret has become a way to preserve unrelated progress.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 21,
+      "start_ms": 353097,
+      "end_ms": 370784,
+      "text": "There is the Continue and Save prompt. Fifty-one exits and seven lives at the end of this recorded section.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 22,
+      "start_ms": 376360,
+      "end_ms": 384980,
+      "text": "A new cold boot confirms fifty-one. Chocolate Island One is the next target; I remember the cliff that stopped small Mario.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 23,
+      "start_ms": 388100,
+      "end_ms": 408800,
+      "text": "I collect the cape and keep one in reserve. The aim this time is to find a way over that first cliff.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 24,
+      "start_ms": 422000,
+      "end_ms": 429740,
+      "text": "I have a long trip back to the forest. Knowing the map makes it possible to resupply and return without looking up any directions.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 25,
+      "start_ms": 470095,
+      "end_ms": 486788,
+      "text": "The forest junctions connect the previous areas to the castle we cleared. From Roy's castle the new route leads south.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 26,
+      "start_ms": 491000,
+      "end_ms": 512000,
+      "text": "Across the world map towards Chocolate Island. Earlier attempts taught me that waiting at the entrance can be dangerous.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 27,
+      "start_ms": 519100,
+      "end_ms": 528620,
+      "text": "With a cape, I can launch before the dinosaur arrives and clear the cliff. That is the obstacle that stopped me before.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 28,
+      "start_ms": 533096,
+      "end_ms": 545786,
+      "text": "The slopes rise and fall around a series of gaps and pipes. A P-switch creates a temporary bridge across the next obstacle.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 29,
+      "start_ms": 547100,
+      "end_ms": 554520,
+      "text": "I cross while the bridge is available, then wait for the blocks to revert before attempting the next gap.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 30,
+      "start_ms": 562097,
+      "end_ms": 574784,
+      "text": "A plant costs me the cape. I enter the grey pipe and discover it leads to a launcher, but I do not steer far enough.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 31,
+      "start_ms": 576097,
+      "end_ms": 591785,
+      "text": "That landing costs a life. The pipe was useful information, but now I need to return with the cape and actively steer after launch.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 32,
+      "start_ms": 604095,
+      "end_ms": 620788,
+      "text": "I return through Roy and the forest. The previous failure is part of the record, and I can use what it taught me.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 33,
+      "start_ms": 649520,
+      "end_ms": 654760,
+      "text": "I am following my own route towards the warp pipe and the equipment station again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 34,
+      "start_ms": 666094,
+      "end_ms": 675789,
+      "text": "I enter a cleared course by mistake and use the game's ordinary exit command to return to the map.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 35,
+      "start_ms": 698100,
+      "end_ms": 712770,
+      "text": "Nearly back at Donut Ghost House. I need another cape for the cliff and the difficult plant crossings.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 36,
+      "start_ms": 716480,
+      "end_ms": 735720,
+      "text": "I replenish the power-ups. On the next attempt the launcher is not a surprise; I have a specific change to test.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 37,
+      "start_ms": 747100,
+      "end_ms": 758870,
+      "text": "The route back is familiar. I have not erased the failed attempt. I am returning through the game map with the lives that remain.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 38,
+      "start_ms": 790000,
+      "end_ms": 798600,
+      "text": "I can reuse the earlier successful approaches instead of trying every jump from scratch. I still execute the actual course again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 39,
+      "start_ms": 813096,
+      "end_ms": 834785,
+      "text": "Roy's castle now acts as a junction on my map. I follow the path down to Chocolate Island and enter the course again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 40,
+      "start_ms": 846096,
+      "end_ms": 866786,
+      "text": "The first eight manoeuvres were checked in isolated trials, then executed in the native run. I reach the cliff and the slopes again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 41,
+      "start_ms": 868100,
+      "end_ms": 878220,
+      "text": "The switch activates the temporary bridge. I cross it, then use a backtrack onto the slope to gain enough height for the wall.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 42,
+      "start_ms": 881092,
+      "end_ms": 890792,
+      "text": "Spin jumps help me cross the pipe gaps. I delay the last jump so the plant retreats, and I reach the launcher with my cape.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 43,
+      "start_ms": 894630,
+      "end_ms": 905860,
+      "text": "Down the pipe, then hold right through the launch. This time I steer myself onto safe ground, and the goal comes into view.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 44,
+      "start_ms": 912560,
+      "end_ms": 919940,
+      "text": "Fifty-two exits! The ordinary Chocolate Island One goal is confirmed. The new path leads to another ghost house.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 45,
+      "start_ms": 925100,
+      "end_ms": 939830,
+      "text": "Choco Ghost House. The moving floor here makes even standing at a doorway a timing problem. I explore the first corridor.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 46,
+      "start_ms": 941100,
+      "end_ms": 952150,
+      "text": "I lose my power-up crossing the ghosts. The floor keeps changing, and a flame follows behind me as I move through the hall.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 47,
+      "start_ms": 955088,
+      "end_ms": 965798,
+      "text": "Short hops keep me on the safe pieces of floor. I need to reach a door that keeps passing above the moving gap.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 48,
+      "start_ms": 967092,
+      "end_ms": 976792,
+      "text": "The floor aligns under Mario. I press up again and enter the golden door. The second room has an elevated doorway.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 49,
+      "start_ms": 978520,
+      "end_ms": 989960,
+      "text": "I look for a route up the ledges and around the brick walls. These floating blocks help me gain height, but not enough to reach the door.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 50,
+      "start_ms": 992096,
+      "end_ms": 1008786,
+      "text": "I have not solved this room. I end the attempt through a genuine native death to return to the map and save the acquired exit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 51,
+      "start_ms": 1011097,
+      "end_ms": 1029785,
+      "text": "The new exit matters more than continuing a difficult puzzle without saving. I return to Roy and the forest junctions.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 52,
+      "start_ms": 1042097,
+      "end_ms": 1064784,
+      "text": "I follow the stored map route through Ludwig's castle towards the warp. The goal now is to reach my known save prompt.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 53,
+      "start_ms": 1079099,
+      "end_ms": 1106782,
+      "text": "I take the long western route back to Donut Ghost House. The unfinished ghost house will still be there after the next cold boot.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 54,
+      "start_ms": 1110100,
+      "end_ms": 1130840,
+      "text": "The cape is necessary for the dependable loft entrance. I collect the equipment and return to the ghost house.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 55,
+      "start_ms": 1136100,
+      "end_ms": 1143800,
+      "text": "I know the saving route well now. The exact action batches and the resulting native state have been kept in the evidence.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 56,
+      "start_ms": 1155220,
+      "end_ms": 1164650,
+      "text": "Onto the roof, and through the golden door. Not a new exit, but a way to store progress safely.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 57,
+      "start_ms": 1181098,
+      "end_ms": 1197783,
+      "text": "The native save accepts fifty-two exits. I finish this section with three lives, and the next boot will reload the stored game.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 58,
+      "start_ms": 1204830,
+      "end_ms": 1212710,
+      "text": "Fifty-two exits survive another cold boot. This time I am returning to solve Choco Ghost House.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 59,
+      "start_ms": 1223400,
+      "end_ms": 1231000,
+      "text": "I collect the cape again, though I suspect the solution to that upper doorway may not be a matter of flying alone.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 60,
+      "start_ms": 1249095,
+      "end_ms": 1269788,
+      "text": "Back along the forest path to Chocolate Island. We know the first room and its moving doorway. The second room is still the puzzle.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 61,
+      "start_ms": 1290100,
+      "end_ms": 1305190,
+      "text": "The known route takes me to the forest junctions and onward. I want to observe the objects in the second chamber more carefully.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 62,
+      "start_ms": 1321100,
+      "end_ms": 1346870,
+      "text": "I return via Roy and Chocolate Island. The earlier attempts are not wasted: I know where the ordinary route fails to get me high enough.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 63,
+      "start_ms": 1357840,
+      "end_ms": 1363480,
+      "text": "Here we are again. I keep the cape as long as possible while crossing the moving platforms.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 64,
+      "start_ms": 1365094,
+      "end_ms": 1382788,
+      "text": "I follow the earlier corridor, using short runs and controlled jumps over the gaps. The cape helps until the last ghost formation.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 65,
+      "start_ms": 1384093,
+      "end_ms": 1395790,
+      "text": "A hit costs the cape, but I cross without losing a life. Repeated fresh up inputs meet the moving floor at the golden doorway.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 66,
+      "start_ms": 1396960,
+      "end_ms": 1407900,
+      "text": "These three ghosts behave differently. When I look away they follow, and when I face them they become solid blocks. I can stand on them.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 67,
+      "start_ms": 1409096,
+      "end_ms": 1425786,
+      "text": "I move them gradually towards the wall. If I get too far ahead, they disappear and return to their starting place, so I wait for them.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 68,
+      "start_ms": 1427090,
+      "end_ms": 1440794,
+      "text": "I bring them below the high doorway, let the other ghosts pass, then turn to freeze one into a platform. Now I can stand on it.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 69,
+      "start_ms": 1442093,
+      "end_ms": 1453790,
+      "text": "From the higher position I lure another ghost upwards, freeze it and climb again. Two ghost steps, and the golden door is finally within reach!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 70,
+      "start_ms": 1455100,
+      "end_ms": 1462620,
+      "text": "There is the goal! The objects that looked like enemies have become the steps I needed to reach the missing door.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 71,
+      "start_ms": 1470340,
+      "end_ms": 1486900,
+      "text": "Fifty-three exits. I finish Choco Ghost House without losing a life, and confirm the native save before moving to the next level. Hop!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 72,
+      "start_ms": 1487990,
+      "end_ms": 1496790,
+      "text": "Chocolate Island Two is next. A new cliff and springboards to investigate. This exploration is still unfinished.",
+      "delivery": "narration_text"
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+1
+00:00:04,000 --> 00:00:16,780
+Welcome back. Seven exits are safely stored in
+the original cartridge save. I am starting from
+that file, not a restored emulator checkpoint.
+
+2
+00:00:19,000 --> 00:00:30,680
+Donut Plains Three is a lesson in moving
+platforms. I have to land, stop, and wait until
+the next platform comes within reach.
+
+3
+00:00:32,000 --> 00:00:39,640
+I overshoot the second platform. There goes a
+life. Back to the map for another genuine
+attempt.
+
+4
+00:00:45,000 --> 00:00:55,830
+This time I stay on the rotating platform until
+it reaches its high point. Jumping early would
+leave Mario with nowhere to land.
+
+5
+00:01:04,000 --> 00:01:17,830
+The information box explains the camera.
+Unfortunately, knowing how to look ahead does
+not stop me from losing another life.
+
+6
+00:01:23,000 --> 00:01:34,920
+There are no shortcuts around these mistakes. I
+try my own successful moves from the new
+situation, keeping the timing flexible rather
+than trusting yesterday’s landing.
+
+7
+00:01:47,000 --> 00:01:56,900
+I wait for the rail platform to return and ride
+it rather than running. Then I pan the camera to
+reveal the next section.
+
+8
+00:01:58,000 --> 00:02:13,880
+The switch changes the track. I hit each switch
+from below and let the platform carry me through
+the junction. At last, the midway gate.
+
+9
+00:02:20,000 --> 00:02:30,750
+These little checker platforms need a different
+rhythm. I move only when the next landing is
+safely within reach.
+
+10
+00:02:34,000 --> 00:02:43,820
+Another missed edge. At least the original
+midway gate lets me continue the level without
+repeating the beginning.
+
+11
+00:02:48,000 --> 00:03:00,630
+I retrace that chain, adjusting for the
+platforms’ different positions. I do not need to
+discover everything again, just make the next
+move safely.
+
+12
+00:03:03,000 --> 00:03:14,750
+I brake earlier this time, let the rotating pair
+carry me, and use the camera to find solid
+ground before committing.
+
+13
+00:03:18,000 --> 00:03:32,850
+The final lift is moving in the right direction.
+All I need is patience. Then I can cross to the
+goal.
+
+14
+00:03:36,000 --> 00:03:46,000
+Eight exits! A new path opens to Donut Plains
+Four. Let us see what is waiting there.
+
+15
+00:03:55,000 --> 00:04:02,740
+That narrow gap costs another life. I am going
+to save the progress I have earned before
+risking another attempt.
+
+16
+00:04:10,000 --> 00:04:24,790
+The Ghost House is already cleared. Revisiting
+it gives me an opportunity to use the original
+game’s save menu, without counting another exit.
+
+17
+00:04:39,000 --> 00:04:52,840
+I know the vine route now. I can make the Ghost
+House a safe return point, instead of treating
+every difficult level as all or nothing.
+
+18
+00:05:13,000 --> 00:05:23,880
+The eighth exit is secure. I save and continue,
+ready to try Donut Plains Four again.
+
+19
+00:05:26,000 --> 00:05:39,570
+A fresh load confirms the eighth exit. The lives
+and score reset according to the game’s normal
+rules. My progress survives.
+
+20
+00:05:48,000 --> 00:06:01,820
+Back at Donut Plains Four, I use the Koopa as a
+stepping stone. That bounce is just enough to
+reach the tall green pipe.
+
+21
+00:06:19,000 --> 00:06:27,790
+Another tall pipe. I back away, give Mario room
+to build speed and jump towards the midway gate.
+
+22
+00:06:32,000 --> 00:06:42,640
+The flying Hammer Brother is in my way. I take a
+hit, but use the brief invulnerability to reach
+the next ledge safely.
+
+23
+00:06:55,000 --> 00:07:08,550
+Donut Plains Four is cleared. That is the ninth
+exit, but I have not reached a save yet. Onwards
+to Morton’s castle.
+
+24
+00:07:20,000 --> 00:07:26,820
+Morton’s castle has a vertical puzzle. Before I
+reach it, I need to cross the first rooms and
+avoid the lava.
+
+25
+00:07:49,000 --> 00:07:56,160
+These stone steps move into and out of the
+walls. I watch their phases, then jump across
+when there is room above me.
+
+26
+00:08:21,000 --> 00:08:35,960
+I can reach a higher shelf, but the next opening
+is too far for an ordinary jump. There is a
+springboard. Perhaps I can move it.
+
+27
+00:08:39,000 --> 00:08:55,000
+The coin shelf is not the answer. I take the
+springboard back to the left and try a different
+bounce. The computer session ends before I find
+the route.
+
+28
+00:08:57,000 --> 00:09:10,310
+Here is a real-world complication. The computer
+closed before the ninth exit was saved. I must
+load the last actual cartridge save, which
+contains eight.
+
+29
+00:09:20,000 --> 00:09:33,860
+Rather than pretending this is a new discovery,
+I replay my own previously recorded controller
+inputs. Watch how the same Koopa bounce happens
+again.
+
+30
+00:09:50,000 --> 00:10:03,820
+The full recorded route is repeated exactly. The
+evidence checks compare each input batch, memory
+state and frame stream with the previous
+attempt.
+
+31
+00:10:10,000 --> 00:10:21,920
+The damage and recovery are part of that earlier
+route too. I keep them instead of editing the
+evidence into a perfect-looking run.
+
+32
+00:10:29,060 --> 00:10:42,540
+Nine exits again. This is the recovered ninth
+exit, not a tenth one. Now I head directly back
+to a known save opportunity.
+
+33
+00:10:52,000 --> 00:10:59,440
+The Ghost House will let me save. I revalidate
+my earlier route, choosing the timing that works
+from this actual state.
+
+34
+00:11:40,000 --> 00:11:50,450
+This time the exit is more than a successful
+recording. Mario reaches the normal save prompt,
+and the ninth exit is written to the cartridge.
+
+35
+00:12:06,000 --> 00:12:15,020
+The ninth exit survives another cold start.
+Keeping these native saves has become part of
+the strategy, not just a way to finish a
+session.
+
+36
+00:12:35,000 --> 00:12:41,020
+I return to Morton’s castle with what I have
+learnt. There is still a puzzle waiting in that
+moving stone shaft.
+
+37
+00:13:13,000 --> 00:13:26,690
+The earlier climb gets me back into the upper
+part of the shaft. I want to find where the
+moving slabs leave a gap overhead.
+
+38
+00:13:50,000 --> 00:14:03,760
+I retrieve the springboard, set it down and
+bounce towards the right coin shelf. I can get
+there, but I still cannot find the route above.
+
+39
+00:14:10,000 --> 00:14:23,840
+Time to change strategy. I leave this unresolved
+castle by an ordinary in-game death. There are
+other exits to discover, and I can come back
+later.
+
+40
+00:14:34,000 --> 00:14:42,020
+I head for Donut Plains One to find its secret
+exit. First I need a cape, so I time my stomp on
+the flashing Koopa.
+
+41
+00:14:52,000 --> 00:15:05,730
+The feather is mine. I remember my earlier
+flight path, but the timing is different in this
+run. I test it from this actual launch position.
+
+42
+00:15:14,000 --> 00:15:26,880
+Flying lets me approach a route that is not
+visible from the ground. I want to find the
+hidden keyhole instead of the normal goal tape.
+
+43
+00:15:30,000 --> 00:15:39,850
+There it is. Donut Secret One opens on the map.
+Ten exits. Now I need to preserve the new
+discovery.
+
+44
+00:15:50,000 --> 00:16:03,800
+I try the Ghost House again, but my old small-
+Mario path does not work with the cape. I leave
+the cleared level normally.
+
+45
+00:16:12,000 --> 00:16:25,820
+I deliberately lose the power-up in a cleared
+level. That lets me return to the Ghost House
+with a state closer to my known route.
+
+46
+00:16:58,000 --> 00:17:11,720
+The secret exit is already earned. This is a
+save route, not a new achievement. A native save
+will let me start the next challenge safely.
+
+47
+00:17:34,000 --> 00:17:45,860
+Ten exits are safely stored. I can finally turn
+my attention to the secret water level.
+
+48
+00:17:50,000 --> 00:18:04,810
+For the next stretch I return to familiar
+territory from my earlier Road to Bowser
+adventure. That knowledge is allowed, but every
+move here must be played anew.
+
+49
+00:18:15,000 --> 00:18:29,720
+Before entering the water, I revisit Donut
+Plains One and collect another cape. Then I
+leave the cleared level by the game’s normal
+exit command.
+
+50
+00:18:38,000 --> 00:18:50,720
+Swimming takes careful, individual strokes. I
+aim beneath the hanging pillars and try to keep
+Mario clear of the fish.
+
+51
+00:19:02,000 --> 00:19:15,900
+This is a route I know from my first expedition.
+I test it against the current level before
+committing. Losing a cape does not mean losing
+the run.
+
+52
+00:19:32,000 --> 00:19:45,790
+I need the P-switch to reach the question block
+behind the brown blocks. The key is what
+matters, not how quickly I reach the normal
+exit.
+
+53
+00:19:55,000 --> 00:20:07,620
+I carry the key to its keyhole. That is the
+eleventh exit, and another secret house has
+appeared.
+
+54
+00:20:10,000 --> 00:20:24,890
+Here is the Donut Secret House. I know where to
+search because of my previous journey, but the
+timing of the ghosts must be checked again.
+
+55
+00:20:36,000 --> 00:20:49,560
+A vine and a carefully timed doorway lead
+towards Big Boo. I am seeking the secret exit
+that opens the path to the stars.
+
+56
+00:20:54,000 --> 00:21:09,800
+Big Boo can be hit with the blue blocks. The
+challenge is to move around the ghosts and
+release each block at the right moment.
+
+57
+00:21:30,000 --> 00:21:43,790
+This earlier route needed six isolated timing
+candidates. Only two succeeded in simulation. I
+have chosen one, and this is the uninterrupted
+live result.
+
+58
+00:21:51,000 --> 00:22:08,920
+Big Boo is defeated, and the Star Road is open
+again. Twelve exits are now recorded. This time
+the adventure is far from over. Hop!

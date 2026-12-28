@@ -1,0 +1,639 @@
+{
+  "id": "episode-024",
+  "episode": 24,
+  "title": "Episode 024 · Architecture of a Secret",
+  "language": "en-GB",
+  "video": "https://youtu.be/F-X7_FaHqkg",
+  "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-024/",
+  "compilation_offset_ms": 31958638,
+  "approved_master_sha256": "1f55c8f32f236a0840ef2f9aaf28979aa64335a751790bcdf7eaf9f5adc5c92f",
+  "subtitle_provenance": "Approved production SRT",
+  "production_receipt_sha256": "56e2631675e5e738f3235396b2a3dac5bdaae411472ff2c6ff216e754e8fb1a2",
+  "caption_only_intervals_ms": [
+    [
+      407385,
+      411685
+    ],
+    [
+      510400,
+      523100
+    ],
+    [
+      672000,
+      686500
+    ],
+    [
+      720400,
+      737600
+    ],
+    [
+      738000,
+      750500
+    ],
+    [
+      910200,
+      920200
+    ],
+    [
+      1064431,
+      1088431
+    ],
+    [
+      1093431,
+      1103631
+    ],
+    [
+      1396431,
+      1399831
+    ]
+  ],
+  "cue_count": 83,
+  "caption_only_cue_count": 9,
+  "srt": "episode-024.srt",
+  "markdown": "episode-024.md",
+  "json": "episode-024.json",
+  "srt_sha256": "a21c2212b033dd5d294b90a6c8283121cf17fc3276e7bca5365f50742699492d",
+  "cues": [
+    {
+      "cue": 1,
+      "start_ms": 2120,
+      "end_ms": 14450,
+      "text": "Ninety exits are on the native save. Six remain. I am beginning near Valley Ghost House, with several hidden routes still to investigate.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 2,
+      "start_ms": 16600,
+      "end_ms": 39220,
+      "text": "I return to Valley of Bowser Four using my own earlier route. The initial movement does not line up with the current phase, and I lose a life. I start again normally.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 3,
+      "start_ms": 39800,
+      "end_ms": 46720,
+      "text": "I take short spin jumps over the Chucks, land on the rafts and stop before the next lava gap.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 4,
+      "start_ms": 48083,
+      "end_ms": 57324,
+      "text": "The yellow block gives me a mushroom. I use it as protection while crossing the next three moving rafts.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 5,
+      "start_ms": 57830,
+      "end_ms": 63830,
+      "text": "Past the optional pipe, I reveal the vine and climb towards the upper corridor.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 6,
+      "start_ms": 65990,
+      "end_ms": 75750,
+      "text": "I follow the known vine route and spin through the switch blocks, then lower myself toward the next raft field.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 7,
+      "start_ms": 76690,
+      "end_ms": 85690,
+      "text": "I cross the next raft, halfway gate and rolling rocks. Each moving foothold needs an accurate landing.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 8,
+      "start_ms": 86750,
+      "end_ms": 94590,
+      "text": "I try to escape a failing raft but fall into the lava. The death stays in the recording.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 9,
+      "start_ms": 99160,
+      "end_ms": 109520,
+      "text": "After the normal midpoint retry, I land nearer the centres of the rafts rather than their outer edges. That makes the next crossings safer.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 10,
+      "start_ms": 110200,
+      "end_ms": 120520,
+      "text": "I move up the steps, drop onto a sinking raft, then build speed for the longer gap. Each landing needs care.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 11,
+      "start_ms": 123392,
+      "end_ms": 130292,
+      "text": "The springboard takes me above the final Chuck. I can see a key, enclosed behind grey blocks.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 12,
+      "start_ms": 134510,
+      "end_ms": 147620,
+      "text": "Ordinary jumping does not reach that key. I suspect I might need a friend with a longer reach. For now I use the already-cleared normal goal.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 13,
+      "start_ms": 148597,
+      "end_ms": 164285,
+      "text": "I turn to Valley Ghost House to look for its alternate route. The key behind the wall will have to wait.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 14,
+      "start_ms": 170100,
+      "end_ms": 175660,
+      "text": "I follow my own earlier route through the first ghost corridor to the central switch chamber.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 15,
+      "start_ms": 182800,
+      "end_ms": 193440,
+      "text": "I activate the switch and enter a different branch to investigate a white room. The wooden shelves and question block deserve a closer look.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 16,
+      "start_ms": 197400,
+      "end_ms": 209300,
+      "text": "I test the question block. It produces a trail of coins, and I can actually direct that trail with the controller!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 17,
+      "start_ms": 209700,
+      "end_ms": 215420,
+      "text": "Back to the central room, I activate the timed switch and head for the far right.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 18,
+      "start_ms": 218697,
+      "end_ms": 231885,
+      "text": "I sprint over the pillars, collect the extra life at the far end, then enter the door that leads into the white room.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 19,
+      "start_ms": 232600,
+      "end_ms": 240240,
+      "text": "Instead of stomping this switch, I carry it over the staircase, underneath the wall and up through the wooden shelf.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 20,
+      "start_ms": 241484,
+      "end_ms": 247104,
+      "text": "Only one coin. I leave normally. Two clues, no new exit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 21,
+      "start_ms": 249573,
+      "end_ms": 262283,
+      "text": "The native save still reads ninety. I return to Valley Ghost House directly this time, without using the coin generator on an earlier visit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 22,
+      "start_ms": 264081,
+      "end_ms": 278471,
+      "text": "The question is whether I can use a fresh generator and the switch together. The game has already given me both tools.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 23,
+      "start_ms": 287200,
+      "end_ms": 293640,
+      "text": "I follow the established small Mario path to the switch chamber and activate the first switch.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 24,
+      "start_ms": 294579,
+      "end_ms": 307793,
+      "text": "I take the fast rightward corridor, through the far-right door into the white room, leaving the generator untouched until now.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 25,
+      "start_ms": 308380,
+      "end_ms": 316873,
+      "text": "I carry the unused switch through the room, then set it beside the generator. Everything I need is now in one place.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 26,
+      "start_ms": 317475,
+      "end_ms": 326779,
+      "text": "I activate the generator and steer the coins upwards and sideways. A zigzag staircase is taking shape, built from my own controller inputs.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 27,
+      "start_ms": 327895,
+      "end_ms": 330935,
+      "text": "My own ceiling traps me as I climb.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 28,
+      "start_ms": 343065,
+      "end_ms": 351305,
+      "text": "I leave normally and try again. The problem is not jumping higher. It is architecture: I built the staircase wrong.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 29,
+      "start_ms": 359585,
+      "end_ms": 379625,
+      "text": "I repeat the same route through the house, to the far door and the white room. This time I want a staircase that keeps rising towards the right.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 30,
+      "start_ms": 380177,
+      "end_ms": 388676,
+      "text": "I carry the switch back to the untouched generator and set it down. Now I can draw a different shape.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 31,
+      "start_ms": 389185,
+      "end_ms": 398925,
+      "text": "I steer the coins up, right, up and right again. Each step rises further towards the hidden upper part of the room.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 32,
+      "start_ms": 402075,
+      "end_ms": 407009,
+      "text": "Turn coins into blocks, climb the shelf. There is the key!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 33,
+      "start_ms": 407385,
+      "end_ms": 411685,
+      "text": "One more leap. I grab the key and reach the keyhole.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 34,
+      "start_ms": 411982,
+      "end_ms": 430570,
+      "text": "Exit ninety-one! I built my own staircase to discover that hidden route. The native save is confirmed. Five exits left.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 35,
+      "start_ms": 433100,
+      "end_ms": 445860,
+      "text": "The cold native boot confirms ninety-one exits. I return to investigate the other key that I saw behind the grey blocks.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 36,
+      "start_ms": 447595,
+      "end_ms": 466688,
+      "text": "I enter Valley Two briefly, then return to the map to revisit Valley Four. The five remaining secrets are still open questions.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 37,
+      "start_ms": 467597,
+      "end_ms": 489584,
+      "text": "I follow the map towards the level. Earlier, I reached the enclosed key, but I have not worked out how to extract it.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 38,
+      "start_ms": 490292,
+      "end_ms": 499892,
+      "text": "I repeat the opening jumps and reach the yellow block. This time the timing near the bank is wrong.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 39,
+      "start_ms": 500594,
+      "end_ms": 509889,
+      "text": "A native death and return to the map. I try again, because I want another chance at the route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 40,
+      "start_ms": 510400,
+      "end_ms": 523100,
+      "text": "Re-entering the stage normally, I attempt a slightly different approach to the mushroom block.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 41,
+      "start_ms": 523500,
+      "end_ms": 532550,
+      "text": "I brake sooner and try to catch the falling mushroom without drifting over the lava edge. But I still misjudge the movement.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 42,
+      "start_ms": 535900,
+      "end_ms": 545200,
+      "text": "A second genuine life lost. I decide not to repeat the same mistake again and change targets.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 43,
+      "start_ms": 546097,
+      "end_ms": 558884,
+      "text": "I travel towards the Chocolate area, thinking about where I might find Yoshi and what other exits remain available.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 44,
+      "start_ms": 570600,
+      "end_ms": 579550,
+      "text": "I cross the familiar path towards Chocolate Island. The enclosed key remains a hypothesis, not a solved route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 45,
+      "start_ms": 615810,
+      "end_ms": 625520,
+      "text": "I leave the Valley and make my way back to the mainland. Another ghost house has a route I still need to understand.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 46,
+      "start_ms": 642100,
+      "end_ms": 660760,
+      "text": "I return through Chocolate Ghost House towards the Forest of Illusion. Forest Ghost House is the next experiment.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 47,
+      "start_ms": 672000,
+      "end_ms": 686500,
+      "text": "I enter the house to search for its other exit, using the earlier route as a starting point.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 48,
+      "start_ms": 687100,
+      "end_ms": 699150,
+      "text": "Movement phases can change how a familiar sequence behaves. I revalidate the earlier passage rather than assume that every previous input will still work.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 49,
+      "start_ms": 720400,
+      "end_ms": 737600,
+      "text": "I make it back to the shelf with the P-switch in the second room. I want to carry it somewhere different this time.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 50,
+      "start_ms": 738000,
+      "end_ms": 750500,
+      "text": "I carry the switch left across the shelves, over the masonry and away from the door that I already know.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 51,
+      "start_ms": 750892,
+      "end_ms": 760791,
+      "text": "I reach the far-left wall and activate the switch. No door appears. That hypothesis did not work.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 52,
+      "start_ms": 762097,
+      "end_ms": 775784,
+      "text": "I return to the map normally, then re-enter for a fresh test involving one of the known doors.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 53,
+      "start_ms": 777000,
+      "end_ms": 785450,
+      "text": "The next experiment is not simply another traversal of the same room. I am trying to see whether a P-switch can alter where a door leads.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 54,
+      "start_ms": 799092,
+      "end_ms": 813592,
+      "text": "I navigate to the far gold door and enter. It leads me towards the known switch chamber again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 55,
+      "start_ms": 815100,
+      "end_ms": 821680,
+      "text": "I return to the shelf to recover the available switch. I want to know whether I can take it through the door.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 56,
+      "start_ms": 832400,
+      "end_ms": 847810,
+      "text": "I carry the switch to the golden door and enter while holding it. It is not retained and the destination is unchanged.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 57,
+      "start_ms": 849097,
+      "end_ms": 866054,
+      "text": "I return through the corridor, adjusting my timing, and prepare one more controlled test: enter the door while the switch is active.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 58,
+      "start_ms": 866693,
+      "end_ms": 881590,
+      "text": "I carry it into the alcove, activate it, and enter. That returns me to the same route too.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 59,
+      "start_ms": 889940,
+      "end_ms": 899140,
+      "text": "One more area remains to inspect. I know how to reach the roof but have not fully explored what is on its eastern side.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 60,
+      "start_ms": 900490,
+      "end_ms": 907610,
+      "text": "I carry the switch to the far-right corridor, activate it and enter the newly revealed blue door.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 61,
+      "start_ms": 910200,
+      "end_ms": 920200,
+      "text": "I climb to the roof, explore east and fail to cross the gap. No new exit today. The native ninety-one remains intact.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 62,
+      "start_ms": 922524,
+      "end_ms": 935221,
+      "text": "The native save still reads ninety-one. For the key behind the wall in Valley Four, I want to see whether I can find Yoshi.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 63,
+      "start_ms": 937951,
+      "end_ms": 946791,
+      "text": "I return towards Top Secret Area. I have used this place often for the cape and reserve, but I have not checked every available block.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 64,
+      "start_ms": 972528,
+      "end_ms": 992216,
+      "text": "The idea is to bring Yoshi to an inaccessible key. Whether his longer reach will work remains untested.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 65,
+      "start_ms": 1015531,
+      "end_ms": 1022911,
+      "text": "First I need to acquire him through normal gameplay. I have not looked up the solution or used an external route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 66,
+      "start_ms": 1064431,
+      "end_ms": 1088431,
+      "text": "I continue along the map towards my familiar resupply area. Five exits remain, and the key visible behind those blocks is a useful clue.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 67,
+      "start_ms": 1093431,
+      "end_ms": 1103631,
+      "text": "I enter Top Secret Area and check the middle question block. A green egg!",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 68,
+      "start_ms": 1104451,
+      "end_ms": 1110411,
+      "text": "I collect mushrooms from the supply blocks and work towards equipping a cape and reserve as well.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 69,
+      "start_ms": 1119919,
+      "end_ms": 1131830,
+      "text": "I wait for a feather and then mount Yoshi. The centre block has given me the companion I was looking for.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 70,
+      "start_ms": 1133531,
+      "end_ms": 1142611,
+      "text": "Now I have to get Yoshi through Valley of Bowser Four. It is not enough just to have him at the map entrance.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 71,
+      "start_ms": 1171531,
+      "end_ms": 1184131,
+      "text": "I have travelled this route alone many times. This visit has a different purpose: preserve Yoshi until I can test his reach near the enclosed key.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 72,
+      "start_ms": 1214531,
+      "end_ms": 1221071,
+      "text": "The existing map connections take me back towards the Valley, with Yoshi mounted and the cape ready.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 73,
+      "start_ms": 1257531,
+      "end_ms": 1266031,
+      "text": "From the Valley map, I approach the fourth stage with a different movement setup. The mounted jump is not identical to Mario's ordinary jump.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 74,
+      "start_ms": 1284528,
+      "end_ms": 1302916,
+      "text": "I enter with the cape and green Yoshi. Now I need to adjust the timing over the lava rafts.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 75,
+      "start_ms": 1303622,
+      "end_ms": 1312025,
+      "text": "I time mounted jumps over the Chucks, pass below the winged Koopa and stop before the next drop.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 76,
+      "start_ms": 1314051,
+      "end_ms": 1319731,
+      "text": "Across the moving rafts and onto the bank. I jump over the pipe and reveal the vine.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 77,
+      "start_ms": 1320231,
+      "end_ms": 1328651,
+      "text": "I test climbing while mounted. Yoshi cannot climb it. I leave him safely below and climb alone.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 78,
+      "start_ms": 1331218,
+      "end_ms": 1337831,
+      "text": "The upper block looked promising, but the green object is a one-up mushroom, not an egg.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 79,
+      "start_ms": 1338531,
+      "end_ms": 1349901,
+      "text": "I spin through the yellow block column. I will check another question block on the far side, in case it contains Yoshi.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 80,
+      "start_ms": 1355531,
+      "end_ms": 1363811,
+      "text": "I cross the lava and the midpoint, then carefully approach the small yellow foothold beneath the mysterious block.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 81,
+      "start_ms": 1367215,
+      "end_ms": 1373234,
+      "text": "The block contains a feather, not an egg. I leave normally. The vine remains the obstacle.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 82,
+      "start_ms": 1374531,
+      "end_ms": 1385351,
+      "text": "I travel to Valley Two to inspect another possible route. The isolated flight alternatives do not work in the current timing, so I do not commit them to live play.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 83,
+      "start_ms": 1396431,
+      "end_ms": 1399831,
+      "text": "No new exit. Five remain.",
+      "delivery": "caption_only"
+    }
+  ]
+}

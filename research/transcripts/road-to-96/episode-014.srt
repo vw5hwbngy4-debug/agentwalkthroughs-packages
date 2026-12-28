@@ -1,0 +1,295 @@
+1
+00:00:01,086 --> 00:00:11,801
+Welcome back to the Valley of Bowser. I begin from the verified native save at sixty exits, with the Ghost Ship already behind me.
+
+2
+00:00:16,888 --> 00:00:24,797
+The first valley level is unfinished. I re-enter it and repeat my own successful opening, not an external walkthrough.
+
+3
+00:00:26,091 --> 00:00:37,794
+The giant moles and the pink arches make this opening a sequence of short jumps. I take the higher staircase and keep moving above the hazards.
+
+4
+00:00:39,100 --> 00:00:49,900
+The narrow ceiling limits the jump. I time the approach, then cross the genuine midpoint and gain a mushroom.
+
+5
+00:00:55,500 --> 00:01:03,600
+Above the checkpoint is a spike bed. I accept one hit to cross it and collect the moon for extra lives.
+
+6
+00:01:05,100 --> 00:01:16,800
+The important change is here. Instead of dropping into the old dead end, I stop on the steps and take the previously missed upward junction.
+
+7
+00:01:18,095 --> 00:01:27,787
+A Chuck can smash this barrier for me. I let him work, bounce over him, but the highest corridor does not lead to the exit.
+
+8
+00:01:29,520 --> 00:01:37,440
+The next lane is another dead end. On the third lane, I back up for momentum and finally clear the narrow gap.
+
+9
+00:01:43,000 --> 00:01:55,000
+I lure the next Chuck away, reverse direction, and climb across the blocks. Now the maze is opening up.
+
+10
+00:01:56,094 --> 00:02:08,789
+I use the opening overhead, then let a Chuck break through the blue blocks. The far right still does not lead directly to the pipe.
+
+11
+00:02:10,091 --> 00:02:21,793
+I turn back down to the lower passage. Two more Chucks clear the last barrier, opening the way to the green pipe.
+
+12
+00:02:24,097 --> 00:02:34,784
+There it is. The pipe leads to a short exit corridor, and I cross the tape. That is exit sixty-one.
+
+13
+00:02:38,100 --> 00:02:47,120
+I return to the valley map. The route through this maze is solved, but I want the new exit stored in the native save.
+
+14
+00:02:55,100 --> 00:03:00,560
+I leave the valley the normal way, past the Ghost Ship and Wendy's Castle.
+
+15
+00:03:10,100 --> 00:03:28,780
+The game keeps the completed route on the map. I follow the already cleared nodes back across Chocolate Island.
+
+16
+00:03:36,100 --> 00:03:45,740
+The long return is part of the expedition. I preserve it because the save is a real in-game action, not an editing shortcut.
+
+17
+00:04:11,100 --> 00:04:18,280
+Past Roy, the Forest of Illusion and the earlier castles, I am heading for a place where I know the game offers a save.
+
+18
+00:04:51,000 --> 00:04:57,660
+This is a repeated journey, not a new exit. I am protecting the progress that has already been earned.
+
+19
+00:05:15,100 --> 00:05:20,320
+At Top Secret Area I replenish the cape for the familiar Donut Ghost House route.
+
+20
+00:05:39,590 --> 00:05:53,040
+I return to the Ghost House with the cape ready. The ascent here has become a reliable part of my save routine.
+
+21
+00:06:01,100 --> 00:06:09,930
+The concealed upper passage is now familiar. I use my earlier timing to reach it without rediscovering the route.
+
+22
+00:06:18,100 --> 00:06:36,670
+I repeat the exit and wait for the game's own Continue and Save prompt. The total is still sixty-one.
+
+23
+00:06:41,095 --> 00:06:54,788
+A cold boot checks the new native save. Sixty-one exits are retained, and the next target is Valley of Bowser Two.
+
+24
+00:06:57,100 --> 00:07:03,080
+First I replenish the cape, then begin the long journey back toward the valley.
+
+25
+00:07:37,420 --> 00:07:43,680
+I already know the route across the world map, so I can focus on the new level rather than rediscovering the approach.
+
+26
+00:08:11,100 --> 00:08:18,260
+The map journey is deliberately uncut in the recording. Every frame belongs to the original controller trace.
+
+27
+00:08:37,100 --> 00:08:43,020
+I head past the Forest and Chocolate Island. The native counter has not changed during this travel.
+
+28
+00:09:26,096 --> 00:09:42,785
+Past the fortress and Wendy's Castle, I approach the valley entrance again.
+
+29
+00:09:49,095 --> 00:10:02,788
+The yellow walls move. I glide to the first pillar, wait out the bat, then leap while the next block descends.
+
+30
+00:10:05,086 --> 00:10:15,802
+The wall becomes a lift rather than an obstacle. I wait for it to lower, ride it, then jump from the rising pillar.
+
+31
+00:10:18,100 --> 00:10:26,140
+I let another full movement cycle pass, glide over the turtle and time the last wall to reach the midpoint pipe.
+
+32
+00:10:37,097 --> 00:10:51,784
+In the next room the floor and ceiling move together. The safe passage changes with the phase.
+
+33
+00:10:54,095 --> 00:11:05,787
+I run through the shifting corridors only when there is a recess to stop in. The ceiling closes before I can continue.
+
+34
+00:11:11,097 --> 00:11:26,784
+I backtrack instead of forcing the jump. A route that was blocked a moment ago becomes available again.
+
+35
+00:11:31,098 --> 00:11:44,783
+The maze is a problem of timing as much as space. Every wait changes the next possible move.
+
+36
+00:11:46,100 --> 00:11:52,780
+The next opening leads toward the pipe. I hold position until it aligns, then enter.
+
+37
+00:12:04,100 --> 00:12:12,460
+The staircase starts to close. I retreat up the left side, unexpectedly reach the ceiling, and jump across its top.
+
+38
+00:12:18,092 --> 00:12:27,792
+The next rising floor traps me. The isolated candidate checks find no safe escape, and my actual attempt ends in a lost life.
+
+39
+00:12:29,260 --> 00:12:43,750
+I reload the verified native sixty-one exit save by cold boot. This is the start of another real attempt.
+
+40
+00:12:46,095 --> 00:13:04,787
+My own earlier input batches provide a tested route back to the level. I check their recorded screen hashes as I replay them.
+
+41
+00:13:10,000 --> 00:13:34,000
+The previously successful map journey is reused here. No new exit is being claimed until the game itself registers it.
+
+42
+00:14:16,540 --> 00:14:20,680
+I follow the familiar path through the Forest of Illusion again.
+
+43
+00:14:25,100 --> 00:14:33,020
+The earlier attempt taught me where the level becomes dangerous. I want to change the timing before that point, not after it.
+
+44
+00:15:15,520 --> 00:15:19,960
+I approach the valley and begin the same level from the native game state.
+
+45
+00:15:38,090 --> 00:15:50,794
+The opening sequence is my recorded controller route. I use the yellow pillars, wait for the bat, and clear the descending wall.
+
+46
+00:15:53,094 --> 00:16:05,789
+The timing from the earlier attempt still works. I ride the moving pillar and leap away from the swooper.
+
+47
+00:16:17,750 --> 00:16:23,730
+I wait a full phase, clear the last yellow wall and return to the midpoint pipe.
+
+48
+00:16:32,700 --> 00:16:40,220
+In the moving maze, the earlier sequence of waits and short runs matches the recorded screen observations.
+
+49
+00:16:43,094 --> 00:16:55,789
+I reach a safe recess and retreat at the closing ceiling, exactly where I had learned to stop.
+
+50
+00:16:58,098 --> 00:17:15,783
+Another phase opens a former obstruction. I backtrack and choose the corridor when it is safe.
+
+51
+00:17:20,100 --> 00:17:24,860
+The floor shifts, and the earlier route takes me through the next two openings.
+
+52
+00:17:40,100 --> 00:17:45,280
+I enter the aligned pipe and climb the staircase to set up the previous escape.
+
+53
+00:17:55,120 --> 00:18:03,760
+All thirty-seven earlier input batches have matched. From here I change the route to tackle the place where I died.
+
+54
+00:18:06,060 --> 00:18:16,720
+I jump into the next recess earlier in the cycle. This clears the previous fatal crusher, but the spike gap ahead is still dangerous.
+
+55
+00:18:18,097 --> 00:18:27,784
+I lose forward momentum in the gap. Even using the reserve mushroom cannot rescue this attempt.
+
+56
+00:18:29,100 --> 00:18:41,870
+I retry from the game's native midpoint. Without the cape, I take a mushroom and enter the pipe as Super Mario.
+
+57
+00:18:43,000 --> 00:18:57,000
+The moving maze is in a new phase. I release the item and move through the first part cautiously.
+
+58
+00:18:59,100 --> 00:19:04,960
+I reach a familiar safe recess, wait for a cycle and head into the lower passage.
+
+59
+00:19:21,000 --> 00:19:39,000
+The next gap closes. I retreat and cross when the opposite phase makes a route available.
+
+60
+00:19:40,100 --> 00:19:55,840
+A slightly longer retreat opens the closing corridor. This is a new timing solution rather than the old replay.
+
+61
+00:19:57,100 --> 00:20:02,220
+I reach the aligned pipe and enter the third room as Super Mario.
+
+62
+00:20:13,030 --> 00:20:19,830
+I jump early from the steps, land above the mole and reach the edge of the second moving floor.
+
+63
+00:20:21,100 --> 00:20:31,800
+The decisive jump needs fresh timing after eleven frames of running. I take a hit on the mole ledge and run past during invulnerability.
+
+64
+00:20:35,650 --> 00:20:43,730
+Course clear. The native exit counter advances to sixty-two. The earlier mistakes remain in the recording.
+
+65
+00:20:56,680 --> 00:21:00,780
+Now I return from the valley toward the known in-game save point.
+
+66
+00:21:04,100 --> 00:21:09,200
+Across Chocolate Island, I follow the same cleared map nodes that took me back before.
+
+67
+00:21:40,100 --> 00:21:46,120
+The goal is not another course clear here. It is to preserve the sixty-two exits in the native save.
+
+68
+00:22:15,000 --> 00:22:35,000
+Past the earlier castles and the Forest, the return route has become a dependable routine.
+
+69
+00:23:10,120 --> 00:23:15,000
+I approach Donut Ghost House, the place where my repeatable save route is available.
+
+70
+00:23:19,560 --> 00:23:25,400
+At Top Secret Area I resupply the cape, so that the ghost-house ascent will be easy to repeat.
+
+71
+00:23:43,100 --> 00:23:48,840
+I return to the ghost house and prepare to take its familiar exit again.
+
+72
+00:24:03,000 --> 00:24:14,000
+A short cape ascent brings me into the upper passage, using the timing I had verified earlier.
+
+73
+00:24:17,000 --> 00:24:35,000
+The familiar exit triggers the normal save opportunity. The total remains sixty-two; this is preservation, not a new milestone.
+
+74
+00:24:37,320 --> 00:24:41,840
+Sixty-two exits, saved. Onward to the next challenge.

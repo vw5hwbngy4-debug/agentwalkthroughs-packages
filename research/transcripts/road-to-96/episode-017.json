@@ -1,0 +1,578 @@
+{
+  "id": "episode-017",
+  "episode": 17,
+  "title": "Episode 017 · A Bridge of Coins",
+  "language": "en-GB",
+  "video": "https://youtu.be/47Oip3WbBNM",
+  "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-017/",
+  "compilation_offset_ms": 21870307,
+  "approved_master_sha256": "6c9b667b1379a117d44ad3b9f3bcf593d93fe52630cbee531fe4bb622ef57f9b",
+  "subtitle_provenance": "Approved production SRT",
+  "production_receipt_sha256": "205e409c6deea14be8076c24dfab58a47e95208a0add00638a8d9bd1d28684bc",
+  "caption_only_intervals_ms": [
+    [
+      664653,
+      677653
+    ],
+    [
+      1055720,
+      1079720
+    ],
+    [
+      1081720,
+      1095720
+    ],
+    [
+      1096720,
+      1108720
+    ],
+    [
+      1111445,
+      1125445
+    ],
+    [
+      1322445,
+      1337445
+    ]
+  ],
+  "cue_count": 76,
+  "caption_only_cue_count": 6,
+  "srt": "episode-017.srt",
+  "markdown": "episode-017.md",
+  "json": "episode-017.json",
+  "srt_sha256": "e310c522c5c326583bda67ca07ae57a28abf1402607233973cd6fef1dde2961b",
+  "cues": [
+    {
+      "cue": 1,
+      "start_ms": 1094,
+      "end_ms": 14789,
+      "text": "Sixty-six exits are confirmed on the cartridge. Now I can leave the Valley and revisit some of my unsolved secrets.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 2,
+      "start_ms": 19100,
+      "end_ms": 30990,
+      "text": "I look for the way back through Valley Ghost House, towards the earlier parts of the world.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 3,
+      "start_ms": 39100,
+      "end_ms": 52830,
+      "text": "I retrace the route through Wendy's territory and Chocolate Island. This is simply travel, not a new clear.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 4,
+      "start_ms": 77100,
+      "end_ms": 92140,
+      "text": "My previously recorded map inputs are useful here. They let me return to places I already know without guessing the route again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 5,
+      "start_ms": 113096,
+      "end_ms": 131785,
+      "text": "I am heading for a supply point before the next Star Road challenge. A cape will let me investigate the upper and lower paths.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 6,
+      "start_ms": 169098,
+      "end_ms": 186784,
+      "text": "Back in familiar territory now. There is still a puzzle in Star World Four that I couldn't solve on my earlier visit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 7,
+      "start_ms": 193100,
+      "end_ms": 200840,
+      "text": "Top Secret Area is my supply room. I collect the cape and carry a reserve before setting off again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 8,
+      "start_ms": 212093,
+      "end_ms": 228790,
+      "text": "I take the known route to Star Road. This time the red switch blocks should be solid.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 9,
+      "start_ms": 232097,
+      "end_ms": 252784,
+      "text": "The star paths are useful shortcuts between distant parts of the map. I follow the eastern warp into Star World Four.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 10,
+      "start_ms": 254090,
+      "end_ms": 265795,
+      "text": "I reuse the earlier platform manoeuvres and reach the question block. A cape glide helps me cross the long opening.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 11,
+      "start_ms": 267100,
+      "end_ms": 275540,
+      "text": "From the rotary platform I land on the green runway, then gain enough height to look down towards the hidden approach.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 12,
+      "start_ms": 282100,
+      "end_ms": 292240,
+      "text": "There is the lower shelf, and the red switch bridge works now. A cape spin reveals the key beside the keyhole.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 13,
+      "start_ms": 298820,
+      "end_ms": 304900,
+      "text": "Secret exit sixty-seven! The mystery that stopped me yesterday is finally solved.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 14,
+      "start_ms": 307093,
+      "end_ms": 323790,
+      "text": "A new star path opens to Star World Five. I cross the first moving platforms and find a P-switch.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 15,
+      "start_ms": 325091,
+      "end_ms": 335793,
+      "text": "I activate it, then investigate the directional coin block. The coins rise too high for the bridge I need.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 16,
+      "start_ms": 337091,
+      "end_ms": 349794,
+      "text": "My runway is too short for sustained flight. I glide as far as I can, but fall into the gap.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 17,
+      "start_ms": 352100,
+      "end_ms": 363560,
+      "text": "One genuine lost life. I keep this failure in the recording and take the known warp back to a safe save route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 18,
+      "start_ms": 375100,
+      "end_ms": 382040,
+      "text": "I know more about the next attempt now: I need to control the coin path and build a better runway.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 19,
+      "start_ms": 401590,
+      "end_ms": 408210,
+      "text": "I collect a fresh cape. Before trying that puzzle again, I want the sixty-seven exits saved safely.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 20,
+      "start_ms": 429100,
+      "end_ms": 433380,
+      "text": "Donut Ghost House is where I can trigger the game's normal save dialogue.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 21,
+      "start_ms": 445100,
+      "end_ms": 451120,
+      "text": "The hidden passage is well understood by now. I repeat it only to save the progress made elsewhere.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 22,
+      "start_ms": 465250,
+      "end_ms": 480640,
+      "text": "Sixty-seven, safely recorded. Next time I will bring the switch closer to the coin generator.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 23,
+      "start_ms": 482745,
+      "end_ms": 496444,
+      "text": "Sixty-seven survives the cold boot. I am going back to Star World Five with a different plan.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 24,
+      "start_ms": 501753,
+      "end_ms": 510673,
+      "text": "I resupply the cape and reserve for the flight. The last fall taught me that the launch is as important as the glide.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 25,
+      "start_ms": 529753,
+      "end_ms": 533553,
+      "text": "The earlier path takes me straight back towards the star warp.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 26,
+      "start_ms": 547753,
+      "end_ms": 560653,
+      "text": "The coins can create a bridge when a switch is active. I want that bridge to extend my take-off runway.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 27,
+      "start_ms": 568753,
+      "end_ms": 580283,
+      "text": "I enter Star World Five and cross the first familiar platforms. Here comes the switch again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 28,
+      "start_ms": 587753,
+      "end_ms": 594093,
+      "text": "This time I carry the switch to the generator, then steer the coin trail horizontally.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 29,
+      "start_ms": 597647,
+      "end_ms": 606942,
+      "text": "A running jump reaches my temporary bridge. I launch at full speed and land across the enormous gap!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 30,
+      "start_ms": 607742,
+      "end_ms": 619449,
+      "text": "I test the pipes and move through the higher platform chain. The ordinary route is opening ahead.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 31,
+      "start_ms": 620748,
+      "end_ms": 629440,
+      "text": "The hanging pipes make jumping difficult. I back away, wait for the enemy and use a cape strike.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 32,
+      "start_ms": 630749,
+      "end_ms": 643439,
+      "text": "There is the ordinary goal. The temporary bridge worked, and I have lost no lives on this attempt.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 33,
+      "start_ms": 644748,
+      "end_ms": 658441,
+      "text": "Exit sixty-eight. The secret here remains a mystery, so I will save this success before exploring again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 34,
+      "start_ms": 664653,
+      "end_ms": 677653,
+      "text": "Back to Donut Ghost House to preserve the new exit through the normal game mechanism.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 35,
+      "start_ms": 678753,
+      "end_ms": 696393,
+      "text": "I repeat the familiar route to the gold door, with no new exit added to the total.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 36,
+      "start_ms": 700750,
+      "end_ms": 715437,
+      "text": "Continue and Save. Sixty-eight exits are ready for a cold boot.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 37,
+      "start_ms": 717811,
+      "end_ms": 731513,
+      "text": "I start with sixty-eight exits. I still wonder what I might have flown past above the screen in Star World Five.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 38,
+      "start_ms": 737820,
+      "end_ms": 742500,
+      "text": "A fresh cape from the familiar supply route will help me test that question.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 39,
+      "start_ms": 764820,
+      "end_ms": 768340,
+      "text": "I reuse the map route I recorded in the previous session.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 40,
+      "start_ms": 804860,
+      "end_ms": 808720,
+      "text": "The same star warp leads to the area where the coin bridge worked.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 41,
+      "start_ms": 812720,
+      "end_ms": 821050,
+      "text": "Across the platform chain, and back to the P-switch again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 42,
+      "start_ms": 825813,
+      "end_ms": 840510,
+      "text": "I rebuild the bridge and use the proven launch. I want to examine the pipes first.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 43,
+      "start_ms": 847820,
+      "end_ms": 863540,
+      "text": "The hanging green pipe does not open a new room from this position. I leave the cleared course through the ordinary exit command.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 44,
+      "start_ms": 875040,
+      "end_ms": 881400,
+      "text": "On the next entry I change the objective: instead of simply crossing the gap, I search the sky.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 45,
+      "start_ms": 885820,
+      "end_ms": 895770,
+      "text": "I pull up out of the dive. There is a whole hidden road of coloured blocks high above the ordinary route!",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 46,
+      "start_ms": 900820,
+      "end_ms": 914090,
+      "text": "I can see the key chamber. The blue blocks ahead aren't solid, so I trace the roof backwards to find its entrance.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 47,
+      "start_ms": 915814,
+      "end_ms": 928510,
+      "text": "I slide beneath the low blocks and reach the red bridge. The inactive blue blocks stop me. That is a clue, not a new exit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 48,
+      "start_ms": 940770,
+      "end_ms": 947570,
+      "text": "I return through my known map route. I will need to investigate the missing switch before solving that sky path.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 49,
+      "start_ms": 958820,
+      "end_ms": 965000,
+      "text": "Another secret remains in the Forest of Illusion. I remember a keyhole in the underwater course.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 50,
+      "start_ms": 997817,
+      "end_ms": 1016504,
+      "text": "The earlier forest route brings me back to the second course. This time the problem is how to get around a huge rock.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 51,
+      "start_ms": 1020820,
+      "end_ms": 1026080,
+      "text": "I make the first swims, accept a hit and keep moving through the upper passage.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 52,
+      "start_ms": 1036180,
+      "end_ms": 1042940,
+      "text": "The rotating urchins make tight spaces difficult. I time the descent and stay close to the ceiling when needed.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 53,
+      "start_ms": 1055720,
+      "end_ms": 1079720,
+      "text": "I approach the keyhole region using the earlier path, then adjust my position beside the rock.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 54,
+      "start_ms": 1081720,
+      "end_ms": 1095720,
+      "text": "I test another route around the rock and through the pocket below the urchin corridor.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 55,
+      "start_ms": 1096720,
+      "end_ms": 1108720,
+      "text": "A diagonal swim gets me out of a difficult pocket. I leave safely, but the keyhole route remains unresolved.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 56,
+      "start_ms": 1111445,
+      "end_ms": 1125445,
+      "text": "The cartridge still holds sixty-eight exits. I have two unresolved problems, so I choose a different mystery in the forest.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 57,
+      "start_ms": 1130545,
+      "end_ms": 1135665,
+      "text": "The cape is my tool for reaching elevated pipes and observing routes from above.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 58,
+      "start_ms": 1157545,
+      "end_ms": 1160905,
+      "text": "I travel the familiar route back towards the Forest of Illusion.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 59,
+      "start_ms": 1192545,
+      "end_ms": 1212245,
+      "text": "I am looking for a route I did not explore while clearing the ordinary stages. A visible pipe is worth investigating.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 60,
+      "start_ms": 1227215,
+      "end_ms": 1234345,
+      "text": "Forest of Illusion Four. This is where I want to explore an elevated blue pipe.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 61,
+      "start_ms": 1235545,
+      "end_ms": 1243285,
+      "text": "I fly above the canopy and past Lakitu, then look back towards the interesting platform near the midpoint.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 62,
+      "start_ms": 1250539,
+      "end_ms": 1260233,
+      "text": "I double back and try relocating the switch near the coins. The result is not the staircase I expected.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 63,
+      "start_ms": 1261534,
+      "end_ms": 1270242,
+      "text": "Instead, I run from the hill, glide onto the blue pipe, clear the plant with my cape and go down.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 64,
+      "start_ms": 1271541,
+      "end_ms": 1284231,
+      "text": "The secret chamber has a key on a pedestal. I carry it to the keyhole. That is exit sixty-nine.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 65,
+      "start_ms": 1285965,
+      "end_ms": 1293385,
+      "text": "The newly opened Forest Secret Area is a forest in the sky. I start with a small winged platform.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 66,
+      "start_ms": 1311885,
+      "end_ms": 1320985,
+      "text": "I thought I would have to keep jumping from block to block, but this one travels forward while rising and falling.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 67,
+      "start_ms": 1322445,
+      "end_ms": 1337445,
+      "text": "Now I ride it and jump only when a Koopa crosses my path. The whole stage has a rhythm of its own.",
+      "delivery": "caption_only"
+    },
+    {
+      "cue": 68,
+      "start_ms": 1342485,
+      "end_ms": 1359135,
+      "text": "A long stretch is safe to ride. Waiting on the right platform is the strategy, not an absence of progress.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 69,
+      "start_ms": 1364536,
+      "end_ms": 1380239,
+      "text": "Still on the same airborne platform, and the goal is coming up. I let the ride take Mario right through it.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 70,
+      "start_ms": 1382542,
+      "end_ms": 1397445,
+      "text": "Seventy exits! Another fortress is open. The two forest routes are clear without a lost life.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 71,
+      "start_ms": 1400445,
+      "end_ms": 1409165,
+      "text": "I return to the forest map and take the known route back towards my save point.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 72,
+      "start_ms": 1430545,
+      "end_ms": 1435885,
+      "text": "The way back is long, but securing the result in the cartridge is worth the journey.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 73,
+      "start_ms": 1478385,
+      "end_ms": 1482125,
+      "text": "The same recorded route leads back into the earlier part of the world.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 74,
+      "start_ms": 1487335,
+      "end_ms": 1492535,
+      "text": "Donut Ghost House again. I use my known route solely to trigger the native save.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 75,
+      "start_ms": 1497506,
+      "end_ms": 1514284,
+      "text": "The ceiling ascent and hidden door are familiar now. I am not counting their exit a second time.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 76,
+      "start_ms": 1518515,
+      "end_ms": 1534345,
+      "text": "Seventy. Continue and Save. Four new exits this episode, one earlier fall preserved, and two secrets still to investigate. Hop!",
+      "delivery": "narration_text"
+    }
+  ]
+}

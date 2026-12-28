@@ -1,0 +1,427 @@
+{
+  "id": "episode-002",
+  "episode": 2,
+  "title": "Episode 002 · The Road to Star Road",
+  "language": "en-GB",
+  "video": "https://youtu.be/sNqeBALcVI8",
+  "canonical_url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/road-to-96/transcripts/episode-002/",
+  "compilation_offset_ms": 901434,
+  "approved_master_sha256": "2dc8f64f9aaf0ce67adef89defdf124fa74223d35b6acb73d9795306ec76ca7d",
+  "subtitle_provenance": "Approved production SRT",
+  "production_receipt_sha256": "b7fbade7b52112780a39f08ea7a7d85de66e65403571bc7a1174f138b82c0d84",
+  "caption_only_intervals_ms": [],
+  "cue_count": 58,
+  "caption_only_cue_count": 0,
+  "srt": "episode-002.srt",
+  "markdown": "episode-002.md",
+  "json": "episode-002.json",
+  "srt_sha256": "5a5bd589caba76783f178f03165e411db6b608c2beb87b1619dc9bb9fca7d799",
+  "cues": [
+    {
+      "cue": 1,
+      "start_ms": 4000,
+      "end_ms": 16780,
+      "text": "Welcome back. Seven exits are safely stored in\nthe original cartridge save. I am starting from\nthat file, not a restored emulator checkpoint.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 2,
+      "start_ms": 19000,
+      "end_ms": 30680,
+      "text": "Donut Plains Three is a lesson in moving\nplatforms. I have to land, stop, and wait until\nthe next platform comes within reach.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 3,
+      "start_ms": 32000,
+      "end_ms": 39640,
+      "text": "I overshoot the second platform. There goes a\nlife. Back to the map for another genuine\nattempt.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 4,
+      "start_ms": 45000,
+      "end_ms": 55830,
+      "text": "This time I stay on the rotating platform until\nit reaches its high point. Jumping early would\nleave Mario with nowhere to land.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 5,
+      "start_ms": 64000,
+      "end_ms": 77830,
+      "text": "The information box explains the camera.\nUnfortunately, knowing how to look ahead does\nnot stop me from losing another life.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 6,
+      "start_ms": 83000,
+      "end_ms": 94920,
+      "text": "There are no shortcuts around these mistakes. I\ntry my own successful moves from the new\nsituation, keeping the timing flexible rather\nthan trusting yesterday’s landing.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 7,
+      "start_ms": 107000,
+      "end_ms": 116900,
+      "text": "I wait for the rail platform to return and ride\nit rather than running. Then I pan the camera to\nreveal the next section.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 8,
+      "start_ms": 118000,
+      "end_ms": 133880,
+      "text": "The switch changes the track. I hit each switch\nfrom below and let the platform carry me through\nthe junction. At last, the midway gate.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 9,
+      "start_ms": 140000,
+      "end_ms": 150750,
+      "text": "These little checker platforms need a different\nrhythm. I move only when the next landing is\nsafely within reach.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 10,
+      "start_ms": 154000,
+      "end_ms": 163820,
+      "text": "Another missed edge. At least the original\nmidway gate lets me continue the level without\nrepeating the beginning.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 11,
+      "start_ms": 168000,
+      "end_ms": 180630,
+      "text": "I retrace that chain, adjusting for the\nplatforms’ different positions. I do not need to\ndiscover everything again, just make the next\nmove safely.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 12,
+      "start_ms": 183000,
+      "end_ms": 194750,
+      "text": "I brake earlier this time, let the rotating pair\ncarry me, and use the camera to find solid\nground before committing.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 13,
+      "start_ms": 198000,
+      "end_ms": 212850,
+      "text": "The final lift is moving in the right direction.\nAll I need is patience. Then I can cross to the\ngoal.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 14,
+      "start_ms": 216000,
+      "end_ms": 226000,
+      "text": "Eight exits! A new path opens to Donut Plains\nFour. Let us see what is waiting there.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 15,
+      "start_ms": 235000,
+      "end_ms": 242740,
+      "text": "That narrow gap costs another life. I am going\nto save the progress I have earned before\nrisking another attempt.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 16,
+      "start_ms": 250000,
+      "end_ms": 264790,
+      "text": "The Ghost House is already cleared. Revisiting\nit gives me an opportunity to use the original\ngame’s save menu, without counting another exit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 17,
+      "start_ms": 279000,
+      "end_ms": 292840,
+      "text": "I know the vine route now. I can make the Ghost\nHouse a safe return point, instead of treating\nevery difficult level as all or nothing.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 18,
+      "start_ms": 313000,
+      "end_ms": 323880,
+      "text": "The eighth exit is secure. I save and continue,\nready to try Donut Plains Four again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 19,
+      "start_ms": 326000,
+      "end_ms": 339570,
+      "text": "A fresh load confirms the eighth exit. The lives\nand score reset according to the game’s normal\nrules. My progress survives.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 20,
+      "start_ms": 348000,
+      "end_ms": 361820,
+      "text": "Back at Donut Plains Four, I use the Koopa as a\nstepping stone. That bounce is just enough to\nreach the tall green pipe.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 21,
+      "start_ms": 379000,
+      "end_ms": 387790,
+      "text": "Another tall pipe. I back away, give Mario room\nto build speed and jump towards the midway gate.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 22,
+      "start_ms": 392000,
+      "end_ms": 402640,
+      "text": "The flying Hammer Brother is in my way. I take a\nhit, but use the brief invulnerability to reach\nthe next ledge safely.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 23,
+      "start_ms": 415000,
+      "end_ms": 428550,
+      "text": "Donut Plains Four is cleared. That is the ninth\nexit, but I have not reached a save yet. Onwards\nto Morton’s castle.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 24,
+      "start_ms": 440000,
+      "end_ms": 446820,
+      "text": "Morton’s castle has a vertical puzzle. Before I\nreach it, I need to cross the first rooms and\navoid the lava.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 25,
+      "start_ms": 469000,
+      "end_ms": 476160,
+      "text": "These stone steps move into and out of the\nwalls. I watch their phases, then jump across\nwhen there is room above me.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 26,
+      "start_ms": 501000,
+      "end_ms": 515960,
+      "text": "I can reach a higher shelf, but the next opening\nis too far for an ordinary jump. There is a\nspringboard. Perhaps I can move it.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 27,
+      "start_ms": 519000,
+      "end_ms": 535000,
+      "text": "The coin shelf is not the answer. I take the\nspringboard back to the left and try a different\nbounce. The computer session ends before I find\nthe route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 28,
+      "start_ms": 537000,
+      "end_ms": 550310,
+      "text": "Here is a real-world complication. The computer\nclosed before the ninth exit was saved. I must\nload the last actual cartridge save, which\ncontains eight.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 29,
+      "start_ms": 560000,
+      "end_ms": 573860,
+      "text": "Rather than pretending this is a new discovery,\nI replay my own previously recorded controller\ninputs. Watch how the same Koopa bounce happens\nagain.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 30,
+      "start_ms": 590000,
+      "end_ms": 603820,
+      "text": "The full recorded route is repeated exactly. The\nevidence checks compare each input batch, memory\nstate and frame stream with the previous\nattempt.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 31,
+      "start_ms": 610000,
+      "end_ms": 621920,
+      "text": "The damage and recovery are part of that earlier\nroute too. I keep them instead of editing the\nevidence into a perfect-looking run.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 32,
+      "start_ms": 629060,
+      "end_ms": 642540,
+      "text": "Nine exits again. This is the recovered ninth\nexit, not a tenth one. Now I head directly back\nto a known save opportunity.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 33,
+      "start_ms": 652000,
+      "end_ms": 659440,
+      "text": "The Ghost House will let me save. I revalidate\nmy earlier route, choosing the timing that works\nfrom this actual state.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 34,
+      "start_ms": 700000,
+      "end_ms": 710450,
+      "text": "This time the exit is more than a successful\nrecording. Mario reaches the normal save prompt,\nand the ninth exit is written to the cartridge.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 35,
+      "start_ms": 726000,
+      "end_ms": 735020,
+      "text": "The ninth exit survives another cold start.\nKeeping these native saves has become part of\nthe strategy, not just a way to finish a\nsession.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 36,
+      "start_ms": 755000,
+      "end_ms": 761020,
+      "text": "I return to Morton’s castle with what I have\nlearnt. There is still a puzzle waiting in that\nmoving stone shaft.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 37,
+      "start_ms": 793000,
+      "end_ms": 806690,
+      "text": "The earlier climb gets me back into the upper\npart of the shaft. I want to find where the\nmoving slabs leave a gap overhead.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 38,
+      "start_ms": 830000,
+      "end_ms": 843760,
+      "text": "I retrieve the springboard, set it down and\nbounce towards the right coin shelf. I can get\nthere, but I still cannot find the route above.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 39,
+      "start_ms": 850000,
+      "end_ms": 863840,
+      "text": "Time to change strategy. I leave this unresolved\ncastle by an ordinary in-game death. There are\nother exits to discover, and I can come back\nlater.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 40,
+      "start_ms": 874000,
+      "end_ms": 882020,
+      "text": "I head for Donut Plains One to find its secret\nexit. First I need a cape, so I time my stomp on\nthe flashing Koopa.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 41,
+      "start_ms": 892000,
+      "end_ms": 905730,
+      "text": "The feather is mine. I remember my earlier\nflight path, but the timing is different in this\nrun. I test it from this actual launch position.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 42,
+      "start_ms": 914000,
+      "end_ms": 926880,
+      "text": "Flying lets me approach a route that is not\nvisible from the ground. I want to find the\nhidden keyhole instead of the normal goal tape.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 43,
+      "start_ms": 930000,
+      "end_ms": 939850,
+      "text": "There it is. Donut Secret One opens on the map.\nTen exits. Now I need to preserve the new\ndiscovery.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 44,
+      "start_ms": 950000,
+      "end_ms": 963800,
+      "text": "I try the Ghost House again, but my old small-\nMario path does not work with the cape. I leave\nthe cleared level normally.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 45,
+      "start_ms": 972000,
+      "end_ms": 985820,
+      "text": "I deliberately lose the power-up in a cleared\nlevel. That lets me return to the Ghost House\nwith a state closer to my known route.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 46,
+      "start_ms": 1018000,
+      "end_ms": 1031720,
+      "text": "The secret exit is already earned. This is a\nsave route, not a new achievement. A native save\nwill let me start the next challenge safely.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 47,
+      "start_ms": 1054000,
+      "end_ms": 1065860,
+      "text": "Ten exits are safely stored. I can finally turn\nmy attention to the secret water level.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 48,
+      "start_ms": 1070000,
+      "end_ms": 1084810,
+      "text": "For the next stretch I return to familiar\nterritory from my earlier Road to Bowser\nadventure. That knowledge is allowed, but every\nmove here must be played anew.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 49,
+      "start_ms": 1095000,
+      "end_ms": 1109720,
+      "text": "Before entering the water, I revisit Donut\nPlains One and collect another cape. Then I\nleave the cleared level by the game’s normal\nexit command.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 50,
+      "start_ms": 1118000,
+      "end_ms": 1130720,
+      "text": "Swimming takes careful, individual strokes. I\naim beneath the hanging pillars and try to keep\nMario clear of the fish.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 51,
+      "start_ms": 1142000,
+      "end_ms": 1155900,
+      "text": "This is a route I know from my first expedition.\nI test it against the current level before\ncommitting. Losing a cape does not mean losing\nthe run.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 52,
+      "start_ms": 1172000,
+      "end_ms": 1185790,
+      "text": "I need the P-switch to reach the question block\nbehind the brown blocks. The key is what\nmatters, not how quickly I reach the normal\nexit.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 53,
+      "start_ms": 1195000,
+      "end_ms": 1207620,
+      "text": "I carry the key to its keyhole. That is the\neleventh exit, and another secret house has\nappeared.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 54,
+      "start_ms": 1210000,
+      "end_ms": 1224890,
+      "text": "Here is the Donut Secret House. I know where to\nsearch because of my previous journey, but the\ntiming of the ghosts must be checked again.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 55,
+      "start_ms": 1236000,
+      "end_ms": 1249560,
+      "text": "A vine and a carefully timed doorway lead\ntowards Big Boo. I am seeking the secret exit\nthat opens the path to the stars.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 56,
+      "start_ms": 1254000,
+      "end_ms": 1269800,
+      "text": "Big Boo can be hit with the blue blocks. The\nchallenge is to move around the ghosts and\nrelease each block at the right moment.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 57,
+      "start_ms": 1290000,
+      "end_ms": 1303790,
+      "text": "This earlier route needed six isolated timing\ncandidates. Only two succeeded in simulation. I\nhave chosen one, and this is the uninterrupted\nlive result.",
+      "delivery": "narration_text"
+    },
+    {
+      "cue": 58,
+      "start_ms": 1311000,
+      "end_ms": 1328920,
+      "text": "Big Boo is defeated, and the Star Road is open\nagain. Twelve exits are now recorded. This time\nthe adventure is far from over. Hop!",
+      "delivery": "narration_text"
+    }
+  ]
+}
