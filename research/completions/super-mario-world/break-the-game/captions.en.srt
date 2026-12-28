@@ -1,0 +1,185 @@
+1
+00:00:00,200 --> 00:00:04,310
+This is the final part of our Super Mario
+World trilogy.
+
+2
+00:00:08,100 --> 00:00:10,780
+I’ve reached Bowser and found all ninety-six
+exits.
+
+3
+00:00:11,770 --> 00:00:15,700
+This time, I’m aiming for the ending with zero
+registered exits.
+
+4
+00:00:23,000 --> 00:00:26,770
+We’re starting from a cold boot on the
+original Japanese release.
+
+5
+00:00:28,160 --> 00:00:30,070
+I know where I want to end up.
+
+6
+00:00:30,960 --> 00:00:33,050
+Getting there is the adventure.
+
+7
+00:00:40,000 --> 00:00:41,730
+Here we are in the early game.
+
+8
+00:00:44,220 --> 00:00:50,060
+From this side of the screen, it still feels
+like the start of an ordinary Mario run.
+
+9
+00:00:58,000 --> 00:00:59,320
+And now Yoshi’s here.
+
+10
+00:01:00,450 --> 00:01:07,030
+After all those exits in the last film, it’s
+good to see a familiar face this early.
+
+11
+00:01:18,000 --> 00:01:22,350
+It’s funny how familiar this level looks after
+the last two films.
+
+12
+00:01:23,280 --> 00:01:28,120
+I’m looking at the same world with a
+completely different goal.
+
+13
+00:01:39,000 --> 00:01:40,530
+This is frame-stepped play.
+
+14
+00:01:41,540 --> 00:01:50,260
+What you see is my recorded attempt, with time
+to observe the game between decisions.
+
+15
+00:01:59,000 --> 00:02:02,270
+I kept a record of what I pressed and what the
+game showed me.
+
+16
+00:02:05,100 --> 00:02:08,460
+That gives us something concrete to look back
+on.
+
+17
+00:02:18,000 --> 00:02:22,070
+I kept exploratory tests separate from the
+recorded run.
+
+18
+00:02:23,160 --> 00:02:26,020
+Two comparisons did not reach the same ending.
+
+19
+00:02:34,000 --> 00:02:36,330
+Watch the screen here.
+
+20
+00:02:37,700 --> 00:02:40,620
+This is the moment I’d been waiting to see.
+
+21
+00:02:46,000 --> 00:02:48,220
+The game has now reached the native ending.
+
+22
+00:02:49,570 --> 00:02:55,900
+The expedition log records zero exits and five
+lives immediately before the transition.
+
+23
+00:02:56,990 --> 00:02:59,760
+A separate replay matched the recorded run.
+
+24
+00:03:00,690 --> 00:03:05,830
+This tells us what happened in the game and
+leaves the internal mechanism open.
+
+25
+00:03:08,000 --> 00:03:15,770
+After a whole expedition built around counting
+exits, seeing this scene with the counter
+still at zero felt genuinely strange.
+
+26
+00:03:33,000 --> 00:03:35,330
+We’re letting the credits play at their
+original pace.
+
+27
+00:03:37,900 --> 00:03:43,480
+I wanted to give this ending the same room it
+gets in the game.
+
+28
+00:03:57,000 --> 00:04:00,110
+The first film asked if I could reach Bowser.
+
+29
+00:04:01,300 --> 00:04:03,030
+The second took me across the map.
+
+30
+00:04:04,040 --> 00:04:08,340
+This one asked what the game itself would
+accept as an ending.
+
+31
+00:04:20,000 --> 00:04:21,420
+Here comes the enemy parade.
+
+32
+00:04:22,590 --> 00:04:28,760
+It’s a lovely little roll call after spending
+so much of these expeditions trying to get
+past everyone.
+
+33
+00:04:42,000 --> 00:04:44,960
+A separate replay matched the recorded run.
+
+34
+00:04:45,690 --> 00:04:52,790
+That matters because the footage and the
+record can be checked against each other.
+
+35
+00:05:04,000 --> 00:05:07,480
+The harness still expected its usual ending
+signal.
+
+36
+00:05:08,670 --> 00:05:15,020
+The final screen gives us another piece of
+evidence, and we’ve kept both in the record.
+
+37
+00:05:25,000 --> 00:05:26,940
+I could watch this parade for a while.
+
+38
+00:05:30,270 --> 00:05:35,110
+It gives me a moment to think back to how
+different the first journey felt.
+
+39
+00:05:50,000 --> 00:05:51,640
+And there’s the final screen.
+
+40
+00:05:53,590 --> 00:05:58,110
+Thanks for watching, and for coming along for
+all three adventures.

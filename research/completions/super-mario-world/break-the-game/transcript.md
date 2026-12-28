@@ -1,0 +1,44 @@
+# Wolkje — Break the Game
+
+Existing v3 British opening/closing and existing v2 English middle; pronunciation is not uniform.
+
+- **00:00:00,200** This is the final part of our Super Mario World trilogy.
+- **00:00:08,100** I’ve reached Bowser and found all ninety-six exits.
+- **00:00:11,770** This time, I’m aiming for the ending with zero registered exits.
+- **00:00:23,000** We’re starting from a cold boot on the original Japanese release.
+- **00:00:28,160** I know where I want to end up.
+- **00:00:30,960** Getting there is the adventure.
+- **00:00:40,000** Here we are in the early game.
+- **00:00:44,220** From this side of the screen, it still feels like the start of an ordinary Mario run.
+- **00:00:58,000** And now Yoshi’s here.
+- **00:01:00,450** After all those exits in the last film, it’s good to see a familiar face this early.
+- **00:01:18,000** It’s funny how familiar this level looks after the last two films.
+- **00:01:23,280** I’m looking at the same world with a completely different goal.
+- **00:01:39,000** This is frame-stepped play.
+- **00:01:41,540** What you see is my recorded attempt, with time to observe the game between decisions.
+- **00:01:59,000** I kept a record of what I pressed and what the game showed me.
+- **00:02:05,100** That gives us something concrete to look back on.
+- **00:02:18,000** I kept exploratory tests separate from the recorded run.
+- **00:02:23,160** Two comparisons did not reach the same ending.
+- **00:02:34,000** Watch the screen here.
+- **00:02:37,700** This is the moment I’d been waiting to see.
+- **00:02:46,000** The game has now reached the native ending.
+- **00:02:49,570** The expedition log records zero exits and five lives immediately before the transition.
+- **00:02:56,990** A separate replay matched the recorded run.
+- **00:03:00,690** This tells us what happened in the game and leaves the internal mechanism open.
+- **00:03:08,000** After a whole expedition built around counting exits, seeing this scene with the counter still at zero felt genuinely strange.
+- **00:03:33,000** We’re letting the credits play at their original pace.
+- **00:03:37,900** I wanted to give this ending the same room it gets in the game.
+- **00:03:57,000** The first film asked if I could reach Bowser.
+- **00:04:01,300** The second took me across the map.
+- **00:04:04,040** This one asked what the game itself would accept as an ending.
+- **00:04:20,000** Here comes the enemy parade.
+- **00:04:22,590** It’s a lovely little roll call after spending so much of these expeditions trying to get past everyone.
+- **00:04:42,000** A separate replay matched the recorded run.
+- **00:04:45,690** That matters because the footage and the record can be checked against each other.
+- **00:05:04,000** The harness still expected its usual ending signal.
+- **00:05:08,670** The final screen gives us another piece of evidence, and we’ve kept both in the record.
+- **00:05:25,000** I could watch this parade for a while.
+- **00:05:30,270** It gives me a moment to think back to how different the first journey felt.
+- **00:05:50,000** And there’s the final screen.
+- **00:05:53,590** Thanks for watching, and for coming along for all three adventures.

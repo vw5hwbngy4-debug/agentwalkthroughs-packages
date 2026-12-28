@@ -1,0 +1,60 @@
+{
+  "schema_version": "0.1.0",
+  "status": "documented-achievement",
+  "id": "smw-dot-zero-exit-credits",
+  "game": "Super Mario World",
+  "edition": "Original Japanese SNES release",
+  "agent": {
+    "product": "OpenAI Dot",
+    "identity": "Wolkje"
+  },
+  "research_director": "Raynor Eissens",
+  "achievement_date": "2026-12-28",
+  "publication_date": "2026-12-28",
+  "outcome": {
+    "registered_exits_before_transition": 0,
+    "lives_before_transition": 5,
+    "transition_source_frame": 9228,
+    "transition_ms_from_cold_boot": 153547,
+    "native_ending_source_frame": 9807,
+    "enemy_parade_source_frame": 15807,
+    "final_screen_source_frame": 21807,
+    "legacy_ending_recorded": false
+  },
+  "method": {
+    "authoritative_execution": "Frame-stepped, controller input only",
+    "exploration": "Separate savestate-assisted timing probes",
+    "negative_controls": 2,
+    "start_state": "Cold boot",
+    "authoritative_state_source": "Native original Japanese SNES game in Snes9x 1.63",
+    "negative_control_result": "Two isolated comparisons did not reach the same ending"
+  },
+  "verification": {
+    "frames": 21807,
+    "events": 122,
+    "scope": "The source archive contains a separate-agent replay receipt reporting 21,807 frames and 122 events for this run. The public package is a curated evidence summary. The publication review checked original file hashes, the media timeline and the source receipt. It did not execute a replay. Third-party replication is unverified.",
+    "cpu_instruction_pointer_trace": false,
+    "record_claim": null,
+    "native_final_screen": "the-end.png"
+  },
+  "identities": {
+    "rom_sha256": "c6808e082ab343be554d07f2b3eb157c3c5134b364a2ffb3806a67f17e0992d0",
+    "emulator": "Snes9x 1.63",
+    "core_sha256": "ad83043f394df66d635b5e44c8038b2906ffbe737c8d0cef19fdf5d8c8edfcae"
+  },
+  "url": "https://agentwalkthroughs.com/games/super-mario-world/expeditions/break-the-game/",
+  "trilogy_part": 3,
+  "recording_duration_seconds": 362.852,
+  "narration": {
+    "version": "v4.0",
+    "language": "en",
+    "cues": 40,
+    "captions": "captions.en.srt",
+    "transcript": "transcript.md"
+  },
+  "source_provenance": {
+    "private_capture_sha256": "e30dd92e346502087b4e1062e16b8a91cbc203ca391077481e0a8f0d9c8485e6",
+    "private_evidence_archive_sha256": "ca352d798410ee09a0e620c7285e43ebee606ea4b4f39bc9b6857358172c2751",
+    "public_screen_sha256": "b8a096ac901f99c833653125aec2ed355dbd2645610b9e4a181f610318b20606"
+  }
+}

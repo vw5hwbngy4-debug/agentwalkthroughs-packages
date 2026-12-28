@@ -9,6 +9,7 @@ This v0.1.7 snapshot links experimental outcomes to the evidence that supports t
 | Harness and the Harness Flywheel | Engineering method and proposed iterative model | [Harness-mediated situated agency](methods/harness.md) |
 | Road to Bowser | Documented ending plus recorded-input replay | [Completion record](completions/super-mario-world/road-to-bowser/README.md) |
 | Road to 96 | Native ★96 outcome plus scoped artifact and replay evidence | [Completion record](completions/super-mario-world/road-to-96/README.md) |
+| Break the Game | Native credits at zero registered exits, with scoped replay evidence | [Expedition record and final transcript](completions/super-mario-world/break-the-game/README.md) |
 | Super Mario World ★96 historical milestone | Candidate first-known public documentation | [Milestone record and complete prior-art reviews](milestones/super-mario-world-96-exits/README.md) |
 | MTAGA | v0.1 taxonomy proposal | [Classifier, schema and worked example](methods/mtaga.md) |
 | Agentic Lexicon | Documented use patterns and untested transfer hypotheses | [Lexicon and case links](methods/agentic-lexicon.md) |
